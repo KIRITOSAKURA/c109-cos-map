@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>C109 COS 摄影情报</title><style>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>C109 COS 摄影情报</title><style>
 :root{color-scheme:dark;--bg:#101221;--panel:#1a1d31;--ink:#f4f4ff;--muted:#b8bed9;--line:#3a405d;--pink:#ffd1ef;--mint:#a0f4dc}
 *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,sans-serif}
 main,header>div{max-width:1120px;margin:auto;padding:24px} header{background:radial-gradient(ellipse at 85% 20%,#533658,transparent 65%),#211d38;border-bottom:1px solid var(--line)}
@@ -161,6 +161,105 @@ button,select,input{font:inherit;color:inherit;background:#252943;border:1px sol
 .quick-copy .profile-inline-link{font-weight:700}
 .profile-mobile-only{display:none}
 @media(max-width:720px){.profile-layout{display:block}.profile-directory{margin-bottom:8px}.profile-mobile-only{display:grid}#person-list{display:none}.profile-directory .sort-note{margin-bottom:0}}
+.field-nav,.field-map-jumps,.field-back{display:none}
+.favorite-list{display:grid;gap:.45rem;grid-template-columns:repeat(auto-fill,minmax(min(220px,100%),1fr))}
+.favorite-row{display:flex;align-items:center;gap:8px;padding:7px 9px;border:1px solid var(--line);border-radius:9px;min-width:0}
+.favorite-row>a{flex:1;min-width:0;overflow-wrap:anywhere}
+.favorite-toggle{display:grid;place-items:center;flex:none;min-width:40px;min-height:40px;padding:4px;color:var(--pink);font-size:1.2rem;line-height:1}
+.favorite-toggle[aria-pressed=true]{color:var(--pink)}
+.catalog-row{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:6px;align-items:center}
+.catalog-row .catalog-choice{min-width:0}
+.catalog-row .favorite-toggle{width:40px;aspect-ratio:1;display:grid;padding:4px;grid-template-columns:1fr;border-radius:8px}
+.profile-index-row{grid-template-columns:minmax(0,1fr);align-content:center}
+.profile-index-row img{width:100%;height:78px;object-fit:cover;object-position:center 24%;display:block;border-radius:5px}
+.profile-index-row img[hidden]{display:none}
+.profile-return{display:none;margin:0 0 9px}
+#favorites,#person-index,#expo-map,#cos-areas,#browse,#detail{scroll-margin-top:10px}
+@media(max-width:760px){
+ :root{color-scheme:light;--bg:#f9f6fb;--panel:#fffdfd;--ink:#251e36;--muted:#58516b;--line:#c9c0d8;--pink:#9d235e;--mint:#4a2e8b;--accent:#4a2e8b;--field-bar:calc(56px + env(safe-area-inset-bottom, 0px))}
+ body{padding-bottom:var(--field-bar)}
+ header{background:#fffdfd;border-bottom:1px solid #877397}
+ header>div{padding:8px 12px 6px}
+ header h1{font-size:1.48rem;margin:1px 0 3px;letter-spacing:-.015em;color:#3b2868}
+ header p{font-size:.8rem;margin:.1em 0}header>div>div{font-size:.71rem;font-weight:700;letter-spacing:.06em;color:#67567e}
+ main{padding:8px 10px 16px}
+ .panel{padding:11px;border-radius:8px}
+ .searchPolicy,.section-jumps,.mobile-picker,.profile-mobile-only{display:none!important}
+ .filters{gap:5px;margin-top:3px}
+ .filters label{display:flex;align-items:center;gap:3px;font-size:.76rem;min-width:0}
+ .filters select{font-size:.81rem;max-width:100%;min-width:0;padding:3px 4px;min-height:30px}
+ .search-line>label{font-size:.84rem}.search-line{gap:4px}
+ .search-line input{min-height:38px}
+ .day-switch{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px;overflow:visible;padding:2px 0 4px}
+ .day-switch button,.sheet-days button{border-radius:6px;text-align:center;min-height:38px;white-space:normal}
+ button,select,input{background:#fcf9ff;border-color:#a296bc;color:var(--ink);border-radius:6px}
+ button:hover,button[aria-pressed=true],.day-switch button[aria-pressed=true],.sheet-days button[aria-pressed=true],.tabs button[aria-selected=true],.area-picks button[aria-pressed=true]{background:var(--accent);color:#fff;border-color:var(--accent)}
+ .day-switch button{background:#fcf9ff;border-color:#a296bc;padding:3px;font-size:clamp(.68rem,2.6vw,.83rem)}
+ .badge{background:#ece6f8;color:#513479;border-radius:4px}.watch-unknown{background:#f1edf5;color:#58516b}
+ .media,.map-group,.map .zone,.tabs,.quick-cos,.profile-directory,.profile-pane{background:var(--panel);color:var(--ink);border-radius:7px}
+ .tabs{background:#f1ebf8;gap:4px}
+ .tabs button[aria-selected=true] .tab-count{color:#fff}
+ .quick-copy strong,.quick-copy span,.quick-copy .profile-inline-link,.quick-copy .quick-role-name{color:var(--ink)}
+ .quick-copy .quick-time{color:#7d1c54}
+ .quick-images :is(img,svg),.quick-images .quick-character{background:#f2eef7}
+ .quick-detail-link{background:#fbdcf0;color:#631b53;border:1px solid #c68cb2;border-radius:6px;padding:7px 12px;min-height:40px}
+ .search-results{background:#fffdfd;border-color:#9c88b2}.search-suggestion:hover,.search-suggestion[aria-selected=true]{background:#f3e8fa}
+ .field-nav{position:fixed;z-index:60;bottom:0;left:0;right:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px;min-height:var(--field-bar);padding:3px 7px calc(3px + env(safe-area-inset-bottom,0px));background:#fffdfd;border-top:1px solid #a18eb7}
+ .field-nav a{display:grid;justify-items:center;align-content:center;gap:0;color:#554474;text-decoration:none;font-size:.8rem;min-height:45px;border-radius:6px;line-height:1.2}
+ .field-nav a svg{width:20px;height:20px;display:block}
+ .field-nav a[aria-current=true]{background:#f3d8ec;color:#731455;font-weight:750}
+ .field-map-jumps,.field-back{display:flex;align-items:center;gap:8px;margin:4px 0 7px}
+ .field-map-jumps a,.field-back{border:1px solid #c2b3d2;background:#fffdfd;color:#4a2e8b;padding:5px 9px;border-radius:5px;text-decoration:none;min-height:38px}
+ #browse{display:block}
+ #catalog{max-height:none;overflow:visible;padding:0}
+ .catalog-group{margin-top:7px}.catalog-row{padding:3px 0;border:0}
+ .catalog-choice{border-radius:5px;padding:6px 8px!important;gap:2px 6px!important;min-height:45px;align-items:center}
+ .catalog-choice .name{font-size:.92rem}
+ .catalog-choice[aria-pressed=true] .name,.catalog-choice[aria-pressed=true] small,.catalog-choice[aria-pressed=true] .booth-number{color:#fff;}
+ .catalog-choice .booth-number{display:inline-block;color:#fff;background:var(--accent);border-radius:4px;padding:2px 5px;font-size:.76rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+ .catalog-row .favorite-toggle,.favorite-toggle{color:#8e2d70}.favorite-toggle[aria-pressed=true]{color:#fff;background:#962468;border-color:#962468}
+ .profile-layout{display:block}.profile-directory{margin-bottom:8px}
+ .profile-return{display:inline-block}
+ #person-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-height:47dvh;overflow:auto}
+ .profile-index-row{padding:5px 7px;min-height:47px}
+ .profile-index-row[aria-current=true]{background:#f4e5f7;border-color:#9c65a0}
+ .profile-index-row strong{font-size:.92rem;overflow-wrap:anywhere}
+ .profile-dates button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+ .map-panel .floor-window,.area-frame{background:#fbf8ff;border-radius:7px}
+ .map-panel .floor-outline{fill:#f2ecfc;stroke:#8d75b1}.map-panel .floor-label{fill:#4c355d}.map-panel .floor-shape{fill:#decce8}
+ .map-panel .floor .floor-pin:not(.has-details):not(.has-watch){color:#6f5194}
+ .map-panel .floor .floor-pin.has-details{color:#155e67}
+ .map-panel .floor .floor-pin.has-watch{color:#8d235e}
+ .map-panel .pin-label{background:#fffdfd;box-shadow:0 0 0 1px #aa93bd}
+ .map-panel .floor .floor-pin[aria-pressed=true] .pin-label{background:#ffe89d;color:#473568}
+ .map-panel .floor .floor-pin[aria-pressed=true]::before{background:#af2661}
+ .map-panel .floor-window{max-height:59dvh}
+ body[data-sheet-open=true]{overflow:hidden}
+ body[data-sheet-open=true] #expo-map .precise-map{position:fixed;inset:0 0 auto;z-index:38;height:calc(50dvh - var(--field-bar));margin:0;padding:6px 8px 8px;background:var(--bg);display:grid;grid-template-rows:auto auto minmax(0,1fr);align-content:stretch}
+ body[data-sheet-open=true] #expo-map .map-tabs{grid-row:1}
+ body[data-sheet-open=true] #expo-map .floor-tooltip{grid-row:2;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ body[data-sheet-open=true] #expo-map .floor-window{grid-row:3;max-height:none;min-height:0}
+ 
+ .map-tabs{margin:4px 0;gap:4px}.map-tabs button{padding:4px 7px;min-height:36px;font-size:.79rem}
+ .floor-tooltip{margin:.15rem 0;font-size:.8rem}.floor-hint{display:none}
+ #booth-dialog{z-index:50;inset:auto 0 var(--field-bar);height:50dvh;max-height:calc(100dvh - var(--field-bar));background:var(--panel);color:var(--ink);border:1px solid #9a83b1;border-radius:10px 10px 0 0;box-shadow:0 -5px 20px #4f2d6426}
+ #booth-dialog.is-full{height:calc(92dvh - var(--field-bar))}
+ .sheet-head{background:var(--panel);padding:8px 10px}
+ .sheet-head h2{font-size:1rem;margin:0}.sheet-head p{font-size:.74rem}
+ .sheet-controls{gap:4px}.sheet-controls button{padding:4px 7px;min-height:34px;font-size:.78rem}
+ .sheet-controls .favorite-toggle{min-width:35px;font-size:1.04rem;padding:0}
+ #booth-sheet{padding:6px 9px 12px}
+ .sheet-days{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px}.sheet-days button{font-size:.8rem;padding:3px 4px}
+ .quick-images{aspect-ratio:1.38}
+ .role-ratio{margin:2px 0;min-height:30px}
+ body[data-field-view="booths"] :is(#expo-map,#cos-areas,#person-index,#favorites,#detail,.focus-panel,.field-map-jumps),
+ body[data-field-view="detail"] :is(#expo-map,#cos-areas,#person-index,#favorites,#browse,.focus-panel,.field-map-jumps),
+ body[data-field-view="map"] :is(.workspace,#person-index,#favorites,.focus-panel),
+ body[data-field-view="coser"] :is(.workspace,#expo-map,#cos-areas,#favorites,.field-map-jumps),
+ body[data-field-view="saved"] :is(.workspace,#expo-map,#cos-areas,#person-index,.focus-panel,.field-map-jumps){display:none}
+ body[data-field-view="detail"] .field-back{display:inline-flex}
+ body:not([data-field-view="detail"]) .field-back{display:none}
+}
 </style></head><body>
 <header><div><div>COMIC MARKET 109 · 东京国际展示场</div><h1>C109 COS 摄影情报</h1><p>2026 年 12 月 29–31 日 · 日本时间 JST</p><p class="muted">企业区 10:30–17:00，31 日至 16:00 · <span id="checked" aria-live="polite">正在加载</span></p></div></header><main>
 <nav class="day-switch" id="day-switch" aria-label="选择展会日期"></nav><div class="filters"><label class="old-day" hidden>日期 <select id="day"><option value="">全部</option><option>29</option><option>30</option><option>31</option></select></label><label>类别 <select id="type"><option value="">全部</option><option>企业展台</option><option>公开拍摄区</option><option>待核实</option></select></label><label>展馆 <select id="hall"><option value="">全部</option><optgroup label="西展示栋"><option value="west">西馆全部</option><option value="west3">西 3 馆</option><option value="west4">西 4 馆</option><option value="west34">西 3／4 馆区（待定）</option></optgroup><optgroup label="南展示栋"><option value="south">南馆全部</option><option value="south3">南 3 馆</option><option value="south4">南 4 馆</option><option value="south34">南 3／4 馆区（待定）</option></optgroup><option value="east">东馆</option><option value="other">屋顶、庭园及公园</option></select></label><label>展台内容 <select id="perk"><option value="">全部</option><option value="cos">COS 出演</option><option value="free">无料（含任务领取）</option><option value="photo">合照（含拍立得）</option><option value="instant">现场拍立得</option><option value="event">现场活动</option><option value="purchase">购买特典</option></select></label></div><div id="search-box">
@@ -168,14 +267,14 @@ button,select,input{font:inherit;color:inherit;background:#252943;border:1px sol
 <ul id="search-results" class="search-results" role="listbox" aria-label="搜索联想" hidden></ul>
 <span id="search-status" class="search-sr" aria-live="polite"></span></div>
 <p class="searchPolicy">收录全体已核实的官方 COS 展台和公开摄影活动，不限九位重点 Coser。合照指观众可以入镜，拍立得是现场即拍即印。围拍、舞台拍摄和预印照片不计入。未公布的资料单独标出。</p>
-<div class="links section-jumps"><a href="#expo-map">企业展台地图</a><a href="#cos-areas">COS 摄影区地图</a><a href="#detail">展台介绍</a><a href="#person-index">Coser 资料</a><a href="#watch-list">重点关注</a></div>
-<section class="panel map-panel" id="expo-map" aria-labelledby="expo-map-title">
+<div class="links section-jumps"><a href="#expo-map">企业展台地图</a><a href="#cos-areas">COS 摄影区地图</a><a href="#detail">展台介绍</a><a href="#person-index">Coser 资料</a><a href="#watch-list">重点关注</a><a href="#favorites">收藏</a></div>
+<nav class="field-map-jumps" aria-label="地图分类"><a href="#expo-map" data-field-link="map">企业展台</a><a href="#cos-areas" data-field-link="map">COS 摄影区</a></nav><section class="panel map-panel" id="expo-map" aria-labelledby="expo-map-title">
 <h2 id="expo-map-title">企业展台地图</h2><p class="muted" id="map-status">按已核实的馆别及展台号标记，馆内排列仅为示意，不是摊位坐标。</p>
 <div class="links" id="map-links"></div><div id="official-positions"></div><section class="map-cards" id="map-cards" aria-label="展台 COS 快览"></section><details id="map-index" open><summary>按馆浏览展台及公开拍摄区</summary><div class="map" id="map"></div></details>
 </section>
 <div class="layout workspace">
 <section class="panel" id="browse" aria-labelledby="catalog-title"><h2 id="catalog-title">展台与拍摄区</h2><label class="sort-control">企业排序<select id="booth-sort"><option value="default">按展馆</option><option value="az">A–Z</option><option value="kana">五十音</option></select></label><p class="muted" id="catalog-count" aria-live="polite"></p><div id="catalog"></div></section>
-<section class="panel selected" id="detail" aria-label="展台介绍"><h2 class="full-detail-label">展台介绍</h2>
+<section class="panel selected" id="detail" aria-label="展台介绍"><a class="field-back" href="#browse" data-field-link="booths">返回展台名单</a><h2 class="full-detail-label">展台介绍</h2>
 <label class="mobile-picker">选择展台或拍摄区 <select id="place-picker"></select></label>
 <div id="place-detail"></div></section>
 </div>
@@ -205,7 +304,7 @@ button,select,input{font:inherit;color:inherit;background:#252943;border:1px sol
 <p class="sort-note">没有可靠日文读音的名字排在五十音列表末尾。</p>
 <div id="person-list" aria-label="Coser 名单"></div></div>
 <article id="profile-pane" class="profile-pane" aria-label="Coser 独立介绍"></article>
-</div></section><section class="panel"><details id="watch-list"><summary><strong>重点关注（9人）</strong><span id="watch-count" class="watch-meta">正在读取</span></summary><div id="watch"></div></details></section><dialog id="booth-dialog" aria-labelledby="map-detail-title"><div class="sheet-head"><div><h2 id="map-detail-title"></h2><p id="map-detail-original" class="muted"></p></div><div class="sheet-controls"><button id="booth-expand" type="button" aria-pressed="false">展开</button><button id="booth-close" type="button" autofocus>关闭</button></div></div><div id="booth-sheet"></div></dialog><footer class="links" id="sources" aria-label="官方资料"></footer></main><script>
+</div></section><section class="panel" id="favorites" aria-labelledby="favorite-title"><h2 id="favorite-title">我的收藏</h2><p class="muted">收藏只保存在当前浏览器。</p><div id="favorite-list" class="favorite-list"></div></section><section class="panel focus-panel"><details id="watch-list"><summary><strong>重点关注（9人）</strong><span id="watch-count" class="watch-meta">正在读取</span></summary><div id="watch"></div></details></section><dialog id="booth-dialog" aria-labelledby="map-detail-title"><div class="sheet-head"><div><h2 id="map-detail-title"></h2><p id="map-detail-original" class="muted"></p></div><div class="sheet-controls"><button id="booth-favorite" class="favorite-toggle" type="button" aria-label="收藏">♡</button><button id="booth-expand" type="button" aria-pressed="false">展开</button><button id="booth-close" type="button" autofocus>关闭</button></div></div><div id="booth-sheet"></div></dialog><footer class="links" id="sources" aria-label="官方资料"></footer></main><nav id="field-nav" class="field-nav" aria-label="移动端导航"><a href="#browse" data-field-link="booths"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h18M5 9v11h14V9M3 9l2-5h14l2 5M9 20v-6h6v6"/></svg><span>展台</span></a><a href="#expo-map" data-field-link="map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15m6-12v15"/></svg><span>地图</span></a><a href="#person-index" data-field-link="coser"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M4 21a8 8 0 0 1 16 0z"/></svg><span>Coser</span></a><a href="#favorites" data-field-link="saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 8.4c0-2.3-1.7-4-3.8-4-2 0-3.2 1.1-5 3.1-1.8-2-3-3.1-5-3.1-2.1 0-3.8 1.7-3.8 4 0 4 5.3 8.2 8.8 11.5 3.5-3.3 8.8-7.5 8.8-11.5z"/></svg><span>收藏</span></a></nav><script>
 "use strict";
 const zones={west3:"西 3 馆",west4:"西 4 馆",west34:"西 3／4 馆区",south3:"南 3 馆",south4:"南 4 馆",south34:"南 3／4 馆区",east8:"东8馆摄影区",east7:"东7馆外摄影区",roof:"屋顶展示场",garden:"庭园",park:"场外 · 防灾公园",pending:"待核实",circle:"同人出展"};
 const officialPositions={"1271":["w",273.5,213.3],"1321":["w",390.2,125.3],"1331":["w",543.7,125.3],"1421":["w",378.0,213.0],"1242":["w",287.9,348.8],"1171":["w",273.5,125.6],"1172":["w",322.5,125.3],"1161":["w",160.2,132.8],"1122":["w",162.2,628.8],"1132":["w",162.3,536.0],"1222":["w",274.8,638.7],"1141":["w",175.5,420.0],"1151":["w",175.5,309.3],"1914":["w",370,654.1],"1913":["w",370,665.9],"1912":["w",370,686.5],"1911":["w",370,698.3],"1923":["w",370,392.5],"1922":["w",370,413.1],"1921":["w",370,424.9],"1111":["w",202.7,810.9],"1931":["w",427,322],"1932":["w",458,322],"1933":["w",471,322],"1123":["w",188.8,628.8],"1131":["w",162.4,576.2],"1133":["w",188.8,536.0],"1134":["w",188.9,576.2],"1232":["w",274.8,525.4],"1231":["w",274.8,565.8],"1241":["w",287.9,409.6],"1233":["w",301.2,515.6],"1234":["w",301.2,535.7],"1235":["w",301.2,555.9],"1236":["w",301.2,576.1],"1324":["w",390.2,145.5],"1334":["w",543.7,145.5],"1424":["w",378.0,233.2],"1423":["w",402.5,233.2],"1431":["w",556.0,223.4],"1441":["w",660.5,223.4],"1341":["w",660.5,135.7],"1162":["w",186.8,132.8],"1422":["w",463.7,223.1],"1272":["w",285.7,233.5],"1174":["w",273.5,145.8],"1173":["w",322.5,145.5],"1322":["w",451.5,125.6],"1323":["w",451.5,145.8],"1332":["w",580.5,125.3],"1333":["w",580.5,145.5],"1221":["w",274.8,699.2],"1223":["w",301.2,628.8],"1224":["w",301.2,649.0],"1225":["w",301.2,689.4],"1226":["w",301.2,709.5],"1121":["w",162.3,689.7],"1124":["w",188.8,689.7],"1351":["w",765.3,125.6],"1361":["w",894.1,132.7],"1461":["w",885.5,258.4],"1941":["w",744,61],"1942":["w",760,61],"1943":["w",776,61],"1451":["w",765.3,223.4],"1353":["w",740.8,145.5],"1352":["w",777.5,145.5],"2522":["s",224.3,336.0],"2521":["s",211.1,386.4],"2422":["s",211.2,479.2],"2421":["s",211.1,510.0],"2311":["s",129.4,586.0],"2342":["s",392.4,575.8],"2341":["s",392.3,606.6],"2312":["s",156.0,575.8],"2313":["s",155.9,606.6],"2423":["s",237.7,479.2],"2424":["s",237.6,510.0],"2432":["s",310.7,479.2],"2431":["s",310.6,510.0],"2433":["s",337.2,479.2],"2434":["s",337.1,510.0],"2332":["s",310.6,566.3],"2242":["s",392.4,685.4],"2232":["s",310.7,685.4],"2322":["s",211.2,575.8],"2541":["s",405.6,366.3],"2531":["s",323.9,366.3],"2511":["s",142.6,366.3],"2141":["s",398.3,817.5],"2912":["s",482,640.5],"2911":["s",482,652.3],"2914":["s",482,585.0],"2916":["s",482,540.1],"2915":["s",482,551.9],"2913":["s",482,619.8],"2411":["s",142.7,489.5],"2441":["s",405.7,489.5],"2621":["s",216.7,238.6],"2641":["s",393.9,221.6],"911":["s",144,884],"912":["s",156,884],"913":["s",179,884],"111":["s",93.6,797.6],"112":["s",93.7,827.6],"122":["s",237.6,797.6],"121":["s",237.7,827.6],"2343":["s",418.8,566.3],"2344":["s",418.8,586.4],"2122":["s",264.1,797.6],"2121":["s",264.2,827.6],"2231":["s",310.7,725.8],"2221":["s",211.2,706.0],"2233":["s",337.2,685.4],"2234":["s",337.1,716.2],"2235":["s",337.1,736.1],"2243":["s",418.9,685.4],"2222":["s",237.7,706.0],"2241":["s",405.6,736.1],"2345":["s",418.8,606.6],"2331":["s",310.7,596.0],"2333":["s",337.1,566.3],"2334":["s",337.2,596.0],"2323":["s",237.6,566.3],"2324":["s",237.6,586.4],"2321":["s",224.3,606.3],"2523":["s",237.6,386.4]};
@@ -270,8 +369,8 @@ function show(p,day,detail=get("place-detail"),inMap=false){
  detail.append(el("div",p.type+" · "+zones[p.hall]+(p.booth?" · #"+p.booth:""),"muted"));
  const heading=el("h2",p.brand);heading.id="place-heading";heading.tabIndex=-1;detail.append(heading);
  if(p.booth&&officialPositions[p.booth]&&mapUrl){
-  const jump=el("a","在地图上看位置");jump.href="#expo-map";jump.addEventListener("click",()=>{floorSide=officialPositions[p.booth][0];renderPositions(lastVisible,true)});
-  const nav=el("p",undefined,"muted");nav.append(jump);detail.append(nav);
+  const jump=el("a","在地图上看位置");jump.href="#expo-map";jump.addEventListener("click",()=>{floorSide=officialPositions[p.booth][0];fieldView("map");renderPositions(lastVisible,true)});
+  const nav=el("p",undefined,"links");nav.append(jump,addFavorite(p));detail.append(nav);
  }
  const catalogEntry=p.entries.find(isCatalog);
  if(catalogEntry){const info=el("p","官方名录已确认展台。 ","muted");info.append(external("原始名录",catalogEntry.source));detail.append(info)}
@@ -336,7 +435,7 @@ function placeKey(key){return ({"west34-1241":"gfl2","south34-112":"trompe","wes
 const filterIds=["day","type","hall","perk","search"];
 function selectPlace(id,fromPicker=false){
  const changed=active!==id;active=id;if(requestedTab())activeTab=requestedTab();else if(changed)activeTab="";
- history.replaceState(null,"","#"+id);render();
+ fieldView("detail");history.replaceState(null,"","#"+id);render();
  if(!fromPicker){get("place-heading")?.focus({preventScroll:true});get("detail").scrollIntoView({block:"nearest"})}
 }
 get("place-picker").addEventListener("change",e=>selectPlace(e.target.value,true));
@@ -383,7 +482,7 @@ function renderPositions(visible,center=false){
   const dest=[(surface.scrollLeft+surface.clientWidth/2)*next/now-surface.clientWidth/2,(surface.scrollTop+surface.clientHeight/2)*next/now-surface.clientHeight/2];
   floorZoom[floorSide]=next;renderPositions(visible);const nextSurface=root.querySelector(".floor-window");nextSurface?.scrollTo(...dest);root.querySelector(delta>0?".zoom-in":".zoom-out")?.focus({preventScroll:true});
  };
- const less=button("缩小",()=>zoom(-.4)),more=button("放大",()=>zoom(.4));less.className="zoom-out";more.className="zoom-in";t.append(less,zoomLabel,more);
+ const less=button("缩小",()=>zoom(-.4)),more=button("放大",()=>zoom(.4)),reset=button("复位",()=>{floorZoom[floorSide]=1;floorScroll[floorSide]=[0,0];if(surface.isConnected)surface.scrollTo(0,0);renderPositions(visible,true);});less.className="zoom-out";more.className="zoom-in";reset.className="zoom-reset";t.append(less,zoomLabel,more,reset);
  let drag;surface.addEventListener("pointerdown",ev=>{if(ev.pointerType!=="mouse"||ev.button||ev.target.closest("button"))return;drag=[ev.clientX,ev.clientY,surface.scrollLeft,surface.scrollTop];surface.setPointerCapture(ev.pointerId)});
  surface.addEventListener("pointermove",ev=>{if(drag){surface.scrollLeft=drag[2]+drag[0]-ev.clientX;surface.scrollTop=drag[3]+drag[1]-ev.clientY}});
  for(const ev of ["pointerup","pointercancel","lostpointercapture"])surface.addEventListener(ev,()=>{drag=null});surface.setAttribute("aria-label",f.label+"展位图，可滚动查看");
@@ -435,7 +534,7 @@ function renderMap(map,visible){
    const zone=el("section",undefined,"zone"),grid=el("div",undefined,"pin-grid"),actual=new Map();
    zone.append(el("strong",zones[hall]));
    for(const p of items){
-    const b=button("",()=>selectPlace(p.id));b.setAttribute("aria-pressed",String(active===p.id));
+    const b=button("",()=>selectPlace(p.id));b.classList.add("catalog-choice");b.setAttribute("aria-pressed",String(active===p.id));
     b.append(el("span","●","dot"),el("span",p.brand));
     if(p.booth)b.append(el("small","#"+p.booth));
     grid.append(b);
@@ -490,10 +589,10 @@ function render(){
    const row=el("div",undefined,"catalog-row");
    const count=new Set(p.entries.filter(e=>!isPin(e)&&!isPerk(e)&&!isProgram(e)&&activeOn(e,day)).map(e=>e.coser)).size;
    const tags=[...new Set(p.entries.filter(e=>isPerk(e)&&e.state!=="cancelled"&&activeOn(e,day)).map(e=>e.character))];
-   const b=button("",()=>selectPlace(p.id));b.setAttribute("aria-pressed",String(active===p.id));
-   b.append(el("span",p.brand,"name"),el("small",p.booth?"#"+p.booth:p.type),el("small",count?count+" 位已列出":p.type==="企业展台"?"未列出 Coser 名单":p.type,"count"));
+   const b=button("",()=>selectPlace(p.id));b.classList.add("catalog-choice");b.setAttribute("aria-pressed",String(active===p.id));
+   b.append(el("span",p.brand,"name"),el("small",p.booth?"#"+p.booth:p.type,p.booth?"booth-number":""),el("small",count?count+" 位已列出":p.type==="企业展台"?"未列出 Coser 名单":p.type,"count"));
    if(tags.length){const badges=el("span",undefined,"count");for(const label of tags)badges.append(el("span",label,"badge"));b.append(badges)}
-   row.append(b);group.append(row);
+   row.append(b);if(p.type==="企业展台")row.append(addFavorite(p));group.append(row);
 
   }
   catalog.append(group);
@@ -501,7 +600,7 @@ function render(){
  if(active)picker.value=active;
  updateDaySwitch();
  catalog.scrollTop=scroll;
- lastVisible=visible;renderPositions(visible);renderMap(map,visible);renderWatch();renderMapPreview();paintPeople();
+ lastVisible=visible;renderPositions(visible);renderMap(map,visible);renderWatch();renderMapPreview();paintPeople();paintFavorites();
  show(visible.find(p=>p.id===active),day);
 }
 function footer(){
@@ -654,7 +753,8 @@ function ratioControl(){
  return wrap;
 }
 function openBooth(p,trigger){
- const d=get("booth-dialog");modalTrigger=trigger;modalBoothId=p.booth;activeMapBooth=p;
+ const d=get("booth-dialog"),mobile=fieldMobile.matches;modalTrigger=trigger;modalBoothId=p.booth;activeMapBooth=p;
+ if(mobile)fieldView("map",{close:false});bindFavorite(get("booth-favorite"),p);
  if(trigger?.classList.contains("floor-pin")){mapPreviewId=p.id;for(const b of document.querySelectorAll(".floor-pin"))b.setAttribute("aria-pressed",String(b.dataset.booth===p.booth));renderMapPreview();}
  d.classList.remove("is-full");get("booth-expand").setAttribute("aria-pressed","false");get("booth-expand").textContent="展开";
  get("map-detail-title").textContent=mapName(p)+" · #"+p.booth+" · "+(shortNames[p.hall]||zones[p.hall]);
@@ -667,14 +767,16 @@ function openBooth(p,trigger){
  }
  shell.replaceChildren(daybar,ratioControl(),view,detailLink(p,()=>day));quickBooth(view,p,day);
  if(trigger){const rect=trigger.getBoundingClientRect();d.style.setProperty("--sheet-top",Math.max(14,Math.min(innerHeight*.34,rect.top-22))+"px");d.style.setProperty("--sheet-left",Math.max(14,Math.min(innerWidth-Math.min(580,innerWidth*.55)-18,rect.right+18))+"px")}
- if(!d.open)d.showModal();d.scrollTop=0;get("booth-close").focus({preventScroll:true});
+ const wasOpen=d.open;
+ if(!wasOpen){if(mobile){document.body.dataset.sheetOpen="true";d.show();requestAnimationFrame(()=>{const f=get("official-positions").querySelector(".floor-window");if(f&&trigger?.classList.contains("floor-pin")){const a=trigger.getBoundingClientRect(),b=f.getBoundingClientRect(),gap=28;if(a.top<b.top||a.bottom>b.bottom-gap)f.scrollTop+=a.top-(b.top+b.height*.55);}});}else d.showModal();}
+ d.scrollTop=0;if(!mobile)get("booth-close").focus({preventScroll:true});
 }
 
 const boothDialog=get("booth-dialog");
 get("booth-close").addEventListener("click",()=>boothDialog.close());
 get("booth-expand").addEventListener("click",ev=>{const full=boothDialog.classList.toggle("is-full");ev.currentTarget.setAttribute("aria-pressed",String(full));ev.currentTarget.textContent=full?"恢复半屏":"展开"});
 boothDialog.addEventListener("click",ev=>{if(ev.target!==boothDialog)return;const b=boothDialog.getBoundingClientRect();if(ev.clientX<b.left||ev.clientX>b.right||ev.clientY<b.top||ev.clientY>b.bottom)boothDialog.close()});
-boothDialog.addEventListener("close",()=>{const fallback=[...document.querySelectorAll(".floor-pin")].find(x=>x.dataset.booth===modalBoothId);(modalTrigger?.isConnected?modalTrigger:fallback)?.focus({preventScroll:true});activeMapBooth=null});
+boothDialog.addEventListener("close",()=>{if(boothDialog.open)return;delete document.body.dataset.sheetOpen;const fallback=[...document.querySelectorAll(".floor-pin")].find(x=>x.dataset.booth===modalBoothId);(modalTrigger?.isConnected?modalTrigger:fallback)?.focus({preventScroll:true});activeMapBooth=null});
 
 const initAreas=(()=>{
  const guide="https://comiket.co.jp/info-p/C109/images/C109CosAreaMap.png",pdf="https://comiket.co.jp/info-p/C109/images/C109Sight4Web.pdf",park="https://www.c-agent.net/bousai/";
@@ -994,7 +1096,7 @@ function profileLink(name,e,opt={}){
 function openProfile(key,{push=true,scroll=true}={}){
  if(!indexProfiles().has(key))return false;
  if(activeProfile!==key)profileDay="";
- activeProfile=key;profileOpen=true;
+ activeProfile=key;profileOpen=true;fieldView("coser");
  if(push&&keyedHash()!==key)history.pushState(null,"",personHash(key));
  if(get("booth-dialog").open)get("booth-dialog").close();
  closeSuggestions();paintPeople();
@@ -1031,6 +1133,7 @@ function eventPanel(p,e,d){
 function paintProfile(x){
  const pane=get("profile-pane");pane.replaceChildren();if(!x){pane.append(el("p","选一个 Coser 查看社交账号和 C109 出演。","muted"));return}
  const hero=el("div",undefined,"profile-hero");const intro=el("div");
+ const back=el("a","返回 Coser 名单","profile-return");back.href="#person-index";back.addEventListener("click",e=>{if(e.ctrlKey||e.metaKey)return;e.preventDefault();get("person-index").scrollIntoView({block:"start"});});intro.append(back);
  const h=el("h3",x.name);h.id="profile-name";h.tabIndex=-1;intro.append(h);
  const main=personMeta(x.name), alternate=aliases(main[1])[0];
  if(alternate&&metadataKeys(alternate)!==metadataKeys(x.name))intro.append(el("p",alternate,"muted"));
@@ -1071,6 +1174,7 @@ function paintPeople(){
  for(const x of rows){
   const b=el("a",undefined,"profile-index-row");b.href=personHash(x.key);b.setAttribute("aria-current",x.key===activeProfile?"true":"false");
   b.addEventListener("click",ev=>{if(ev.ctrlKey||ev.metaKey||ev.shiftKey||ev.altKey)return;ev.preventDefault();openProfile(x.key,{scroll:matchMedia("(max-width: 720px)").matches});});
+  const thumb=publishedPortrait(x);if(thumb){const i=el("img");i.alt="";i.loading="lazy";i.decoding="async";i.src=thumb.photo;i.referrerPolicy="no-referrer";i.addEventListener("error",()=>i.hidden=true);b.append(i);}
   b.append(el("strong",x.name),el("small",x.events.length?x.events.length+" 项公开记录":"C109 待核实"));root.append(b);
   const o=el("option",x.name);o.value=x.key;pick.append(o);
  }
@@ -1098,6 +1202,77 @@ function initSearchControls(){
  get("profile-picker").addEventListener("change",e=>{if(e.target.value)openProfile(e.target.value);});
 }
 
+const fieldMobile=matchMedia("(max-width: 760px)");
+const favoriteKey="c109-saved-booths";
+let favoriteBooths=new Set();
+try{const a=JSON.parse(localStorage.getItem(favoriteKey)||"[]");if(Array.isArray(a))favoriteBooths=new Set(a.filter(s=>typeof s==="string"))}catch{}
+function fieldView(mode,{close=true}={}){
+ if(!["booths","detail","map","coser","saved"].includes(mode))return;
+ document.body.dataset.fieldView=mode;
+ for(const a of get("field-nav").querySelectorAll("[data-field-link]"))a.setAttribute("aria-current",String(a.dataset.fieldLink===(mode==="detail"?"booths":mode)));
+ const dlg=get("booth-dialog");if(close&&mode!=="map"&&fieldMobile.matches&&dlg.open)dlg.close();
+}
+function fieldHash(){
+ const id=location.hash.slice(1);
+ if(/^coser=/.test(id)||id==="person-index"||id==="watch-list")return "coser";
+ if(id==="expo-map"||id==="cos-areas")return "map";
+ if(id==="favorites")return "saved";
+ return !id||id==="browse"?"booths":"detail";
+}
+function syncFavorites(){
+ for(const b of document.querySelectorAll("[data-save-booth]")){
+  const yes=favoriteBooths.has(b.dataset.saveBooth);
+  b.setAttribute("aria-pressed",String(yes));b.textContent=yes?"♥":"♡";
+  b.setAttribute("aria-label",(yes?"取消收藏 ":"收藏 ")+(b.dataset.saveBrand||b.dataset.saveBooth));
+  b.title=b.getAttribute("aria-label");
+ }
+}
+function flipFavorite(id){
+ if(!id)return;
+ if(favoriteBooths.has(id))favoriteBooths.delete(id);else favoriteBooths.add(id);
+ try{localStorage.setItem(favoriteKey,JSON.stringify([...favoriteBooths]));}catch{}
+ paintFavorites();syncFavorites();
+}
+function bindFavorite(b,p){
+ b.dataset.saveBooth=p.id;b.dataset.saveBrand=mapName(p);
+ const yes=favoriteBooths.has(p.id);
+ b.setAttribute("aria-pressed",String(yes));b.textContent=yes?"♥":"♡";
+ b.setAttribute("aria-label",(yes?"取消收藏 ":"收藏 ")+mapName(p));b.title=b.getAttribute("aria-label");
+}
+function addFavorite(p){
+ const b=button("",()=>flipFavorite(p.id));b.className="favorite-toggle";bindFavorite(b,p);return b;
+}
+function paintFavorites(){
+ const root=get("favorite-list");root.replaceChildren();
+ const places=new Map(byPlace(records).filter(p=>p.type==="企业展台").map(p=>[p.id,p]));
+ for(const id of favoriteBooths){
+  const p=places.get(id);if(!p)continue;
+  const row=el("article",undefined,"favorite-row");
+  const a=el("a",mapName(p)+" · #"+p.booth);a.href="#"+p.id;
+  a.addEventListener("click",ev=>{if(ev.ctrlKey||ev.metaKey||ev.shiftKey||ev.altKey)return;ev.preventDefault();focusSearchEntry({p,kind:"展台"});});
+  row.append(a,addFavorite(p));root.append(row);
+ }
+ if(!root.children.length)root.append(el("p","在展台名单或地图小窗点 ♡，即可加到这里。","muted"));
+}
+function fieldSetup(){
+ fieldView(fieldHash());
+ window.addEventListener("hashchange",()=>fieldView(fieldHash()));
+ for(const n of document.querySelectorAll("a[data-field-link]")){
+  n.addEventListener("click",ev=>{
+   if(ev.ctrlKey||ev.metaKey||ev.shiftKey||ev.altKey)return;
+   const tg=n.getAttribute("href");fieldView(n.dataset.fieldLink);
+   if(!fieldMobile.matches)return;
+   ev.preventDefault();
+   if(location.hash!==tg)history.pushState(null,"",tg);
+   const t=document.getElementById(tg.slice(1));t?.scrollIntoView({block:"start"});
+  });
+ }
+ const heart=get("booth-favorite");heart.addEventListener("click",()=>flipFavorite(heart.dataset.saveBooth));
+ document.addEventListener("keydown",e=>{
+  if(e.key==="Escape"&&fieldMobile.matches&&get("booth-dialog").open){e.preventDefault();get("booth-dialog").close();}
+ });
+}
+
 async function refresh(){
  try{const r=await fetch("./events.json",{cache:"no-store"});if(!r.ok)throw new Error();const p=await r.json();if(!Array.isArray(p.events))throw new Error();
  if(dataTime===p.updated)return;records=p.events;dataTime=p.updated;mapUrl=p.mapUrl||"";
@@ -1107,5 +1282,5 @@ async function refresh(){
  }catch{get("checked").textContent="暂时无法读取最新数据"+(records.length?"，仍显示上次读取结果。":"，请稍后刷新。")}
 }
 window.addEventListener("hashchange",()=>{if(keyedHash()){openProfile(keyedHash(),{push:false,scroll:true});return;}const id=placeKey(location.hash.slice(1));if(byPlace(records).some(p=>p.id===id)){active=id;activeTab=requestedTab();render();get("detail").scrollIntoView({block:"nearest"})}});
-initDaySwitch();initSearchControls();footer();refresh();setInterval(refresh,90000);document.addEventListener("visibilitychange",()=>{if(!document.hidden)refresh()});
+initDaySwitch();initSearchControls();fieldSetup();footer();refresh();setInterval(refresh,90000);document.addEventListener("visibilitychange",()=>{if(!document.hidden)refresh()});
 </script></body></html>
