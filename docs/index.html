@@ -137,6 +137,30 @@ button,select,input{font:inherit;color:inherit;background:#252943;border:1px sol
 #person-list small{color:var(--muted)}
 .person:focus{outline:2px solid var(--mint);outline-offset:3px}
 .search-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+#person-index{margin:18px 0}
+.profile-layout{display:grid;grid-template-columns:minmax(215px,290px) minmax(0,1fr);align-items:start;gap:16px}
+.profile-directory,.profile-pane{min-width:0;border:1px solid var(--line);border-radius:12px;padding:12px}
+.profile-directory h3{margin:0}.profile-control{display:grid;gap:5px;margin:8px 0}.profile-control input,.profile-control select{width:100%;max-width:100%;font-size:1rem}
+#person-list{display:grid;grid-template-columns:1fr;max-height:540px;overflow:auto;padding:2px}
+.profile-index-row{display:grid;gap:2px;min-height:44px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;text-decoration:none;color:var(--ink)}
+.profile-index-row small{color:var(--muted);overflow-wrap:anywhere}
+.profile-index-row[aria-current=true]{background:#2b4660;border-color:var(--mint)}
+.profile-hero{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.profile-hero h3{font-size:clamp(1.5rem,4vw,2.15rem);line-height:1.25;margin:0 0 3px;scroll-margin-top:15px;overflow-wrap:anywhere}
+.profile-hero p{margin:3px 0}.profile-hero .profile-portrait{flex:0 1 145px;min-width:82px;margin:0;max-width:145px}
+.profile-portrait img{width:100%;height:100px;object-fit:cover;border-radius:8px}
+.profile-portrait figcaption{font-size:.75rem;line-height:1.35}
+.profile-socials,.profile-dates{display:flex;flex-wrap:wrap;gap:7px}.profile-socials a,.profile-dates button{padding:6px 10px;border:1px solid var(--line);border-radius:8px;min-height:38px}
+.profile-dates button[aria-pressed=true]{background:#234741;color:#eafff8;border-color:var(--mint)}
+.profile-evidence,.profile-media{font-size:.9rem;margin:7px 0}.profile-pane h4{margin:14px 0 5px}
+.profile-event{padding:9px 0;border-top:1px solid var(--line);margin-top:8px}
+.profile-event>a,.profile-event>strong{margin-inline-start:7px}
+.profile-event p{margin:4px 0}.profile-event figure{max-width:210px}
+.profile-inline-link{color:inherit;text-underline-offset:3px;text-decoration-color:var(--muted);overflow-wrap:anywhere}
+.quick-copy .profile-inline-link{font-weight:700}
+.profile-mobile-only{display:none}
+@media(max-width:720px){.profile-layout{display:block}.profile-directory{margin-bottom:8px}.profile-mobile-only{display:grid}#person-list{display:none}.profile-directory .sort-note{margin-bottom:0}}
 </style></head><body>
 <header><div><div>COMIC MARKET 109 · 东京国际展示场</div><h1>C109 COS 摄影情报</h1><p>2026 年 12 月 29–31 日 · 日本时间 JST</p><p class="muted">企业区 10:30–17:00，31 日至 16:00 · <span id="checked" aria-live="polite">正在加载</span></p></div></header><main>
 <nav class="day-switch" id="day-switch" aria-label="选择展会日期"></nav><div class="filters"><label class="old-day" hidden>日期 <select id="day"><option value="">全部</option><option>29</option><option>30</option><option>31</option></select></label><label>类别 <select id="type"><option value="">全部</option><option>企业展台</option><option>公开拍摄区</option><option>待核实</option></select></label><label>展馆 <select id="hall"><option value="">全部</option><optgroup label="西展示栋"><option value="west">西馆全部</option><option value="west3">西 3 馆</option><option value="west4">西 4 馆</option><option value="west34">西 3／4 馆区（待定）</option></optgroup><optgroup label="南展示栋"><option value="south">南馆全部</option><option value="south3">南 3 馆</option><option value="south4">南 4 馆</option><option value="south34">南 3／4 馆区（待定）</option></optgroup><option value="east">东馆</option><option value="other">屋顶、庭园及公园</option></select></label><label>展台内容 <select id="perk"><option value="">全部</option><option value="cos">COS 出演</option><option value="free">无料（含任务领取）</option><option value="photo">合照（含拍立得）</option><option value="instant">现场拍立得</option><option value="event">现场活动</option><option value="purchase">购买特典</option></select></label></div><div id="search-box">
@@ -144,7 +168,7 @@ button,select,input{font:inherit;color:inherit;background:#252943;border:1px sol
 <ul id="search-results" class="search-results" role="listbox" aria-label="搜索联想" hidden></ul>
 <span id="search-status" class="search-sr" aria-live="polite"></span></div>
 <p class="searchPolicy">收录全体已核实的官方 COS 展台和公开摄影活动，不限九位重点 Coser。合照指观众可以入镜，拍立得是现场即拍即印。围拍、舞台拍摄和预印照片不计入。未公布的资料单独标出。</p>
-<div class="links section-jumps"><a href="#expo-map">企业展台地图</a><a href="#cos-areas">COS 摄影区地图</a><a href="#detail">展台介绍</a><a href="#person-index">Coser 索引</a><a href="#watch-list">重点关注</a></div>
+<div class="links section-jumps"><a href="#expo-map">企业展台地图</a><a href="#cos-areas">COS 摄影区地图</a><a href="#detail">展台介绍</a><a href="#person-index">Coser 资料</a><a href="#watch-list">重点关注</a></div>
 <section class="panel map-panel" id="expo-map" aria-labelledby="expo-map-title">
 <h2 id="expo-map-title">企业展台地图</h2><p class="muted" id="map-status">按已核实的馆别及展台号标记，馆内排列仅为示意，不是摊位坐标。</p>
 <div class="links" id="map-links"></div><div id="official-positions"></div><section class="map-cards" id="map-cards" aria-label="展台 COS 快览"></section><details id="map-index" open><summary>按馆浏览展台及公开拍摄区</summary><div class="map" id="map"></div></details>
@@ -169,7 +193,19 @@ button,select,input{font:inherit;color:inherit;background:#252943;border:1px sol
 <div id="area-info" aria-live="polite"></div>
 <div id="area-cast"></div>
 </section>
-<section class="panel"><details id="person-index"><summary><strong>Coser 索引</strong> <span id="person-count"></span></summary><label class="sort-control">Coser 排序<select id="cos-sort"><option value="az">A–Z</option><option value="kana">五十音</option></select></label><p class="sort-note">A–Z 用英文名或罗马字。五十音按已知读音排列；没有可靠读音的名字放在后面，仍可搜原名。</p><div id="person-list"></div></details></section><section class="panel"><details id="watch-list"><summary><strong>重点关注（9人）</strong><span id="watch-count" class="watch-meta">正在读取</span></summary><div id="watch"></div></details></section><dialog id="booth-dialog" aria-labelledby="map-detail-title"><div class="sheet-head"><div><h2 id="map-detail-title"></h2><p id="map-detail-original" class="muted"></p></div><div class="sheet-controls"><button id="booth-expand" type="button" aria-pressed="false">展开</button><button id="booth-close" type="button" autofocus>关闭</button></div></div><div id="booth-sheet"></div></dialog><footer class="links" id="sources" aria-label="官方资料"></footer></main><script>
+<section class="panel" id="person-index" aria-labelledby="profile-section-title">
+<h2 id="profile-section-title">Coser 资料</h2>
+<p class="muted">查看每位 Coser 的 C109 出演和已核实的公开账号。账号与出展分别核实。</p>
+<div class="profile-layout">
+<div class="profile-directory">
+<h3>Coser 名单 <span id="person-count" class="muted"></span></h3>
+<label class="profile-control" for="profile-search">按名字筛选<input id="profile-search" type="search" placeholder="艺名、罗马字或账号" autocomplete="off"></label>
+<label class="sort-control" for="cos-sort">Coser 排序<select id="cos-sort"><option value="az">A–Z</option><option value="kana">五十音</option></select></label>
+<label class="profile-control profile-mobile-only" for="profile-picker">选择 Coser<select id="profile-picker"></select></label>
+<p class="sort-note">没有可靠日文读音的名字排在五十音列表末尾。</p>
+<div id="person-list" aria-label="Coser 名单"></div></div>
+<article id="profile-pane" class="profile-pane" aria-label="Coser 独立介绍"></article>
+</div></section><section class="panel"><details id="watch-list"><summary><strong>重点关注（9人）</strong><span id="watch-count" class="watch-meta">正在读取</span></summary><div id="watch"></div></details></section><dialog id="booth-dialog" aria-labelledby="map-detail-title"><div class="sheet-head"><div><h2 id="map-detail-title"></h2><p id="map-detail-original" class="muted"></p></div><div class="sheet-controls"><button id="booth-expand" type="button" aria-pressed="false">展开</button><button id="booth-close" type="button" autofocus>关闭</button></div></div><div id="booth-sheet"></div></dialog><footer class="links" id="sources" aria-label="官方资料"></footer></main><script>
 "use strict";
 const zones={west3:"西 3 馆",west4:"西 4 馆",west34:"西 3／4 馆区",south3:"南 3 馆",south4:"南 4 馆",south34:"南 3／4 馆区",east8:"东8馆摄影区",east7:"东7馆外摄影区",roof:"屋顶展示场",garden:"庭园",park:"场外 · 防灾公园",pending:"待核实",circle:"同人出展"};
 const officialPositions={"1271":["w",273.5,213.3],"1321":["w",390.2,125.3],"1331":["w",543.7,125.3],"1421":["w",378.0,213.0],"1242":["w",287.9,348.8],"1171":["w",273.5,125.6],"1172":["w",322.5,125.3],"1161":["w",160.2,132.8],"1122":["w",162.2,628.8],"1132":["w",162.3,536.0],"1222":["w",274.8,638.7],"1141":["w",175.5,420.0],"1151":["w",175.5,309.3],"1914":["w",370,654.1],"1913":["w",370,665.9],"1912":["w",370,686.5],"1911":["w",370,698.3],"1923":["w",370,392.5],"1922":["w",370,413.1],"1921":["w",370,424.9],"1111":["w",202.7,810.9],"1931":["w",427,322],"1932":["w",458,322],"1933":["w",471,322],"1123":["w",188.8,628.8],"1131":["w",162.4,576.2],"1133":["w",188.8,536.0],"1134":["w",188.9,576.2],"1232":["w",274.8,525.4],"1231":["w",274.8,565.8],"1241":["w",287.9,409.6],"1233":["w",301.2,515.6],"1234":["w",301.2,535.7],"1235":["w",301.2,555.9],"1236":["w",301.2,576.1],"1324":["w",390.2,145.5],"1334":["w",543.7,145.5],"1424":["w",378.0,233.2],"1423":["w",402.5,233.2],"1431":["w",556.0,223.4],"1441":["w",660.5,223.4],"1341":["w",660.5,135.7],"1162":["w",186.8,132.8],"1422":["w",463.7,223.1],"1272":["w",285.7,233.5],"1174":["w",273.5,145.8],"1173":["w",322.5,145.5],"1322":["w",451.5,125.6],"1323":["w",451.5,145.8],"1332":["w",580.5,125.3],"1333":["w",580.5,145.5],"1221":["w",274.8,699.2],"1223":["w",301.2,628.8],"1224":["w",301.2,649.0],"1225":["w",301.2,689.4],"1226":["w",301.2,709.5],"1121":["w",162.3,689.7],"1124":["w",188.8,689.7],"1351":["w",765.3,125.6],"1361":["w",894.1,132.7],"1461":["w",885.5,258.4],"1941":["w",744,61],"1942":["w",760,61],"1943":["w",776,61],"1451":["w",765.3,223.4],"1353":["w",740.8,145.5],"1352":["w",777.5,145.5],"2522":["s",224.3,336.0],"2521":["s",211.1,386.4],"2422":["s",211.2,479.2],"2421":["s",211.1,510.0],"2311":["s",129.4,586.0],"2342":["s",392.4,575.8],"2341":["s",392.3,606.6],"2312":["s",156.0,575.8],"2313":["s",155.9,606.6],"2423":["s",237.7,479.2],"2424":["s",237.6,510.0],"2432":["s",310.7,479.2],"2431":["s",310.6,510.0],"2433":["s",337.2,479.2],"2434":["s",337.1,510.0],"2332":["s",310.6,566.3],"2242":["s",392.4,685.4],"2232":["s",310.7,685.4],"2322":["s",211.2,575.8],"2541":["s",405.6,366.3],"2531":["s",323.9,366.3],"2511":["s",142.6,366.3],"2141":["s",398.3,817.5],"2912":["s",482,640.5],"2911":["s",482,652.3],"2914":["s",482,585.0],"2916":["s",482,540.1],"2915":["s",482,551.9],"2913":["s",482,619.8],"2411":["s",142.7,489.5],"2441":["s",405.7,489.5],"2621":["s",216.7,238.6],"2641":["s",393.9,221.6],"911":["s",144,884],"912":["s",156,884],"913":["s",179,884],"111":["s",93.6,797.6],"112":["s",93.7,827.6],"122":["s",237.6,797.6],"121":["s",237.7,827.6],"2343":["s",418.8,566.3],"2344":["s",418.8,586.4],"2122":["s",264.1,797.6],"2121":["s",264.2,827.6],"2231":["s",310.7,725.8],"2221":["s",211.2,706.0],"2233":["s",337.2,685.4],"2234":["s",337.1,716.2],"2235":["s",337.1,736.1],"2243":["s",418.9,685.4],"2222":["s",237.7,706.0],"2241":["s",405.6,736.1],"2345":["s",418.8,606.6],"2331":["s",310.7,596.0],"2333":["s",337.1,566.3],"2334":["s",337.2,596.0],"2323":["s",237.6,566.3],"2324":["s",237.6,586.4],"2321":["s",224.3,606.3],"2523":["s",237.6,386.4]};
@@ -282,7 +318,7 @@ function renderCos(detail,p,rows,day){
  if(promos.size){const gallery=el("div",undefined,"gallery");for(const [url,label] of promos)gallery.append(media(url,label));detail.append(gallery)}
  for(const e of [...rows].sort((a,b)=>sortKeys(personKeys(a),personKeys(b),get("cos-sort").value))){
   const row=el("div",undefined,"person");row.dataset.eventId=e.id;row.tabIndex=-1;
-  if(!isProgram(e)){row.append(el("h3",e.coser),el("p","角色 · "+(roleLabel(e)||"待公布")));if(watch.some(([name])=>sameName(name,e.coser)))row.append(el("span","重点关注","badge"));}
+  if(!isProgram(e)){const pn=el("h3");pn.append(isNamedPerson(e)?profileLink(e.coser,e):el("span",e.coser));row.append(pn,el("p","角色 · "+(roleLabel(e)||"待公布")));if(watch.some(([name])=>sameName(name,e.coser)))row.append(el("span","重点关注","badge"));}
   if(e.hall!=="pending")row.append(el("p",e.state==="cancelled"?"已取消":timing(e,day),"status"));
   if(e.updatedAt && Date.now()-Date.parse(e.updatedAt)<48*3600000 && e.state!=="cancelled")row.append(el("span","NEW","badge"));
   if(e.notes)row.append(el("p",e.notes,"muted"));
@@ -504,7 +540,7 @@ function renderWatch(){
    }
   }
   if(url)body.append(external("个人公开主页",url));
-  item.append(body);root.append(item);
+  body.prepend(profileLink("查看 "+name+" 的 Coser 资料",rows[0]?.e||{coser:name}));item.append(body);root.append(item);
  }
  get("watch-count").textContent=confirmed+" 人已有已核实活动";
 }
@@ -553,8 +589,8 @@ function posterThumb(box,label,style){
 function quickCards(target,rows,day=""){
  const grid=el("div",undefined,"quick-grid"),distinct=new Set();
  for(const e of [...rows].sort((a,b)=>sortKeys(personKeys(a),personKeys(b),get("cos-sort").value))){
-  const notice=isCoserNotice(e);
-  const k=e.coser+"|"+(e.character||"");if(distinct.has(k))continue;distinct.add(k);
+  const named=isNamedPerson(e), role=isNamedRole(e.character);if(!named&&!role)continue;
+  const k=(named?e.coser:"角色")+"|"+(e.character||"");if(distinct.has(k))continue;distinct.add(k);
   const card=el("article",undefined,"quick-cos");
   const faces=el("div",undefined,"quick-images");
   const ref=e.booth==="1111"?yostarCrops[e.coser]:null;
@@ -566,10 +602,8 @@ function quickCards(target,rows,day=""){
   if(faces.querySelector(".quick-person")&&faces.querySelector(".quick-character"))faces.classList.add("paired");
   if(faces.children.length)card.append(faces);
   const copy=el("div",undefined,"quick-copy");
-  if(notice)copy.append(el("strong","Coser 名单待公布"));
-  else copy.append(el("strong",e.coser));
-  if(e.character){const cn=chineseRole(e);copy.append(el("span",cn||e.character,"quick-role-name"));if(cn)copy.append(el("span",e.character,"quick-role-jp"));}
-  else if(!notice)copy.append(el("span","角色待公布"));
+  if(named)copy.append(profileLink(e.coser,e));
+  if(role){const cn=chineseRole(e);copy.append(el(named?"span":"strong",cn||e.character,"quick-role-name"));if(cn)copy.append(el("span",e.character,"quick-role-jp"));}
   const exact=(e.slots||[]).filter(s=>!day||s.startsWith(day+" "));if(exact.length)copy.append(el("span",exact.map(s=>(day?"":"12/")+(day?s.slice(3):s)).join(" · "),"quick-time"));
   card.append(copy);grid.append(card);
  }
@@ -577,15 +611,15 @@ function quickCards(target,rows,day=""){
 }
 function quickBooth(target,p,day){
  target.replaceChildren();
- const rows=appearanceRows(p);
- if(!rows.length){target.append(el("p","尚未公布 COS 出演。","quick-empty"));return}
+ const rows=appearanceRows(p).filter(e=>isNamedPerson(e)||isNamedRole(e.character));
+ if(!rows.length)return;
  const grouping=day?[[day,""]]:datesUI.slice(1);
  for(const [d,title] of grouping){
   const list=rows.filter(e=>e.dates.includes(d));
   if(list.length){
    if(title)target.append(el("h3",title,"quick-day"));
    quickCards(target,list,d);
-  }else if(day)target.append(el("p","12/"+d+" 暂无已确认名单。","quick-empty"));
+  }
  }
  const unknown=rows.filter(e=>!e.dates.length);
  if(unknown.length){target.append(el("h3","日期待公布","quick-day"));quickCards(target,unknown)}
@@ -851,10 +885,11 @@ function closeSuggestions(){selectedSuggestion=-1;get("search-results").hidden=t
 function selectSuggestion(i){selectedSuggestion=i;const opts=[...get("search-results").children];for(let j=0;j<opts.length;j++)opts[j].setAttribute("aria-selected",String(j===i));if(opts[i]){get("search").setAttribute("aria-activedescendant",opts[i].id);opts[i].scrollIntoView({block:"nearest"});}}
 function focusSearchEntry(x){
  closeSuggestions();
+ if(x.kind==="Coser"){const k=profileKeyFor(x.e||{coser:x.label});openProfile(k);return;}
  if(!x.p||x.p.hall==="circle"){
   const w=get("watch-list");w.open=true;
   const row=[...get("watch").querySelectorAll("[data-name]")].find(e=>fold(e.dataset.name)===fold(x.label));if(row)row.open=true;
-  if(!row&&x.p){get("day").value="";get("search").value="";render();const target=get("person-index");target.open=true;target.scrollIntoView({block:"start"});return;}
+  if(!row&&x.p){openProfile(profileKeyFor(x.e||{coser:x.label}));return;}
   w.scrollIntoView({block:"start"});return;
  }
  for(const id of ["type","hall","perk","search"])get(id).value="";
@@ -873,14 +908,176 @@ function paintSuggestions(){
  }
  root.hidden=false;s.setAttribute("aria-expanded","true");get("search-status").textContent="有 "+suggestions.length+" 条联想结果。";
 }
-function paintPeople(){
- const d=get("person-index");if(!d.open)return;
- const mode=get("cos-sort").value,day=get("day").value,index=currentSearchIndex(),q=fold(get("search").value),root=get("person-list");
- const items=index.idx.filter(x=>x.kind==="Coser"&&(!x.p||x.p.hall!=="circle"||watch.some(([n])=>fold(n)===fold(x.label)))&&(!x.e||activeOn(x.e,day))&&(!q||rankSearch(q,normalizedTerms(x.terms,x.meta)))).sort((a,b)=>sortKeys(personKeys(a.e||{coser:a.label}),personKeys(b.e||{coser:b.label}),mode)||azOrder.compare(a.meta,b.meta));
- root.replaceChildren();
- for(const x of items){const b=button("",()=>focusSearchEntry(x));b.append(el("strong",x.label),el("small",x.meta));root.append(b)}
- get("person-count").textContent=items.length+" 条";
+// Public creator/agency links only. Evidence stays attached to its matching account.
+const checkedSocials={"えなこ":[["https://x.com/enako_cos","https://ppe.jp/talent/enako/"],["https://www.instagram.com/enakorin","https://ppe.jp/talent/enako/"],["https://www.tiktok.com/@enako_cos","https://ppe.jp/talent/enako/"],["https://www.youtube.com/channel/UCrUdiKv9LERZmG_MKh63Xgg","https://ppe.jp/talent/enako/"]],"伊織もえ":[["https://x.com/iorimoe_five","https://www.interfm.co.jp/dj/dj-detail/194"],["https://www.instagram.com/moe_five","https://www.interfm.co.jp/dj/dj-detail/194"],["https://www.tiktok.com/@iorimoe_five","https://magazine.yanmaga.jp/gravure/bn/2024ymxxx.html"]],"月海つくね":[["https://www.instagram.com/xaiabp","https://prtimes.jp/main/html/rd/p/000006055.000018131.html"]],"KITARO 绮太郎":[["https://x.com/kitaro_cos","https://ppe.jp/talent/kitaro/"],["https://www.instagram.com/kitaro_cos","https://ppe.jp/talent/kitaro/"],["https://www.tiktok.com/@kitaro_cos","https://ppe.jp/talent/kitaro/"],["https://weibo.com/u/1923024604","https://ppe.jp/talent/kitaro/"],["https://space.bilibili.com/2075682","https://www.bilibili.com/video/BV1Y7411x7Jg/"]],"尊みを感じて桜井":[["https://www.instagram.com/lapinangelia","https://wpb.shueisha.co.jp/gravure/20221218-118028/"]],"しょこらさぶ":[["https://x.com/Chocolat_cos0","https://www.youtube.com/watch?v=LN1lHuPTze4"],["https://www.instagram.com/chocolatcos0","https://www.youtube.com/watch?v=LN1lHuPTze4"],["https://www.youtube.com/channel/UCIs0RjJkbzlRJk4b1AKRh7w","https://www.youtube.com/watch?v=LN1lHuPTze4"]],"水淼Aqua":[["https://x.com/aqua_cosplay","https://linktr.ee/aqua0728"],["https://www.instagram.com/shuimiaoaqua","https://linktr.ee/aqua0728"]],"レイラ":[["https://www.instagram.com/mishirudo","https://www.youtube.com/channel/UCZ1QycG7txph-pwBvYw-u1w"],["https://www.youtube.com/channel/UCZ1QycG7txph-pwBvYw-u1w","https://www.youtube.com/channel/UCZ1QycG7txph-pwBvYw-u1w"]]};
+const metadataKeys=e=>String(e||"").normalize("NFKC").toLowerCase().replace(/[\s·・_]/g,"");
+const personAliases={
+ "箱ネコ":"箱猫","箱ねこ":"箱猫","箱貓":"箱猫","きたろう":"KITARO 绮太郎","綺太郎":"KITARO 绮太郎","Kitaro":"KITARO 绮太郎","Kitaro_綺太郎":"KITARO 绮太郎","Aqua水淼":"水淼Aqua","水淼-Aqua":"水淼Aqua","しょこら":"しょこらさぶ"
+};
+function canonicalPerson(s){return Object.hasOwn(personAliases,s)?personAliases[s]:s}
+const isNamedPerson=e=>e&&!isPin(e)&&!isPerk(e)&&!isProgram(e)&&!/^(官方|独立主办)|名单待|姓名待|不明|参展待核实/.test(e.coser||"");
+const isNamedRole=s=>Boolean(s&& !/^[\s／\/ー-]*$|待公布|未公布|未确认|待核实|名称未知/.test(s));
+function platformFor(raw){
+ try{
+  const u=new URL(raw);if(u.protocol!=="https:"||u.username||u.password)return "";
+  const h=u.hostname.replace(/^www\./,""), p=u.pathname;
+  if(["x.com","twitter.com"].includes(h)&&/^\/[a-zA-Z0-9_]{1,30}\/?$/.test(p)&&!["/home","/intent","/i","/search"].includes(p.replace(/\/$/,"")))return "X";
+  if(h==="instagram.com"&&/^\/[a-zA-Z0-9_.]+\/?$/.test(p))return "Instagram";
+  if(h==="space.bilibili.com"&&/^\/\d+\/?$/.test(p))return "B站";
+  if(h==="xiaohongshu.com"&&/^\/user\/profile\/[a-f0-9]+\/?$/i.test(p))return "小红书";
+  if((h==="douyin.com"&&p.startsWith("/user/"))||h==="v.douyin.com")return "抖音";
+  if(h==="tiktok.com"&&p.startsWith("/@"))return "TikTok";
+  if(h==="youtube.com"&&/^\/(?:@|channel\/|c\/)/.test(p))return "YouTube";
+  if(h==="weibo.com"||h==="m.weibo.cn")return "微博";
+ }catch{}return "";
 }
+function cleanProfileURL(raw){
+ if(!platformFor(raw))return "";const u=new URL(raw);u.search="";u.hash="";
+ if(platformFor(raw)==="X")u.hostname="x.com";
+ return u.href.replace(/\/$/,"");
+}
+function accountsFor(x){
+ const recs=x.events.map(({e})=>[e.profile,e.source]).filter(([url])=>platformFor(url));
+ const check=Object.hasOwn(checkedSocials,x.name)?checkedSocials[x.name]:[];
+ const links=[...check,...recs,...(x.watchLink?[[x.watchLink,""]]:[])];
+ const m=new Map();
+ for(const [raw,source] of links){const url=cleanProfileURL(raw),label=platformFor(url);if(!url||m.has(url.toLowerCase()))continue;m.set(url.toLowerCase(),{url,label,source});}
+ const order=["X","Instagram","小红书","B站","抖音","TikTok","YouTube","微博"];
+ return [...m.values()].sort((a,b)=>order.indexOf(a.label)-order.indexOf(b.label));
+}
+const keyForPerson=s=>metadataKeys(canonicalPerson(s));
+let profilesForRecords=null,profiles=new Map(),byProfileEvent=new Map();
+function indexProfiles(){
+ if(profilesForRecords===records)return profiles;
+ profilesForRecords=records;profiles=new Map();byProfileEvent=new Map();
+ const pending=new Map();
+ for(const p of byPlace(records))for(const e of p.entries.filter(isNamedPerson)){
+  const name=canonicalPerson(e.coser),key=keyForPerson(name);
+  if(!pending.has(key))pending.set(key,{name,rows:[],accounts:new Map()});
+  const a=pending.get(key);const u=platformFor(e.profile)==="X"?cleanProfileURL(e.profile).toLowerCase():"";
+  if(u)a.accounts.set(u,e.profile);a.rows.push({p,e,u});
+ }
+ for(const [base,data] of pending){
+  // Keep identical stage names separate when the verified profile accounts disagree.
+  for(const row of data.rows){
+   const k=data.accounts.size>1?base+"~"+(handleName(row.u).toLowerCase()||row.p.id):base;
+   if(!profiles.has(k))profiles.set(k,{key:k,name:data.name,events:[],watchLink:""});
+   profiles.get(k).events.push(row);byProfileEvent.set(row.e.id,k);
+  }
+ }
+ for(const [name,url] of watch){
+  const base=keyForPerson(name),h=handleName(url).toLowerCase();
+  const resolved=profiles.get(base)||profiles.get(base+"~"+h);
+  if(resolved){resolved.watchLink=url;continue}
+  const k=profiles.has(base)?base+"~"+h:base;
+  profiles.set(k,{key:k,name:canonicalPerson(name),events:[],watchLink:url});
+ }
+ return profiles;
+}
+function profileKeyFor(e){
+ indexProfiles();return byProfileEvent.get(e?.id)||keyForPerson(e?.coser);
+}
+const personHash=k=>"#coser="+encodeURIComponent(k);
+function keyedHash(){
+ if(!location.hash.startsWith("#coser="))return "";
+ try{return decodeURIComponent(location.hash.slice(7));}catch{return ""}
+}
+let activeProfile="",profileDay="",profileOpen=false;
+function profileLink(name,e,opt={}){
+ const k=profileKeyFor(e||{coser:name});if(!indexProfiles().has(k))return el("span",name);
+ const a=el("a",name,opt.cls||"profile-inline-link");a.href=personHash(k);
+ a.addEventListener("click",ev=>{
+  if(ev.ctrlKey||ev.metaKey||ev.shiftKey||ev.altKey)return;
+  ev.preventDefault();openProfile(k);
+ });return a;
+}
+function openProfile(key,{push=true,scroll=true}={}){
+ if(!indexProfiles().has(key))return false;
+ if(activeProfile!==key)profileDay="";
+ activeProfile=key;profileOpen=true;
+ if(push&&keyedHash()!==key)history.pushState(null,"",personHash(key));
+ if(get("booth-dialog").open)get("booth-dialog").close();
+ closeSuggestions();paintPeople();
+ if(scroll)requestAnimationFrame(()=>{const node=get("profile-name");if(node){node.focus({preventScroll:true});node.scrollIntoView({block:"start"});}});
+ return true;
+}
+function profilePlaceLink(p,e,d){
+ const name=p.type==="企业展台"?mapName(p)+" · #"+p.booth:mapName(p);
+ if(p.hall==="circle")return el("strong",name);
+ const a=el("a",name);a.href=p.type==="公开拍摄区"?"#cos-areas":"#"+p.id;
+ a.addEventListener("click",ev=>{
+  if(ev.ctrlKey||ev.metaKey||ev.shiftKey||ev.altKey)return;
+  if(p.type==="公开拍摄区"){const b=get("area-picks").querySelector('[data-area="'+p.hall+'"]');if(b)b.click();return;}
+  ev.preventDefault();if(d){get("day").value=d;const u=new URL(location.href);u.searchParams.set("day",d);history.replaceState(null,"",u);}
+  focusSearchEntry({p,e,kind:"角色"}); 
+ });return a;
+}
+function publishedPortrait(x){
+ return x.events.map(r=>r.e).find(e=>e.photo&&e.photoLabel&&!/合图|阵容图|海报|群像|参考图|非 Coser|不是 Coser/.test(e.photoLabel));
+}
+function eventPanel(p,e,d){
+ const card=el("article",undefined,"profile-event");
+ const label=p.type==="个人出展"?"同人摊位":p.type==="企业展台"?"企业出演":"公开摄影区";
+ card.append(el("span",label,"badge"),profilePlaceLink(p,e,d));
+ if(p.type==="企业展台"||p.type==="公开拍摄区")card.append(el("p",zones[p.hall]||"","muted"));
+ else if(p.hall==="circle")card.append(el("p",p.booth?"摊位 "+p.booth:"摊位待公布","muted"));
+ if(e.character&&p.hall!=="circle")card.append(el("p","角色 · "+roleLabel(e),"profile-role"));
+ card.append(el("p",e.state==="cancelled"?"已取消":timing(e,d),"status"));
+ if(e.notes)card.append(el("p",e.notes,"muted"));
+ const join=el("div",undefined,"links");if(e.source)join.append(external("出展原公告",e.source));if(e.reference&&e.reference!==e.source)join.append(external("活动／角色来源",e.reference));card.append(join);
+ if(e.characterImage){const fig=el("details",undefined,"profile-media");fig.append(el("summary","查看角色参考图"),media(e.characterImage,e.characterImageLabel||"检索用角色参考图"));card.append(fig);}
+ return card;
+}
+function paintProfile(x){
+ const pane=get("profile-pane");pane.replaceChildren();if(!x){pane.append(el("p","选一个 Coser 查看社交账号和 C109 出演。","muted"));return}
+ const hero=el("div",undefined,"profile-hero");const intro=el("div");
+ const h=el("h3",x.name);h.id="profile-name";h.tabIndex=-1;intro.append(h);
+ const main=personMeta(x.name), alternate=aliases(main[1])[0];
+ if(alternate&&metadataKeys(alternate)!==metadataKeys(x.name))intro.append(el("p",alternate,"muted"));
+ if(x.watchLink)intro.append(el("span","重点关注","badge"));
+ intro.append(el("p",x.events.some(r=>r.e.state==="confirmed")?"C109 已有公开出展记录":"C109 暂未确认出展","status"));hero.append(intro);
+ const photo=publishedPortrait(x);
+ if(photo){const p=media(photo.photo,photo.photoLabel);p.classList.add("profile-portrait");hero.append(p)}
+ pane.append(hero);
+ const socials=accountsFor(x);const s=el("div",undefined,"profile-socials");pane.append(el("h4","本人公开账号"));
+ if(socials.length){
+  for(const i of socials){const parts=i.url.split("/");const handle=(i.label==="X"||i.label==="Instagram"||i.label==="TikTok")?" @"+parts.at(-1).replace(/^@/,""):"";s.append(external(i.label+handle,i.url));}
+  pane.append(s);
+  const ev=el("details",undefined,"profile-evidence");ev.append(el("summary","账号核实来源"));const l=el("div",undefined,"links");
+  for(const [label,url] of [...new Map(socials.filter(x=>x.source).map(x=>[x.source,x.label])).entries()])l.append(external(url+" 来源",label));
+  if(!l.children.length)l.append(el("p","来自已核实的本人公开主页。","muted"));ev.append(l);pane.append(ev);
+ }else pane.append(el("p","暂未核实公开账号。","muted"));
+ pane.append(el("h4","C109 公开出展 · JST"));
+ if(!x.events.length){pane.append(el("p","暂未找到本届公开出展公告。","muted"));return}
+ const dates=el("div",undefined,"profile-dates");
+ for(const [day,label] of [["","全部"],["29","12/29"],["30","12/30"],["31","12/31"]]){
+  const b=button(label,()=>{profileDay=day;paintProfile(x);get("profile-pane").querySelector("[data-profile-day='"+day+"']")?.focus({preventScroll:true})});b.dataset.profileDay=day;b.setAttribute("aria-pressed",String(profileDay===day));dates.append(b);
+ }pane.append(dates);
+ const visible=x.events.filter(({e})=>!profileDay||e.dates.includes(profileDay));
+ for(const {p,e} of visible)pane.append(eventPanel(p,e,profileDay));
+ if(!visible.length)pane.append(el("p","这一天暂无已确认出展。","muted"));
+ if(profileDay&&x.events.some(({e})=>!e.dates.length))pane.append(el("p","日期尚未公布的活动可在「全部」里看。","muted"));
+}
+function paintPeople(){
+ const all=indexProfiles(),root=get("person-list"),pick=get("profile-picker"),q=fold(get("profile-search").value),mode=get("cos-sort").value;
+ const rows=[...all.values()].filter(x=>!q||rankSearch(q,normalizedTerms(x.name,personMeta(x.name),accountsFor(x).map(a=>handleName(a.url))))).sort((a,b)=>{
+  const ev=x=>({...x.events[0]?.e,coser:x.name,profile:x.watchLink||x.events[0]?.e.profile});
+  return sortKeys(personKeys(ev(a)),personKeys(ev(b)),mode)||azOrder.compare(a.name,b.name);
+ });
+ if(!activeProfile||!all.has(activeProfile))activeProfile=keyedHash()&&all.has(keyedHash())?keyedHash():rows[0]?.key||"";
+ const before=root.scrollTop;root.replaceChildren();pick.replaceChildren();get("person-count").textContent=rows.length+" 人";
+ if(!rows.length){root.append(el("p","没有符合条件的 Coser。","muted"));const o=el("option","没有匹配结果");o.value="";pick.append(o);}
+ if(activeProfile&&!rows.some(x=>x.key===activeProfile)){const o=el("option","请选择 Coser");o.value="";pick.append(o);}
+ for(const x of rows){
+  const b=el("a",undefined,"profile-index-row");b.href=personHash(x.key);b.setAttribute("aria-current",x.key===activeProfile?"true":"false");
+  b.addEventListener("click",ev=>{if(ev.ctrlKey||ev.metaKey||ev.shiftKey||ev.altKey)return;ev.preventDefault();openProfile(x.key,{scroll:matchMedia("(max-width: 720px)").matches});});
+  b.append(el("strong",x.name),el("small",x.events.length?x.events.length+" 项公开记录":"C109 待核实"));root.append(b);
+  const o=el("option",x.name);o.value=x.key;pick.append(o);
+ }
+ root.scrollTop=before;pick.value=rows.some(x=>x.key===activeProfile)?activeProfile:"";
+ paintProfile(all.get(activeProfile));
+}
+
 function initSearchControls(){
  const s=get("search"),root=get("search-results");
  s.addEventListener("compositionstart",()=>{composingQuery=true;closeSuggestions()});
@@ -897,7 +1094,8 @@ function initSearchControls(){
  document.addEventListener("pointerdown",e=>{if(!get("search-box").contains(e.target))closeSuggestions()});
  s.addEventListener("blur",()=>setTimeout(()=>{if(!get("search-box").contains(document.activeElement))closeSuggestions()},160));
  for(const id of ["booth-sort","cos-sort"]){const n=get(id);try{const v=localStorage.getItem("c109-"+id);if([...n.options].some(x=>x.value===v))n.value=v}catch{}n.addEventListener("change",()=>{try{localStorage.setItem("c109-"+id,n.value)}catch{}render();});}
- get("person-index").addEventListener("toggle",paintPeople);
+ get("profile-search").addEventListener("input",paintPeople);
+ get("profile-picker").addEventListener("change",e=>{if(e.target.value)openProfile(e.target.value);});
 }
 
 async function refresh(){
@@ -905,9 +1103,9 @@ async function refresh(){
  if(dataTime===p.updated)return;records=p.events;dataTime=p.updated;mapUrl=p.mapUrl||"";
  get("checked").textContent="最近资料更新："+new Date(dataTime).toLocaleString("zh-CN",{timeZone:"Asia/Tokyo",hour12:false})+" JST";
  footer();render();initAreas();
- if(!initialView){initialView=true;if(active&&placeKey(location.hash.slice(1))===active)get("detail").scrollIntoView({block:"nearest"})}
+ if(!initialView){initialView=true;if(keyedHash()){openProfile(keyedHash(),{push:false,scroll:true});}else if(active&&placeKey(location.hash.slice(1))===active)get("detail").scrollIntoView({block:"nearest"})}
  }catch{get("checked").textContent="暂时无法读取最新数据"+(records.length?"，仍显示上次读取结果。":"，请稍后刷新。")}
 }
-window.addEventListener("hashchange",()=>{const id=placeKey(location.hash.slice(1));if(byPlace(records).some(p=>p.id===id)){active=id;activeTab=requestedTab();render();get("detail").scrollIntoView({block:"nearest"})}});
-initDaySwitch();initSearchControls();if(location.hash==="#person-index")get("person-index").open=true;document.querySelector('a[href="#person-index"]').addEventListener("click",()=>{get("person-index").open=true;});footer();refresh();setInterval(refresh,90000);document.addEventListener("visibilitychange",()=>{if(!document.hidden)refresh()});
+window.addEventListener("hashchange",()=>{if(keyedHash()){openProfile(keyedHash(),{push:false,scroll:true});return;}const id=placeKey(location.hash.slice(1));if(byPlace(records).some(p=>p.id===id)){active=id;activeTab=requestedTab();render();get("detail").scrollIntoView({block:"nearest"})}});
+initDaySwitch();initSearchControls();footer();refresh();setInterval(refresh,90000);document.addEventListener("visibilitychange",()=>{if(!document.hidden)refresh()});
 </script></body></html>
