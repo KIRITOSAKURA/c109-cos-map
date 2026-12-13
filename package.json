@@ -1,0 +1,1 @@
+{"name":"c109-cos-map","private":true,"type":"module","scripts":{"check":"node --check worker/index.js"}}
