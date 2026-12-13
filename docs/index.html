@@ -118,17 +118,39 @@ button,select,input{font:inherit;color:inherit;background:#252943;border:1px sol
 .area-cast-list{margin:6px 0;padding-left:1.3em}
 .area-cast-list li{margin:.4em 0}.area-cast-list a{white-space:nowrap}
 .quick-copy .quick-time{font-size:.83rem;color:var(--mint);line-height:1.35;overflow-wrap:anywhere}
+
+#search-box{position:relative;margin:10px 0;z-index:4}
+.search-line{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap}
+.search-line>label{font-weight:700}.search-line input{flex:1 1 220px;min-width:0;width:100%;font-size:1rem}
+.search-results{position:absolute;z-index:5;width:100%;max-height:min(55vh,28rem);overflow:auto;list-style:none;margin:4px 0 0;padding:5px;background:var(--panel);border:1px solid var(--line);border-radius:12px;box-shadow:0 14px 28px #090915a6}
+.search-results[hidden]{display:none}
+.search-suggestion{padding:.55rem .7rem;display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 .65rem;align-items:baseline;border-radius:8px;cursor:pointer}
+.search-suggestion:hover,.search-suggestion[aria-selected=true]{background:#34466a}
+.search-suggestion small{grid-column:2;color:var(--muted);overflow-wrap:anywhere}
+.search-suggestion strong{overflow-wrap:anywhere}
+.search-kind{color:var(--mint);font-size:.81rem;white-space:nowrap}
+.sort-control{display:block;margin:.5rem 0;line-height:1.7}.sort-control select{max-width:100%;margin-inline-start:6px;font-size:.9rem}
+.sort-note{font-size:.875rem;color:var(--muted);margin:.25rem 0 .5rem}
+#person-index{scroll-margin-top:16px}
+#person-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:6px;max-height:520px;overflow:auto}
+#person-list button{display:grid;text-align:left;min-height:44px;overflow-wrap:anywhere}
+#person-list small{color:var(--muted)}
+.person:focus{outline:2px solid var(--mint);outline-offset:3px}
+.search-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 </style></head><body>
 <header><div><div>COMIC MARKET 109 · 东京国际展示场</div><h1>C109 COS 摄影情报</h1><p>2026 年 12 月 29–31 日 · 日本时间 JST</p><p class="muted">企业区 10:30–17:00，31 日至 16:00 · <span id="checked" aria-live="polite">正在加载</span></p></div></header><main>
-<nav class="day-switch" id="day-switch" aria-label="选择展会日期"></nav><div class="filters"><label class="old-day" hidden>日期 <select id="day"><option value="">全部</option><option>29</option><option>30</option><option>31</option></select></label><label>类别 <select id="type"><option value="">全部</option><option>企业展台</option><option>公开拍摄区</option><option>待核实</option></select></label><label>展馆 <select id="hall"><option value="">全部</option><optgroup label="西展示栋"><option value="west">西馆全部</option><option value="west3">西 3 馆</option><option value="west4">西 4 馆</option><option value="west34">西 3／4 馆区（待定）</option></optgroup><optgroup label="南展示栋"><option value="south">南馆全部</option><option value="south3">南 3 馆</option><option value="south4">南 4 馆</option><option value="south34">南 3／4 馆区（待定）</option></optgroup><option value="east">东馆</option><option value="other">屋顶、庭园及公园</option></select></label><label>展台内容 <select id="perk"><option value="">全部</option><option value="cos">COS 出演</option><option value="free">无料（含任务领取）</option><option value="photo">合照（含拍立得）</option><option value="instant">现场拍立得</option><option value="event">现场活动</option><option value="purchase">购买特典</option></select></label><label>搜索 <input id="search" type="search" placeholder="企业、编号、Coser、周边"></label></div>
+<nav class="day-switch" id="day-switch" aria-label="选择展会日期"></nav><div class="filters"><label class="old-day" hidden>日期 <select id="day"><option value="">全部</option><option>29</option><option>30</option><option>31</option></select></label><label>类别 <select id="type"><option value="">全部</option><option>企业展台</option><option>公开拍摄区</option><option>待核实</option></select></label><label>展馆 <select id="hall"><option value="">全部</option><optgroup label="西展示栋"><option value="west">西馆全部</option><option value="west3">西 3 馆</option><option value="west4">西 4 馆</option><option value="west34">西 3／4 馆区（待定）</option></optgroup><optgroup label="南展示栋"><option value="south">南馆全部</option><option value="south3">南 3 馆</option><option value="south4">南 4 馆</option><option value="south34">南 3／4 馆区（待定）</option></optgroup><option value="east">东馆</option><option value="other">屋顶、庭园及公园</option></select></label><label>展台内容 <select id="perk"><option value="">全部</option><option value="cos">COS 出演</option><option value="free">无料（含任务领取）</option><option value="photo">合照（含拍立得）</option><option value="instant">现场拍立得</option><option value="event">现场活动</option><option value="purchase">购买特典</option></select></label></div><div id="search-box">
+<div class="search-line"><label for="search">全站搜索</label><input id="search" type="search" role="combobox" autocomplete="off" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results" aria-describedby="search-status" placeholder="展台、Coser、角色或编号，例如 NIKKE、伊织萌、Ellen"></div>
+<ul id="search-results" class="search-results" role="listbox" aria-label="搜索联想" hidden></ul>
+<span id="search-status" class="search-sr" aria-live="polite"></span></div>
 <p class="searchPolicy">收录全体已核实的官方 COS 展台和公开摄影活动，不限九位重点 Coser。合照指观众可以入镜，拍立得是现场即拍即印。围拍、舞台拍摄和预印照片不计入。未公布的资料单独标出。</p>
-<div class="links section-jumps"><a href="#expo-map">企业展台地图</a><a href="#cos-areas">COS 摄影区地图</a><a href="#detail">展台介绍</a><a href="#watch-list">重点关注</a></div>
+<div class="links section-jumps"><a href="#expo-map">企业展台地图</a><a href="#cos-areas">COS 摄影区地图</a><a href="#detail">展台介绍</a><a href="#person-index">Coser 索引</a><a href="#watch-list">重点关注</a></div>
 <section class="panel map-panel" id="expo-map" aria-labelledby="expo-map-title">
 <h2 id="expo-map-title">企业展台地图</h2><p class="muted" id="map-status">按已核实的馆别及展台号标记，馆内排列仅为示意，不是摊位坐标。</p>
 <div class="links" id="map-links"></div><div id="official-positions"></div><section class="map-cards" id="map-cards" aria-label="展台 COS 快览"></section><details id="map-index" open><summary>按馆浏览展台及公开拍摄区</summary><div class="map" id="map"></div></details>
 </section>
 <div class="layout workspace">
-<section class="panel" id="browse" aria-labelledby="catalog-title"><h2 id="catalog-title">展台与拍摄区</h2><p class="muted" id="catalog-count" aria-live="polite"></p><div id="catalog"></div></section>
+<section class="panel" id="browse" aria-labelledby="catalog-title"><h2 id="catalog-title">展台与拍摄区</h2><label class="sort-control">企业排序<select id="booth-sort"><option value="default">按展馆</option><option value="az">A–Z</option><option value="kana">五十音</option></select></label><p class="muted" id="catalog-count" aria-live="polite"></p><div id="catalog"></div></section>
 <section class="panel selected" id="detail" aria-label="展台介绍"><h2 class="full-detail-label">展台介绍</h2>
 <label class="mobile-picker">选择展台或拍摄区 <select id="place-picker"></select></label>
 <div id="place-detail"></div></section>
@@ -147,7 +169,7 @@ button,select,input{font:inherit;color:inherit;background:#252943;border:1px sol
 <div id="area-info" aria-live="polite"></div>
 <div id="area-cast"></div>
 </section>
-<section class="panel"><details id="watch-list"><summary><strong>重点关注（9人）</strong><span id="watch-count" class="watch-meta">正在读取</span></summary><div id="watch"></div></details></section><dialog id="booth-dialog" aria-labelledby="map-detail-title"><div class="sheet-head"><div><h2 id="map-detail-title"></h2><p id="map-detail-original" class="muted"></p></div><div class="sheet-controls"><button id="booth-expand" type="button" aria-pressed="false">展开</button><button id="booth-close" type="button" autofocus>关闭</button></div></div><div id="booth-sheet"></div></dialog><footer class="links" id="sources" aria-label="官方资料"></footer></main><script>
+<section class="panel"><details id="person-index"><summary><strong>Coser 索引</strong> <span id="person-count"></span></summary><label class="sort-control">Coser 排序<select id="cos-sort"><option value="az">A–Z</option><option value="kana">五十音</option></select></label><p class="sort-note">A–Z 用英文名或罗马字。五十音按已知读音排列；没有可靠读音的名字放在后面，仍可搜原名。</p><div id="person-list"></div></details></section><section class="panel"><details id="watch-list"><summary><strong>重点关注（9人）</strong><span id="watch-count" class="watch-meta">正在读取</span></summary><div id="watch"></div></details></section><dialog id="booth-dialog" aria-labelledby="map-detail-title"><div class="sheet-head"><div><h2 id="map-detail-title"></h2><p id="map-detail-original" class="muted"></p></div><div class="sheet-controls"><button id="booth-expand" type="button" aria-pressed="false">展开</button><button id="booth-close" type="button" autofocus>关闭</button></div></div><div id="booth-sheet"></div></dialog><footer class="links" id="sources" aria-label="官方资料"></footer></main><script>
 "use strict";
 const zones={west3:"西 3 馆",west4:"西 4 馆",west34:"西 3／4 馆区",south3:"南 3 馆",south4:"南 4 馆",south34:"南 3／4 馆区",east8:"东8馆摄影区",east7:"东7馆外摄影区",roof:"屋顶展示场",garden:"庭园",park:"场外 · 防灾公园",pending:"待核实",circle:"同人出展"};
 const officialPositions={"1271":["w",273.5,213.3],"1321":["w",390.2,125.3],"1331":["w",543.7,125.3],"1421":["w",378.0,213.0],"1242":["w",287.9,348.8],"1171":["w",273.5,125.6],"1172":["w",322.5,125.3],"1161":["w",160.2,132.8],"1122":["w",162.2,628.8],"1132":["w",162.3,536.0],"1222":["w",274.8,638.7],"1141":["w",175.5,420.0],"1151":["w",175.5,309.3],"1914":["w",370,654.1],"1913":["w",370,665.9],"1912":["w",370,686.5],"1911":["w",370,698.3],"1923":["w",370,392.5],"1922":["w",370,413.1],"1921":["w",370,424.9],"1111":["w",202.7,810.9],"1931":["w",427,322],"1932":["w",458,322],"1933":["w",471,322],"1123":["w",188.8,628.8],"1131":["w",162.4,576.2],"1133":["w",188.8,536.0],"1134":["w",188.9,576.2],"1232":["w",274.8,525.4],"1231":["w",274.8,565.8],"1241":["w",287.9,409.6],"1233":["w",301.2,515.6],"1234":["w",301.2,535.7],"1235":["w",301.2,555.9],"1236":["w",301.2,576.1],"1324":["w",390.2,145.5],"1334":["w",543.7,145.5],"1424":["w",378.0,233.2],"1423":["w",402.5,233.2],"1431":["w",556.0,223.4],"1441":["w",660.5,223.4],"1341":["w",660.5,135.7],"1162":["w",186.8,132.8],"1422":["w",463.7,223.1],"1272":["w",285.7,233.5],"1174":["w",273.5,145.8],"1173":["w",322.5,145.5],"1322":["w",451.5,125.6],"1323":["w",451.5,145.8],"1332":["w",580.5,125.3],"1333":["w",580.5,145.5],"1221":["w",274.8,699.2],"1223":["w",301.2,628.8],"1224":["w",301.2,649.0],"1225":["w",301.2,689.4],"1226":["w",301.2,709.5],"1121":["w",162.3,689.7],"1124":["w",188.8,689.7],"1351":["w",765.3,125.6],"1361":["w",894.1,132.7],"1461":["w",885.5,258.4],"1941":["w",744,61],"1942":["w",760,61],"1943":["w",776,61],"1451":["w",765.3,223.4],"1353":["w",740.8,145.5],"1352":["w",777.5,145.5],"2522":["s",224.3,336.0],"2521":["s",211.1,386.4],"2422":["s",211.2,479.2],"2421":["s",211.1,510.0],"2311":["s",129.4,586.0],"2342":["s",392.4,575.8],"2341":["s",392.3,606.6],"2312":["s",156.0,575.8],"2313":["s",155.9,606.6],"2423":["s",237.7,479.2],"2424":["s",237.6,510.0],"2432":["s",310.7,479.2],"2431":["s",310.6,510.0],"2433":["s",337.2,479.2],"2434":["s",337.1,510.0],"2332":["s",310.6,566.3],"2242":["s",392.4,685.4],"2232":["s",310.7,685.4],"2322":["s",211.2,575.8],"2541":["s",405.6,366.3],"2531":["s",323.9,366.3],"2511":["s",142.6,366.3],"2141":["s",398.3,817.5],"2912":["s",482,640.5],"2911":["s",482,652.3],"2914":["s",482,585.0],"2916":["s",482,540.1],"2915":["s",482,551.9],"2913":["s",482,619.8],"2411":["s",142.7,489.5],"2441":["s",405.7,489.5],"2621":["s",216.7,238.6],"2641":["s",393.9,221.6],"911":["s",144,884],"912":["s",156,884],"913":["s",179,884],"111":["s",93.6,797.6],"112":["s",93.7,827.6],"122":["s",237.6,797.6],"121":["s",237.7,827.6],"2343":["s",418.8,566.3],"2344":["s",418.8,586.4],"2122":["s",264.1,797.6],"2121":["s",264.2,827.6],"2231":["s",310.7,725.8],"2221":["s",211.2,706.0],"2233":["s",337.2,685.4],"2234":["s",337.1,716.2],"2235":["s",337.1,736.1],"2243":["s",418.9,685.4],"2222":["s",237.7,706.0],"2241":["s",405.6,736.1],"2345":["s",418.8,606.6],"2331":["s",310.7,596.0],"2333":["s",337.1,566.3],"2334":["s",337.2,596.0],"2323":["s",237.6,566.3],"2324":["s",237.6,586.4],"2321":["s",224.3,606.3],"2523":["s",237.6,386.4]};
@@ -258,8 +280,8 @@ function renderCos(detail,p,rows,day){
  const promos=new Map(icons[p.id]?.map(([label,url])=>[url,label])??[]);
  for(const e of rows)if(e.photo&&/合图|宣传|阵容图|群像/.test(e.photoLabel??""))promos.set(e.photo,e.photoLabel);
  if(promos.size){const gallery=el("div",undefined,"gallery");for(const [url,label] of promos)gallery.append(media(url,label));detail.append(gallery)}
- for(const e of rows){
-  const row=el("div",undefined,"person");
+ for(const e of [...rows].sort((a,b)=>sortKeys(personKeys(a),personKeys(b),get("cos-sort").value))){
+  const row=el("div",undefined,"person");row.dataset.eventId=e.id;row.tabIndex=-1;
   if(!isProgram(e)){row.append(el("h3",e.coser),el("p","角色 · "+(roleLabel(e)||"待公布")));if(watch.some(([name])=>sameName(name,e.coser)))row.append(el("span","重点关注","badge"));}
   if(e.hall!=="pending")row.append(el("p",e.state==="cancelled"?"已取消":timing(e,day),"status"));
   if(e.updatedAt && Date.now()-Date.parse(e.updatedAt)<48*3600000 && e.state!=="cancelled")row.append(el("span","NEW","badge"));
@@ -408,11 +430,11 @@ function renderMap(map,visible){
 function render(){
  const day=get("day").value,type=get("type").value,hall=get("hall").value;
  const perk=get("perk").value;
- const query=get("search").value.trim().toLocaleLowerCase();
+ const query=fold(get("search").value), searchHits=currentSearchIndex().byId;
  const listing=byPlace(records.filter(e=>e.hall!=="circle"));
  const visible=listing.filter(p=>
   (!type||type===p.type)&&(!hall||(hall==="other"?["roof","garden","park","pending"].includes(p.hall):(hall==="west"||hall==="south"?p.hall.startsWith(hall):p.hall===hall)))&&
-  p.entries.some(e=>!isPin(e)&&activeOn(e,day)&&(!perk||(e.state!=="cancelled"&&(perk==="cos"?(!isPerk(e)&&p.type==="企业展台"&&(!isProgram(e)||/官方 COS|名单待公布/.test(e.coser))):isPerk(e)&&perkType(e,perk)))))&&[p.brand,p.booth,p.hall,zones[p.hall],...p.entries.flatMap(e=>[e.coser,e.character,chineseRole(e),e.notes])].join(" ").toLocaleLowerCase().includes(query));
+  p.entries.some(e=>!isPin(e)&&activeOn(e,day)&&(!perk||(e.state!=="cancelled"&&(perk==="cos"?(!isPerk(e)&&p.type==="企业展台"&&(!isProgram(e)||/官方 COS|名单待公布/.test(e.coser))):isPerk(e)&&perkType(e,perk)))))&&(!query||(searchHits.get(p.id)||[]).some(x=>rankSearch(query,x.terms))||[p.brand,p.booth,p.hall,zones[p.hall],...p.entries.flatMap(e=>[e.coser,e.character,chineseRole(e),e.notes])].some(s=>fold(s).includes(query))));
  if(!visible.some(p=>p.id===active)){active=visible[0]?.id;if(!requestedTab())activeTab=""}
  const picker=get("place-picker"),scroll=get("catalog").scrollTop;
  picker.replaceChildren();
@@ -420,8 +442,10 @@ function render(){
  picker.disabled=!visible.length;
  const map=get("map"),catalog=get("catalog");map.replaceChildren();catalog.replaceChildren();
  get("catalog-count").textContent="显示 "+visible.length+" 项 / "+listing.length+" 项 · 日期待公布的名单仍可查看";
- for(const [hall, label] of Object.entries(zones)){
-  const list=visible.filter(p=>p.hall===hall);if(!list.length)continue;
+ const order=get("booth-sort").value;
+ const groups=order==="default"?Object.entries(zones).map(([h,l])=>[l,visible.filter(p=>p.hall===h)]):[["企业展台 · "+(order==="az"?"A–Z":"五十音"),visible.filter(p=>p.type==="企业展台").sort((a,b)=>sortKeys(boothKeys(a),boothKeys(b),order))],["公开拍摄区及其他",visible.filter(p=>p.type!=="企业展台")]];
+ for(const [label,list] of groups){
+  if(!list.length)continue;
   const group=el("section",undefined,"catalog-group");
   group.append(el("h3",label));
   const options=el("optgroup");options.label=label;picker.append(options);
@@ -441,7 +465,7 @@ function render(){
  if(active)picker.value=active;
  updateDaySwitch();
  catalog.scrollTop=scroll;
- lastVisible=visible;renderPositions(visible);renderMap(map,visible);renderWatch();renderMapPreview();
+ lastVisible=visible;renderPositions(visible);renderMap(map,visible);renderWatch();renderMapPreview();paintPeople();
  show(visible.find(p=>p.id===active),day);
 }
 function footer(){
@@ -449,7 +473,7 @@ function footer(){
  get("map-links").replaceChildren(...(mapUrl?[external("官方西馆图（P10–11）",mapUrl+"#page=10"),external("官方南馆图（P12–13）",mapUrl+"#page=12")]:[external("官方企业展台手册（配置图待发布）","https://www2.comiket.co.jp/info-a/C109/C109kigyou/")]),external("西／南馆楼层图","https://www.comiket.co.jp/info-a/C109/C109CtlgNotes.pdf#page=15"));
  get("sources").replaceChildren(...sx.map(([label,url])=>external(label,url)));
 }
-for(const id of filterIds)get(id).addEventListener("input",()=>{if(id==="perk")activeTab=requestedTab();render()});
+for(const id of filterIds)get(id).addEventListener("input",()=>{if(id==="search"&&composingQuery)return;if(id==="perk")activeTab=requestedTab();render()});
 const floorZoom={w:1,s:1},floorScroll={};let mapResize,activeMapBooth,modalTrigger,modalBoothId,mapPreviewId;
 const normalizeName=s=>(s??"").normalize("NFKC").replace(/[\s・]/g,"").toLowerCase();
 const sameName=(a,b)=>normalizeName(a)===normalizeName(b);
@@ -528,7 +552,7 @@ function posterThumb(box,label,style){
 }
 function quickCards(target,rows,day=""){
  const grid=el("div",undefined,"quick-grid"),distinct=new Set();
- for(const e of rows){
+ for(const e of [...rows].sort((a,b)=>sortKeys(personKeys(a),personKeys(b),get("cos-sort").value))){
   const notice=isCoserNotice(e);
   const k=e.coser+"|"+(e.character||"");if(distinct.has(k))continue;distinct.add(k);
   const card=el("article",undefined,"quick-cos");
@@ -706,6 +730,176 @@ const initAreas=(()=>{
  select("all");return refreshCast;
 })();
 
+const jaOrder=new Intl.Collator("ja",{sensitivity:"base",numeric:true});
+const azOrder=new Intl.Collator("en",{sensitivity:"base",numeric:true});
+const zhOrder=new Intl.Collator("zh-u-co-pinyin",{sensitivity:"base",numeric:true});
+const kana=s=>String(s||"").normalize("NFKC").replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-96));
+const fold=s=>kana(s).normalize("NFD").replace(/\p{M}/gu,"").toLowerCase().replace(/[^\p{L}\p{N}]/gu,"");
+const kanaValues=Object.fromEntries(Array.from("あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよらりるれろわゐゑをんがぎぐげござじずぜぞだぢづでどばびぶべぼぱぴぷぺぽゔぁぃぅぇぉゃゅょゎ").map((c,i)=>[c,"a i u e o ka ki ku ke ko sa shi su se so ta chi tsu te to na ni nu ne no ha hi fu he ho ma mi mu me mo ya yu yo ra ri ru re ro wa wi we o n ga gi gu ge go za ji zu ze zo da ji zu de do ba bi bu be bo pa pi pu pe po vu a i u e o ya yu yo wa".split(" ")[i]]));
+const digraph={しぇ:"she",じぇ:"je",ちぇ:"che",てぃ:"ti",でぃ:"di",ふぁ:"fa",ふぃ:"fi",ふぇ:"fe",ふぉ:"fo",うぃ:"wi",うぇ:"we",うぉ:"wo",とぅ:"tu",どぅ:"du",てゅ:"tyu",でゅ:"dyu",ゔぁ:"va",ゔぃ:"vi",ゔぇ:"ve",ゔぉ:"vo"};
+function romanize(s){
+ const t=kana(s);let out="",double=false;
+ for(let i=0;i<t.length;i++){
+  const c=t[i],next=t[i+1];if(c==="っ"){double=true;continue}
+  if(c==="ー"){out+=out.match(/[aeiou]$/)?.[0]||"";continue}
+  let v=digraph[c+next];
+  if(v)i++;else if(kanaValues[c]&&/[ゃゅょ]/.test(next||"")&&kanaValues[c].endsWith("i")){
+   v=kanaValues[c].slice(0,-1)+(["し","ち","じ","ぢ"].includes(c)?"":"y")+{ゃ:"a",ゅ:"u",ょ:"o"}[next];i++;
+  }else v=kanaValues[c]||c;
+  if(double&&/^[a-z]/i.test(v))out+=(v.startsWith("ch")?"t":v[0]);double=false;out+=v;
+ }return out;
+}
+const boothSearch={
+ "1111":["よーすたー","Yostar|Azur Promilia|蓝色星原|藍色星原|アズールプロミリア|碧蓝航线|Azur Lane|ブルーアーカイブ|Blue Archive|蔚蓝档案|Stella Sora|星塔旅人|雀魂|Mahjong Soul"],
+ "1141":["かどかわ","KADOKAWA|角川"],
+ "1151":["ぐりふらいん","GRYPHLINE|Arknights Endfield|明日方舟终末地|アークナイツ エンドフィールド"],
+ "1161":["せんきぜっしょうしんふぉぎあ","Symphogear|Senki Zesshou Symphogear|战姬绝唱|戰姬絕唱"],
+ "1162":["むーびっく","movic"],
+ "1221":["かみひめぷろじぇくと","Kamihime Project|神姬PROJECT"],
+ "1222":["とらのあな","Toranoana|虎之穴"],
+ "1241":["どーるずふろんとらいん","Girls Frontline 2 Exilium|Girls’ Frontline 2|GFL2|少前2|少女前线2追放|少女前線2|ドールズフロントライン2 エクシリウム|ドルフロ2|HAOPLAY"],
+ "1242":["どーるずふろんとらいんぶるーこべなんと","Girls Frontline Blue Covenant|Blue Covenant|少前蓝色契约|少女前線藍色契約|ブルーコベナント"],
+ "1321":["てぃーびーえすあにめ","TBS Anime|アニまるっ"],
+ "1322":["あくあぷらす","AQUAPLUS|WHITE ALBUM2"],
+ "1331":["てるびす","TERBIS|Webzen"],
+ "1332":["らすとすてーじ","LAST STAGE"],
+ "1333":["ろこる","LOCOL|Neilo"],
+ "1334":["ゆうびんきょく","日本郵便|Japan Post|邮局"],
+ "1351":["はすのそら","Hasunosora|蓮ノ空|莲之空"],
+ "1361":["はくぎんのしろ","Silver Palace|白银之城|白銀の城|白銀之城"],
+ "1422":["あいまりんぷろじぇくと","iMarine Project|爱玛琳计划|アイマリン|SANYO"],
+ "1423":["ちゃくさいのにわ","着彩の庭|着彩之庭"],
+ "1431":["まぶらゔ","Muv-Luv|Muv Luv|マブラヴ"],
+ "1441":["すたーせいゔぁー","Star Savior|STUDIOBSIDE|スターセイヴァー"],
+ "1461":["みれし","MIRESI The Invisible Future|Smilegate|みれし"],
+ "2121":["あきたしょてん","Akita Shoten|秋田书店|秋田書店"],
+ "2221":["あにぷれっくす","Aniplex"],
+ "2222":["ゆーふぉーてーぶる","ufotable"],
+ "2231":["じぇいあーるとうかい","JR Central|JR Tokai|JR东海|推し旅"],
+ "2241":["ちゅうがいこうぎょう","Chugai Kogyo|中外鉱業|中外矿业"],
+ "2242":["にじげんこすぱ","Nijigen Cospa|二次元COSPA"],
+ "2311":["ぶしろーど","Bushiroad"],
+ "2322":["がーるずばんどくらい","Girls Band Cry First Riff|少女乐队的呐喊|ガールズバンドクライ"],
+ "2331":["ごどっくす","Godox|神牛"],
+ "2332":["しえるめい","Cielumei|シエルメイ"],
+ "2422":["えんたーぐらむ","Entergram"],
+ "2423":["らすとおりじん","Last Origin|ラストオリジン|最后的起源"],
+ "2441":["すぺしゃりて","Specialite"],
+ "2511":["ほよばーす","HoYoverse|米哈游|Honkai Star Rail|崩坏星穹铁道|崩壞星穹鐵道|崩壊スターレイル|Zenless Zone Zero|绝区零|絕區零|ゼンレスゾーンゼロ|物贩"],
+ "2522":["とりっかる","Trickcal|Trickcal Chibi Go|トリッカル"],
+ "2531":["ねばーねすとぅーえばーねす","Neverness to Everness|NTE|异环|異環"],
+ "2541":["ぶらうんだすと","Brown Dust 2|BrownDust2|布朗尘埃2|棕色尘埃2|棕色塵埃2|ブラウンダスト2|ブラダス2"],
+ "2621":["ぜんれすぞーんぜろ","Zenless Zone Zero|ZZZ|绝区零|絕區零|ゼンレスゾーンゼロ|ゼンゼロ|HoYoverse"],
+ "2641":["にけ","NIKKE|Goddess of Victory Nikke|胜利女神妮姬|勝利女神妮姬|胜利女神|ニケ|メガニケ"]
+};
+const peopleSearch={
+ "えなこ":["えなこ","Enako|えなこりん"],"伊織もえ":["いおりもえ","Iori Moe|Moe Iori|伊织萌|伊織萌"],"月海つくね":["つきみつくね","Tsukimi Tsukune|Tsukune Tsukimi"],"KITARO 绮太郎":["きたろう","Kitaro|绮太郎|綺太郎"],"水淼Aqua":["","Shuimiao Aqua|Shui Miao|水淼"],"尊みを感じて桜井":["とうとみをかんじてさくらい","Toutomi o Kanjite Sakurai|Sakurai"],"レイラ":["れいら","Reira|Leila|Layla"],"しょこらさぶ":["しょこらさぶ","Chocolat|Shokora"],"箱猫":["はこねこ","Hakoneko|Hako Neko|箱ネコ|箱ねこ"],
+ "青山ひかる":["あおやまひかる","Hikaru Aoyama"],"東雲うみ":["しののめうみ","Umi Shinonome"],"東雲りか":["しののめりか","Rika Shinonome"],"相良ましろ":["さがらましろ","Mashiro Sagara"],"火将ロシエル":["かしょうろしえる","Kasho Rosiel|火将萝希尔"],"穂波あみ":["ほなみあみ","Ami Honami"],"篠崎こころ":["しのざきこころ","Kokoro Shinozaki"],"篠原みなみ":["しのはらみなみ","Minami Shinohara"],"高見奈央":["たかみなお","Nao Takami"],"夢彩（ゆあ）":["ゆあ","Yua|梦彩|夢彩"],"兎団子":["うさだんご","Usadango|兔团子|兔團子"],"宮本桜":["みやもとさくら","Sakura Miyamoto|宫本樱"],"楪くれは":["ゆずりはくれは","Kureha Yuzuriha"],"凸守たかね":["でこもりたかね","Takane Dekomori"],"骨头Cheryl":["","Cheryl|Gutou Cheryl|骨頭Cheryl"],"小西mochi":["こにしもち","Konishi Mochi|Xiaoxi Mochi"],"翊Yoko":["","Yoko|Yi Yoko|翊Yoko"],"YUKO喵_":["","Yuko|Yuko Miao"],"菌烨tako":["","Junye Tako|菌燁tako"],"千阳":["","Qianyang|千陽"],"肃雨":["","Suyu|肅雨"],"枣糕":["","Zaogao|棗糕"],"橘こもも":["たちばなこもも","Komomo Tachibana"],"猫乃うた":["ねこのうた","Nekono Uta"],"千凛さくら":["ちりんさくら","Chirin Sakura"],"乃街まの":["のまちまの","Nomachi Mano"],"天川星夏":["あまかわせいか","Amakawa Seika"],"山中おくら":["やまなかおくら","Yamanaka Okura"],"山本栞":["やまもとしおり","Shiori Yamamoto"],"安藤笑":["あんどうえみ","Emi Ando"]
+};
+const roleSearch={
+ "エレン・ジョー":"Ellen Joe|艾莲|艾莲乔|艾蓮・喬","アンビー・デマラ":"Anby Demara|安比","ニコ・デマラ":"Nicole Demara|妮可","ビリー・キッド":"Billy Kid|比利","アストラ・ヤオ":"Astra Yao|耀嘉音","イヴリン・シェヴァリエ":"Evelyn Chevalier|伊芙琳","ビビアン・バンシー":"Vivian Banshee|薇薇安","リン":"Belle|铃","アキラ":"Wise|哲","フェアリン":"芙铃","コレダ":"克莱妲","アステリア":"Asteria|阿斯缇亚","アルヴァ":"Alva|埃芙","バスティ":"贝丝蒂","ソップ":"Sop|索普","テララ":"Terara|忒拉拉","キャスベル":"Casbel|姬瑟贝露","源千代":"Minamoto Chiyo|みなもとちよ","シンフォーリア":"Sinforia|西芙莉雅","アイマリン":"iMarine|爱玛琳","ジョアン":"Joann|乔安","リアトリス":"Liatris|莉亚特里斯","オリビエ":"Olivier|奥利维耶","ルベンシア":"Luvencia|露文西亚","マモニル":"Mamonir|玛莫妮尔","ユースティア":"Justia|尤斯提亚","パレット":"Palette","バルゼ":"巴尔泽"
+};
+function aliases(v){return (v||"").split("|").filter(Boolean)}
+function handleName(link){try{const u=new URL(link);if(!["x.com","twitter.com","www.x.com","www.instagram.com","instagram.com"].includes(u.hostname))return "";const v=u.pathname.split("/")[1];return v&&!["i","p","intent","reel"].includes(v)?v:""}catch{return ""}}
+function personMeta(name){return Object.entries(peopleSearch).find(([k])=>fold(k)===fold(name))?.[1]||[]}
+function kanaRead(s){return /^[\p{P}\p{S}\d ]*[ぁ-ゖ]/u.test(kana(s))?kana(s).split(/[\p{Script=Han}]/u)[0]:""}
+function latinKey(...values){return values.map(x=>fold(x)).find(v=>/^[a-z]/.test(v))||""}
+function personKeys(e){const p=personMeta(e.coser),j=p[0]||kanaRead(e.coser);return [latinKey(...aliases(p[1]),e.coser,romanize(j),handleName(e.profile)),j,e.coser]}
+function boothKeys(p){const k=boothSearch[p.booth]||[],name=mapName(p),jp=originalName(p),j=k[0]||kanaRead(jp);return [latinKey(...aliases(k[1]),name,jp,romanize(j)),j,name]}
+function sortKeys(a,b,mode){
+ if(mode==="default")return 0;const idx=mode==="kana"?1:0,x=a[idx],y=b[idx];
+ if(x&&y){const c=(idx?jaOrder:azOrder).compare(x,y);if(c)return c;}
+ else if(x!==y)return x?-1:1;
+ return (idx?jaOrder:zhOrder).compare(a[2],b[2]);
+}
+function normalizedTerms(...vals){return [...new Set(vals.flat().filter(Boolean).flatMap(s=>[fold(s),/[ぁ-ゖァ-ヶ]/.test(s)?fold(romanize(s)):""]).filter(Boolean))]}
+function buildSearchIndex(pl){
+ const idx=[],byId=new Map();
+ const add=(p,kind,label,meta,terms,e=null)=>{if(!label)return;const key=kind+"|"+(p?.id||"")+"|"+fold(label)+"|"+(kind==="角色"?fold(e?.coser):"");if(idx.some(x=>x.key===key))return;const row={key,p,kind,label,meta,terms:normalizedTerms(label,terms),e};idx.push(row);if(p){if(!byId.has(p.id))byId.set(p.id,[]);byId.get(p.id).push(row)}};
+ for(const p of pl){
+  const hall=zones[p.hall]||p.hall, location=[hall,p.booth?(p.hall==="circle"?p.booth:"#"+p.booth):""].filter(Boolean).join(" · "), b=boothSearch[p.booth]||[];
+  if(p.type==="企业展台"||p.type==="公开拍摄区")add(p,p.type==="企业展台"?"展台":"摄影区",mapName(p),location,[p.booth,p.id,p.brand,originalName(p),hall,b[0],...aliases(b[1])]);
+  for(const e of p.entries.filter(e=>!isPin(e)&&!isPerk(e)&&!isProgram(e)&&e.id!=="park-area"&&!/待公布|待核实/.test(e.coser))){
+   const meta=personMeta(e.coser),brief=mapName(p)+" · "+location;
+   add(p,"Coser",e.coser,brief,[meta[0],...aliases(meta[1]),handleName(e.profile)],e);
+   if(e.character&&!/待公布|未公布|未确认/.test(e.character)){
+    const labels=[e.character,chineseRole(e),...e.character.split(/\s*[\/／]\s*/)].filter(Boolean);
+    const trans=Object.entries(roleSearch).filter(([n])=>n.length<=3?labels.some(x=>fold(x)===fold(n)):labels.some(x=>x.includes(n))).flatMap(([,v])=>aliases(v));
+    add(p,"角色",roleLabel(e),e.coser+" · "+brief,[...labels,...trans],e);
+   }
+  }
+ }
+ for(const [name,url] of watch){if(!idx.some(x=>x.kind==="Coser"&&fold(x.label)===fold(name))){const m=personMeta(name);add(null,"Coser",name,"重点关注 · 出展待核实",[m[0],...aliases(m[1]),handleName(url)]);}}
+ return {idx,byId};
+}
+let searchRecords=null,searchIndex={idx:[],byId:new Map()};
+function currentSearchIndex(){if(searchRecords!==records){searchRecords=records;searchIndex=buildSearchIndex(byPlace(records));}return searchIndex}
+function oneEdit(a,b){
+ if(Math.abs(a.length-b.length)>1)return false;
+ let i=0,j=0,n=0;while(i<a.length&&j<b.length){if(a[i]===b[j]){i++;j++;continue}if(++n>1)return false;if(a.length>=b.length)i++;if(b.length>=a.length)j++;}
+ return n+(i<a.length?1:0)+(j<b.length?1:0)<=1;
+}
+function rankSearch(q,terms){
+ let best=0;for(const t of terms){
+   let v=t===q?100:t.startsWith(q)?80-q.length/100:t.includes(q)?60:0;
+   if(!v&&/^[a-z]{4,32}$/.test(q)&&/^[a-z]{3,35}$/.test(t)&&(oneEdit(q,t)||oneEdit(q,t.slice(0,q.length))))v=32;
+   if(v>best)best=v;
+ }return best;
+}
+let suggestions=[],selectedSuggestion=-1,composingQuery=false;
+function closeSuggestions(){selectedSuggestion=-1;get("search-results").hidden=true;const s=get("search");s.setAttribute("aria-expanded","false");s.removeAttribute("aria-activedescendant")}
+function selectSuggestion(i){selectedSuggestion=i;const opts=[...get("search-results").children];for(let j=0;j<opts.length;j++)opts[j].setAttribute("aria-selected",String(j===i));if(opts[i]){get("search").setAttribute("aria-activedescendant",opts[i].id);opts[i].scrollIntoView({block:"nearest"});}}
+function focusSearchEntry(x){
+ closeSuggestions();
+ if(!x.p||x.p.hall==="circle"){
+  const w=get("watch-list");w.open=true;
+  const row=[...get("watch").querySelectorAll("[data-name]")].find(e=>fold(e.dataset.name)===fold(x.label));if(row)row.open=true;
+  if(!row&&x.p){get("day").value="";get("search").value="";render();const target=get("person-index");target.open=true;target.scrollIntoView({block:"start"});return;}
+  w.scrollIntoView({block:"start"});return;
+ }
+ for(const id of ["type","hall","perk","search"])get(id).value="";
+ if(x.e&&!activeOn(x.e,get("day").value)){get("day").value="";const u=new URL(location.href);u.searchParams.delete("day");history.replaceState(null,"",u)}
+ active=x.p.id;activeTab="cos";selectPlace(x.p.id,true);
+ const row=x.e?[...get("place-detail").querySelectorAll("[data-event-id]")].find(e=>e.dataset.eventId===x.e.id):null;
+ const target=row||get("place-heading");target?.focus({preventScroll:true});target?.scrollIntoView({block:"start"});
+}
+function paintSuggestions(){
+ if(composingQuery)return;const s=get("search"),q=fold(s.value),root=get("search-results");root.replaceChildren();closeSuggestions();if(!q)return;
+ suggestions=currentSearchIndex().idx.map(x=>({x,n:rankSearch(q,x.terms)})).filter(g=>g.n).sort((a,b)=>b.n-a.n||azOrder.compare(a.x.label,b.x.label)).slice(0,10).map(g=>g.x);
+ if(!suggestions.length){get("search-status").textContent="没有联想结果，可换用简称、罗马字或展台编号。";return;}
+ for(const [i,x] of suggestions.entries()){
+  const n=el("li",undefined,"search-suggestion");n.id="search-option-"+i;n.setAttribute("role","option");n.setAttribute("aria-selected","false");
+  n.append(el("span",x.kind,"search-kind"),el("strong",x.label),el("small",x.meta));n.addEventListener("pointerdown",e=>{if(e.pointerType==="mouse")e.preventDefault()});n.addEventListener("click",()=>focusSearchEntry(x));root.append(n);
+ }
+ root.hidden=false;s.setAttribute("aria-expanded","true");get("search-status").textContent="有 "+suggestions.length+" 条联想结果。";
+}
+function paintPeople(){
+ const d=get("person-index");if(!d.open)return;
+ const mode=get("cos-sort").value,day=get("day").value,index=currentSearchIndex(),q=fold(get("search").value),root=get("person-list");
+ const items=index.idx.filter(x=>x.kind==="Coser"&&(!x.p||x.p.hall!=="circle"||watch.some(([n])=>fold(n)===fold(x.label)))&&(!x.e||activeOn(x.e,day))&&(!q||rankSearch(q,normalizedTerms(x.terms,x.meta)))).sort((a,b)=>sortKeys(personKeys(a.e||{coser:a.label}),personKeys(b.e||{coser:b.label}),mode)||azOrder.compare(a.meta,b.meta));
+ root.replaceChildren();
+ for(const x of items){const b=button("",()=>focusSearchEntry(x));b.append(el("strong",x.label),el("small",x.meta));root.append(b)}
+ get("person-count").textContent=items.length+" 条";
+}
+function initSearchControls(){
+ const s=get("search"),root=get("search-results");
+ s.addEventListener("compositionstart",()=>{composingQuery=true;closeSuggestions()});
+ s.addEventListener("compositionend",()=>{composingQuery=false;paintSuggestions();render()});
+ s.addEventListener("focus",paintSuggestions);
+ s.addEventListener("input",paintSuggestions);
+ s.addEventListener("keydown",e=>{
+   if(composingQuery||e.isComposing)return;
+   if(e.key==="Escape"){closeSuggestions();e.stopPropagation();return;}
+   if(root.hidden||!suggestions.length)return;
+   if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();const n=suggestions.length;selectSuggestion(selectedSuggestion<0?(e.key==="ArrowDown"?0:n-1):(selectedSuggestion+n+(e.key==="ArrowDown"?1:-1))%n);}
+   else if(e.key==="Enter"&&selectedSuggestion>=0){e.preventDefault();focusSearchEntry(suggestions[selectedSuggestion]);}
+ });
+ document.addEventListener("pointerdown",e=>{if(!get("search-box").contains(e.target))closeSuggestions()});
+ s.addEventListener("blur",()=>setTimeout(()=>{if(!get("search-box").contains(document.activeElement))closeSuggestions()},160));
+ for(const id of ["booth-sort","cos-sort"]){const n=get(id);try{const v=localStorage.getItem("c109-"+id);if([...n.options].some(x=>x.value===v))n.value=v}catch{}n.addEventListener("change",()=>{try{localStorage.setItem("c109-"+id,n.value)}catch{}render();});}
+ get("person-index").addEventListener("toggle",paintPeople);
+}
+
 async function refresh(){
  try{const r=await fetch("./events.json",{cache:"no-store"});if(!r.ok)throw new Error();const p=await r.json();if(!Array.isArray(p.events))throw new Error();
  if(dataTime===p.updated)return;records=p.events;dataTime=p.updated;mapUrl=p.mapUrl||"";
@@ -715,5 +909,5 @@ async function refresh(){
  }catch{get("checked").textContent="暂时无法读取最新数据"+(records.length?"，仍显示上次读取结果。":"，请稍后刷新。")}
 }
 window.addEventListener("hashchange",()=>{const id=placeKey(location.hash.slice(1));if(byPlace(records).some(p=>p.id===id)){active=id;activeTab=requestedTab();render();get("detail").scrollIntoView({block:"nearest"})}});
-initDaySwitch();footer();refresh();setInterval(refresh,90000);document.addEventListener("visibilitychange",()=>{if(!document.hidden)refresh()});
+initDaySwitch();initSearchControls();if(location.hash==="#person-index")get("person-index").open=true;document.querySelector('a[href="#person-index"]').addEventListener("click",()=>{get("person-index").open=true;});footer();refresh();setInterval(refresh,90000);document.addEventListener("visibilitychange",()=>{if(!document.hidden)refresh()});
 </script></body></html>
