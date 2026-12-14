@@ -272,8 +272,16 @@ button,select,input{font:inherit;color:inherit;background:#252943;border:1px sol
 @media(max-width:760px){
  #person-list,#booth-sheet .quick-grid,.quick-grid{grid-template-columns:minmax(0,1fr)}
  #person-list{max-height:60dvh}
- .profile-index-row:has(>img:not([hidden])){grid-template-columns:minmax(0,44%) minmax(0,1fr);gap:10px;align-items:center}
- .profile-index-row img{height:clamp(112px,34vw,164px);background:#f2eef7}
+ #favorite-coser-list{grid-template-columns:minmax(0,1fr)}
+ .profile-list-entry,.favorite-row.is-coser-favorite{padding:5px 8px;gap:6px;background:var(--panel);border:1px solid var(--line);border-radius:9px}
+ .profile-list-entry:has([aria-current=true]){border-color:var(--accent);background:var(--ice)}
+ .profile-list-entry>.profile-index-row,.favorite-row>.favorite-coser-summary{padding:2px 3px;min-height:48px;border:0;background:transparent;text-decoration:none;color:var(--ink)}
+ .profile-list-entry>[class~=favorite-toggle],.favorite-row.is-coser-favorite>[class~=favorite-toggle]{flex:none}
+ :is(.profile-index-row,.favorite-coser-summary){display:grid;grid-template-columns:minmax(0,1fr);align-items:center}
+ :is(.profile-index-row,.favorite-coser-summary):has(>.profile-row-thumb:not([hidden])){grid-template-columns:clamp(54px,16vw,76px) minmax(0,1fr);gap:9px}
+ :is(.profile-index-row,.favorite-coser-summary)>.profile-row-thumb{display:block;width:100%;height:clamp(68px,20vw,94px);object-fit:contain;object-position:center;background:var(--silver);border:1px solid var(--line);border-radius:5px}
+ :is(.profile-index-row,.favorite-coser-summary)>.profile-row-thumb[hidden]{display:none}
+ .profile-index-copy small{color:var(--muted)}
  .profile-hero{display:grid;grid-template-columns:minmax(0,1fr)}
  .profile-hero .profile-portrait{width:100%;min-width:0;max-width:100%}
  .profile-portrait img{max-height:min(64dvh,460px);background:#f2eef7}
@@ -1287,6 +1295,18 @@ function paintProfile(x){
  if(!visible.length)pane.append(el("p","这一天暂无已确认出展。","muted"));
  if(profileDay&&x.events.some(({e})=>!e.dates.length))pane.append(el("p","日期尚未公布的活动可在「全部」里看。","muted"));
 }
+function appendPersonRowSummary(link,x){
+ const portrait=fieldMobile.matches?publishedPortrait(x):null;
+ if(portrait){
+  const thumb=portraitNode(portrait,"profile-row-thumb");
+  thumb.setAttribute("aria-hidden","true");
+  if(thumb.tagName==="IMG"){thumb.alt="";thumb.decoding="async";}
+  link.append(thumb);
+ }
+ const copy=el("span",undefined,"profile-index-copy");
+ copy.append(el("strong",x.name),el("small",x.events.length?x.events.length+" 项公开记录":"C109 待核实"));
+ link.append(copy);
+}
 function paintPeople(){
  const all=indexProfiles(),root=get("person-list"),pick=get("profile-picker"),q=fold(get("profile-search").value),mode=get("cos-sort").value;
  const rows=[...all.values()].filter(x=>!q||rankSearch(q,normalizedTerms(x.name,personMeta(x.name),accountsFor(x).map(a=>handleName(a.url))))).sort((a,b)=>{
@@ -1300,8 +1320,7 @@ function paintPeople(){
  for(const x of rows){
   const b=el("a",undefined,"profile-index-row");b.href=personHash(x.key);b.setAttribute("aria-current",x.key===activeProfile?"true":"false");
   b.addEventListener("click",ev=>{if(ev.ctrlKey||ev.metaKey||ev.shiftKey||ev.altKey)return;ev.preventDefault();openProfile(x.key,{scroll:matchMedia("(max-width: 720px)").matches});});
-  const thumb=publishedPortrait(x);if(thumb){const i=el("img");i.alt="";i.loading="lazy";i.decoding="async";i.src=thumb.photo;i.referrerPolicy="no-referrer";i.addEventListener("error",()=>i.hidden=true);b.append(i);}
-  const copy=el("span",undefined,"profile-index-copy");copy.append(el("strong",x.name),el("small",x.events.length?x.events.length+" 项公开记录":"C109 待核实"));b.append(copy);const row=el("article",undefined,"profile-list-entry");row.append(b,addCoserFavorite(x));root.append(row);
+  appendPersonRowSummary(b,x);const row=el("article",undefined,"profile-list-entry");row.append(b,addCoserFavorite(x));root.append(row);
   const o=el("option",x.name);o.value=x.key;pick.append(o);
  }
  root.scrollTop=before;pick.value=rows.some(x=>x.key===activeProfile)?activeProfile:"";
@@ -1402,7 +1421,12 @@ function paintFavorites(){
  if(favoriteTemporary)favoriteStatus("浏览器未允许保存；本次收藏在关闭页面后可能丢失。");
  const places=new Map(byPlace(records).filter(p=>p.type==="企业展台").map(p=>[p.id,p])), people=indexProfiles();
  for(const key of favoriteCosers){
-  const x=people.get(key),row=el("article",undefined,"favorite-row");if(x)row.append(favoritePersonLink(x.key,x.name),addCoserFavorite(x));
+  const x=people.get(key),row=el("article",undefined,"favorite-row is-coser-favorite");
+  if(x){
+   const link=favoritePersonLink(x.key,x.name);
+   if(fieldMobile.matches){link.replaceChildren();link.classList.add("favorite-coser-summary");appendPersonRowSummary(link,x);}
+   row.append(link,addCoserFavorite(x));
+  }
   else row.append(el("span",key+"（资料暂未显示）"),addCoserFavorite({key,name:key}));
   peopleRoot.append(row);
  }
@@ -1433,6 +1457,7 @@ function fieldHash(){
 }
 function fieldSetup(){
  fieldView(fieldHash());
+ fieldMobile.addEventListener("change",()=>{paintPeople();paintFavorites();});
  window.addEventListener("hashchange",()=>fieldView(fieldHash()));
  for(const n of document.querySelectorAll("a[data-field-link]")){
   n.addEventListener("click",ev=>{
