@@ -730,6 +730,16 @@ body:not([data-field-view="lookup"]) #lookup,body[data-field-view="lookup"] main
 #lk-map .lk-cell[data-feature]:not([data-feature=plain]) text{fill:#fff}
 #lk-map .lk-cell[data-feature].saved rect{stroke:#15283a;stroke-width:2;stroke-dasharray:2 1}
 @media(max-width:760px){#expo-map .floor-window{height:clamp(270px,48dvh,520px)}}
+#cos-hour-status{margin:.55rem 0;color:#34526c;font-size:.88rem}
+#cos-hour-expo:not([hidden]){margin:.7rem 0 1rem;border:1px solid #b4c9dc;border-radius:12px;padding:.75rem;background:#f4f8fc}
+#cos-hour-expo h4{margin:0 0 .55rem;color:#23435e}
+#cos-hour-expo .hour-company-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,225px),1fr));gap:.5rem}
+#cos-hour-expo .hour-company{background:white;border:1px solid #c4d7e6;border-radius:9px;padding:.55rem .65rem;overflow-wrap:anywhere}
+.hour-company strong,.hour-company small{display:block}
+.hour-company small{color:#536b81;margin:.18rem 0 .3rem}
+.hour-company ul{margin:.2rem 0;padding-inline-start:1.1rem;font-size:.86rem}
+#person-list .hour-coser-heading{grid-column:1/-1;margin:.35rem 0 0;color:#23435e;font-size:1rem}
+.profile-index-copy .profile-hour-slot{color:#214d75;font-weight:750}
 </style></head><body>
 <header><div><div>COMIC MARKET 109 · 东京国际展示场</div><h1>C109 COS 摄影情报</h1><p>2026 年 12 月 29–31 日 · 日本时间 JST</p><p class="muted">企业区 10:30–17:00，31 日至 16:00 · <span id="checked" aria-live="polite">正在加载</span></p><nav class="site-social" aria-label="作者信息"><a href="#about">关于作者 <span aria-hidden="true">›</span></a></nav><figure class="rei-header-art rei-portrait">
   <div class="rei-insignia"><b>00</b><span>UNIT-00</span><small>綾波レイ / REI AYANAMI</small></div>
@@ -885,7 +895,9 @@ body:not([data-field-view="lookup"]) #lookup,body[data-field-view="lookup"] main
 <div class="profile-directory">
 <h3>Coser 名单 <span id="person-count" class="muted"></span></h3>
 <label class="profile-control" for="profile-search">按名字筛选<input id="profile-search" type="search" placeholder="艺名、罗马字或账号" autocomplete="off"></label>
-<div class="profile-filters"><label class="sort-control" for="cos-sort">Coser 排序<select id="cos-sort"><option value="az">A–Z</option><option value="kana">五十音</option><option value="popularity">X 粉丝数（热度）</option></select></label><label class="sort-control" for="cos-country">国籍<select id="cos-country"><option value="">全部</option><option value="中国">中国</option><option value="日本">日本</option><option value="unknown">未核实</option></select></label><label class="sort-control" for="cos-kind">类型<select id="cos-kind"><option value="">全部类型</option><option value="corporate">企业 Coser</option><option value="circle">同人摊位</option></select></label><label class="sort-control" for="cos-date">出展日期<select id="cos-date"><option value="">全部日期</option><option value="29">12/29</option><option value="30">12/30</option><option value="31">12/31</option></select></label><label class="sort-control" id="cos-booth-control" for="cos-booth">摊位<select id="cos-booth"><option value="">全部摊位</option></select></label></div>
+<div class="profile-filters"><label class="sort-control" for="cos-sort">Coser 排序<select id="cos-sort"><option value="az">A–Z</option><option value="kana">五十音</option><option value="popularity">X 粉丝数（热度）</option></select></label><label class="sort-control" for="cos-country">国籍<select id="cos-country"><option value="">全部</option><option value="中国">中国</option><option value="日本">日本</option><option value="unknown">未核实</option></select></label><label class="sort-control" for="cos-kind">类型<select id="cos-kind"><option value="">全部类型</option><option value="corporate">企业 Coser</option><option value="circle">同人摊位</option></select></label><label class="sort-control" for="cos-date">出展日期<select id="cos-date"><option value="">全部日期</option><option value="29">12/29</option><option value="30">12/30</option><option value="31">12/31</option></select></label><label class="sort-control" id="cos-booth-control" for="cos-booth">摊位<select id="cos-booth"><option value="">全部摊位</option></select></label><label class="sort-control" for="cos-hour">出展时段（JST）<select id="cos-hour"><option value="">全部时段</option><option value="10">10:00–11:00</option><option value="11">11:00–12:00</option><option value="12">12:00–13:00</option><option value="13">13:00–14:00</option><option value="14">14:00–15:00</option><option value="15">15:00–16:00</option><option value="16">16:00–17:00</option><option value="17">17:00–18:00</option></select></label></div>
+<p id="cos-hour-status" class="muted" role="status" hidden></p>
+<section id="cos-hour-expo" aria-label="该时段的企业摊位" hidden></section>
 <label class="profile-control profile-mobile-only" for="profile-picker">选择 Coser<select id="profile-picker"></select></label>
 <p class="sort-note">「日本」筛选也包含默认分组，不代表已核实国籍；小西mochi仍为未核实。X 热度按同一人粉丝最多的已绑定账号排行；约数为公开快照，暂缺表示本站尚未核实，并非零粉丝。</p>
 <div id="person-list" aria-label="Coser 名单"></div></div>
@@ -1954,7 +1966,12 @@ function appendPersonRowSummary(link,x){
  if(inDirectory){
   const xAccounts=accountsFor(x).filter(account=>account.label==="X"),stats=xAccounts.map(account=>xFollowerSummary(account,xAccounts.length>1)).filter(Boolean);
   if(stats.length){const strip=el("span",undefined,"profile-x-stats");strip.append(...stats);copy.append(strip);}
-  const sample=x.events.find(r=>r.e.state==="confirmed"&&directoryEventMatches(r,get("cos-date").value,get("cos-booth").value,get("cos-kind").value));
+  const day=get("cos-date").value,booth=get("cos-booth").value,kind=get("cos-kind").value,hour=get("cos-hour").value;
+  if(hour!==""){
+   const when=x.events.filter(r=>directoryEventMatches(r,day,booth,kind,hour)).flatMap(r=>hourSlots(r.e,day,hour).map(t=>t.label+" · "+mapName(r.p)+(r.p.booth?" #"+r.p.booth:"")));
+   if(when.length)copy.append(el("small",[...new Set(when)].join("／"),"profile-hour-slot"));
+  }
+  const sample=x.events.find(r=>r.e.state==="confirmed"&&directoryEventMatches(r,day,booth,kind,hour));
   if(sample){
    const {p,e}=sample, when=e.dates.length?e.dates.map(d=>"12/"+d).join("、"):"日期待公布";
    copy.append(el("small",[p.hall==="circle"&&p.booth?p.booth+" · "+mapName(p):mapName(p),e.character&&p.hall!=="circle"?chineseRole(e)||e.character:"",when].filter(Boolean).join(" · "),"profile-index-preview"));
@@ -2059,7 +2076,48 @@ function topFollowerCount(x){
 }
 function boothFilterClass(p){return p.type==="企业展台"&&p.booth?"corporate":p.hall==="circle"&&p.booth?"circle":"";}
 function directoryBoothLabel(p){return p.hall==="circle"?p.booth+" · "+mapName(p):(zones[p.hall]||"")+" #"+p.booth+" · "+mapName(p);}
-function directoryEventMatches({p,e},day,booth,kind=""){
+function hourSlots(e,day,hour){
+ if(e?.state!=="confirmed"||hour==="")return [];
+ const lo=Number(hour)*60,hi=lo+60,items=new Map();
+ for(const slot of e.slots||[]){
+  const m=/^(29|30|31) ([01]\d|2[0-3]):([0-5]\d)-([01]\d|2[0-3]):([0-5]\d)$/.exec(slot);
+  if(!m||(day&&m[1]!==day))continue;
+  const start=Number(m[2])*60+Number(m[3]),end=Number(m[4])*60+Number(m[5]);
+  if(end>start&&start<hi&&end>lo)items.set(slot,{day:m[1],start,slot,label:"12/"+m[1]+" "+slot.slice(3).replace("-","–")});
+ }
+ return [...items.values()].sort((a,b)=>a.day.localeCompare(b.day)||a.start-b.start);
+}
+function paintHourBooths(people,{hour,day,kind,narrow}){
+ const root=get("cos-hour-expo"),status=get("cos-hour-status");
+ root.hidden=status.hidden=hour==="";root.replaceChildren();
+ if(hour===""){status.textContent="";return;}
+ const matches=new Set(people.flatMap(x=>x.events.filter(r=>hourSlots(r.e,day,hour).length).map(r=>r.e.id)));
+ const groups=kind==="circle"?[]:byPlace(records).flatMap(p=>{
+  if(p.type!=="企业展台"||!p.booth)return [];
+  const rows=p.entries.filter(e=>!isPin(e)&&!isCatalog(e)&&(!narrow||matches.has(e.id))).flatMap(e=>hourSlots(e,day,hour).map(t=>({...t,e})));
+  if(!rows.length)return [];
+  const seen=new Set();
+  const unique=rows.filter(r=>{
+   if(isPerk(r.e)&&rows.some(t=>!isPerk(t.e)&&isNamedPerson(t.e)&&r.slot===t.slot&&r.e.coser.includes(t.e.coser)))return false;
+   const key=r.e.coser+"|"+r.slot;if(seen.has(key))return false;seen.add(key);return true;
+  }).sort((a,b)=>a.day.localeCompare(b.day)||a.start-b.start||azOrder.compare(a.e.coser,b.e.coser));
+  return unique.length?[{p,rows:unique}]:[];
+ });
+ status.textContent=(day?"12/"+day:"12/29–31")+" · "+hour+":00–"+(Number(hour)+1)+":00 JST · "+people.length+" 位 Coser、"+groups.length+" 个企业摊位。只匹配公布了起止时间的记录，不把开馆时间当出演时间。";
+ root.append(el("h4","企业摊位 · "+groups.length));
+ if(!groups.length){root.append(el("p","这个时段没有符合条件的企业摊位。","muted"));return;}
+ const grid=el("div",undefined,"hour-company-grid");
+ for(const {p,rows} of groups){
+  const card=el("article",undefined,"hour-company"),heading=el("strong");
+  heading.append(profilePlaceLink(p,rows[0].e,rows[0].day));card.append(heading,el("small",zones[p.hall]||"企业展台"));
+  const list=el("ul");
+  for(const r of rows)list.append(el("li",r.label+" · "+(isNamedPerson(r.e)?displayPerson(r.e.coser):r.e.coser)));
+  card.append(list);grid.append(card);
+ }
+ root.append(grid);
+}
+function directoryEventMatches({p,e},day,booth,kind="",hour=""){
+ if(hour!=="")return !["作品寄售"].includes(e.character)&&(!kind||boothFilterClass(p)===kind)&&(!booth||(boothFilterClass(p)&&p.id===booth))&&hourSlots(e,day,hour).length>0;
  if(!day&&!booth&&!kind)return true;
  return e.state==="confirmed"&&(!day||e.dates.includes(day))&&(!kind||boothFilterClass(p)===kind)&&(!booth||(boothFilterClass(p)&&p.id===booth));
 }
@@ -2082,11 +2140,11 @@ function refreshDirectoryBooths(select,all,day,kind){
 }
 function paintPeople(){
  const all=indexProfiles(),root=get("person-list"),pick=get("profile-picker"),q=fold(get("profile-search").value),mode=get("cos-sort").value;
- const allRows=[...all.values()],popularity=new Map(),countryPicker=get("cos-country");refreshNationalityOptions(countryPicker,allRows);const country=countryPicker.value,day=get("cos-date").value,kind=get("cos-kind").value,booth=refreshDirectoryBooths(get("cos-booth"),allRows,day,kind);
+ const allRows=[...all.values()],popularity=new Map(),countryPicker=get("cos-country");refreshNationalityOptions(countryPicker,allRows);const country=countryPicker.value,day=get("cos-date").value,kind=get("cos-kind").value,hour=get("cos-hour").value,booth=refreshDirectoryBooths(get("cos-booth"),allRows,day,kind);
  if(mode==="popularity")for(const x of allRows)popularity.set(x.key,topFollowerCount(x));
  const totals=[...popularity.values()].filter(n=>n>=0).sort((a,b)=>b-a),ranks=new Map();
  for(const [i,n] of totals.entries())if(!ranks.has(n))ranks.set(n,i+1);
- const rows=allRows.filter(x=>(!day&&!booth&&!kind||x.events.some(r=>directoryEventMatches(r,day,booth,kind)))&&(!country||(nationalityFor(x)?.[0]||"unknown")===country)&&(!q||rankSearch(q,normalizedTerms(x.name,personMeta(x.name).flatMap(aliases),accountsFor(x).map(a=>handleName(a.url)))))).sort((a,b)=>{
+ const rows=allRows.filter(x=>(!day&&!booth&&!kind&&hour===""||x.events.some(r=>directoryEventMatches(r,day,booth,kind,hour)))&&(!country||(nationalityFor(x)?.[0]||"unknown")===country)&&(!q||rankSearch(q,normalizedTerms(x.name,personMeta(x.name).flatMap(aliases),accountsFor(x).map(a=>handleName(a.url)))))).sort((a,b)=>{
   if(mode==="popularity"){const delta=popularity.get(b.key)-popularity.get(a.key);if(delta)return delta;}
   const ev=x=>({...x.events[0]?.e,coser:x.name,profile:x.watchLink||x.events[0]?.e.profile});
   return sortKeys(personKeys(ev(a)),personKeys(ev(b)),mode)||azOrder.compare(a.name,b.name);
@@ -2097,6 +2155,8 @@ function paintPeople(){
  const inlineIndex=profileOpen?rows.findIndex(x=>x.key===activeProfile):-1;
  pane.hidden=!profileOpen;
  root.replaceChildren();pick.replaceChildren();get("person-count").textContent=rows.length+" 人";
+ paintHourBooths(rows,{hour,day,kind,narrow:Boolean(q||country||booth)});
+ if(hour!=="")root.append(el("h4","Coser · "+rows.length,"hour-coser-heading"));
  if(!rows.length){root.append(el("p","没有符合条件的 Coser。","muted"));const o=el("option","没有匹配结果");o.value="";pick.append(o);}
  if(activeProfile&&!rows.some(x=>x.key===activeProfile)){const o=el("option","请选择 Coser");o.value="";pick.append(o);}
  for(const [index,x] of rows.entries()){
@@ -2130,7 +2190,7 @@ function initSearchControls(){
  s.addEventListener("blur",()=>setTimeout(()=>{if(!get("search-box").contains(document.activeElement))closeSuggestions()},160));
  for(const id of ["booth-sort","cos-sort"]){const n=get(id);try{const v=localStorage.getItem("c109-"+id);if([...n.options].some(x=>x.value===v))n.value=v}catch{}n.addEventListener("change",()=>{try{localStorage.setItem("c109-"+id,n.value)}catch{}render();});}
  get("profile-search").addEventListener("input",paintPeople);get("cos-country").addEventListener("change",paintPeople);
- for(const id of ["cos-date","cos-booth","cos-kind"])get(id).addEventListener("change",()=>{profileDay=get("cos-date").value;profileOpen=false;if(keyedHash())history.replaceState(null,"","#person-index");paintPeople();});
+ for(const id of ["cos-date","cos-booth","cos-kind","cos-hour"])get(id).addEventListener("change",()=>{profileDay=get("cos-date").value;profileOpen=false;if(keyedHash())history.replaceState(null,"","#person-index");paintPeople();});
  get("profile-picker").addEventListener("change",e=>{if(e.target.value)openProfile(e.target.value);});
 }
 
