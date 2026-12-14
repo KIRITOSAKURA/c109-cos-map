@@ -630,6 +630,20 @@ body:not([data-field-view="lookup"]) #lookup,body[data-field-view="lookup"] main
  #lookup:has(#lk-guide:not([hidden])) #lk-map{height:clamp(220px,39dvh,445px)}
  #lk-guide small{line-height:1.3;display:block}
 }
+.lk-arrive{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:10px 0 4px}
+.lk-arrive label{font-weight:700;color:#183d5d;font-size:14px}
+#lk-ticket{flex:1;min-height:40px;font-size:14px;min-width:0;max-width:100%;padding:6px}
+#lk-ticket-tip,#lk-arrival-map,#lk-door-tip{color:#365770;font-size:13px;margin:6px 0 10px;line-height:1.65}
+#lk-arrival-map{background:#f4f8fc;padding:12px;border:1px solid #c5d9e8;border-radius:10px}
+#lk-arrival-map svg{display:block;width:min(100%,740px);margin:auto}
+#lk-arrival-map [data-area-key] rect{fill:white;stroke:#79a2bf}
+#lk-arrival-map [data-area-key].chosen rect{fill:#a6440b;stroke:#a6440b}
+#lk-arrival-map [data-area-key].chosen text{fill:white}
+#lk-door-tip{padding:8px;background:#e9f3ff;border-radius:8px}
+#lk-door-tip button{margin-left:8px}
+#lk-map [data-door]{cursor:pointer}
+#lk-map [data-door]:focus rect,#lk-map [data-door]:hover rect{stroke:#ffb548;stroke-width:3}
+@media(max-width:640px){.lk-arrive{display:grid;grid-template-columns:1fr 1fr}.lk-arrive label{display:none}#lk-ticket{grid-column:1/-1;width:100%}}
 
 #lk-detail[hidden]{display:none}
 </style></head><body>
@@ -645,6 +659,41 @@ body:not([data-field-view="lookup"]) #lookup,body[data-field-view="lookup"] main
   <button id="lk-route">生成路线</button>
   <button id="lk-add" aria-pressed="false">＋ 标签点</button>
  </div>
+ <div class="lk-arrive">
+  <label for="lk-ticket">入场起点</label>
+  <select id="lk-ticket">
+   <option value="amWest">上午 · 西南区</option>
+   <option value="amEast">上午 · 东区</option>
+   <option value="pm">下午 · 仅西侧</option>
+   <option value="earlyWest">早入场票 · 西南区</option>
+   <option value="earlyEast">早入场票 · 东区（12 点前）</option>
+   <option value="lateEast">东区早入场票 · 12 点后走西南</option>
+   <option value="tft">更衣室先行 · TFT</option>
+  </select>
+  <button id="lk-doors" aria-pressed="true">显示门标</button>
+  <button id="lk-arrival" aria-expanded="false" aria-controls="lk-arrival-map">入场示意图</button>
+ </div>
+ <div id="lk-ticket-tip" role="status"></div>
+ <section id="lk-arrival-map" hidden>
+  <svg viewBox="0 0 640 282" role="img" aria-label="会场外围示意，东停车场在东展示栋侧，西南经步行公园及入口广场，TFT 在西南区外">
+   <rect width="640" height="282" rx="12" fill="#edf4fa"/>
+   <g font-size="17" text-anchor="middle" fill="#34526c">
+    <path d="M100 76H305V112H100Z M100 76H66L39 135H83Z M310 103L365 132" stroke="#a7bed0" stroke-width="5" fill="#fff"/>
+    <path d="M360 38H475V124H360Z M421 7H475V34H421Z" stroke="#a7bed0" stroke-width="3" fill="#fff"/>
+    <text x="200" y="100">东 3　东 2　东 1</text><text x="67" y="112">东7/8</text>
+    <text x="416" y="70">西展示栋</text><text x="448" y="27">南馆</text>
+    <path d="M104 193L51 155 M411 220V157 M413 117V88" fill="none" stroke="#7396ad" stroke-width="4" stroke-dasharray="7 5"/>
+    <g data-area-key="east"><rect x="12" y="161" width="199" height="54" rx="8"/><text x="111" y="183">东停车场</text><text x="111" y="204" font-size="14">东区早入场受理 / 上午等候</text></g>
+    <g data-area-key="west"><rect x="325" y="111" width="176" height="50" rx="8"/><text x="413" y="132">入口广场 2F</text><text x="413" y="151" font-size="14">Tully’s 旁 · 早入场受理</text></g>
+    <g data-area-key="park"><rect x="318" y="216" width="195" height="53" rx="8"/><text x="415" y="238">步行公园</text><text x="415" y="258" font-size="14">西南上午 / 下午等候</text></g>
+    <g data-area-key="tft"><rect x="517" y="114" width="113" height="54" rx="8"/><text x="574" y="137">TFT Hall</text><text x="574" y="157" font-size="14">更衣室先行</text></g>
+    <text x="181" y="260" font-size="15">国际展示场站</text><text x="480" y="193" font-size="14">东京Big Sight站</text>
+   </g>
+  </svg>
+  <p>场外位置示意，不按比例。蓝色门标表示馆内出入口或通道参考点，橙色表示路线起点。门标为本图自编，开放情况以现场为准。</p>
+  <a href="https://www.comiket.co.jp/info-a/C109/C109CtlgNotes.pdf#page=18" target="_blank" rel="noopener">官方入场说明及等候图 · 第 18–19 页 ↗</a>
+ </section>
+ <div id="lk-door-tip" hidden></div>
  <div class="lk-atlas"><button id="lk-corp">西南企业连图</button><button id="lk-east">东 1–3 连图</button><button id="lk-west">西 1–2 连图</button><button id="lk-south">南 1–2 连图</button></div>
  <div class="lk-halls">
   <button id="lk-e1">东1</button><button id="lk-e2">东2</button><button id="lk-e3">东3</button><button id="lk-e7">东7</button>
@@ -2098,10 +2147,101 @@ const lookup=(()=>{
  const sizes={"1271":[71.6,18.4],"1321":[47.1,18.4],"1331":[47.1,18.4],"1421":[22.6,18.4],"1242":[51.2,38.5],"1171":[71.6,18.4],"1172":[22.6,18.4],"1161":[24.7,38.5],"1122":[24.7,18.4],"1132":[24.7,58.7],"1222":[24.7,38.5],"1141":[51.2,58.7],"1151":[51.2,90.6],"1111":[134.9,72.4],"1123":[24.7,18.4],"1131":[24.7,18.4],"1133":[24.7,58.7],"1134":[24.7,18.4],"1232":[24.7,38.5],"1231":[24.7,38.5],"1241":[51.2,78.9],"1233":[24.7,18.4],"1234":[24.7,18.4],"1235":[24.7,18.4],"1236":[24.7,18.4],"1324":[47.1,18.4],"1334":[47.1,18.4],"1424":[22.6,18.4],"1423":[22.6,18.4],"1431":[71.6,38.5],"1441":[71.6,38.5],"1341":[71.6,38.5],"1162":[24.7,38.5],"1422":[47.1,38.5],"1272":[96.1,18.4],"1174":[71.6,18.4],"1173":[22.6,18.4],"1322":[71.6,18.4],"1323":[71.6,18.4],"1332":[22.6,18.4],"1333":[22.6,18.4],"1221":[24.7,38.5],"1223":[24.7,18.4],"1224":[24.7,18.4],"1225":[24.7,18.4],"1226":[24.7,18.4],"1121":[24.7,58.7],"1124":[24.7,58.7],"1351":[71.6,18.4],"1361":[59.6,74.6],"1461":[76.7,73.5],"1451":[71.6,38.5],"1353":[22.6,18.4],"1352":[47.1,18.4],"2522":[51.2,38.5],"2521":[24.7,58.7],"2422":[24.7,38.5],"2421":[24.7,18.4],"2311":[24.7,58.7],"2342":[24.7,38.5],"2341":[24.7,18.4],"2312":[24.7,38.5],"2313":[24.7,18.4],"2423":[24.7,38.5],"2424":[24.7,18.4],"2432":[24.7,38.5],"2431":[24.7,18.4],"2433":[24.7,38.5],"2434":[24.7,18.4],"2332":[24.7,18.4],"2242":[24.7,38.5],"2232":[24.7,38.5],"2322":[24.7,38.5],"2541":[51.2,99.1],"2531":[51.2,99.1],"2511":[51.2,99.1],"2141":[51.2,58.7],"2411":[51.2,58.7],"2441":[51.2,58.7],"2621":[130.2,38.5],"2641":[93.7,38.5],"111":[24.7,18.4],"112":[24.7,38.5],"122":[24.7,18.4],"121":[24.7,38.5],"2343":[24.7,18.4],"2344":[24.7,18.4],"2122":[24.7,18.4],"2121":[24.7,38.5],"2231":[24.7,38.5],"2221":[24.7,78.9],"2233":[24.7,38.5],"2234":[24.7,18.4],"2235":[24.7,18.4],"2243":[24.7,38.5],"2222":[24.7,78.9],"2241":[51.2,18.4],"2345":[24.7,18.4],"2331":[24.7,38.5],"2333":[24.7,18.4],"2334":[24.7,38.5],"2323":[24.7,18.4],"2324":[24.7,18.4],"2321":[51.2,18.4],"2523":[24.7,58.7]};
  const ui=id=>get("lk-"+id), map=ui("map"), pinKey="c109.lookup.pins.v1";
  // A route visits day-specific circle spaces and each shared company once.
- let guiding=false,stops=[],cursor=0,routeKey="",startDay="29",startHall="w",startId="";
+ let guiding=false,stops=[],cursor=0,routeKey="",startDay="29";
+ // Public admission points: C109 guide pp.18–19. Indoor approach markers
+ // are separate from ticket reception. No circle-only entrances are used.
+ const admission={
+  amWest:["park","西南区上午","步行公园（プロムナード公園）排队 → 西侧入场，预计 11:00 起。"],
+  amEast:["east","东区上午","东停车场（東駐車場）排队，预计 11:00 起。12:00 后请走西南区。"],
+  pm:["park","西侧下午","步行公园排队，预计 12:30 左右起，仅从西侧入场。"],
+  earlyWest:["west","西南早入场","8:00 起在入口广场 2F Tully’s 旁受理 → 屋顶展示场等候，预计 10:30 起入场。"],
+  earlyEast:["east","东区早入场","8:00 起在东停车场受理并等候，预计 10:30 起入场。12:00 后请改走西南区。"],
+  lateEast:["west","西南区入场","12:00 后东区早入场票也从西南区入场，按现场指示前往。"],
+  tft:["tft","更衣室先行","TFT Hall 受理和更衣，按票面时段到达，由工作人员引导进入会场。"]
+ };
+ const tickets={"29":"amWest","30":"amWest","31":"amWest"},manual={};
+ let doorsVisible=true;
+ // The first 17 positions correspond to double-headed arrows in
+ // the corporate pamphlet pp.10–13, in the original per-hall coordinates.
+ const doors=[
+  ["w",65,197,"西侧上段"],["w",65,474,"西3 · 外侧"],["w",65,751,"西3 · 外侧"],
+  ["w",400,753,"西3 · 屋顶侧"],["w",400,477,"西3 · 屋顶侧"],
+  ["w",531,350,"西4 · 屋顶侧"],["w",822,350,"西4 · 屋顶侧"],
+  ["w",235,36,"西馆外侧"],["w",528,36,"西4 · 外侧"],["w",821,36,"西4 · 南馆方向"],
+  ["s",335,912,"南3 · 西馆方向"],["s",73,750,"南3 · 外侧"],["s",73,656,"南3 · 外侧"],
+  ["s",487,759,"南3 · 走廊侧"],["s",487,310,"南4 · 走廊侧"],["s",73,301,"南4 · 外侧"],["s",73,208,"南4 · 外侧"],
+  ["e3",195,414,"东3 · Galleria"],["e2",227,414,"东2 · Galleria"],["e1",197,414,"东1 · Galleria"],
+  ["e7",205,622,"东7 · 连接区"],["e8",193,205,"东8 · 连接区"],
+  ["w1",256,402,"西1 · 中庭"],["w2",171,401,"西2 · 中庭"],
+  ["s1",268,416,"南1 · 西馆方向"],["s2",392,208,"南2 · 走廊侧"],
+  ["w1",492,790,"西馆中庭 · 入口大厅方向"],["e3",12,447,"东区 · 连接通道"],
+  ["e1",366,450,"东区 · 西馆方向"],["w2",258,12,"西2 · 南馆方向"]
+ ].map(([hall,u,v,label],i)=>({
+   gate:true,hall,local:[hall,u,v],label,code:(i<10?"W":i<17?"S":"G")+String(i<10?i+1:i<17?i-9:i-16).padStart(2,"0"),
+   official:i<17
+ }));
+ const gateBy=code=>doors.find(g=>g.code===code);
+ function entryFor(when,remaining){
+  const ticket=tickets[when],info=admission[ticket];
+  let g=manual[when];
+  if(!g){
+   const ws=remaining.some(p=>sheet(hallOf(p))===sheets.ws);
+   const upper=remaining.some(p=>sheet(hallOf(p))===sheets.business);
+   const eastTicket=info[0]==="east";
+   const code=eastTicket?"G11":ticket==="earlyWest"||upper&&!ws?"W05":"G10";
+   g=gateBy(code);
+  }
+  const transfer=g.hall.startsWith("e")?"按现场指引进入东区":g.hall.length===1?"前往 4F 企业区":"前往 1F 西南区";
+  return {...g,when,id:"entry/"+when,booth:"@"+g.code,brand:manual[when]?"馆内自选起点":info[1],
+   hint:manual[when]?"已在馆内，从所选门出发":info[2]+" "+transfer};
+ }
+ function admissionUI(){
+  ui("ticket").value=tickets[day];
+  const [key,,note]=admission[tickets[day]];
+  ui("ticket-tip").textContent="12/"+day+" · "+(manual[day]?"自选馆内起点 "+manual[day].code+" · "+manual[day].label:note);
+  if(manual[day])ui("ticket-tip").append(button("恢复入场起点",()=>{delete manual[day];replan()}));
+  for(const n of ui("arrival-map").querySelectorAll("[data-area-key]"))n.classList.toggle("chosen",!manual[day]&&n.dataset.areaKey===key);
+ }
+ function replan(){
+  ui("door-tip").hidden=true;
+  if(!guiding){update();return}
+  const keep=day;
+  if(ui("scope").value==="today")startDay=day;
+  routeKey="";stops=[];cursor=0;syncRoute();
+  if(stops.length)visit(Math.max(0,stops.findIndex(p=>p.when===keep)));else update();
+ }
+ ui("ticket").onchange=()=>{tickets[day]=ui("ticket").value;delete manual[day];replan()};
+ ui("arrival").onclick=()=>{
+  const n=ui("arrival-map");n.hidden=!n.hidden;ui("arrival").setAttribute("aria-expanded",String(!n.hidden));
+ };
+ ui("doors").onclick=()=>{
+  doorsVisible=!doorsVisible;pressed("doors",doorsVisible);ui("door-tip").hidden=true;draw();
+ };
+ function inspectDoor(code){
+  const g=gateBy(code),tip=ui("door-tip");
+  if(!g)return;
+  tip.hidden=false;
+  tip.replaceChildren(el("strong",code+" · "+g.label),document.createTextNode(g.official?"　手册双向出入口 · 图内编号":"　馆内通道示意 · 非检票口"));
+  tip.append(button("已在馆内，从这里出发",()=>{manual[day]=g;replan()}),button("关闭",()=>tip.hidden=true));
+  tip.scrollIntoView({block:"nearest"});
+ }
+ function paintDoors(){
+  const start=guiding?stops.find(p=>p.gate&&p.when===day):manual[day];
+  for(const g of doors){
+   const active=start?.code===g.code;
+   if((!doorsVisible&&!active)||sheet(g.hall)!==sheet(side))continue;
+   const [,u,v]=world(...g.local),tag=svgNode("g",{"data-door":g.code,role:"button",tabindex:0,"aria-label":g.code+" "+g.label,transform:"translate("+u+" "+v+")"});
+   const icon=svgNode("g",{class:"lk-door"});
+   const text=active?"起点 "+g.code:g.code,w=active?70:36;
+   icon.append(svgNode("title",{},g.label),svgNode("rect",{x:-w/2,y:-10,width:w,height:20,rx:5,fill:active?"#b0440d":"#155780",stroke:"white","stroke-width":1.5}),
+    svgNode("text",{x:0,y:4,"text-anchor":"middle",fill:"white","font-weight":750,"font-size":12},text));
+   tag.append(icon);pinLayer.append(tag);
+  }
+ }
+
  const area=id=>id==="w"||id==="s"?"4F 企业区":id.startsWith("e")?"东区 1F":"西南区 1F";
  const hallOf=p=>point(p)[0];
- const stopName=p=>p.pos?names[hallOf(p)]+" "+p.booth+" · "+p.brand:zones[p.hall]+" "+p.booth+" · "+mapName(p);
+ const stopName=p=>p.gate?p.brand+" · "+p.code+" "+p.label:p.pos?names[hallOf(p)]+" "+p.booth+" · "+p.brand:zones[p.hall]+" "+p.booth+" · "+mapName(p);
  function plan(){
   const byDay=new Map(),all=ui("scope").value==="all";
   const current=all?startDay:day;
@@ -2120,31 +2260,42 @@ const lookup=(()=>{
   const result=[];
   for(const when of [...byDay.keys()].sort()){
    const remaining=byDay.get(when);
-   let hall=startHall;
-   const init=places.find(p=>p.id===startId);
-   let [,a,b]=init?point(init):[hall,0,0];
+   const entrance=entryFor(when,remaining);
+   result.push(entrance);
+   let [hall,a,b]=point(entrance),first=true;
    while(remaining.length){
     let best=Infinity,index=0;
     remaining.forEach((p,i)=>{
      const [h,u,v]=point(p);
-     const cost=p.id===startId?-1:h===hall?Math.hypot(u-a,v-b):
+     const cost=(h===hall||first&&sheet(h)===sheet(hall))?Math.hypot(u-a,v-b):
       sheet(h)===sheet(hall)?10000+Math.hypot(u-a,v-b):
       30000+(sheet(h)===sheets.ws?0:10000)+Math.hypot(u,v);
      if(cost<best){best=cost;index=i}
     });
-    const [p]=remaining.splice(index,1);result.push(p);[hall,a,b]=point(p);
+    const [p]=remaining.splice(index,1);result.push(p);[hall,a,b]=point(p);first=false;
    }
   }
   return result;
  }
+ function arrivalLink(p,q){
+  if(!p||!q||p.when!==q.when||sheet(hallOf(p))===sheet(hallOf(q)))return null;
+  const h=hallOf(q),g=gateBy(h.startsWith("e")?"G12":h.length===1?"W05":"G10");
+  const note=[hallOf(p),h].some(id=>id.startsWith("e"))?"经东西连接通道":"换层";
+  return {...g,booth:"@"+g.code,note:note+"至"+area(h)};
+ }
  function directions(p,q){
+  if(p.gate){
+   const link=arrivalLink(p,q);
+   return p.hint+" → "+p.code+" "+p.label+(link?" → "+link.note+" → "+link.code:"")+" → 首站 "+stopName(q);
+  }
   if(!q)return "终点 · "+stopName(p);
   const a=hallOf(p),b=hallOf(q);
   let hint="同馆";
-  if(p.when!==q.when)hint="当天行程结束，下一站在 12/"+q.when;
+  if(p.when!==q.when)hint="当天行程结束，下次入场在 12/"+q.when;
   else if(sheet(a)!==sheet(b)){
    hint=area(a)+" → "+area(b)+(a[0]==="e"||b[0]==="e"?" · 经东西连接通道":"");
    if([a,b].some(h=>h==="w"||h==="s"))hint+=" · 需换层";
+   hint+=" · 从 "+arrivalLink(p,q).code+" 接续";
   }else if(a!==b)hint=names[a]+" → "+names[b]+(a.length===1?" · 4F 连接通道":a[0]!==b[0]?" · 西南连接通道":" · 跨馆");
   return hint+"　下一站 "+stopName(q);
  }
@@ -2152,17 +2303,17 @@ const lookup=(()=>{
   ui("guide").hidden=!guiding;pressed("route",guiding);
   if(!guiding)return;
   const all=ui("scope").value==="all";
-  const signature=[all?startDay:day,all,dataTime,...favoriteBooths].join("|");
+  const signature=[all?startDay:day,all,dataTime,JSON.stringify(tickets),JSON.stringify(manual),...favoriteBooths].join("|");
   if(routeKey!==signature){
    const keep=stops[cursor]?.id;
-   stops=plan();routeKey=signature;
+   stops=plan();let order=0;for(const stop of stops)if(!stop.gate)stop.order=++order;routeKey=signature;
    cursor=Math.max(0,stops.findIndex(p=>p.id===keep));
    ui("stop").replaceChildren(...stops.map((p,i)=>{
-    const option=el("option",(i+1)+". 12/"+p.when+" · "+stopName(p));option.value=i;return option;
+    const option=el("option",(p.gate?"起点":p.order+".")+" 12/"+p.when+" · "+stopName(p));option.value=i;return option;
    }));
   }
   ui("steps").hidden=!stops.length;
-  ui("count").textContent=stops.length?(cursor+1)+" / "+stops.length+" 站":"0 站";
+  ui("count").textContent=stops.length?(stops[cursor].gate?"起点":stops[cursor].order)+" / "+stops.at(-1).order+" 站":"0 站";
   ui("prev").disabled=cursor===0;ui("next").disabled=cursor>=stops.length-1;
   ui("stop").value=cursor;
   const p=stops[cursor];
@@ -2173,22 +2324,24 @@ const lookup=(()=>{
   const stop=stops[i];if(!stop)return;
   cursor=i;
   if(day!==stop.when){day=stop.when;rebuild()}
-  const target=places.find(p=>p.id===stop.id);if(!target)return;
-  side=hallOf(target);adding=false;draft=null;selected=target.booth;update(true);
+  const target=stop.gate?stop:places.find(p=>p.id===stop.id);if(!target)return;
+  side=hallOf(target);adding=false;draft=null;selected=target.gate?"":target.booth;update(true);
   const [,u,v]=point(target);
   const next=stops[i+1];
   if(next&&next.when===day&&sheet(hallOf(next))===sheet(side)){
-   const [,a,b]=point(next),pad=target.pos?56:110;
+   const [,a,b]=point(next),pad=target.pos||target.gate?60:110;
    const pts=aisles()(target,next),xs=[u,a,...pts.map(t=>t[0])],ys=[v,b,...pts.map(t=>t[1])];
    const l=Math.min(...xs)-pad,t=Math.min(...ys)-pad;
    frame([l,t,Math.max(...xs)+pad-l,Math.max(...ys)+pad-t]);
+  }else if(target.gate){
+   reset();
   }else{
    scale=Math.max(scale,target.pos?4:2);x=map.clientWidth/2-u*scale;y=map.clientHeight/2-v*scale;transform();
   }
   ui("guide").scrollIntoView({block:fieldMobile.matches?"start":"nearest"});
  }
  function generate(){
-  guiding=true;startDay=day;startHall=side;startId=places.find(p=>p.booth===selected)?.id||"";
+  guiding=true;startDay=day;
   routeKey="";stops=[];cursor=0;syncRoute();
   if(stops.length)visit(0);else update();
  }
@@ -2240,6 +2393,19 @@ const lookup=(()=>{
    edges.set(code,obstacle(...["x","y","width","height"].map(k=>Number(rect.getAttribute(k)))));
   }
   function access(code){
+   if(code.startsWith("@")){
+    const gate=gateBy(code.slice(1));
+    const [,u,v]=world(...gate.local),gx=Math.round((u-left)/step),gy=Math.round((v-top)/step);
+    for(let radius=0;radius<=15;radius++){
+     const candidates=[];
+     for(let j=-radius;j<=radius;j++)for(let i=-radius;i<=radius;i++){
+      const k=(gy+j)*W+gx+i;
+      if(open[k])candidates.push(k);
+     }
+     if(candidates.length)return candidates;
+    }
+    return [];
+   }
    const [l,r,a,b]=edges.get(code),list=[];
    for(let j=a;j<=b;j++)list.push(j*W+l-1,j*W+r+1);
    for(let i=l;i<=r;i++)list.push((a-1)*W+i,(b+1)*W+i);
@@ -2284,6 +2450,11 @@ const lookup=(()=>{
   stops.forEach((p,i)=>{
    if(p.when!==day||sheet(hallOf(p))!==sheet(side))return;
    const [,u,v]=point(p),next=stops[i+1],active=i===cursor;
+   const incoming=arrivalLink(stops[i-1],p);
+   if(incoming){
+    const line=aisles()(incoming,p);
+    if(line.length>1)route.prepend(svgNode("path",{d:"M"+line.map(q=>q.join(" ")).join("L"),fill:"none",stroke:"#116d91","stroke-width":2.5,"stroke-dasharray":"5 4","vector-effect":"non-scaling-stroke"}));
+   }
    if(next&&next.when===day&&sheet(hallOf(next))===sheet(side)){
     const [,a,b]=point(next);
     const pts=aisles()(p,next);
@@ -2291,11 +2462,12 @@ const lookup=(()=>{
     if(pts.length>1)route.prepend(path);
     if(active&&pts.length<2)ui("direction").textContent+=" · 请按展位标记和现场通道前往";
    }
+   if(p.gate)return;
    const g=svgNode("g",{transform:"translate("+u+" "+v+")"});
    const badge=svgNode("g",{class:"lk-pin"});
    badge.append(svgNode("path",{d:"M0 0V-17",stroke:"#174765","stroke-width":1.5}),
     svgNode("circle",{cx:0,cy:-20,r:12,fill:active?"#bf4e14":"#036a64",stroke:"white","stroke-width":2}),
-    svgNode("text",{x:0,y:-16,"text-anchor":"middle",fill:"white","font-weight":750,"font-size":i>=99?9:12},String(i+1)));
+    svgNode("text",{x:0,y:-16,"text-anchor":"middle",fill:"white","font-weight":750,"font-size":i>=99?9:12},String(p.order)));
    g.append(badge);route.append(g);
   });
  }
@@ -2310,13 +2482,14 @@ const lookup=(()=>{
  const visible=()=>document.body.dataset.fieldView==="lookup";
  const pressed=(id,v)=>ui(id).setAttribute("aria-pressed",String(v));
  const saved=p=>favoriteBooths.has(p.id);
- const point=p=>p.pos?world(...p.pos):p.booth?world(...officialPositions[p.booth]):world(p.side,p.x,p.y);
+ const point=p=>p.gate?world(...p.local):p.pos?world(...p.pos):p.booth?world(...officialPositions[p.booth]):world(p.side,p.x,p.y);
  const key=p=>p.booth||p.key;
  function transform(){
   const [a,b,w,h]=box;
   const clamp=(t,l,r)=>Math.min(r,Math.max(l,t));
   x=clamp(x,map.clientWidth*.18-(a+w)*scale,map.clientWidth*.82-a*scale);
   y=clamp(y,map.clientHeight*.18-(b+h)*scale,map.clientHeight*.82-b*scale);
+  for(const gate of pinLayer.querySelectorAll(".lk-door"))gate.setAttribute("transform","scale("+Math.min(1/scale,3.1)+")");
   layer.setAttribute("transform","translate("+x+" "+y+") scale("+scale+")");
   for(const pin of pinLayer.querySelectorAll(".lk-pin"))pin.setAttribute("transform","scale("+1/scale+")");
  }
@@ -2439,7 +2612,7 @@ const lookup=(()=>{
     node.classList.toggle("saved",saved(p));
    }
   }
-  pinLayer.replaceChildren();paintRoute();
+  pinLayer.replaceChildren();paintRoute();paintDoors();
   for(const p of [...pins.filter(p=>p.key!==draft?.key),...(draft?[draft]:[])]){
    if(!group(side).includes(p.side))continue;
    const [,px,py]=point(p);
@@ -2560,7 +2733,7 @@ const lookup=(()=>{
   places=[...companies,...catalog];
  }
  function gotoHall(id){
-  side=id;selected="";draft=null;adding=false;filter="all";ui("query").value="";
+  ui("door-tip").hidden=true;side=id;selected="";draft=null;adding=false;filter="all";ui("query").value="";
   update(true);ui("list").scrollTop=0;
  }
  ui("corp").onclick=()=>{gotoHall("w");reset()};
@@ -2570,7 +2743,7 @@ const lookup=(()=>{
  }
  for(const d of ["29","30","31"])ui(d).onclick=()=>{
   if(guiding&&ui("scope").value==="today"){startDay=d;routeKey="";stops=[];cursor=0}
-  day=d;rebuild();if(!places.some(p=>p.booth===selected))selected="";draft=null;adding=false;update();
+  day=d;ui("door-tip").hidden=true;rebuild();if(!places.some(p=>p.booth===selected))selected="";draft=null;adding=false;update();
  };
  function fromSaved(id){
   const [,d,code]=id.split("/");
@@ -2639,7 +2812,7 @@ const lookup=(()=>{
    detail.append(el("strong",p.booth+" · "+mapName(p)),heart);
   }else if(side==="e8"&&!draft)detail.append(el("strong","东8馆 · COS 摄影区"),button("查看摄影区地图",()=>{get("field-nav").querySelector('[data-field-link="map"]').click();document.querySelector('[data-map-tab="cos"]').click();get("area-picks").querySelector('[data-area="east8"]')?.click()}));
   else if(!draft)detail.append(el("strong",defs[side].label+" · "+places.filter(p=>point(p)[0]===side).length+" 个摊位"));
-  syncRoute();draw(center||!layer);list();
+  admissionUI();syncRoute();draw(center||!layer);list();
  }
  function edit(p){
   adding=false;side=p.side;selected=p.key;draft=p;ui("label").value=p.name;
@@ -2698,12 +2871,15 @@ const lookup=(()=>{
   if(!pointers.delete(e.pointerId)||moved||pointers.size)return;
   const [u,v]=local(e);
   if(adding)return edit({...localPin((u-x)/scale,(v-y)/scale),key:crypto.randomUUID?.()||"pin-"+Date.now(),name:""});
+  const marker=document.elementFromPoint(e.clientX,e.clientY)?.closest("[data-door]");
+  if(marker)return inspectDoor(marker.dataset.door);
   const id=document.elementFromPoint(e.clientX,e.clientY)?.closest("[data-key]")?.dataset.key;
   const p=[...places,...pins].find(p=>key(p)===id);
   if(p)choose(p,!!p.booth&&scale<(p.pos?3:1.6));
  };
  map.addEventListener("wheel",e=>{e.preventDefault();zoom(Math.exp(-e.deltaY*.002),...local(e))},{passive:false});
  map.onkeydown=e=>{
+  if(e.target.dataset.door&&["Enter"," "].includes(e.key)){e.preventDefault();inspectDoor(e.target.dataset.door);return}
   const p=places.find(p=>p.booth===e.target.dataset.key);
   if(p&&["Enter"," "].includes(e.key)){e.preventDefault();choose(p,true);return}
   const move={ArrowLeft:[48,0],ArrowRight:[-48,0],ArrowUp:[0,48],ArrowDown:[0,-48]}[e.key];
