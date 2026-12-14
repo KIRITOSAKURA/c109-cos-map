@@ -412,6 +412,27 @@ body[data-field-view="about"]>main{width:min(100%,760px);margin:auto;padding:cla
 #expo-map .pin-gift{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);pointer-events:none}
 #expo-map .floor .floor-pin[data-feature]:not([data-feature="plain"]):not([aria-pressed="true"]) .pin-label{border-block-start:3px solid transparent;background:linear-gradient(#f8fcff,#f8fcff) padding-box,var(--pin-fill) border-box}
 #expo-map .floor-pin:focus-visible{outline:2px solid #202c43;outline-offset:2px}
+
+@media(min-width:761px){
+ #person-index .profile-layout{grid-template-columns:minmax(0,1fr);gap:16px}
+ #person-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 12px;max-height:clamp(460px,68vh,820px)}
+ #person-list .profile-list-entry{align-items:center;padding:5px 7px 5px 5px;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+ #person-list .profile-index-row{min-height:106px;grid-template-columns:minmax(0,1fr);align-items:center;border:0;padding:4px 5px}
+ #person-list .profile-index-row:has(>.profile-row-thumb:not([hidden])){grid-template-columns:clamp(62px,9vw,90px) minmax(0,1fr);gap:.75rem}
+ #person-list .profile-row-thumb{display:block;width:100%;height:106px;object-fit:contain;object-position:center;background:var(--silver);border:1px solid var(--line);border-radius:6px}
+ #person-list .profile-row-thumb[hidden]{display:none}
+ #person-list .profile-index-copy{display:grid;align-content:center;gap:3px;min-width:0;overflow-wrap:anywhere}
+ #person-list .profile-index-copy strong{font-size:1rem}
+ #person-list .profile-index-preview{line-height:1.35}
+}
+@media(max-width:760px){#person-list .profile-index-preview{display:none}}
+@media(min-width:761px){
+ #person-list>.profile-pane{grid-column:1/-1;margin:0 0 .35rem;border:1px solid var(--mint)}
+ #person-list{overflow-anchor:none}
+ #person-list .profile-return{display:inline-flex;margin-bottom:.5rem}
+ .profile-index-row[aria-expanded=true]{outline:1px solid var(--mint);outline-offset:-1px}
+}
+#profile-pane[hidden]{display:none}
 </style></head><body>
 <header><div><div>COMIC MARKET 109 · 东京国际展示场</div><h1>C109 COS 摄影情报</h1><p>2026 年 12 月 29–31 日 · 日本时间 JST</p><p class="muted">企业区 10:30–17:00，31 日至 16:00 · <span id="checked" aria-live="polite">正在加载</span></p><nav class="site-social" aria-label="作者信息"><a href="#about">关于作者 <span aria-hidden="true">›</span></a></nav><figure class="rei-header-art rei-portrait">
   <div class="rei-insignia"><b>00</b><span>UNIT-00</span><small>綾波レイ / REI AYANAMI</small></div>
@@ -1260,15 +1281,25 @@ function profileLink(name,e,opt={}){
   ev.preventDefault();openProfile(k);
  });return a;
 }
-function openProfile(key,{push=true,scroll=true}={}){
+function openProfile(key,{push=true,scroll=true,fromList=false}={}){
  if(!indexProfiles().has(key))return false;
  if(activeProfile!==key)profileDay="";
  activeProfile=key;profileOpen=true;fieldView("coser");
  if(push&&keyedHash()!==key)history.pushState(null,"",personHash(key));
  if(get("booth-dialog").open)get("booth-dialog").close();
  closeSuggestions();paintPeople();
- if(scroll)requestAnimationFrame(()=>{const node=get("profile-name");if(node){node.focus({preventScroll:true});node.scrollIntoView({block:"start"});}});
+ if(scroll)requestAnimationFrame(()=>{const node=get("profile-name");if(!node)return;
+  if(fieldMobile.matches){node.focus({preventScroll:true});node.scrollIntoView({block:"start"});}
+  else if(fromList){get("person-list").querySelector('[aria-expanded="true"]')?.focus({preventScroll:true});}
+  else {node.focus({preventScroll:true});node.scrollIntoView({block:"nearest"});}
+ });
  return true;
+}
+function closeInlineProfile({clearHash=true,focus=true}={}){
+ const key=activeProfile;profileOpen=false;
+ if(clearHash&&keyedHash())history.replaceState(null,"","#person-index");
+ paintPeople();
+ if(focus)[...get("person-list").querySelectorAll(".profile-index-row")].find(a=>a.getAttribute("href")===personHash(key))?.focus({preventScroll:true});
 }
 function profilePlaceLink(p,e,d){
  const name=p.type==="企业展台"?mapName(p)+" · #"+p.booth:mapName(p);
@@ -1282,7 +1313,7 @@ function profilePlaceLink(p,e,d){
  });return a;
 }
 function publishedPortrait(x){
- const pics=x.events.map(r=>portraitInfo(r.e)).filter(Boolean);return pics.find(p=>p.box||!/头像/.test(p.label))||pics[0];
+ const pics=x.events.map(r=>portraitInfo(r.e)).filter(Boolean);return pics.find(p=>p.box||!/头像/.test(p.label))||pics[0]||(x.name==="しょこらさぶ"?{url:"https://peta.co.jp/wp-content/uploads/2023/09/%E3%81%97%E3%82%87%E3%81%93%E3%82%89%E3%83%AC%E3%82%BF%E3%83%83%E3%83%81%E6%B8%88%E3%81%BF%EF%BC%93-scaled-e1695818190121.jpeg",label:"しょこらさぶ · ぺた株式会社公开肖像",credit:"https://peta.co.jp/talent/chocolat/"}:x.name==="KITARO 绮太郎"?{url:"https://ppe.jp/wp-content/uploads/2024/12/kitaro.jpg",label:"KITARO 绮太郎 · PP EnterPrise 公开肖像",credit:"https://ppe.jp/talent/kitaro/"}:null);
 }
 function eventPanel(p,e,d){
  const card=el("article",undefined,"profile-event");
@@ -1300,14 +1331,16 @@ function eventPanel(p,e,d){
 function paintProfile(x){
  const pane=get("profile-pane");pane.replaceChildren();if(!x){pane.append(el("p","选一个 Coser 查看社交账号和 C109 出演。","muted"));return}
  const hero=el("div",undefined,"profile-hero");const intro=el("div");
- const back=el("a","返回 Coser 名单","profile-return");back.href="#person-index";back.addEventListener("click",e=>{if(e.ctrlKey||e.metaKey)return;e.preventDefault();get("person-index").scrollIntoView({block:"start"});});intro.append(back);
+ const inline=pane.parentElement?.id==="person-list";
+ if(inline){const close=button("收起详情",()=>closeInlineProfile());close.className="profile-return";intro.append(close);}
+ else {const back=el("a","返回 Coser 名单","profile-return");back.href="#person-index";back.addEventListener("click",e=>{if(e.ctrlKey||e.metaKey)return;e.preventDefault();get("person-index").scrollIntoView({block:"start"});});intro.append(back);}
  const h=el("h3",x.name);h.id="profile-name";h.tabIndex=-1;intro.append(h);
  const main=personMeta(x.name), alternate=aliases(main[1])[0];
  if(alternate&&metadataKeys(alternate)!==metadataKeys(x.name))intro.append(el("p",alternate,"muted"));
  intro.append(addCoserFavorite(x,true));
  intro.append(el("p",x.events.some(r=>r.e.state==="confirmed")?"C109 已有公开出展记录":"C109 暂未确认出展","status"));hero.append(intro);
  const photo=publishedPortrait(x);
- if(photo){const p=portraitMedia(photo);p.classList.add("profile-portrait");hero.append(p)}
+ if(photo){const p=portraitMedia(photo);if(photo.credit)p.querySelector("figcaption")?.append(document.createTextNode(" · "),external("来源",photo.credit));p.classList.add("profile-portrait");hero.append(p)}
  pane.append(hero);
  const socials=accountsFor(x);const s=el("div",undefined,"profile-socials");pane.append(el("h4","本人公开账号"));
  if(socials.length){
@@ -1329,7 +1362,8 @@ function paintProfile(x){
  if(profileDay&&x.events.some(({e})=>!e.dates.length))pane.append(el("p","日期尚未公布的活动可在「全部」里看。","muted"));
 }
 function appendPersonRowSummary(link,x){
- const portrait=fieldMobile.matches?publishedPortrait(x):null;
+ const inDirectory=link.classList.contains("profile-index-row");
+ const portrait=(inDirectory||fieldMobile.matches)?publishedPortrait(x):null;
  if(portrait){
   const thumb=portraitNode(portrait,"profile-row-thumb");
   thumb.setAttribute("aria-hidden","true");
@@ -1338,6 +1372,13 @@ function appendPersonRowSummary(link,x){
  }
  const copy=el("span",undefined,"profile-index-copy");
  copy.append(el("strong",x.name),el("small",x.events.length?x.events.length+" 项公开记录":"C109 待核实"));
+ if(inDirectory){
+  const sample=x.events.find(r=>r.e.state==="confirmed");
+  if(sample){
+   const {p,e}=sample, when=e.dates.length?e.dates.map(d=>"12/"+d).join("、"):"日期待公布";
+   copy.append(el("small",[mapName(p),e.character&&p.hall!=="circle"?chineseRole(e)||e.character:"",when].filter(Boolean).join(" · "),"profile-index-preview"));
+  }
+ }
  link.append(copy);
 }
 function paintPeople(){
@@ -1347,17 +1388,23 @@ function paintPeople(){
   return sortKeys(personKeys(ev(a)),personKeys(ev(b)),mode)||azOrder.compare(a.name,b.name);
  });
  if(!activeProfile||!all.has(activeProfile))activeProfile=keyedHash()&&all.has(keyedHash())?keyedHash():rows[0]?.key||"";
- const before=root.scrollTop;root.replaceChildren();pick.replaceChildren();get("person-count").textContent=rows.length+" 人";
+ const before=root.scrollTop,pane=get("profile-pane"),desktop=!fieldMobile.matches;
+ root.closest(".profile-layout").append(pane);
+ const inlineIndex=desktop&&profileOpen?rows.findIndex(x=>x.key===activeProfile):-1;
+ pane.hidden=desktop&&!profileOpen;
+ root.replaceChildren();pick.replaceChildren();get("person-count").textContent=rows.length+" 人";
  if(!rows.length){root.append(el("p","没有符合条件的 Coser。","muted"));const o=el("option","没有匹配结果");o.value="";pick.append(o);}
  if(activeProfile&&!rows.some(x=>x.key===activeProfile)){const o=el("option","请选择 Coser");o.value="";pick.append(o);}
- for(const x of rows){
+ for(const [index,x] of rows.entries()){
   const b=el("a",undefined,"profile-index-row");b.href=personHash(x.key);b.setAttribute("aria-current",x.key===activeProfile?"true":"false");
-  b.addEventListener("click",ev=>{if(ev.ctrlKey||ev.metaKey||ev.shiftKey||ev.altKey)return;ev.preventDefault();openProfile(x.key,{scroll:matchMedia("(max-width: 720px)").matches});});
+  if(desktop){b.setAttribute("aria-controls","profile-pane");b.setAttribute("aria-expanded",String(index===inlineIndex));}
+  b.addEventListener("click",ev=>{if(ev.ctrlKey||ev.metaKey||ev.shiftKey||ev.altKey)return;ev.preventDefault();if(desktop&&profileOpen&&activeProfile===x.key)closeInlineProfile();else openProfile(x.key,{fromList:desktop});});
   appendPersonRowSummary(b,x);const row=el("article",undefined,"profile-list-entry");row.append(b,addCoserFavorite(x));root.append(row);
+  if(inlineIndex>=0&&index===Math.min(rows.length-1,inlineIndex-(inlineIndex%2)+1))root.append(pane);
   const o=el("option",x.name);o.value=x.key;pick.append(o);
  }
  root.scrollTop=before;pick.value=rows.some(x=>x.key===activeProfile)?activeProfile:"";
- paintProfile(all.get(activeProfile));
+ if(!pane.hidden)paintProfile(all.get(activeProfile));
 }
 
 function initSearchControls(){
@@ -1517,7 +1564,7 @@ async function refresh(){
  if(!initialView){initialView=true;if(keyedHash()){openProfile(keyedHash(),{push:false,scroll:true});}else if(active&&placeKey(location.hash.slice(1))===active)get("detail").scrollIntoView({block:"nearest"})}
  }catch{get("checked").textContent="暂时无法读取最新数据"+(records.length?"，仍显示上次读取结果。":"，请稍后刷新。")}
 }
-window.addEventListener("hashchange",()=>{if(keyedHash()){openProfile(keyedHash(),{push:false,scroll:true});return;}const id=placeKey(location.hash.slice(1));if(byPlace(records).some(p=>p.id===id)){active=id;activeTab=requestedTab();render();get("detail").scrollIntoView({block:"nearest"})}});
+window.addEventListener("hashchange",()=>{if(keyedHash()){openProfile(keyedHash(),{push:false,scroll:true});return;}if(!fieldMobile.matches&&profileOpen)closeInlineProfile({clearHash:false,focus:false});const id=placeKey(location.hash.slice(1));if(byPlace(records).some(p=>p.id===id)){active=id;activeTab=requestedTab();render();get("detail").scrollIntoView({block:"nearest"})}});
 window.addEventListener("pageshow",e=>{if(e.persisted)refreshLocalFavorites()});
 initDaySwitch();initSearchControls();fieldSetup();footer();refreshLocalFavorites();refresh();setInterval(refresh,90000);document.addEventListener("visibilitychange",()=>{if(!document.hidden){refresh();refreshLocalFavorites();}});
 </script></body></html>
