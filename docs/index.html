@@ -618,8 +618,8 @@ const groupPhotoLabel=/合图|阵容图|海报|群像|参考图|非 Coser|不是
 function portraitInfo(e){
  if(!isNamedPerson(e))return null;
  const c=portraitCrops[e.id];
- if(c&&(e.photo===c[0]||(c[3]&&e.photo===c[3])))return {url:c[0],size:c[1],box:c[2],label:e.coser+" · C109 公告肖像"};
- if(e.photo&&!nonPortraits.has(e.photo)&&!groupPhotoLabel.test(e.photoLabel||"")&&e.photo!==e.characterImage)return {url:e.photo,label:e.photoLabel||e.coser+" · 公开照片"};
+ if(c&&(e.photo===c[0]||(c[3]&&e.photo===c[3])))return {url:c[0],size:c[1],box:c[2],label:displayPerson(e.coser)+" · C109 公告肖像"};
+ if(e.photo&&!nonPortraits.has(e.photo)&&!groupPhotoLabel.test(e.photoLabel||"")&&e.photo!==e.characterImage)return {url:e.photo,label:(koreanName(e.coser)&&e.photoLabel?e.photoLabel.replaceAll(e.coser,displayPerson(e.coser)):e.photoLabel)||displayPerson(e.coser)+" · 公开照片"};
  return null;
 }
 function portraitNode(p,cls){
@@ -973,7 +973,7 @@ function openQuickProfile(grid,card,x,trigger,day){
  for(const button of grid.querySelectorAll(".quick-cos [aria-expanded=true]"))button.setAttribute("aria-expanded","false");
  if(same){trigger.focus({preventScroll:true});return;}
  const pane=el("section",undefined,"quick-cos-profile");
- pane.dataset.profileKey=x.key;pane.setAttribute("aria-label",x.name+" · Coser 资料");
+ pane.dataset.profileKey=x.key;pane.setAttribute("aria-label",displayPerson(x.name)+" · Coser 资料");
  const cards=[...grid.querySelectorAll(":scope>.quick-cos")],top=card.offsetTop;
  const after=cards.filter(c=>c.offsetTop===top).at(-1)||card;after.after(pane);
  for(const button of card.querySelectorAll("[aria-expanded]"))button.setAttribute("aria-expanded","true");
@@ -1010,8 +1010,8 @@ function quickCards(target,rows,day=""){
   if(faces.querySelector(".quick-person")&&faces.querySelector(".quick-character"))faces.classList.add("paired");
   if(faces.children.length)card.append(faces);
   const copy=el("div",undefined,"quick-copy");
-  if(person){const name=button(e.coser,()=>toggle(name));name.className="quick-name-trigger";name.setAttribute("aria-expanded","false");copy.append(name);}
-  else if(named)copy.append(el("strong",e.coser));
+  if(person){const name=button(displayPerson(e.coser),()=>toggle(name));name.className="quick-name-trigger";name.setAttribute("aria-expanded","false");copy.append(name);}
+  else if(named)copy.append(el("strong",displayPerson(e.coser)));
   if(role){const cn=chineseRole(e);copy.append(el(named?"span":"strong",cn||e.character,"quick-role-name"));if(cn)copy.append(el("span",e.character,"quick-role-jp"));}
   const exact=(e.slots||[]).filter(s=>!day||s.startsWith(day+" "));if(exact.length)copy.append(el("span",exact.map(s=>(day?"":"12/")+(day?s.slice(3):s)).join(" · "),"quick-time"));
   const seq=publishedOrder(e,day);
@@ -1148,7 +1148,7 @@ const initAreas=(()=>{
   target.append(el("h3","已公开的 Coser 出场时间"));
   const rows=records.filter(e=>e.hall===key&&!e.id.endsWith("-area")&&!isPerk(e)&&!isPin(e)&&!isProgram(e)&&(e.state==="cancelled"||isCoserRow(e)));
   const list=el("ul",undefined,"area-cast-list");
-  for(const e of rows){const li=el("li");li.append(el("strong",e.coser),document.createTextNode(" · "+(e.state==="cancelled"?"已取消":timing(e,"")))," ",sourceLink("原始公告",e.source));list.append(li)}
+  for(const e of rows){const li=el("li");li.append(el("strong",displayPerson(e.coser)),document.createTextNode(" · "+(e.state==="cancelled"?"已取消":timing(e,"")))," ",sourceLink("原始公告",e.source));list.append(li)}
   if(rows.length)target.append(list);else target.append(el("p","暂未收录地点明确的公开出场公告。","muted"));
  }
  function select(k){
@@ -1260,7 +1260,13 @@ const roleSearch={
 };
 function aliases(v){return (v||"").split("|").filter(Boolean)}
 function handleName(link){try{const u=new URL(link);if(!["x.com","twitter.com","www.x.com","www.instagram.com","instagram.com"].includes(u.hostname))return "";const v=u.pathname.split("/")[1];return v&&!["i","p","intent","reel"].includes(v)?v:""}catch{return ""}}
-function personMeta(name){return Object.entries(peopleSearch).find(([k])=>fold(k)===fold(name))?.[1]||[]}
+const koreanPublicNames=Object.freeze({"ヤンイ":["댱이","DyangYi","甜怡","https://x.com/DyangYi"],"あざみゆこ":["아자 미유코","AZA MIYUKO","","https://www.youtube.com/@azamiyuko"],"キジュ":["기주","GIJU","","https://linktr.ee/giju__v"],"ウェル":["웰","Well","","https://x.com/well__31"]});
+function koreanName(name){return Object.hasOwn(koreanPublicNames,name)?koreanPublicNames[name]:null;}
+function displayPerson(name){const row=koreanName(name);return row?row.slice(0,3).filter(Boolean).join(" · "):name;}
+function personMeta(name){
+ const current=Object.entries(peopleSearch).find(([k])=>fold(k)===fold(name))?.[1]||[],row=koreanName(name);
+ return row?[current[0]||"",[row[1],row[0],row[2],current[1],name].filter(Boolean).join("|")]:current;
+}
 function kanaRead(s){return /^[\p{P}\p{S}\d ]*[ぁ-ゖ]/u.test(kana(s))?kana(s).split(/[\p{Script=Han}]/u)[0]:""}
 function latinKey(...values){return values.map(x=>fold(x)).find(v=>/^[a-z]/.test(v))||""}
 function personKeys(e){const p=personMeta(e.coser),j=p[0]||kanaRead(e.coser);return [latinKey(...aliases(p[1]),e.coser,romanize(j),handleName(e.profile)),j,e.coser]}
@@ -1284,7 +1290,7 @@ function buildSearchIndex(pl){
    if(e.character&&!/待公布|未公布|未确认/.test(e.character)){
     const labels=[e.character,chineseRole(e),...e.character.split(/\s*[\/／]\s*/)].filter(Boolean);
     const trans=Object.entries(roleSearch).filter(([n])=>n.length<=3?labels.some(x=>fold(x)===fold(n)):labels.some(x=>x.includes(n))).flatMap(([,v])=>aliases(v));
-    add(p,"角色",roleLabel(e),e.coser+" · "+brief,[...labels,...trans],e);
+    add(p,"角色",roleLabel(e),displayPerson(e.coser)+" · "+brief,[...labels,...trans],e);
    }
   }
  }
@@ -1324,7 +1330,7 @@ function paintSuggestions(){
  if(!suggestions.length){get("search-status").textContent="没有联想结果，可换用简称、罗马字或展台编号。";return;}
  for(const [i,x] of suggestions.entries()){
   const n=el("li",undefined,"search-suggestion");n.id="search-option-"+i;n.setAttribute("role","option");n.setAttribute("aria-selected","false");
-  n.append(el("span",x.kind,"search-kind"),el("strong",x.label),el("small",x.meta));n.addEventListener("pointerdown",e=>{if(e.pointerType==="mouse")e.preventDefault()});n.addEventListener("click",()=>focusSearchEntry(x));root.append(n);
+  n.append(el("span",x.kind,"search-kind"),el("strong",x.kind==="Coser"?displayPerson(x.label):x.label),el("small",x.meta));n.addEventListener("pointerdown",e=>{if(e.pointerType==="mouse")e.preventDefault()});n.addEventListener("click",()=>focusSearchEntry(x));root.append(n);
  }
  root.hidden=false;s.setAttribute("aria-expanded","true");get("search-status").textContent="有 "+suggestions.length+" 条联想结果。";
 }
@@ -1404,8 +1410,8 @@ function keyedHash(){
 }
 let activeProfile="",profileDay="",profileOpen=false;
 function profileLink(name,e,opt={}){
- const k=profileKeyFor(e||{coser:name});if(!indexProfiles().has(k))return el("span",name);
- const a=el("a",name,opt.cls||"profile-inline-link");a.href=personHash(k);
+ const k=profileKeyFor(e||{coser:name});if(!indexProfiles().has(k))return el("span",displayPerson(name));
+ const a=el("a",displayPerson(name),opt.cls||"profile-inline-link");a.href=personHash(k);
  a.addEventListener("click",ev=>{
   if(ev.ctrlKey||ev.metaKey||ev.shiftKey||ev.altKey)return;
   ev.preventDefault();openProfile(k);
@@ -1479,7 +1485,8 @@ function paintProfile(x,{pane=get("profile-pane"),preview=null}={}){
  else {const back=el("a","返回 Coser 名单","profile-return");back.href="#person-index";back.addEventListener("click",e=>{if(e.ctrlKey||e.metaKey)return;e.preventDefault();get("person-index").scrollIntoView({block:"start"});});intro.append(back);}
  const h=el("h3");nameWithNationality(h,x,true);if(!preview)h.id="profile-name";h.tabIndex=-1;intro.append(h);
  const main=personMeta(x.name), alternate=aliases(main[1])[0];
- if(alternate&&metadataKeys(alternate)!==metadataKeys(x.name))intro.append(el("p",alternate,"muted"));
+ if(koreanName(x.name)){intro.append(external("艺名来源",koreanName(x.name)[3]));}
+ else if(alternate&&metadataKeys(alternate)!==metadataKeys(x.name))intro.append(el("p",alternate,"muted"));
  intro.append(addCoserFavorite(x,true));
  intro.append(el("p",x.events.some(r=>r.e.state==="confirmed")?"C109 已有公开出展记录":"C109 暂未确认出展","status"));hero.append(intro);
  const photo=publishedPortrait(x);
@@ -1582,7 +1589,7 @@ function refreshNationalityOptions(select,people){
 }
 
 function nameWithNationality(target,x,linked){
- target.append(document.createTextNode(x.name));const info=nationalityFor(x);if(!info)return;
+ target.append(document.createTextNode(displayPerson(x.name)));const info=nationalityFor(x);if(!info)return;
  const badge=linked?external(info[0],info[1]):el("span",info[0]);badge.className="profile-nationality";badge.title=info[2]===false?"项目国籍标注 · 链接为公开人物资料，不代表独立核验国籍":"依据本人公开简介或可信访谈／赛事介绍";target.append(document.createTextNode(" "),badge);
 }
 function topFollowerCount(x){
@@ -1595,7 +1602,7 @@ function paintPeople(){
  if(mode==="popularity")for(const x of allRows)popularity.set(x.key,topFollowerCount(x));
  const totals=[...popularity.values()].filter(n=>n>=0).sort((a,b)=>b-a),ranks=new Map();
  for(const [i,n] of totals.entries())if(!ranks.has(n))ranks.set(n,i+1);
- const rows=allRows.filter(x=>(!country||(nationalityFor(x)?.[0]||"unknown")===country)&&(!q||rankSearch(q,normalizedTerms(x.name,personMeta(x.name),accountsFor(x).map(a=>handleName(a.url)))))).sort((a,b)=>{
+ const rows=allRows.filter(x=>(!country||(nationalityFor(x)?.[0]||"unknown")===country)&&(!q||rankSearch(q,normalizedTerms(x.name,personMeta(x.name).flatMap(aliases),accountsFor(x).map(a=>handleName(a.url)))))).sort((a,b)=>{
   if(mode==="popularity"){const delta=popularity.get(b.key)-popularity.get(a.key);if(delta)return delta;}
   const ev=x=>({...x.events[0]?.e,coser:x.name,profile:x.watchLink||x.events[0]?.e.profile});
   return sortKeys(personKeys(ev(a)),personKeys(ev(b)),mode)||azOrder.compare(a.name,b.name);
@@ -1616,7 +1623,7 @@ function paintPeople(){
   const rank=ranks.get(popularity.get(x.key));if(rank)b.querySelector(".profile-index-copy").prepend(el("small","X 热度 #"+rank,"x-follow-chip"));
   const row=el("article",undefined,"profile-list-entry");row.append(b,addCoserFavorite(x));root.append(row);
   if(inlineIndex>=0&&index===(desktop?Math.min(rows.length-1,inlineIndex-(inlineIndex%2)+1):inlineIndex))root.append(pane);
-  const o=el("option",x.name);o.value=x.key;pick.append(o);
+  const o=el("option",displayPerson(x.name));o.value=x.key;pick.append(o);
  }
  root.scrollTop=before;pick.value=rows.some(x=>x.key===activeProfile)?activeProfile:"";
  if(!pane.hidden)paintProfile(all.get(activeProfile));
@@ -1702,7 +1709,7 @@ function bindFavorite(b,p){bindHeart(b,"booth",p.id,mapName(p))}
 function addFavorite(p){const b=button("",()=>flipFavorite("booth",p.id));b.className="favorite-toggle";bindFavorite(b,p);return b;}
 function addCoserFavorite(x,full=false){
  const b=button("",()=>flipFavorite("coser",x.key));
- b.className="favorite-toggle"+(full?" favorite-full":"");bindHeart(b,"coser",x.key,x.name,full);return b;
+ b.className="favorite-toggle"+(full?" favorite-full":"");bindHeart(b,"coser",x.key,displayPerson(x.name),full);return b;
 }
 function favoritePersonLink(key,name){
  const a=el("a",name);a.href=personHash(key);
@@ -1774,14 +1781,14 @@ function paintFavorites(){
  if(!agenda.hidden){
   agenda.append(el("h3",favoriteDay?"12/"+favoriteDay+" 时间表 · JST":"三天时间表 · JST"));
   if(!slots.length&&!queue.length)agenda.append(el("p","这个日期的收藏展台暂未公布具体时段。","muted"));
-  for(const {p,e,d,from,to} of slots){const link=favoriteEventLink(p,"",d,e);link.className="favorite-slot";link.append(el("time",(favoriteDay?"":"12/"+d+" · ")+from+"–"+to),el("strong",e.coser),el("small",mapName(p)+" · "+zones[p.hall]+" #"+p.booth));agenda.append(link);}
+  for(const {p,e,d,from,to} of slots){const link=favoriteEventLink(p,"",d,e);link.className="favorite-slot";link.append(el("time",(favoriteDay?"":"12/"+d+" · ")+from+"–"+to),el("strong",displayPerson(e.coser)),el("small",mapName(p)+" · "+zones[p.hall]+" #"+p.booth));agenda.append(link);}
   if(queue.length){
    agenda.append(el("h3","按出场顺序 · 具体时间待公布"));
    for(const g of queue){
     const group=el("section",undefined,"favorite-order-group");group.append(el("h4","12/"+g.day+" · "+mapName(g.p)+" · "+g.group));
     for(const {e,rank} of [...g.rows.values()].sort((a,b)=>a.rank-b.rank)){
      const x=people.get(profileKeyFor(e));const a=g.p.type==="企业展台"?favoriteEventLink(g.p,"",g.day,e):x?favoritePersonLink(x.key,""):el("div");
-     a.className="favorite-slot";a.append(el("strong","第 "+rank+" 位"),el("span",e.coser));group.append(a);
+     a.className="favorite-slot";a.append(el("strong","第 "+rank+" 位"),el("span",displayPerson(e.coser)));group.append(a);
     }
     agenda.append(group);
    }
