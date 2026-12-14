@@ -1,4 +1,6 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>C109 COS 摄影情报</title><style>
+#cos-booth-control[hidden]{display:none!important}
+
 :root{color-scheme:dark;--bg:#101221;--panel:#1a1d31;--ink:#f4f4ff;--muted:#b8bed9;--line:#3a405d;--pink:#ffd1ef;--mint:#a0f4dc}
 *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,sans-serif}
 main,header>div{max-width:1120px;margin:auto;padding:24px} header{background:radial-gradient(ellipse at 85% 20%,#533658,transparent 65%),#211d38;border-bottom:1px solid var(--line)}
@@ -438,7 +440,8 @@ body:not([data-field-view="map"]) :is(#expo-map,#cos-areas,.field-map-jumps),
 body:not([data-field-view="booths"]):not([data-field-view="detail"]) .workspace,
 body:not([data-field-view="coser"]) #person-index,
 body:not([data-field-view="saved"]) #favorites,
-body[data-field-view="map"][data-map-view="cos"] #expo-map,
+body[data-field-view="map"]:is([data-map-view="cos"],[data-map-view="circle"]) #expo-map,
+body:not([data-field-view="map"][data-map-view="circle"]) #circle-map,
 body[data-field-view="map"]:not([data-map-view="cos"]) #cos-areas,
 body:is([data-field-view="coser"],[data-field-view="saved"]) main>:is(#day-switch,.filters,#search-box,.searchPolicy,#sources){display:none}
 .field-map-jumps{display:flex;gap:.5rem;margin:.65rem 0}
@@ -515,7 +518,7 @@ body:is([data-field-view="coser"],[data-field-view="saved"]) main>:is(#day-switc
 <span id="search-status" class="search-sr" aria-live="polite"></span></div>
 <p class="searchPolicy">收录全体已核实的官方 COS 展台和公开摄影活动，不按固定关注名单筛选。合照指观众可以入镜，拍立得是现场即拍即印。围拍、舞台拍摄和预印照片不计入。未公布的资料单独标出。</p>
 
-<nav class="field-map-jumps" aria-label="地图分类"><a href="#expo-map" data-field-link="map" data-map-tab="expo">企业展台</a><a href="#cos-areas" data-field-link="map" data-map-tab="cos">COS 摄影区</a></nav><section class="panel map-panel" id="expo-map" aria-labelledby="expo-map-title">
+<nav class="field-map-jumps" aria-label="地图分类"><a href="#expo-map" data-field-link="map" data-map-tab="expo">企业展台</a><a href="#cos-areas" data-field-link="map" data-map-tab="cos">COS 摄影区</a><a href="#circle-map" data-field-link="map" data-map-tab="circle">DAY2 同人摊位</a></nav><section class="panel map-panel" id="expo-map" aria-labelledby="expo-map-title">
 <h2 id="expo-map-title">企业展台地图</h2><p class="muted" id="map-status">按已核实的馆别及展台号标记，馆内排列仅为示意，不是摊位坐标。</p>
 <div class="links" id="map-links"></div><div id="official-positions"></div><section class="map-cards" id="map-cards" aria-label="展台 COS 快览"></section><details id="map-index" open><summary>按馆浏览展台及公开拍摄区</summary><div class="map" id="map"></div></details>
 </section>
@@ -525,6 +528,18 @@ body:is([data-field-view="coser"],[data-field-view="saved"]) main>:is(#day-switc
 <label class="mobile-picker">选择展台或拍摄区 <select id="place-picker"></select></label>
 <div id="place-detail"></div></section>
 </div>
+<section class="panel" id="circle-map" aria-labelledby="circle-map-title">
+<h2 id="circle-map-title">DAY2 · 12/30 同人摊位地图</h2>
+<p class="muted">西1・2馆以同人摊为主；本页不把同人摊混入西3・4／南3・4企业地图。官方底图看区块，下方各馆的互动图可按摊号搜索、缩放。</p>
+<div class="links">
+<a href="https://www.comiket.co.jp/info-c/C109/C109AppealEnclosure.pdf#page=5" target="_blank" rel="noopener noreferrer">官方西／南馆底图（PDF）</a>
+<a href="https://comicmarket-labo.com/c109/map/west12/day2/" target="_blank" rel="noopener noreferrer">西1・2互动摊位图</a>
+<a href="https://comicmarket-labo.com/c109/map/east123/day2/" target="_blank" rel="noopener noreferrer">东1・2・3互动摊位图</a>
+<a href="https://comicmarket-labo.com/c109/map/east7/day2/" target="_blank" rel="noopener noreferrer">东7互动摊位图</a>
+<a href="https://comicmarket-labo.com/c109/map/south12/day2/" target="_blank" rel="noopener noreferrer">南1・2互动摊位图</a>
+</div>
+<details><summary>在网页内展开官方西／南馆底图</summary><iframe title="C109 主办方西南馆同人摊位底图" loading="lazy" src="https://www.comiket.co.jp/info-c/C109/C109AppealEnclosure.pdf#page=5" style="display:block;border:1px solid var(--line);width:100%;height:min(68vh,700px)"></iframe><p class="muted">手机如无法预览，请用上面的 PDF 链接打开。</p></details>
+</section>
 <section class="panel" id="cos-areas" aria-labelledby="cos-areas-title">
 <h2 id="cos-areas-title">COS 摄影区地图</h2>
 <p class="muted">4 个会场内指定摄影区，另附场外防灾公园。时间为 JST，开放时间不代表 Coser 出场时间。</p>
@@ -546,7 +561,7 @@ body:is([data-field-view="coser"],[data-field-view="saved"]) main>:is(#day-switc
 <div class="profile-directory">
 <h3>Coser 名单 <span id="person-count" class="muted"></span></h3>
 <label class="profile-control" for="profile-search">按名字筛选<input id="profile-search" type="search" placeholder="艺名、罗马字或账号" autocomplete="off"></label>
-<div class="profile-filters"><label class="sort-control" for="cos-sort">Coser 排序<select id="cos-sort"><option value="az">A–Z</option><option value="kana">五十音</option><option value="popularity">X 粉丝数（热度）</option></select></label><label class="sort-control" for="cos-country">国籍<select id="cos-country"><option value="">全部</option><option value="中国">中国</option><option value="日本">日本</option><option value="unknown">未核实</option></select></label></div>
+<div class="profile-filters"><label class="sort-control" for="cos-sort">Coser 排序<select id="cos-sort"><option value="az">A–Z</option><option value="kana">五十音</option><option value="popularity">X 粉丝数（热度）</option></select></label><label class="sort-control" for="cos-country">国籍<select id="cos-country"><option value="">全部</option><option value="中国">中国</option><option value="日本">日本</option><option value="unknown">未核实</option></select></label><label class="sort-control" for="cos-kind">类型<select id="cos-kind"><option value="">全部类型</option><option value="corporate">企业 Coser</option><option value="circle">同人摊位</option></select></label><label class="sort-control" for="cos-date">出展日期<select id="cos-date"><option value="">全部日期</option><option value="29">12/29</option><option value="30">12/30</option><option value="31">12/31</option></select></label><label class="sort-control" id="cos-booth-control" for="cos-booth">摊位<select id="cos-booth"><option value="">全部摊位</option></select></label></div>
 <label class="profile-control profile-mobile-only" for="profile-picker">选择 Coser<select id="profile-picker"></select></label>
 <p class="sort-note">「日本」筛选也包含默认分组，不代表已核实国籍；小西mochi仍为未核实。X 热度按同一人粉丝最多的已绑定账号排行；约数为公开快照，暂缺表示本站尚未核实，并非零粉丝。</p>
 <div id="person-list" aria-label="Coser 名单"></div></div>
@@ -569,6 +584,7 @@ const sources=[
 const watch=[
  ["えなこ","https://x.com/enako_cos","miresi"],["伊織もえ","https://x.com/iorimoe_five","yostar"],["月海つくね","https://x.com/XaiabP","zzz"],["KITARO 绮太郎","https://x.com/kitaro_cos",""],["水淼Aqua","https://x.com/aqua_cosplay",""],["尊みを感じて桜井","https://x.com/angelia_lapin",""],["レイラ","https://x.com/mishirudo",""],["しょこらさぶ","https://x.com/chocolatdayo00",""],["箱猫","https://x.com/hakonyanya",""]
 ];
+const directoryProfiles=[...watch,["カイネ（海音）","https://x.com/kaineee170"],["百合欧皇子","https://x.com/Lilium725"],["前羽MaeHane","https://x.com/rissoft344"],["Umimi海み","https://x.com/Umimiii030"],["大大卷卷小卷","https://x.com/komaki_xiaojuan"],["癒守ゆも","https://x.com/0__ymxx"],["花崎Makura","https://x.com/hanasakimakura"],["くろうさぎ","https://x.com/cosplay_rabbit2"],["千夢-chimu-","https://x.com/chimurin333"],["神説kamise","https://x.com/kamise847"],["掛宮","https://x.com/Kakemiya_38"],["セイラ","https://x.com/se_iram"],["Natsuko夏夏子","https://x.com/Natsuko233"],["切切キリコ","https://x.com/kiriko_celia"],["ひめい","https://x.com/Himei_cyan"],["小塩てる","https://x.com/t_cos_214"],["やもはちこ","https://x.com/yamo8cos"],["半半子 BANBANKO","https://x.com/Banbanko_"],["弥美（Mime）","https://x.com/3MimE_"],["早瀬みる","https://x.com/hayasemiru"],["ないる","https://x.com/nairuru"],["Ely","https://x.com/Ely_eee"],["とうか","https://x.com/Tohka_cos"],["えび","https://x.com/ebichun6"],["天然水","https://x.com/tennensui_cos"],["ニョ","https://x.com/nyonye_nya"],["なごみ亭ちゅちゅ","https://x.com/nagomitei_chu3"],["ぐりこ","https://x.com/Glico_happy"],["水瀬あいり","https://x.com/minaseairi_cos"],["あかな","https://x.com/akanacos710"],["めぐのじ","https://x.com/megunozi"],["東雲はる","https://x.com/shino_nome22"]];
 function typeOf(h){if(h==="circle")return "个人出展";return h.startsWith("west")||h.startsWith("south")?"企业展台":h==="pending"?"待核实":"公开拍摄区"}
 function get(id){return document.getElementById(id)}
 function el(t,value,cls){const n=document.createElement(t);if(value)n.textContent=value;if(cls)n.className=cls;return n}
@@ -594,7 +610,16 @@ function publishedOrder(e,day=""){
  if(e.state!=="confirmed")return [];
  return [...new Map((e.notes||"").split(/\r?\n/).map(l=>officialOrderLine.exec(l.trim())).filter(m=>m&&(!day||m[1]===day)).map(m=>[m[1]+"|"+m[3].trim(),{day:m[1],rank:Number(m[2]),group:m[3].trim()}])).values()].sort((a,b)=>a.day.localeCompare(b.day)||a.group.localeCompare(b.group,"zh")||a.rank-b.rank);
 }
-function visibleEventNotes(e){return (e.notes||"").split(/\r?\n/).filter(l=>!officialOrderLine.test(l.trim())).join("\n").trim();}
+function visibleEventNotes(e){return (e.notes||"").split(/\r?\n/).filter(l=>!officialOrderLine.test(l.trim())&&!l.trim().startsWith("【摊位品书】")).join("\n").trim();}
+function officialCircleMenus(e){
+ const menus=[];
+ for(const line of (e.notes||"").split(/\r?\n/)){
+  const match=/^【摊位品书】([^|\r\n]{1,80})\s*\|\s*(https:\/\/[^\s|]+)$/.exec(line.trim());
+  if(!match)continue;
+  try{const u=new URL(match[2]);if(u.protocol!=="https:"||u.username||u.password)continue;menus.push([match[1].trim(),u.href]);}catch{}
+ }
+ return menus;
+}
 function orderCaption(o,includeDay=true){return (includeDay?"12/"+o.day+" · ":"")+o.group+" · 第 "+o.rank+" 位";}
 function timelineSortKey(e,day){
  const times=e.state==="confirmed"?e.slots.map(s=>/^(29|30|31) (\d{1,2}:\d{2})-/.exec(s)).filter(m=>m&&(!day||m[1]===day)).map(m=>m[1]+" "+m[2].padStart(5,"0")).sort():[];
@@ -1252,6 +1277,23 @@ const boothSearch={
  "2641":["にけ","NIKKE|Goddess of Victory Nikke|胜利女神妮姬|勝利女神妮姬|胜利女神|ニケ|メガニケ"]
 };
 const peopleSearch={
+ "前羽MaeHane":["","MaeHane|前羽"],
+ "Umimi海み":["","Umimi|海み|うみみ"],
+ "大大卷卷小卷":["","こまき|Komaki|小卷"],
+ "癒守ゆも":["","ゆもりゆも|Yumori Yumo"],
+ "花崎Makura":["","花崎|まくら|Hanasaki Makura"],
+ "くろうさぎ":["","Kurou Sagi|Kurousagi|黑兔"],
+ "千夢-chimu-":["","千夢|千梦|Chimu"],
+ "神説kamise":["","神説|神说|Kamise"],
+ "掛宮":["","挂宫|Kakemiya|かけみや"],
+ "セイラ":["","Seira|せいら"],
+ "Natsuko夏夏子":["","Natsuko|夏夏子"],
+ "切切キリコ":["","切切|キリコ|Celia|Kiriko|celia_aya"],
+ "ひめい":["","Himei|姫井"],
+ "小塩てる":["","小盐てる|小塩|Oshio Teru"],
+ "やもはちこ":["","やも|Yamo Hachiko|Yamohachiko"],
+
+ "カイネ（海音）":["かいね","Kaine|海音|カイネ|kaineee170"],"百合欧皇子":["","Lilium|Lilium725|Yuri Majyo|w百合欧皇子w|欧皇百合子"],
  "えなこ":["えなこ","Enako|えなこりん"],"伊織もえ":["いおりもえ","Iori Moe|Moe Iori|伊织萌|伊織萌"],"月海つくね":["つきみつくね","Tsukimi Tsukune|Tsukune Tsukimi"],"KITARO 绮太郎":["きたろう","Kitaro|绮太郎|綺太郎"],"水淼Aqua":["","Shuimiao Aqua|Shui Miao|水淼"],"尊みを感じて桜井":["とうとみをかんじてさくらい","Toutomi o Kanjite Sakurai|Sakurai"],"レイラ":["れいら","Reira|Leila|Layla"],"しょこらさぶ":["しょこらさぶ","Chocolat|Shokora"],"箱猫":["はこねこ","Hakoneko|Hako Neko|箱ネコ|箱ねこ"],
  "青山ひかる":["あおやまひかる","Hikaru Aoyama"],"東雲うみ":["しののめうみ","Umi Shinonome"],"東雲りか":["しののめりか","Rika Shinonome"],"相良ましろ":["さがらましろ","Mashiro Sagara"],"火将ロシエル":["かしょうろしえる","Kasho Rosiel|火将萝希尔"],"穂波あみ":["ほなみあみ","Ami Honami"],"篠崎こころ":["しのざきこころ","Kokoro Shinozaki"],"篠原みなみ":["しのはらみなみ","Minami Shinohara"],"高見奈央":["たかみなお","Nao Takami"],"夢彩（ゆあ）":["ゆあ","Yua|梦彩|夢彩"],"兎団子":["うさだんご","Usadango|兔团子|兔團子"],"宮本桜":["みやもとさくら","Sakura Miyamoto|宫本樱"],"楪くれは":["ゆずりはくれは","Kureha Yuzuriha"],"凸守たかね":["でこもりたかね","Takane Dekomori"],"骨头Cheryl":["","Cheryl|Gutou Cheryl|骨頭Cheryl"],"小西mochi":["こにしもち","Konishi Mochi|Xiaoxi Mochi"],"翊Yoko":["","Yoko|Yi Yoko|翊Yoko"],"YUKO喵_":["","Yuko|Yuko Miao"],"菌烨tako":["","Junye Tako|菌燁tako"],"千阳":["","Qianyang|千陽"],"肃雨":["","Suyu|肅雨"],"枣糕":["","Zaogao|棗糕"],"橘こもも":["たちばなこもも","Komomo Tachibana"],"猫乃うた":["ねこのうた","Nekono Uta"],"千凛さくら":["ちりんさくら","Chirin Sakura"],"乃街まの":["のまちまの","Nomachi Mano"],"天川星夏":["あまかわせいか","Amakawa Seika"],"山中おくら":["やまなかおくら","Yamanaka Okura"],"山本栞":["やまもとしおり","Shiori Yamamoto"],"安藤笑":["あんどうえみ","Emi Ando"]
 };
@@ -1294,7 +1336,7 @@ function buildSearchIndex(pl){
    }
   }
  }
- for(const [name,url] of watch){if(!idx.some(x=>x.kind==="Coser"&&fold(x.label)===fold(name))){const m=personMeta(name);add(null,"Coser",name,"出展待核实",[m[0],...aliases(m[1]),handleName(url)]);}}
+ for(const [name,url] of directoryProfiles){if(!idx.some(x=>x.kind==="Coser"&&fold(x.label)===fold(name))){const m=personMeta(name);add(null,"Coser",name,"出展待核实",[m[0],...aliases(m[1]),handleName(url)]);}}
  return {idx,byId};
 }
 let searchRecords=null,searchIndex={idx:[],byId:new Map()};
@@ -1335,7 +1377,7 @@ function paintSuggestions(){
  root.hidden=false;s.setAttribute("aria-expanded","true");get("search-status").textContent="有 "+suggestions.length+" 条联想结果。";
 }
 // Public creator/agency links only. Evidence stays attached to its matching account.
-const checkedSocials={"えなこ":[["https://x.com/enako_cos","https://ppe.jp/talent/enako/"],["https://www.instagram.com/enakorin","https://ppe.jp/talent/enako/"],["https://www.tiktok.com/@enako_cos","https://ppe.jp/talent/enako/"],["https://www.youtube.com/channel/UCrUdiKv9LERZmG_MKh63Xgg","https://ppe.jp/talent/enako/"]],"伊織もえ":[["https://x.com/iorimoe_five","https://www.interfm.co.jp/dj/dj-detail/194"],["https://www.instagram.com/moe_five","https://www.interfm.co.jp/dj/dj-detail/194"],["https://www.tiktok.com/@iorimoe_five","https://magazine.yanmaga.jp/gravure/bn/2024ymxxx.html"]],"月海つくね":[["https://www.instagram.com/xaiabp","https://prtimes.jp/main/html/rd/p/000006055.000018131.html"],["https://www.tiktok.com/@xaiabp","https://lit.link/tsukunetsukimi"],["https://www.youtube.com/channel/UCZhAVtzwGrxpeXKTqavqJTg","https://lit.link/tsukunetsukimi"]],"KITARO 绮太郎":[["https://x.com/kitaro_cos","https://ppe.jp/talent/kitaro/"],["https://www.instagram.com/kitaro_cos","https://ppe.jp/talent/kitaro/"],["https://www.tiktok.com/@kitaro_cos","https://ppe.jp/talent/kitaro/"],["https://weibo.com/u/1923024604","https://ppe.jp/talent/kitaro/"],["https://space.bilibili.com/2075682","https://www.bilibili.com/video/BV1Y7411x7Jg/"]],"尊みを感じて桜井":[["https://www.instagram.com/lapinangelia","https://wpb.shueisha.co.jp/gravure/20221218-118028/"]],"しょこらさぶ":[["https://x.com/Chocolat_cos0","https://www.youtube.com/watch?v=LN1lHuPTze4"],["https://www.instagram.com/chocolatcos0","https://www.youtube.com/watch?v=LN1lHuPTze4"],["https://www.youtube.com/channel/UCIs0RjJkbzlRJk4b1AKRh7w","https://www.youtube.com/watch?v=LN1lHuPTze4"]],"水淼Aqua":[["https://x.com/aqua_cosplay","https://linktr.ee/aqua0728"],["https://www.instagram.com/shuimiaoaqua","https://linktr.ee/aqua0728"]],"レイラ":[["https://www.instagram.com/mishirudo","https://www.youtube.com/channel/UCZ1QycG7txph-pwBvYw-u1w"],["https://www.youtube.com/channel/UCZ1QycG7txph-pwBvYw-u1w","https://www.youtube.com/channel/UCZ1QycG7txph-pwBvYw-u1w"]],"YUKO喵_":[["https://space.bilibili.com/2748651","https://www.bilibili.com/video/BV1MiA3zuEH2/"]],"翊Yoko":[["https://space.bilibili.com/5988102","https://www.bilibili.com/video/BV1QT6wBoE2K/"],["https://www.instagram.com/iyoko_cos","https://x.com/_iYoko_"]],"千阳":[["https://x.com/tokio0131","https://lit.link/chiyo0131"],["https://www.instagram.com/chiyoalbum","https://lit.link/chiyo0131"],["https://www.tiktok.com/@tokio0131","https://lit.link/chiyo0131"],["https://www.xiaohongshu.com/user/profile/5a76aae74eacab12b8a76992","https://lit.link/chiyo0131"],["https://www.youtube.com/@chiyocos0131","https://lit.link/chiyo0131"]],"あまに":[["https://www.instagram.com/amani_cos","https://solis.fun/talent/%E3%81%82%E3%81%BE%E3%81%AB"],["https://www.tiktok.com/@kujoamani","https://solis.fun/talent/%E3%81%82%E3%81%BE%E3%81%AB"]],"篠崎こころ":[["https://x.com/kokoro777pp","https://ppe.jp/talent/kokoro-shinozaki/"],["https://www.instagram.com/kokoro777pp","https://ppe.jp/talent/kokoro-shinozaki/"],["https://www.tiktok.com/@kokoro777ppe","https://ppe.jp/talent/kokoro-shinozaki/"]],"篠原みなみ":[["https://x.com/snhr_minami","https://ppe.jp/talent/minami-shinohara/"],["https://www.youtube.com/c/%E7%AF%A0%E5%8E%9F%E3%81%BF%E3%81%AA%E3%81%BF","https://ppe.jp/talent/minami-shinohara/"],["https://www.tiktok.com/@snhr_minami","https://ppe.jp/talent/minami-shinohara/"]],"南あみ":[["https://x.com/amichan_0907","https://ppe.jp/talent/minami_ami/"],["https://www.instagram.com/amichan0907","https://ppe.jp/talent/minami_ami/"],["https://www.tiktok.com/@amichan_0907","https://ppe.jp/talent/minami_ami/"]],"三田のえ":[["https://x.com/mitanoe_tan","https://ppe.jp/talent/mitanoe/"],["https://www.instagram.com/mitanoe_tan","https://ppe.jp/talent/mitanoe/"],["https://www.youtube.com/@mitanoe_tan","https://ppe.jp/talent/mitanoe/"]],"高見奈央":[["https://x.com/nao_takami1128","https://ppe.jp/talent/nao-takami/"],["https://www.instagram.com/nao_takami1128","https://ppe.jp/talent/nao-takami/"],["https://www.youtube.com/@user-vj5zp8yu5r","https://ppe.jp/talent/nao-takami/"],["https://www.tiktok.com/@nao_takami1128","https://ppe.jp/talent/nao-takami/"]],"吉田早希":[["https://x.com/yoshida_saki","https://ppe.jp/talent/saki-yoshida/"],["https://www.instagram.com/mt_yoshida","https://ppe.jp/talent/saki-yoshida/"]],"東雲うみ":[["https://x.com/sinonome_umi","https://ppe.jp/talent/umi-shinonome/"],["https://www.instagram.com/umi_portrait","https://ppe.jp/talent/umi-shinonome/"],["https://www.youtube.com/channel/UCLnac6g3R8YcGOisZxsVIpw","https://ppe.jp/talent/umi-shinonome/"],["https://www.tiktok.com/@shinonome_umi","https://ppe.jp/talent/umi-shinonome/"]],"山本栞":[["https://x.com/yamamoto_shio","https://ppe.jp/talent/yamamoto_shiori/"],["https://www.instagram.com/yamamoto__shiori","https://ppe.jp/talent/yamamoto_shiori/"],["https://www.tiktok.com/@yamamoto__shiori","https://ppe.jp/talent/yamamoto_shiori/"]]};
+const checkedSocials={"えなこ":[["https://x.com/enako_cos","https://ppe.jp/talent/enako/"],["https://www.instagram.com/enakorin","https://ppe.jp/talent/enako/"],["https://www.tiktok.com/@enako_cos","https://ppe.jp/talent/enako/"],["https://www.youtube.com/channel/UCrUdiKv9LERZmG_MKh63Xgg","https://ppe.jp/talent/enako/"]],"伊織もえ":[["https://x.com/iorimoe_five","https://www.interfm.co.jp/dj/dj-detail/194"],["https://www.instagram.com/moe_five","https://www.interfm.co.jp/dj/dj-detail/194"],["https://www.tiktok.com/@iorimoe_five","https://magazine.yanmaga.jp/gravure/bn/2024ymxxx.html"]],"月海つくね":[["https://www.instagram.com/xaiabp","https://prtimes.jp/main/html/rd/p/000006055.000018131.html"],["https://www.tiktok.com/@xaiabp","https://lit.link/tsukunetsukimi"],["https://www.youtube.com/channel/UCZhAVtzwGrxpeXKTqavqJTg","https://lit.link/tsukunetsukimi"]],"KITARO 绮太郎":[["https://x.com/kitaro_cos","https://ppe.jp/talent/kitaro/"],["https://www.instagram.com/kitaro_cos","https://ppe.jp/talent/kitaro/"],["https://www.tiktok.com/@kitaro_cos","https://ppe.jp/talent/kitaro/"],["https://weibo.com/u/1923024604","https://ppe.jp/talent/kitaro/"],["https://space.bilibili.com/2075682","https://www.bilibili.com/video/BV1Y7411x7Jg/"]],"尊みを感じて桜井":[["https://www.instagram.com/lapinangelia","https://wpb.shueisha.co.jp/gravure/20221218-118028/"]],"しょこらさぶ":[["https://x.com/Chocolat_cos0","https://www.youtube.com/watch?v=LN1lHuPTze4"],["https://www.instagram.com/chocolatcos0","https://www.youtube.com/watch?v=LN1lHuPTze4"],["https://www.youtube.com/channel/UCIs0RjJkbzlRJk4b1AKRh7w","https://www.youtube.com/watch?v=LN1lHuPTze4"]],"水淼Aqua":[["https://x.com/aqua_cosplay","https://linktr.ee/aqua0728"],["https://www.instagram.com/shuimiaoaqua","https://linktr.ee/aqua0728"],["https://x.com/aqua28551264","https://x.com/aqua28551264"]],"レイラ":[["https://www.instagram.com/mishirudo","https://www.youtube.com/channel/UCZ1QycG7txph-pwBvYw-u1w"],["https://www.youtube.com/channel/UCZ1QycG7txph-pwBvYw-u1w","https://www.youtube.com/channel/UCZ1QycG7txph-pwBvYw-u1w"]],"YUKO喵_":[["https://space.bilibili.com/2748651","https://www.bilibili.com/video/BV1MiA3zuEH2/"]],"翊Yoko":[["https://space.bilibili.com/5988102","https://www.bilibili.com/video/BV1QT6wBoE2K/"],["https://www.instagram.com/iyoko_cos","https://x.com/_iYoko_"]],"千阳":[["https://x.com/tokio0131","https://lit.link/chiyo0131"],["https://www.instagram.com/chiyoalbum","https://lit.link/chiyo0131"],["https://www.tiktok.com/@tokio0131","https://lit.link/chiyo0131"],["https://www.xiaohongshu.com/user/profile/5a76aae74eacab12b8a76992","https://lit.link/chiyo0131"],["https://www.youtube.com/@chiyocos0131","https://lit.link/chiyo0131"]],"あまに":[["https://www.instagram.com/amani_cos","https://solis.fun/talent/%E3%81%82%E3%81%BE%E3%81%AB"],["https://www.tiktok.com/@kujoamani","https://solis.fun/talent/%E3%81%82%E3%81%BE%E3%81%AB"]],"篠崎こころ":[["https://x.com/kokoro777pp","https://ppe.jp/talent/kokoro-shinozaki/"],["https://www.instagram.com/kokoro777pp","https://ppe.jp/talent/kokoro-shinozaki/"],["https://www.tiktok.com/@kokoro777ppe","https://ppe.jp/talent/kokoro-shinozaki/"]],"篠原みなみ":[["https://x.com/snhr_minami","https://ppe.jp/talent/minami-shinohara/"],["https://www.youtube.com/c/%E7%AF%A0%E5%8E%9F%E3%81%BF%E3%81%AA%E3%81%BF","https://ppe.jp/talent/minami-shinohara/"],["https://www.tiktok.com/@snhr_minami","https://ppe.jp/talent/minami-shinohara/"]],"南あみ":[["https://x.com/amichan_0907","https://ppe.jp/talent/minami_ami/"],["https://www.instagram.com/amichan0907","https://ppe.jp/talent/minami_ami/"],["https://www.tiktok.com/@amichan_0907","https://ppe.jp/talent/minami_ami/"]],"三田のえ":[["https://x.com/mitanoe_tan","https://ppe.jp/talent/mitanoe/"],["https://www.instagram.com/mitanoe_tan","https://ppe.jp/talent/mitanoe/"],["https://www.youtube.com/@mitanoe_tan","https://ppe.jp/talent/mitanoe/"]],"高見奈央":[["https://x.com/nao_takami1128","https://ppe.jp/talent/nao-takami/"],["https://www.instagram.com/nao_takami1128","https://ppe.jp/talent/nao-takami/"],["https://www.youtube.com/@user-vj5zp8yu5r","https://ppe.jp/talent/nao-takami/"],["https://www.tiktok.com/@nao_takami1128","https://ppe.jp/talent/nao-takami/"]],"吉田早希":[["https://x.com/yoshida_saki","https://ppe.jp/talent/saki-yoshida/"],["https://www.instagram.com/mt_yoshida","https://ppe.jp/talent/saki-yoshida/"]],"東雲うみ":[["https://x.com/sinonome_umi","https://ppe.jp/talent/umi-shinonome/"],["https://www.instagram.com/umi_portrait","https://ppe.jp/talent/umi-shinonome/"],["https://www.youtube.com/channel/UCLnac6g3R8YcGOisZxsVIpw","https://ppe.jp/talent/umi-shinonome/"],["https://www.tiktok.com/@shinonome_umi","https://ppe.jp/talent/umi-shinonome/"]],"山本栞":[["https://x.com/yamamoto_shio","https://ppe.jp/talent/yamamoto_shiori/"],["https://www.instagram.com/yamamoto__shiori","https://ppe.jp/talent/yamamoto_shiori/"],["https://www.tiktok.com/@yamamoto__shiori","https://ppe.jp/talent/yamamoto_shiori/"]]};
 const metadataKeys=e=>String(e||"").normalize("NFKC").toLowerCase().replace(/[\s·・_]/g,"");
 const personAliases={
  "箱ネコ":"箱猫","箱ねこ":"箱猫","箱貓":"箱猫","きたろう":"KITARO 绮太郎","綺太郎":"KITARO 绮太郎","Kitaro":"KITARO 绮太郎","Kitaro_綺太郎":"KITARO 绮太郎","Aqua水淼":"水淼Aqua","水淼-Aqua":"水淼Aqua","しょこら":"しょこらさぶ"
@@ -1391,7 +1433,7 @@ function indexProfiles(){
    profiles.get(k).events.push(row);byProfileEvent.set(row.e.id,k);
   }
  }
- for(const [name,url] of watch){
+ for(const [name,url] of directoryProfiles){
   const base=keyForPerson(name),h=handleName(url).toLowerCase();
   const resolved=profiles.get(base)||profiles.get(base+"~"+h);
   if(resolved){resolved.watchLink=url;continue}
@@ -1419,7 +1461,7 @@ function profileLink(name,e,opt={}){
 }
 function openProfile(key,{push=true,scroll=true,fromList=false}={}){
  if(!indexProfiles().has(key))return false;
- if(activeProfile!==key)profileDay="";
+ if(fromList||activeProfile!==key)profileDay=fromList?get("cos-date").value:"";
  activeProfile=key;profileOpen=true;fieldView("coser");
  if(push&&keyedHash()!==key)history.pushState(null,"",personHash(key));
  if(get("booth-dialog").open)get("booth-dialog").close();
@@ -1438,7 +1480,7 @@ function closeInlineProfile({clearHash=true,focus=true}={}){
 }
 function profilePlaceLink(p,e,d){
  const name=p.type==="企业展台"?mapName(p)+" · #"+p.booth:mapName(p);
- if(p.hall==="circle")return el("strong",name);
+ if(p.hall==="circle")return e.reference?.startsWith("https://comicmarket-labo.com/c109/")?external(name,e.reference):el("strong",name);
  const a=el("a",name);a.href=p.type==="公开拍摄区"?"#cos-areas":"#"+p.id;
  a.addEventListener("click",ev=>{
   if(ev.ctrlKey||ev.metaKey||ev.shiftKey||ev.altKey)return;
@@ -1447,23 +1489,29 @@ function profilePlaceLink(p,e,d){
   focusSearchEntry({p,e,kind:"角色"}); 
  });return a;
 }
+const recentPublicAvatars=Object.freeze({"natsuko233":["https://pbs.twimg.com/profile_images/2052327216743362560/bhMoji7i_400x400.jpg","https://x.com/Natsuko233"],"t_cos_214":["https://pbs.twimg.com/profile_images/1943040581162135552/5jRogctC_400x400.jpg","https://x.com/t_cos_214"],"nekopikou":["https://pbs.twimg.com/profile_images/2018267464233353216/fpsArrCs_400x400.jpg","https://x.com/NekoPikoU"],"3mime_":["https://pbs.twimg.com/profile_images/1490735329082372096/L6IrMWnt_400x400.jpg","https://x.com/3MimE_"],"hayasemiru":["https://pbs.twimg.com/profile_images/2087466291116605440/sTPLX4XG_400x400.jpg","https://x.com/hayasemiru"],"tohka_cos":["https://pbs.twimg.com/profile_images/2039176138279542784/Pnl2VPj1_400x400.jpg","https://x.com/Tohka_cos"],"tennensui_cos":["https://pbs.twimg.com/profile_images/1925121141557088256/ListF4Ik_400x400.jpg","https://x.com/tennensui_cos"],"nagomitei_chu3":["https://pbs.twimg.com/profile_images/2035179337432145920/u4Xe39Ft_400x400.jpg","https://x.com/nagomitei_chu3"],"minaseairi_cos":["https://pbs.twimg.com/profile_images/1690353860798554114/i6_yXSZ2_400x400.jpg","https://x.com/minaseairi_cos"],"akanacos710":["https://pbs.twimg.com/profile_images/2083862752653918208/DaBoFxFM_400x400.jpg","https://x.com/akanacos710"],"lilium725":["https://pbs.twimg.com/profile_images/1688812421887229952/O0BxXlR5_400x400.jpg","https://x.com/Lilium725"],"glico_happy":["https://pbs.twimg.com/profile_images/1739421160763494400/-VqIj3al_400x400.jpg","https://x.com/Glico_happy"],"banbanko_":["https://pbs.twimg.com/profile_images/1780617507281502208/o9EYzkY8_400x400.jpg","https://x.com/Banbanko_"],"kaneko_coser":["https://pbs.twimg.com/profile_images/1908413302272909313/FyogNjHi_400x400.jpg","https://x.com/kaneko_coser"],"chanbaekkailu1":["https://pbs.twimg.com/profile_images/1809266437678415872/RfoVlwQ4_mini.jpg","https://x.com/chanbaekkailu1"]});
+function newDirectoryPortrait(x){
+ for(const a of accountsFor(x)){const key=handleName(a.url).toLowerCase(),img=a.label==="X"&&Object.hasOwn(recentPublicAvatars,key)?recentPublicAvatars[key]:null;if(img)return {url:img[0],label:displayPerson(x.name)+" · X 头像",credit:img[1]};}
+ return null;
+}
 function publishedPortrait(x){
- const pics=x.events.map(r=>portraitInfo(r.e)).filter(Boolean);return pics.find(p=>p.box||!/头像/.test(p.label))||pics[0]||(x.name==="しょこらさぶ"?{url:"https://peta.co.jp/wp-content/uploads/2023/09/%E3%81%97%E3%82%87%E3%81%93%E3%82%89%E3%83%AC%E3%82%BF%E3%83%83%E3%83%81%E6%B8%88%E3%81%BF%EF%BC%93-scaled-e1695818190121.jpeg",label:"しょこらさぶ · ぺた株式会社公开肖像",credit:"https://peta.co.jp/talent/chocolat/"}:x.name==="KITARO 绮太郎"?{url:"https://ppe.jp/wp-content/uploads/2024/12/kitaro.jpg",label:"KITARO 绮太郎 · PP EnterPrise 公开肖像",credit:"https://ppe.jp/talent/kitaro/"}:null);
+ const pics=x.events.map(r=>portraitInfo(r.e)).filter(Boolean);return pics.find(p=>p.box||!/头像/.test(p.label))||pics[0]||newDirectoryPortrait(x)||(x.name==="しょこらさぶ"?{url:"https://peta.co.jp/wp-content/uploads/2023/09/%E3%81%97%E3%82%87%E3%81%93%E3%82%89%E3%83%AC%E3%82%BF%E3%83%83%E3%83%81%E6%B8%88%E3%81%BF%EF%BC%93-scaled-e1695818190121.jpeg",label:"しょこらさぶ · ぺた株式会社公开肖像",credit:"https://peta.co.jp/talent/chocolat/"}:x.name==="KITARO 绮太郎"?{url:"https://ppe.jp/wp-content/uploads/2024/12/kitaro.jpg",label:"KITARO 绮太郎 · PP EnterPrise 公开肖像",credit:"https://ppe.jp/talent/kitaro/"}:null);
 }
 function eventPanel(p,e,d,{embedded=false}={}){
  const card=el("article",undefined,"profile-event");
- const label=p.type==="个人出展"?"同人摊位":p.type==="企业展台"?"企业出演":"公开摄影区";
+ const label=p.type==="个人出展"?(["作品寄售","摊位帮手"].includes(e.character)?e.character:"同人摊位"):p.type==="企业展台"?"企业出演":"公开摄影区";
  card.append(el("span",label,"badge"),embedded?el("strong",mapName(p)+(p.booth?" · #"+p.booth:"")):profilePlaceLink(p,e,d));
  if(p.type==="企业展台"||p.type==="公开拍摄区")card.append(el("p",zones[p.hall]||"","muted"));
  else if(p.hall==="circle")card.append(el("p",p.booth?"摊位 "+p.booth:"摊位待公布","muted"));
  if(e.character&&p.hall!=="circle")card.append(el("p","角色 · "+roleLabel(e),"profile-role"));
  card.append(el("p",e.state==="cancelled"?"已取消":timing(e,d),"status"));
  const notes=visibleEventNotes(e);if(notes)card.append(el("p",notes,"muted"));
- const join=el("div",undefined,"links");if(e.source)join.append(external("出展原公告",e.source));if(e.reference&&e.reference!==e.source)join.append(external("活动／角色来源",e.reference));card.append(join);
+ const join=el("div",undefined,"links");if(e.source)join.append(external("出展原公告",e.source));if(e.reference&&e.reference!==e.source)join.append(external(p.hall==="circle"?"同人目录／配置图":"活动／角色来源",e.reference));card.append(join);
+ if(p.hall==="circle"){const m=el("div",undefined,"profile-circle-menu");m.append(el("strong","お品書き · 摊位刊物清单"));const items=officialCircleMenus(e);if(items.length){const links=el("div",undefined,"links");for(const [label,url] of items)links.append(external(label,url));m.append(links);}else m.append(el("p","完整品书未核实；如有新刊预告，见上方。","muted"));card.append(m);}
  if(e.characterImage){const fig=el("details",undefined,"profile-media");fig.append(el("summary","查看角色参考图"),media(e.characterImage,e.characterImageLabel||"检索用角色参考图"));card.append(fig);}
  return card;
 }
-const xFollowers=Object.freeze({"0603panini":16174,"0910kaeru":107486,"1035_magica":268308,"2ponlove":88483,"3rd_kafkaf":126551,"_echo_11":29184,"_iyoko_":97062,"_lilyur1":62905,"_mumei_r":252122,"_taka_nene21":353641,"_vouyu_":224578,"a_d185a":80291,"aguni__cos":8359,"alice_mocoo":156302,"amane_hina22":155791,"amichan_0907":184814,"angelia_lapin":741535,"aoyanagi_cos":95464,"aqua_cosplay":2057211,"ayanon_usami":49237,"azamiyuko_cos":42182,"c_saltiiice":16964,"chirin_sakura":41569,"chocolat_cos0":901070,"chocolatdayo00":31006,"como_cos":9034,"dyangyi":168872,"enako_cos":2495828,"giju__v":5186,"gyavaaaaa":136325,"hikaru06kon":370118,"iamcherylxx":29273,"iorimoe_five":1587872,"irohautkt_cos":35955,"k1nakom":60753,"kasyou3roshieru":388445,"kikka_cos":531530,"kino_coo0":46660,"kitaro_cos":363251,"kokoro777pp":552422,"kuroha142":169866,"lazulinescent":54850,"mano_n00":199286,"mashironano_":292985,"mima2ko":82623,"mishirudo":181520,"nagai_mayo":194762,"nao_takami1128":84692,"natsume0v0":1311936,"noatan_cos":83113,"nya_cos":180960,"ojigi_chandayo":97021,"ptns_xxx":178982,"raimu_charlotte":216562,"saaya_cosplay":99423,"sakura_oni3":200358,"sakuracyan_":293790,"seika_ruru":427017,"senzu0":304399,"sinonome_umi":1173257,"takomayuyi":2894419,"uchino0212uk":115121,"usagicos":126993,"well__31":40651,"xbb54188m":72189,"kujoamani":134703,"xaiabp":397574,"yumeyua0314":156278,"hakonyanya":234760,"sithle011":707975,"usadango27":-157000,"yukinedaihuku":461,"nam_man3":135035,"udon_chan8":-69800,"yuyuxcos":-173000,"yuko_qwq_":-14900,"squirrelbe1021":24429,"mitanoe_tan":-22000,"yamamoto_shio":-43000,"yoshida_saki":-176000,"snhr_minami":261223,"shikiii_vvv":128177,"nekopikou":-43000,"sayaaaa_owo":168429,"yayo_21200":-57300,"tokio0131":-968700,"suyvvv_":162709});
+const xFollowers=Object.freeze({"0603panini":16174,"0910kaeru":107486,"1035_magica":268308,"2ponlove":88483,"3rd_kafkaf":126551,"_echo_11":29184,"_iyoko_":97062,"_lilyur1":62905,"_mumei_r":252122,"_taka_nene21":353641,"_vouyu_":224578,"a_d185a":80291,"aguni__cos":8359,"alice_mocoo":156302,"amane_hina22":155791,"amichan_0907":184814,"angelia_lapin":741535,"aoyanagi_cos":95464,"aqua_cosplay":2057211,"ayanon_usami":49237,"azamiyuko_cos":42182,"c_saltiiice":16964,"chirin_sakura":41569,"chocolat_cos0":901070,"chocolatdayo00":31006,"como_cos":9034,"dyangyi":168872,"enako_cos":2495828,"giju__v":5186,"gyavaaaaa":136325,"hikaru06kon":370118,"iamcherylxx":29273,"iorimoe_five":1587872,"irohautkt_cos":35955,"k1nakom":60753,"kasyou3roshieru":388445,"kikka_cos":531530,"kino_coo0":46660,"kitaro_cos":363251,"kokoro777pp":552422,"kuroha142":169866,"lazulinescent":54850,"mano_n00":199286,"mashironano_":292985,"mima2ko":82623,"mishirudo":181520,"nagai_mayo":194762,"nao_takami1128":84692,"natsume0v0":1311936,"noatan_cos":83113,"nya_cos":180960,"ojigi_chandayo":97021,"ptns_xxx":178982,"raimu_charlotte":216562,"saaya_cosplay":99423,"sakura_oni3":200358,"sakuracyan_":293790,"seika_ruru":427017,"senzu0":304399,"sinonome_umi":1173257,"takomayuyi":2894419,"uchino0212uk":115121,"usagicos":126993,"well__31":40651,"xbb54188m":72189,"kujoamani":134703,"xaiabp":397574,"yumeyua0314":156278,"hakonyanya":234760,"sithle011":707975,"usadango27":-157000,"yukinedaihuku":461,"nam_man3":135035,"udon_chan8":-69800,"yuyuxcos":-173000,"yuko_qwq_":-14900,"squirrelbe1021":24429,"mitanoe_tan":-22000,"yamamoto_shio":-43000,"yoshida_saki":-176000,"snhr_minami":261223,"shikiii_vvv":128177,"nekopikou":-43000,"sayaaaa_owo":168429,"yayo_21200":-57300,"tokio0131":-968700,"suyvvv_":162709,"lilium725":-1000000,"banbanko_":-552000,"3mime_":-971000,"catxiu233":-261000,"kaneko_coser":-80300,"sakura_gunn":-211000,"se_iram":-24300,"chanbaekkailu1":-2000000,"lunananya":-58300,"_kawayami_":-754000,"komaki_xiaojuan":-246000});
 const fmtFollowerK=new Intl.NumberFormat("en-US",{maximumFractionDigits:1});
 const fmtSmallFollowerK=new Intl.NumberFormat("en-US",{maximumFractionDigits:3});
 function xFollowerSummary(account,showHandle=false){
@@ -1488,7 +1536,7 @@ function paintProfile(x,{pane=get("profile-pane"),preview=null}={}){
  if(koreanName(x.name)){intro.append(external("艺名来源",koreanName(x.name)[3]));}
  else if(alternate&&metadataKeys(alternate)!==metadataKeys(x.name))intro.append(el("p",alternate,"muted"));
  intro.append(addCoserFavorite(x,true));
- intro.append(el("p",x.events.some(r=>r.e.state==="confirmed")?"C109 已有公开出展记录":"C109 暂未确认出展","status"));hero.append(intro);
+ intro.append(el("p",x.events.some(r=>r.e.state==="confirmed"&&r.e.character!=="作品寄售")?"C109 已有公开出展记录":x.events.some(r=>r.e.state==="confirmed"&&r.e.character==="作品寄售")?"C109 已公布作品寄售，本人到场未确认":"C109 暂未确认出展","status"));hero.append(intro);
  const photo=publishedPortrait(x);
  if(photo){const p=portraitMedia(photo);if(photo.credit)p.querySelector("figcaption")?.append(document.createTextNode(" · "),external("来源",photo.credit));p.classList.add("profile-portrait");hero.append(p)}
  pane.append(hero);
@@ -1501,7 +1549,7 @@ function paintProfile(x,{pane=get("profile-pane"),preview=null}={}){
   if(!l.children.length)l.append(el("p","来自已核实的本人公开主页。","muted"));ev.append(l);pane.append(ev);
  }else pane.append(el("p","暂未核实公开账号。","muted"));
  pane.append(el("h4","C109 公开出展 · JST"));
- if(!x.events.length){pane.append(el("p","暂未找到本届公开出展公告。","muted"));return}
+ if(!x.events.length){pane.append(el("p",x.name==="ぐりこ"?"本人 X 简介提到三天参加，尚无核实的摊位、区内时间或活动。":"暂未找到本届公开出展公告。","muted"));return}
  const dates=el("div",undefined,"profile-dates");
  for(const [day,label] of [["","全部"],["29","12/29"],["30","12/30"],["31","12/31"]]){
   const b=button(label,()=>{if(preview)preview.day=day;else profileDay=day;paintProfile(x,{pane,preview});pane.querySelector("[data-profile-day='"+day+"']")?.focus({preventScroll:true})});b.dataset.profileDay=day;b.setAttribute("aria-pressed",String(selectedDay===day));dates.append(b);
@@ -1525,15 +1573,33 @@ function appendPersonRowSummary(link,x){
  if(inDirectory){
   const xAccounts=accountsFor(x).filter(account=>account.label==="X"),stats=xAccounts.map(account=>xFollowerSummary(account,xAccounts.length>1)).filter(Boolean);
   if(stats.length){const strip=el("span",undefined,"profile-x-stats");strip.append(...stats);copy.append(strip);}
-  const sample=x.events.find(r=>r.e.state==="confirmed");
+  const sample=x.events.find(r=>r.e.state==="confirmed"&&directoryEventMatches(r,get("cos-date").value,get("cos-booth").value,get("cos-kind").value));
   if(sample){
    const {p,e}=sample, when=e.dates.length?e.dates.map(d=>"12/"+d).join("、"):"日期待公布";
-   copy.append(el("small",[mapName(p),e.character&&p.hall!=="circle"?chineseRole(e)||e.character:"",when].filter(Boolean).join(" · "),"profile-index-preview"));
+   copy.append(el("small",[p.hall==="circle"&&p.booth?p.booth+" · "+mapName(p):mapName(p),e.character&&p.hall!=="circle"?chineseRole(e)||e.character:"",when].filter(Boolean).join(" · "),"profile-index-preview"));
   }
  }
  link.append(copy);
 }
 const profileNationalities=Object.freeze({
+ "神説kamise":["中国","https://www.inside-games.jp/article/2025/06/05/168086.html",true],
+ "lunana":["中国","https://s.inside-games.jp/article/2024/02/04/152386.html",true],
+ "幼愛Yume":["中国","https://s.inside-games.jp/article/2024/02/04/152386.html",true],
+ "yami":["中国","https://naigaitimes.com/entertainment-news/245330/",true],
+ "半半子 BANBANKO":["中国","https://www.miaomengshe.com/banbanzi/",true],
+ "弥美（Mime）":["中国","https://www.inside-games.jp/article/2021/11/30/135542.html",true],
+ "修修猫ww":["中国","https://xxcosplay.com/zh-CN/artists/moye-787",true],
+ "KANEKO咔喵":["中国","https://miaotuba.com/kanekokamiaokaneko/",true],
+ "桜群 Sakuragun":["中国","https://x.com/sakura_gunn/status/2132380952693547352",true],
+
+ "カイネ（海音）":["马来西亚","https://cos.guide/i/kaineee170",false],
+ "Umimi海み":["中国","https://x.com/Umimiii030",true],
+ "大大卷卷小卷":["中国","https://x.com/komaki_xiaojuan",true],
+ "癒守ゆも":["日本","https://x.com/0__ymxx",true],
+ "花崎Makura":["中国","https://x.com/hanasakimakura",true],
+ "Natsuko夏夏子":["中国","https://x.com/Natsuko233",true],
+
+ "百合欧皇子":["中国","https://www.youtube.com/@Lilium725",true],
  "えなこ":["日本","https://www.instagram.com/enakorin/"],
  "Aguni":["日本","https://x.com/aguni__cos"],
  "しょこらさぶ":["日本","https://www.hoyolab.com/creatorCollection/10097657"],
@@ -1610,13 +1676,36 @@ function topFollowerCount(x){
  const numbers=accountsFor(x).filter(a=>a.label==="X").map(a=>xFollowers[handleName(a.url).toLowerCase()]).filter(n=>Number.isInteger(n)).map(Math.abs);
  return numbers.length?Math.max(...numbers):-1;
 }
+function boothFilterClass(p){return p.type==="企业展台"&&p.booth?"corporate":p.hall==="circle"&&p.booth?"circle":"";}
+function directoryBoothLabel(p){return p.hall==="circle"?p.booth+" · "+mapName(p):(zones[p.hall]||"")+" #"+p.booth+" · "+mapName(p);}
+function directoryEventMatches({p,e},day,booth,kind=""){
+ if(!day&&!booth&&!kind)return true;
+ return e.state==="confirmed"&&(!day||e.dates.includes(day))&&(!kind||boothFilterClass(p)===kind)&&(!booth||(boothFilterClass(p)&&p.id===booth));
+}
+function refreshDirectoryBooths(select,all,day,kind){
+ const old=select.value,group=new Map();
+ select.replaceChildren(el("option","全部同人摊位"));select.options[0].value="";
+ select.closest("label").hidden=kind==="corporate";
+ if(kind==="corporate")return "";
+ for(const x of all)for(const row of x.events){
+  const {p}=row;
+  if(boothFilterClass(p)!=="circle"||row.e.state!=="confirmed"||!directoryEventMatches(row,day,"","circle"))continue;
+  const item=group.get(p.id)||{label:directoryBoothLabel(p),people:new Set()};
+  item.people.add(displayPerson(x.name));group.set(p.id,item);
+ }
+ for(const [id,item] of [...group].sort((a,b)=>a[1].label.localeCompare(b[1].label,"ja",{numeric:true}))){
+  const o=el("option",item.label+" · "+[...item.people].join("、"));o.value=id;select.append(o);
+ }
+ if([...select.options].some(o=>o.value===old))select.value=old;
+ return select.value;
+}
 function paintPeople(){
  const all=indexProfiles(),root=get("person-list"),pick=get("profile-picker"),q=fold(get("profile-search").value),mode=get("cos-sort").value;
- const allRows=[...all.values()],popularity=new Map(),countryPicker=get("cos-country");refreshNationalityOptions(countryPicker,allRows);const country=countryPicker.value;
+ const allRows=[...all.values()],popularity=new Map(),countryPicker=get("cos-country");refreshNationalityOptions(countryPicker,allRows);const country=countryPicker.value,day=get("cos-date").value,kind=get("cos-kind").value,booth=refreshDirectoryBooths(get("cos-booth"),allRows,day,kind);
  if(mode==="popularity")for(const x of allRows)popularity.set(x.key,topFollowerCount(x));
  const totals=[...popularity.values()].filter(n=>n>=0).sort((a,b)=>b-a),ranks=new Map();
  for(const [i,n] of totals.entries())if(!ranks.has(n))ranks.set(n,i+1);
- const rows=allRows.filter(x=>(!country||(nationalityFor(x)?.[0]||"unknown")===country)&&(!q||rankSearch(q,normalizedTerms(x.name,personMeta(x.name).flatMap(aliases),accountsFor(x).map(a=>handleName(a.url)))))).sort((a,b)=>{
+ const rows=allRows.filter(x=>(!day&&!booth&&!kind||x.events.some(r=>directoryEventMatches(r,day,booth,kind)))&&(!country||(nationalityFor(x)?.[0]||"unknown")===country)&&(!q||rankSearch(q,normalizedTerms(x.name,personMeta(x.name).flatMap(aliases),accountsFor(x).map(a=>handleName(a.url)))))).sort((a,b)=>{
   if(mode==="popularity"){const delta=popularity.get(b.key)-popularity.get(a.key);if(delta)return delta;}
   const ev=x=>({...x.events[0]?.e,coser:x.name,profile:x.watchLink||x.events[0]?.e.profile});
   return sortKeys(personKeys(ev(a)),personKeys(ev(b)),mode)||azOrder.compare(a.name,b.name);
@@ -1660,6 +1749,7 @@ function initSearchControls(){
  s.addEventListener("blur",()=>setTimeout(()=>{if(!get("search-box").contains(document.activeElement))closeSuggestions()},160));
  for(const id of ["booth-sort","cos-sort"]){const n=get(id);try{const v=localStorage.getItem("c109-"+id);if([...n.options].some(x=>x.value===v))n.value=v}catch{}n.addEventListener("change",()=>{try{localStorage.setItem("c109-"+id,n.value)}catch{}render();});}
  get("profile-search").addEventListener("input",paintPeople);get("cos-country").addEventListener("change",paintPeople);
+ for(const id of ["cos-date","cos-booth","cos-kind"])get(id).addEventListener("change",()=>{profileDay=get("cos-date").value;profileOpen=false;if(keyedHash())history.replaceState(null,"","#person-index");paintPeople();});
  get("profile-picker").addEventListener("change",e=>{if(e.target.value)openProfile(e.target.value);});
 }
 
@@ -1814,7 +1904,7 @@ function paintFavorites(){
 function fieldView(mode,{close=true,destination=location.hash}={}){
  if(!["booths","detail","map","coser","saved","about"].includes(mode))return;
  document.body.dataset.fieldView=mode;
- const mapMode=destination==="#cos-areas"?"cos":"expo";document.body.dataset.mapView=mapMode;
+ const mapMode=destination==="#cos-areas"?"cos":destination==="#circle-map"?"circle":"expo";document.body.dataset.mapView=mapMode;
  for(const a of document.querySelectorAll("[data-map-tab]"))a.setAttribute("aria-current",String(a.dataset.mapTab===mapMode));
  get("about").hidden=mode!=="about";
  for(const a of get("field-nav").querySelectorAll("[data-field-link]"))a.setAttribute("aria-current",String(a.dataset.fieldLink===(mode==="detail"?"booths":mode)));
@@ -1823,7 +1913,7 @@ function fieldView(mode,{close=true,destination=location.hash}={}){
 function fieldHash(){
  const id=location.hash.slice(1);
  if(/^coser=/.test(id)||id==="person-index")return "coser";
- if(id==="expo-map"||id==="cos-areas")return "map";
+ if(id==="expo-map"||id==="cos-areas"||id==="circle-map")return "map";
  if(id==="favorites")return "saved";
  if(id==="about")return "about";
  return !id?"map":id==="browse"?"booths":"detail";
