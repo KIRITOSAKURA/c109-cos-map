@@ -287,6 +287,56 @@ button,select,input{font:inherit;color:inherit;background:#252943;border:1px sol
  .profile-index-row > img{display:none}
  #booth-sheet .quick-grid{grid-template-columns:repeat(auto-fill,minmax(min(145px,100%),1fr))}
 }
+
+/* Ice-blue field guide. Layout and controls remain independent of the palette. */
+:root{color-scheme:light;--bg:#eaf1f7;--panel:#fbfdff;--ink:#142b42;--muted:#4d6379;--line:#a9becf;--mint:#19577e;--pink:#9b2341;--accent:#194d72;--silver:#dce8f2;--ice:#f1f7fb;--rail:#a32b45}
+body{background:radial-gradient(ellipse at 90% 0%,#d2e3f2 0,transparent 48rem),var(--bg);color:var(--ink)}
+header{position:relative;isolation:isolate;background:linear-gradient(112deg,#101e30 12%,#203c58 67%,#3f6581);border-bottom:3px solid #abc7dd;color:#f3f9ff;overflow:hidden}
+header::before{content:"";position:absolute;z-index:-1;inset:0 0 0 auto;width:48%;background:linear-gradient(135deg,transparent 34%,#adcfe846 34%,#adcfe846 35%,#9ac3e516 35%,#9ac3e516 69%,#ddeeff46 69%,#ddeeff46 70%,transparent 70%),repeating-linear-gradient(0deg,transparent 0 26px,#d4ebff12 27px 28px);pointer-events:none}
+header h1{color:#f3f9ff;letter-spacing:-.025em}
+header>div>div:first-child{color:#c6e0f6;letter-spacing:.09em;font-weight:700}
+header>div>div:first-child::before{content:"";display:inline-block;width:14px;height:3px;margin-right:.55rem;background:#f394a4;vertical-align:middle}
+header .muted,header .site-social span{color:#d0e4f3}
+header .site-social a{background:#233d57;color:#f4f9ff;border-color:#81a4be}
+header .site-social a:hover,header .site-social a:focus-visible{background:#375a76;border-color:#b7d7ec}
+.panel,.profile-directory,.profile-pane,.favorite-row{background:var(--panel);border-color:var(--line);box-shadow:0 4px 16px #1b3b5610}
+.panel>h2::before{content:"";display:inline-block;width:3px;height:1em;margin-right:.5em;background:linear-gradient(#5585ab 0 67%,var(--rail) 67%);vertical-align:-.10em;border-radius:1px}
+button,select,input{background:var(--ice);color:var(--ink);border-color:#8da9bf}
+button:hover:not(:disabled),button[aria-pressed=true],.day-switch button[aria-pressed=true],.sheet-days button[aria-pressed=true],.tabs button[aria-selected=true],.area-picks button[aria-pressed=true],.profile-dates button[aria-pressed=true]{background:var(--accent);color:#fff;border-color:var(--accent)}
+:focus-visible{outline-color:#a42b46}
+.day-switch button{background:#f5faff;border-color:#97b3c9;color:#234967}
+.tabs,.map,.search-results,.quick-images :is(img,svg),.quick-images .quick-character,.profile-index-row img,.profile-portrait img{background:var(--silver);border-color:var(--line)}
+.search-results,.media,.map-group,.map .zone,.quick-cos{background:var(--panel);color:var(--ink);border-color:var(--line)}
+.zone{background:var(--ice)}
+.search-suggestion:hover,.search-suggestion[aria-selected=true],.profile-index-row[aria-current=true]{background:#dfedf8;border-color:#527da1}
+.badge,.watch-unknown{background:#e0edf8;color:#264c6c}
+.status,.quick-copy .quick-time{color:var(--pink)}
+.quick-copy :is(strong,span,.profile-inline-link,.quick-role-name){color:var(--ink)}
+.quick-copy .quick-role-jp{color:var(--muted)}
+.quick-detail-link,.field-map-jumps a,.field-back{background:#e7f1fa;color:#16476c;border-color:#8aaec7}
+.catalog-choice .booth-number{background:var(--accent);color:white}
+.catalog-choice[aria-pressed=true] :is(.name,small,.booth-number,.count){color:#fff}
+.catalog-choice[aria-pressed=true] .badge{background:#e8f3fb;color:#1b4262}
+.favorite-toggle,.catalog-row .favorite-toggle{color:var(--pink)}
+.favorite-toggle[aria-pressed=true]{color:#fff;background:var(--pink);border-color:var(--pink)}
+.map-panel .floor-window,.area-frame{background:#e6eff8}
+.map-panel .floor-outline{fill:#f9fcff;stroke:#7c9ab5}
+.map-panel .floor-shape{fill:#c9dcea}
+.map-panel .floor-label{fill:#2b455c}
+.map-panel .floor .floor-pin:not(.has-details):not(.has-watch){color:#43617b}
+.map-panel .floor .floor-pin.has-details{color:#145d87}
+.map-panel .floor .floor-pin.has-watch{color:#922341}
+.map-panel .floor .floor-pin .pin-label{background:#f8fcff;border-color:#9ab3c9;box-shadow:0 0 0 1px #a0b9cc55}
+.map-panel .floor .floor-pin[aria-pressed=true] .pin-label{background:#a02440;color:#fff;border-color:#861b33}
+.map-panel .floor .floor-pin[aria-pressed=true]::before{background:#a02440}
+#booth-dialog{background:var(--panel);color:var(--ink);border-color:#789bb6;box-shadow:0 16px 50px #17294944}
+#booth-dialog::backdrop{background:#142c4a62}
+.sheet-head{background:#e6f0f8;color:var(--ink);border-bottom:1px solid #9ab4c9}
+.field-nav{background:#f9fcff;border-color:#90a9c0}
+.field-nav a{color:#3e5d78}
+.field-nav a[aria-current=true]{background:#dce9f5;color:#7f1d39;box-shadow:inset 0 -2px #a32b45}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important}}
+.quick-images,.map-group .zone:has(.fine-map){background:var(--silver)}.fine-map button{background:var(--ice);color:var(--ink)}.fine-map button[aria-pressed=true],.tabs button[aria-selected=true] .tab-count{color:white}.fine-map button[aria-pressed=true]{background:var(--accent)}
 </style></head><body>
 <header><div><div>COMIC MARKET 109 · 东京国际展示场</div><h1>C109 COS 摄影情报</h1><p>2026 年 12 月 29–31 日 · 日本时间 JST</p><p class="muted">企业区 10:30–17:00，31 日至 16:00 · <span id="checked" aria-live="polite">正在加载</span></p><nav class="site-social" aria-label="站主社交主页"><span>站主账号</span><a href="https://xhslink.com/o/7oXk0toyIor" target="_blank" rel="noopener noreferrer">小红书</a><a href="https://bili2233.cn/Y7owx1a" target="_blank" rel="noopener noreferrer">B 站</a><a href="https://x.com/SAOKIRITOSAKURA" target="_blank" rel="noopener noreferrer">X</a></nav></div></header><main>
 <nav class="day-switch" id="day-switch" aria-label="选择展会日期"></nav><div class="filters"><label class="old-day" hidden>日期 <select id="day"><option value="">全部</option><option>29</option><option>30</option><option>31</option></select></label><label>类别 <select id="type"><option value="">全部</option><option>企业展台</option><option>公开拍摄区</option><option>待核实</option></select></label><label>展馆 <select id="hall"><option value="">全部</option><optgroup label="西展示栋"><option value="west">西馆全部</option><option value="west3">西 3 馆</option><option value="west4">西 4 馆</option><option value="west34">西 3／4 馆区（待定）</option></optgroup><optgroup label="南展示栋"><option value="south">南馆全部</option><option value="south3">南 3 馆</option><option value="south4">南 4 馆</option><option value="south34">南 3／4 馆区（待定）</option></optgroup><option value="east">东馆</option><option value="other">屋顶、庭园及公园</option></select></label><label>展台内容 <select id="perk"><option value="">全部</option><option value="cos">COS 出演</option><option value="free">无料（含任务领取）</option><option value="photo">合照（含拍立得）</option><option value="instant">现场拍立得</option><option value="event">现场活动</option><option value="purchase">购买特典</option></select></label></div><div id="search-box">
