@@ -245,7 +245,8 @@ button,select,input{font:inherit;color:inherit;background:#252943;border:1px sol
  body[data-sheet-open=true] #expo-map .precise-map{position:fixed;inset:0 0 auto;z-index:38;height:calc(50dvh - var(--field-bar));margin:0;padding:6px 8px 8px;background:var(--bg);display:grid;grid-template-rows:auto auto minmax(0,1fr);align-content:stretch}
  body[data-sheet-open=true] #expo-map .map-tabs{grid-row:1}
  body[data-sheet-open=true] #expo-map .floor-tooltip{grid-row:2;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
- body[data-sheet-open=true] #expo-map .floor-window{grid-row:3;max-height:none;min-height:0}
+ body[data-sheet-open=true] #expo-map .floor-window{grid-row:3;max-height:none;min-height:0;height:100%}
+ body[data-sheet-open=true] #expo-map .precise-map>.floor-legend,body[data-sheet-open=true] #expo-map .precise-map>.floor-hint{display:none}
  
  .map-tabs{margin:4px 0;gap:4px}.map-tabs button{padding:4px 7px;min-height:36px;font-size:.79rem}
  .floor-tooltip{margin:.15rem 0;font-size:.8rem}.floor-hint{display:none}
@@ -706,6 +707,29 @@ body:not([data-field-view="lookup"]) #lookup,body[data-field-view="lookup"] main
 #expo-map .floor-hint{display:block;margin:.42rem 0 .05rem;color:var(--expo-muted);font-size:.8rem}
 @media(min-width:1120px){#expo-map .expo-layout{grid-template-columns:minmax(0,1fr) minmax(235px,28%)}#expo-map .expo-rail{max-height:clamp(420px,72dvh,880px);overflow:auto;scrollbar-color:#7899b4 #edf4fa}#expo-map .expo-rail .quick-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){#expo-map{padding:10px}#expo-map .precise-map{padding:.42rem}#expo-map .expo-head{padding-bottom:.55rem}#expo-map .expo-tools button{min-height:44px}#expo-map .floor{width:calc(max(730px,100%) * var(--map-zoom,1))}#expo-map .floor.south{width:calc(max(600px,100%) * var(--map-zoom,1))}#expo-map .floor-window{max-height:min(62dvh,560px)}#expo-map .expo-rail{padding:.65rem}}
+/* Enterprise atlas shares the compact tile language of the booth lookup. */
+:root{--enterprise-plain:#83b6d6;--enterprise-cos:#ad2349;--enterprise-event:#7342a3}
+#expo-map .floor-window{position:relative;height:clamp(350px,61dvh,720px);overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none}
+#expo-map .floor-window[data-dragging=true]{cursor:grabbing}
+#expo-map .floor-window .floor{position:absolute;inset:0 auto auto 0;margin:0;min-width:0}
+#expo-map .floor-outline{fill:#fff;stroke:#829db6}
+#expo-map .floor-shape{fill:#e2ebf3}
+#expo-map .floor-label{fill:#456684}
+#expo-map .floor-legend i,#expo-map .floor .floor-pin::before{border-radius:2px;background:var(--pin-fill,var(--enterprise-plain))}
+#expo-map .floor .floor-pin::before{width:10px;height:8px}
+#expo-map .floor-window[data-overview=true] .floor .floor-pin{width:12px;height:12px;min-width:12px;min-height:12px}
+#expo-map .floor-window[data-overview=true] .floor .floor-pin::before{width:6px;height:5px}
+#expo-map .floor-window[data-overview=true] .floor .floor-pin[data-feature]:not([data-feature=plain])::before{width:8px;height:7px}
+#expo-map .floor-window[data-overview=true] .floor-pin .pin-label{visibility:hidden}
+#expo-map .floor-window[data-overview=true] .floor-pin:focus-visible .pin-label{visibility:visible}
+#expo-map .floor-window[data-overview=true] .pin-gift{left:7px;top:8px;font-size:8px}
+#lk-map .lk-cell[data-feature=plain]:not(.picked):not(:focus):not(:hover) rect{fill:var(--enterprise-plain)}
+#lk-map .lk-cell[data-feature=cos] rect{fill:var(--enterprise-cos);stroke:#7d1533}
+#lk-map .lk-cell[data-feature=event] rect{fill:var(--enterprise-event);stroke:#52247b}
+#lk-map .lk-cell[data-feature=both] rect{fill:url(#lk-expo-split);stroke:#654070}
+#lk-map .lk-cell[data-feature]:not([data-feature=plain]) text{fill:#fff}
+#lk-map .lk-cell[data-feature].saved rect{stroke:#15283a;stroke-width:2;stroke-dasharray:2 1}
+@media(max-width:760px){#expo-map .floor-window{height:clamp(270px,48dvh,520px)}}
 </style></head><body>
 <header><div><div>COMIC MARKET 109 · 东京国际展示场</div><h1>C109 COS 摄影情报</h1><p>2026 年 12 月 29–31 日 · 日本时间 JST</p><p class="muted">企业区 10:30–17:00，31 日至 16:00 · <span id="checked" aria-live="polite">正在加载</span></p><nav class="site-social" aria-label="作者信息"><a href="#about">关于作者 <span aria-hidden="true">›</span></a></nav><figure class="rei-header-art rei-portrait">
   <div class="rei-insignia"><b>00</b><span>UNIT-00</span><small>綾波レイ / REI AYANAMI</small></div>
@@ -1081,7 +1105,7 @@ function boothMapFlags(entries,day){
 }
 function boothMapLegend(){
  const legend=el("ul",undefined,"floor-legend");legend.setAttribute("aria-label","企业地图标记图例");
- for(const [key,name] of [["plain","一般展台"],["cos","红 · 有 Coser"],["event","紫 · 有活动／互动"],["both","红紫 · 两者都有"],["gift","无料（部分需完成条件）"]]){
+ for(const [key,name] of [["plain","蓝 · 一般展台"],["cos","红 · 有 Coser"],["event","紫 · 有活动／互动"],["both","红紫 · 两者都有"],["gift","无料（部分需完成条件）"]]){
   const item=el("li"),swatch=el("i",key==="gift"?"赠":undefined,key==="gift"?"legend-gift":undefined);
   swatch.dataset.feature=key;swatch.setAttribute("aria-hidden","true");item.append(swatch,document.createTextNode(name));legend.append(item);
  }
@@ -1089,7 +1113,7 @@ function boothMapLegend(){
 }
 function renderPositions(visible,center=false){
  const root=get("official-positions"),old=root.querySelector(".floor-window");
- if(old)floorScroll[old.dataset.side]=[old.scrollLeft,old.scrollTop];
+ if(old&&mapResize){mapResize.disconnect();mapResize=null}
  root.replaceChildren();
  if(!mapUrl)return;
  const mapIndex=get("map-index");if(!mapIndex.dataset.ready){mapIndex.open=false;mapIndex.dataset.ready="1"}
@@ -1109,27 +1133,77 @@ function renderPositions(visible,center=false){
  const f=floorDefs[floorSide];
  const [ox,oy,width,height]=f.box.split(" ").map(Number);
  const card=el("div",undefined,"precise-map"),surface=el("div",undefined,"floor-window"),plot=el("div",undefined,"floor"+(floorSide==="s"?" south":"")),tip=el("p","点展位查看详情。选具体日期时，标记只显示已确认在当天的项目。","floor-tooltip");
- const multiplier=floorZoom[floorSide];plot.style.setProperty("--map-zoom",multiplier);plot.style.aspectRatio=f.ratio;surface.dataset.side=floorSide;surface.tabIndex=0;
- const zoomLabel=el("output",Math.round(multiplier*100)+"%");zoomLabel.setAttribute("aria-live","polite");
- const zoom=(delta)=>{const now=floorZoom[floorSide],next=Math.min(3,Math.max(1,Math.round((now+delta)*10)/10));if(now===next)return;
-  const dest=[(surface.scrollLeft+surface.clientWidth/2)*next/now-surface.clientWidth/2,(surface.scrollTop+surface.clientHeight/2)*next/now-surface.clientHeight/2];
-  floorZoom[floorSide]=next;renderPositions(visible);const nextSurface=root.querySelector(".floor-window");nextSurface?.scrollTo(...dest);root.querySelector(delta>0?".zoom-in":".zoom-out")?.focus({preventScroll:true});
- };
- const less=button("−",()=>zoom(-.4)),more=button("＋",()=>zoom(.4)),reset=button("复位",()=>{floorZoom[floorSide]=1;floorScroll[floorSide]=[0,0];if(surface.isConnected)surface.scrollTo(0,0);renderPositions(visible,true);root.querySelector(".zoom-reset")?.focus({preventScroll:true});});less.className="zoom-out";more.className="zoom-in";reset.className="zoom-reset";less.setAttribute("aria-label","缩小企业地图");more.setAttribute("aria-label","放大企业地图");zoomTools.append(less,zoomLabel,more,reset);
- surface.addEventListener("keydown",ev=>{if(ev.target===surface&&["+","=","-"].includes(ev.key)){ev.preventDefault();zoom(ev.key==="-"?-.4:.4)}});
- let drag;surface.addEventListener("pointerdown",ev=>{if(ev.pointerType!=="mouse"||ev.button||ev.target.closest("button"))return;drag=[ev.clientX,ev.clientY,surface.scrollLeft,surface.scrollTop];surface.setPointerCapture(ev.pointerId)});
- surface.addEventListener("pointermove",ev=>{if(drag){surface.scrollLeft=drag[2]+drag[0]-ev.clientX;surface.scrollTop=drag[3]+drag[1]-ev.clientY}});
- for(const ev of ["pointerup","pointercancel","lostpointercapture"])surface.addEventListener(ev,()=>{drag=null});surface.setAttribute("aria-label",f.label+"展位图，可滚动查看");
+ const side=floorSide,cam=floorCamera[side]??={z:1,u:.5,v:.5};
+ surface.dataset.side=side;surface.tabIndex=0;
+ const zoomLabel=el("output","100%");zoomLabel.setAttribute("aria-live","off");
+ const less=button("−",()=>zoom(1/1.4)),more=button("＋",()=>zoom(1.4)),reset=button("全馆",()=>{Object.assign(cam,{z:1,u:.5,v:.5});paint()});
+ less.className="zoom-out";more.className="zoom-in";reset.className="zoom-reset";less.setAttribute("aria-label","缩小企业地图");more.setAttribute("aria-label","放大企业地图");reset.setAttribute("aria-label","显示完整展馆");zoomTools.append(less,zoomLabel,more,reset);
+ let frame, layout=0;
+ function paint(){
+  if(!surface.isConnected||!surface.clientWidth||!surface.clientHeight)return;
+  const w=surface.clientWidth,h=surface.clientHeight;
+  const fit=Math.min((w-18)/width,(h-18)/height), pw=width*fit*cam.z,ph=height*fit*cam.z;
+  const axis=(view,plot,center)=>plot<=view?(view-plot)/2:Math.min(0,Math.max(view-plot,view/2-center*plot));
+  const x=axis(w,pw,cam.u),y=axis(h,ph,cam.v),overview=cam.z<1.78;
+  frame={w,h,pw,ph,x,y};cam.u=(w/2-x)/pw;cam.v=(h/2-y)/ph;
+  plot.style.width=pw+"px";plot.style.height=ph+"px";plot.style.transform="translate("+x+"px,"+y+"px)";
+  surface.dataset.overview=String(overview);less.disabled=cam.z<=1;more.disabled=cam.z>=8;
+  zoomLabel.value=Math.round(cam.z*100)+"%";
+  if(!overview&&!layout)layout=requestAnimationFrame(()=>{layout=0;arrange()});
+ }
+ function zoom(factor,ax=frame?.w/2,ay=frame?.h/2,dx=0,dy=0){
+  if(!frame)return;
+  const z=Math.min(8,Math.max(1,cam.z*factor)),r=z/cam.z,{w,h,pw,ph,x,y}=frame;
+  cam.u=(w/2-ax-dx+(ax-x)*r)/(pw*r);cam.v=(h/2-ay-dy+(ay-y)*r)/(ph*r);cam.z=z;paint();
+ }
+ surface.addEventListener("keydown",ev=>{
+  if(ev.target!==surface)return;
+  const shift={ArrowLeft:[44,0],ArrowRight:[-44,0],ArrowUp:[0,44],ArrowDown:[0,-44]}[ev.key];
+  if(shift){ev.preventDefault();zoom(1,undefined,undefined,...shift)}
+  else if(["+","=","-"].includes(ev.key)){ev.preventDefault();zoom(ev.key==="-"?1/1.4:1.4)}
+  else if(ev.key==="Home"){ev.preventDefault();reset.click()}
+ });
+ const pointers=new Map();let moved=false,blockClickUntil=0;
+ const local=ev=>{const b=surface.getBoundingClientRect();return [ev.clientX-b.left-surface.clientLeft,ev.clientY-b.top-surface.clientTop]};
+ function gesture(){
+  const [[a,b],[c,d]=[a,b]]=[...pointers.values()];
+  return [(a+c)/2,(b+d)/2,Math.max(1,Math.hypot(c-a,d-b))];
+ }
+ surface.addEventListener("pointerdown",ev=>{
+  if(ev.button!==0||pointers.size>=2)return;
+  if(!pointers.size){moved=false;blockClickUntil=0}
+  pointers.set(ev.pointerId,local(ev));
+  if(pointers.size===2){moved=true;for(const id of pointers.keys())surface.setPointerCapture(id)}
+ });
+ surface.addEventListener("pointermove",ev=>{
+  if(!pointers.has(ev.pointerId))return;
+  const next=local(ev),prev=pointers.get(ev.pointerId);
+  if(!moved&&Math.hypot(next[0]-prev[0],next[1]-prev[1])<5)return;
+  moved=true;surface.dataset.dragging="true";
+  if(!surface.hasPointerCapture(ev.pointerId))surface.setPointerCapture(ev.pointerId);
+  const [a,b,d]=gesture();pointers.set(ev.pointerId,next);
+  const [u,v,r]=gesture();zoom(r/d,a,b,u-a,v-b);
+ });
+ for(const type of ["pointerup","pointercancel","lostpointercapture"])surface.addEventListener(type,ev=>{
+  if(type==="lostpointercapture"&&surface.hasPointerCapture(ev.pointerId))return;
+  if(!pointers.delete(ev.pointerId))return;
+  if(moved)blockClickUntil=performance.now()+450;
+  if(!pointers.size)delete surface.dataset.dragging;
+ });
+ surface.addEventListener("pointerleave",ev=>{if(!moved&&!surface.hasPointerCapture(ev.pointerId))pointers.delete(ev.pointerId)});
+ surface.addEventListener("click",ev=>{if(ev.detail&&performance.now()<blockClickUntil){ev.preventDefault();ev.stopImmediatePropagation()}},true);
+ surface.addEventListener("wheel",ev=>{if(!ev.ctrlKey&&!ev.metaKey)return;ev.preventDefault();zoom(Math.exp(-ev.deltaY*.002),...local(ev))},{passive:false});
+ surface.setAttribute("aria-label",f.label+"展位图，双指缩放。也可用加减键缩放，方向键移动。");
  const graphic=svgNode("svg",{viewBox:f.box,"aria-hidden":"true"});
  for(const [tag,attrs,label] of f.shapes)graphic.append(svgNode(tag,attrs,label));
- plot.append(graphic);surface.append(plot);card.append(t,boothMapLegend(),surface,tip,el("p","拖动或滑动查看全图；放大后可看清密集展位。","floor-hint"));
+ plot.append(graphic);surface.append(plot);card.append(t,boothMapLegend(),surface,tip,el("p","双指开合缩放、单指拖动；点「全馆」回到总览。放大后显示摊位名称。","floor-hint"));
  let selected;
  const lookup=new Map(usable.map(p=>[p.booth,p]));const labels=[];
  for(const [num,[side,x,y]] of Object.entries(officialPositions)){
   if(side!==floorSide)continue;
   const p=lookup.get(num);
   const left=(x-ox)/width*100,top=(y-oy)/height*100;
-  if(!p){graphic.append(svgNode("circle",{cx:x,cy:y,r:2.5,fill:"#4d5d80","aria-hidden":"true"}));continue}
+  if(!p){graphic.append(svgNode("rect",{x:x-4,y:y-3.5,width:8,height:7,rx:1,fill:"#83b6d6","aria-hidden":"true"}));continue}
   const day=get("day").value,{feature,gift}=boothMapFlags(p.entries,day);
   const label=mapName(p)+" · #"+num+({plain:"",cos:" · 有 Coser",event:" · 有活动／互动",both:" · 有 Coser、活动／互动"}[feature])+(gift?" · 有无料":"");
   const mark=button("",()=>openBooth(p,mark));
@@ -1145,8 +1219,7 @@ function renderPositions(visible,center=false){
   if(p.id===(mapPreviewId||active)){selected=mark;tip.textContent=label}
  }
  root.append(card);
-  if(center&&selected){surface.scrollLeft=selected.offsetLeft-surface.clientWidth/2;surface.scrollTop=selected.offsetTop-surface.clientHeight/2}
- else if(floorScroll[floorSide])surface.scrollTo(...floorScroll[floorSide]);
+ if(center&&selected){cam.u=parseFloat(selected.style.left)/100;cam.v=parseFloat(selected.style.top)/100;cam.z=Math.max(2.7,cam.z)}
  function arrange(){
   if(!plot.isConnected)return;
   const occupied=[];for(const e of labels)e.mark.classList.add("label-hidden");
@@ -1156,7 +1229,7 @@ function renderPositions(visible,center=false){
    else occupied.push(r);
   }
  }
- arrange();if(mapResize)mapResize.disconnect();if(typeof ResizeObserver==="function"){mapResize=new ResizeObserver(arrange);mapResize.observe(plot);}
+ paint();if(typeof ResizeObserver==="function"){mapResize=new ResizeObserver(paint);mapResize.observe(surface);}
 }
 const mapGroups=[["西展示栋",["west3","west4","west34"]],["南展示栋",["south3","south4","south34"]],["公开摄影区",["east8","roof","garden","park"]],["待核实",["pending"]]];
 function renderMap(map,visible){
@@ -1243,7 +1316,7 @@ function footer(){
  get("sources").replaceChildren(...sx.map(([label,url])=>external(label,url)));
 }
 for(const id of filterIds)get(id).addEventListener("input",()=>{if(id==="search"&&composingQuery)return;if(id==="perk")activeTab=requestedTab();render()});
-const floorZoom={w:1,s:1},floorScroll={};let mapResize,activeMapBooth,modalTrigger,modalBoothId,mapPreviewId;
+const floorCamera={};let mapResize,activeMapBooth,modalTrigger,modalBoothId,mapPreviewId;
 const normalizeName=s=>(s??"").normalize("NFKC").replace(/[\s・]/g,"").toLowerCase();
 const sameName=(a,b)=>normalizeName(a)===normalizeName(b);
 const cnNames={"1111":"Yostar","1141":"角川","1151":"明日方舟：终末地","1161":"战姬绝唱","1241":"少女前线2","1242":"少女前线：蓝色契约","1321":"TBS 动画","1323":"AUGUST","1324":"Frontier Works","1331":"TERBIS","1332":"LAST STAGE","1333":"LOCOL","1334":"邮局展台","1351":"莲之空","1361":"白银之城","1422":"爱玛琳计划++","1431":"Muv-Luv","1441":"Star Savior","1461":"MIRESI","2121":"秋田书店","2221":"Aniplex","2222":"ufotable","2231":"JR 东海「推し旅」","2241":"中外矿业","2242":"二次元 COSPA","2311":"Bushiroad","2312":"机战少女 Alice","2313":"光荣特库摩","2322":"少女乐队的呐喊","2331":"神牛","2332":"Cielumei","2411":"hololive","2421":"Muse Dash 2","2422":"ENTERGRAM","2423":"LAST ORIGIN","2424":"健身拳击","2511":"星铁／绝区零物贩","2522":"Trickcal","2531":"异环","2541":"棕色尘埃2","2621":"绝区零／星穹铁道","2641":"胜利女神：NIKKE","2911":"日本骨髓银行"};
@@ -2718,7 +2791,9 @@ const lookup=(()=>{
   const activeSheet=atlas,favKey=JSON.stringify([...favoriteBooths]);
   if(lastSheet!==activeSheet||lastCatalog!==catalog){
    lastSheet=activeSheet;lastCatalog=catalog;drawn.clear();
-   layer=svgNode("g",{});map.replaceChildren(layer);
+   layer=svgNode("g",{});const palette=svgNode("defs",{}),split=svgNode("linearGradient",{id:"lk-expo-split"});
+   for(const [color,offset] of [["#ad2349","0%"],["#ad2349","50%"],["#7342a3","50%"],["#7342a3","100%"]])split.append(svgNode("stop",{offset,"stop-color":color}));
+   palette.append(split);map.replaceChildren(palette,layer);
    for(const region of Object.values(sheets))backdrop(region);
    atlasBackdrop();
    for(const p of places){
@@ -2754,6 +2829,7 @@ const lookup=(()=>{
     if(node.classList.contains("saved")!==saved(p))node.classList.toggle("saved",saved(p));
    }
   }
+  for(const [node,p] of drawn.values())if(!p.pos){const flags=boothMapFlags(p.entries,day);node.dataset.feature=flags.feature}
   lastPicked=selected;lastFavKey=favKey;
   for(const n of areaNodes)n.classList.toggle("chosen",!manual[day]&&n.dataset.areaKey===admission[tickets[day]][0]);
   pinLayer.replaceChildren();paintRoute();paintDoors();
