@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T14:01:40.205Z",
+  "updated": "2026-12-14T14:25:21.368Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -3059,6 +3059,28 @@
       "updatedAt": "2026-12-14T13:50:22.739Z"
     },
     {
+      "id": "circle-dekomori-takane",
+      "hall": "circle",
+      "booth": "西1 め13ab",
+      "brand": "たかねっとわーく",
+      "coser": "凸守たかね",
+      "character": "同人摊位",
+      "state": "confirmed",
+      "notes": "C109 Day2 目录已列出摊主及摊号；当日本人在摊时段、签售和拍摄安排未核实。",
+      "source": "https://comicmarket-labo.com/c109/circle/24002283/",
+      "profile": "https://x.com/_taka_nene21",
+      "reference": "",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-14T14:25:10.048Z"
+    },
+    {
       "id": "circle-ebi",
       "hall": "circle",
       "booth": "东7 V10b",
@@ -3277,6 +3299,28 @@
       "updatedAt": "2026-12-14T13:56:38.501Z"
     },
     {
+      "id": "circle-kasyou-rosiel",
+      "hall": "circle",
+      "booth": "西1 め24ab",
+      "brand": "猫耳メイド屋",
+      "coser": "火将ロシエル",
+      "character": "同人摊位",
+      "state": "confirmed",
+      "notes": "C109 Day2 目录已列出摊主及摊号；当日本人在摊时段、签售和拍摄安排未核实。\n【摊位品书】摊主在 Web Catalog 发布的 3 张新刊与品书图片 | https://comicmarket-labo.com/c109/circle/24009780/",
+      "source": "https://comicmarket-labo.com/c109/circle/24009780/",
+      "profile": "https://x.com/Kasyou3roshieru",
+      "reference": "",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-14T14:25:10.048Z"
+    },
+    {
       "id": "circle-komaki",
       "hall": "circle",
       "booth": "西 ね03a",
@@ -3319,6 +3363,28 @@
       ],
       "slots": [],
       "updatedAt": "2026-12-14T13:50:22.739Z"
+    },
+    {
+      "id": "circle-kuroha",
+      "hall": "circle",
+      "booth": "西1 め25ab",
+      "brand": "lapin noir",
+      "coser": "くろは",
+      "character": "同人摊位",
+      "state": "confirmed",
+      "notes": "C109 Day2 目录已列出摊主及摊号；当日本人在摊时段、签售和拍摄安排未核实。",
+      "source": "https://comicmarket-labo.com/c109/circle/24015099/",
+      "profile": "https://x.com/kuroha142",
+      "reference": "",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-14T14:25:10.048Z"
     },
     {
       "id": "circle-laila",
@@ -3541,6 +3607,28 @@
       "updatedAt": "2026-12-14T13:50:22.739Z"
     },
     {
+      "id": "circle-nekota-ashu",
+      "hall": "circle",
+      "booth": "西1 め23ab",
+      "brand": "猫田にまたたび",
+      "coser": "猫田あしゅ",
+      "character": "同人摊位",
+      "state": "confirmed",
+      "notes": "C109 Day2 目录已列出摊主及摊号；当日本人在摊时段、签售和拍摄安排未核实。",
+      "source": "https://comicmarket-labo.com/c109/circle/24002120/",
+      "profile": "https://x.com/Nekota_Ashu",
+      "reference": "",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-14T14:25:10.048Z"
+    },
+    {
       "id": "circle-nyo",
       "hall": "circle",
       "booth": "西1 つ12ab",
@@ -3693,6 +3781,72 @@
       ],
       "slots": [],
       "updatedAt": "2026-12-14T13:50:22.739Z"
+    },
+    {
+      "id": "circle-shinohara-minami",
+      "hall": "circle",
+      "booth": "西1 め05ab",
+      "brand": "篠原みなみのかわいい屋さん",
+      "coser": "篠原みなみ",
+      "character": "同人摊位",
+      "state": "confirmed",
+      "notes": "C109 Day2 目录已列出摊主及摊号；当日本人在摊时段、签售和拍摄安排未核实。",
+      "source": "https://comicmarket-labo.com/c109/circle/24003195/",
+      "profile": "https://x.com/snhr_minami",
+      "reference": "",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-14T14:25:10.048Z"
+    },
+    {
+      "id": "circle-shinonome-umi",
+      "hall": "circle",
+      "booth": "西1 め19ab",
+      "brand": "うみの家",
+      "coser": "東雲うみ",
+      "character": "同人摊位",
+      "state": "confirmed",
+      "notes": "C109 Day2 目录已列出摊主及摊号；当日本人在摊时段、签售和拍摄安排未核实。另见 19b 同名摊位：https://comicmarket-labo.com/c109/circle/24036274/ 。",
+      "source": "https://comicmarket-labo.com/c109/circle/24036383/",
+      "profile": "https://x.com/sinonome_umi",
+      "reference": "",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-14T14:25:10.048Z"
+    },
+    {
+      "id": "circle-shinozaki-kokoro",
+      "hall": "circle",
+      "booth": "西1 め16ab",
+      "brand": "金髪ショー党",
+      "coser": "篠崎こころ",
+      "character": "同人摊位",
+      "state": "confirmed",
+      "notes": "C109 Day2 目录已列出摊主及摊号；当日本人在摊时段、签售和拍摄安排未核实。另见 16b 同名摊位：https://comicmarket-labo.com/c109/circle/24036656/ 。",
+      "source": "https://comicmarket-labo.com/c109/circle/24036749/",
+      "profile": "https://x.com/kokoro777pp",
+      "reference": "",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-14T14:25:10.048Z"
     },
     {
       "id": "circle-tennensui",
@@ -6753,6 +6907,30 @@
       "dates": [],
       "slots": [],
       "updatedAt": "2026-12-13T02:00:26.813Z"
+    },
+    {
+      "id": "perks-trinity-winterfest-sign",
+      "hall": "south3",
+      "booth": "2232",
+      "brand": "Fine-Art's Design TRINITY",
+      "coser": "WINTERFEST 五位插画师签名会",
+      "character": "活动",
+      "state": "confirmed",
+      "notes": "12/29 あつまる；12/30 遠坂あさぎ、飴乃うさり、ぴこぴこぐらむ；12/31 美和野らぐ。只限购买含签名会参加券的套装者；首轮 LivePocket 事前抽选已结束，不是现场购物即可参加，未确认补抽或准确时段。签名会，不是 Coser 合照。",
+      "source": "https://x.com/trinity_goods/status/2130956912653185105",
+      "profile": "",
+      "reference": "https://livepocket.jp/p/k47qm",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-14T14:25:21.368Z"
     },
     {
       "id": "perks-trompe-booth",
