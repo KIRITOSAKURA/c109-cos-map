@@ -644,6 +644,22 @@ body:not([data-field-view="lookup"]) #lookup,body[data-field-view="lookup"] main
 #lk-map [data-door]{cursor:pointer}
 #lk-map [data-door]:focus rect,#lk-map [data-door]:hover rect{stroke:#ffb548;stroke-width:3}
 @media(max-width:640px){.lk-arrive{display:grid;grid-template-columns:1fr 1fr}.lk-arrive label{display:none}#lk-ticket{grid-column:1/-1;width:100%}}
+#lk-map .lk-inset [data-area-key] rect{fill:white;stroke:#79a2bf}
+#lk-map .lk-inset .chosen rect{fill:#a6440b}
+#lk-map .lk-inset .chosen text{fill:white}
+#lk-map [data-focus]{cursor:pointer}
+#lk-map .lk-inset svg{max-width:none}
+#lk-map.overview .lk-cell text,#lk-map.overview .lk-block{display:none}
+#lk-map.overview .lk-cell:not(.saved):not(.picked) rect{fill:#83b6d6;stroke-width:0}
+#lk-map.overview .lk-cell[data-hall^="s"]:not(.saved):not(.picked) rect,#lk-map.overview .lk-cell[data-hall^="w"]:not(.saved):not(.picked) rect{fill:#7fc5b6}
+#lk-map.overview .lk-cell[data-hall="w"]:not(.saved):not(.picked) rect,#lk-map.overview .lk-cell[data-hall="s"]:not(.saved):not(.picked) rect{fill:#e1b483}
+#lk-map.overview .lk-cell.saved rect{fill:#c42353}
+#lk-map.overview .lk-door:not(.lk-origin){display:none}
+#lookup #lk-home{background:#124969;color:white;font-weight:700}
+#lookup .lk-legend{display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px;margin:6px 0 9px;color:#425d73;font-size:13px}
+#lookup .lk-legend b{color:#984715}
+#lookup .lk-spread{font-size:11px}
+#lookup .lk-controls button{padding:4px 6px;font-size:13px}
 
 #lk-detail[hidden]{display:none}
 </style></head><body>
@@ -694,6 +710,7 @@ body:not([data-field-view="lookup"]) #lookup,body[data-field-view="lookup"] main
   <a href="https://www.comiket.co.jp/info-a/C109/C109CtlgNotes.pdf#page=18" target="_blank" rel="noopener">官方入场说明及等候图 · 第 18–19 页 ↗</a>
  </section>
  <div id="lk-door-tip" hidden></div>
+ <div class="lk-legend"><button id="lk-home">全馆总览</button><span>拖动跨馆 · 点击区域标题放大</span><b>↕ 换层</b><span>楼层分开展示，间距不按比例</span></div>
  <div class="lk-atlas"><button id="lk-corp">西南企业连图</button><button id="lk-east">东 1–3 连图</button><button id="lk-west">西 1–2 连图</button><button id="lk-south">南 1–2 连图</button></div>
  <div class="lk-halls">
   <button id="lk-e1">东1</button><button id="lk-e2">东2</button><button id="lk-e3">东3</button><button id="lk-e7">东7</button>
@@ -2229,9 +2246,9 @@ const lookup=(()=>{
   const start=guiding?stops.find(p=>p.gate&&p.when===day):manual[day];
   for(const g of doors){
    const active=start?.code===g.code;
-   if((!doorsVisible&&!active)||sheet(g.hall)!==sheet(side))continue;
+   if(!doorsVisible&&!active)continue;
    const [,u,v]=world(...g.local),tag=svgNode("g",{"data-door":g.code,role:"button",tabindex:0,"aria-label":g.code+" "+g.label,transform:"translate("+u+" "+v+")"});
-   const icon=svgNode("g",{class:"lk-door"});
+   const icon=svgNode("g",{class:"lk-door"+(active?" lk-origin":"")});
    const text=active?"起点 "+g.code:g.code,w=active?70:36;
    icon.append(svgNode("title",{},g.label),svgNode("rect",{x:-w/2,y:-10,width:w,height:20,rx:5,fill:active?"#b0440d":"#155780",stroke:"white","stroke-width":1.5}),
     svgNode("text",{x:0,y:4,"text-anchor":"middle",fill:"white","font-weight":750,"font-size":12},text));
@@ -2328,9 +2345,9 @@ const lookup=(()=>{
   side=hallOf(target);adding=false;draft=null;selected=target.gate?"":target.booth;update(true);
   const [,u,v]=point(target);
   const next=stops[i+1];
-  if(next&&next.when===day&&sheet(hallOf(next))===sheet(side)){
+  if(next&&next.when===day){
    const [,a,b]=point(next),pad=target.pos||target.gate?60:110;
-   const pts=aisles()(target,next),xs=[u,a,...pts.map(t=>t[0])],ys=[v,b,...pts.map(t=>t[1])];
+   const pts=sheet(hallOf(next))===sheet(side)?aisles(sheet(side))(target,next):Object.values(transferLeg(stop,next)).flat(),xs=[u,a,...pts.map(t=>t[0])],ys=[v,b,...pts.map(t=>t[1])];
    const l=Math.min(...xs)-pad,t=Math.min(...ys)-pad;
    frame([l,t,Math.max(...xs)+pad-l,Math.max(...ys)+pad-t]);
   }else if(target.gate){
@@ -2351,11 +2368,10 @@ const lookup=(()=>{
  ui("stop").onchange=()=>visit(Number(ui("stop").value));ui("end").onclick=endRoute;
  // Rasterize the schematic floor boundaries and occupied tables. A breadth-first
  // search joins accessible edges of the two booths, never their interiors.
- let aisleLayer,walk;
- function aisles(){
-  if(layer===aisleLayer)return walk;
-  aisleLayer=layer;
-  const [left,top,w,h]=box,step=2,W=Math.ceil(w/step),H=Math.ceil(h/step);
+ const walks=new WeakMap();
+ function aisles(region){
+  if(walks.has(region.bg))return walks.get(region.bg);
+  const [left,top,w,h]=region.bounds,step=2,W=Math.ceil(w/step),H=Math.ceil(h/step);
   const open=new Uint8Array(W*H),queue=new Int32Array(W*H),parent=new Int32Array(W*H);
   function fill(d,ox=0,oy=0){
    const tokens=d.match(/[MLHVZ]|-?[\d.]+/g);
@@ -2376,8 +2392,8 @@ const lookup=(()=>{
     for(let t=0;t<hits.length;t+=2)open.fill(1,j*W+Math.ceil(hits[t]),j*W+Math.ceil(hits[t+1]));
    }
   }
-  for(const node of layer.children)if(node.localName==="path"&&node.getAttribute("fill")!=="none")fill(node.getAttribute("d"));
-  if(sheet(side)===sheets.business){
+  for(const node of region.bg.children)if(node.localName==="path"&&node.getAttribute("fill")!=="none")fill(node.getAttribute("d"),region.dx);
+  if(region===sheets.business){
    for(const id of ["w","s"])fill(defs[id].shapes[0][1].d,...origin[id]);
   }
   const edges=new Map();
@@ -2387,8 +2403,9 @@ const lookup=(()=>{
    for(let j=a;j<=b;j++)open.fill(0,j*W+l,j*W+r+1);
    return [l,r,a,b];
   }
-  if(sheet(side)===sheets.business)obstacle(801,-1017,377,108);
+  if(region===sheets.business)obstacle(region.dx+801,-1017,377,108);
   for(const [code,[g]] of drawn){
+   if(sheet(g.dataset.hall)!==region)continue;
    const rect=g.querySelector("rect");
    edges.set(code,obstacle(...["x","y","width","height"].map(k=>Number(rect.getAttribute(k)))));
   }
@@ -2412,7 +2429,7 @@ const lookup=(()=>{
    return list.filter(i=>open[i]);
   }
   const cache=new Map();
-  walk=(p,q)=>{
+  const walk=(p,q)=>{
    const key=p.booth+"/"+q.booth;
    if(cache.has(key))return cache.get(key);
    const goal=access(q.booth);
@@ -2440,7 +2457,7 @@ const lookup=(()=>{
    }
    const result=pts.reverse();cache.set(key,result);return result;
   };
-  return walk;
+  walks.set(region.bg,walk);return walk;
  }
 
  function paintRoute(){
@@ -2448,19 +2465,21 @@ const lookup=(()=>{
   const route=svgNode("g",{class:"lk-path","pointer-events":"none","aria-hidden":"true"});
   pinLayer.append(route);
   stops.forEach((p,i)=>{
-   if(p.when!==day||sheet(hallOf(p))!==sheet(side))return;
+   if(p.when!==day)return;
    const [,u,v]=point(p),next=stops[i+1],active=i===cursor;
-   const incoming=arrivalLink(stops[i-1],p);
-   if(incoming){
-    const line=aisles()(incoming,p);
-    if(line.length>1)route.prepend(svgNode("path",{d:"M"+line.map(q=>q.join(" ")).join("L"),fill:"none",stroke:"#116d91","stroke-width":2.5,"stroke-dasharray":"5 4","vector-effect":"non-scaling-stroke"}));
+   function trace(pts,transfer=false){
+    if(pts.length<2)return;
+    route.prepend(svgNode("path",{d:lineData(pts),class:transfer?"lk-transfer":"lk-walk",fill:"none",stroke:transfer?"#ad4e19":active?"#006960":"#218a85","stroke-width":active?3:1.8,"stroke-dasharray":transfer?"10 5":"6 5","vector-effect":"non-scaling-stroke",opacity:active?1:.78}));
    }
-   if(next&&next.when===day&&sheet(hallOf(next))===sheet(side)){
-    const [,a,b]=point(next);
-    const pts=aisles()(p,next);
-    const path=svgNode("path",{d:pts.length>1?"M"+pts.map(pair=>pair.join(" ")).join("L"):"",fill:"none",stroke:active?"#006960":"#218a85","stroke-width":active?3:1.8,"stroke-dasharray":"6 5","vector-effect":"non-scaling-stroke",opacity:active?1:.72});
-    if(pts.length>1)route.prepend(path);
-    if(active&&pts.length<2)ui("direction").textContent+=" · 请按展位标记和现场通道前往";
+   if(next&&next.when===day){
+    const region=sheet(hallOf(p));
+    if(sheet(hallOf(next))!==region){
+     const leg=transferLeg(p,next);
+     trace(leg.out);trace(leg.bridge,true);trace(leg.into);
+    }else{
+     const pts=aisles(region)(p,next);trace(pts);
+     if(active&&pts.length<2)ui("direction").textContent+=" · 请按展位标记和现场通道前往";
+    }
    }
    if(p.gate)return;
    const g=svgNode("g",{transform:"translate("+u+" "+v+")"});
@@ -2486,6 +2505,7 @@ const lookup=(()=>{
  const key=p=>p.booth||p.key;
  function transform(){
   const [a,b,w,h]=box;
+  map.classList.toggle("overview",scale<.46);
   const clamp=(t,l,r)=>Math.min(r,Math.max(l,t));
   x=clamp(x,map.clientWidth*.18-(a+w)*scale,map.clientWidth*.82-a*scale);
   y=clamp(y,map.clientHeight*.18-(b+h)*scale,map.clientHeight*.82-b*scale);
@@ -2501,20 +2521,78 @@ const lookup=(()=>{
  // Retain the original local coordinates for saved pins. The offsets in
  // each spread follow the shared PDF origin. Corridors between sheets are schematic.
  const sheets={
-  business:{ids:["w","s"],bounds:[10,-1080,1290,2040]},
-  east:{ids:["e3","e2","e1","e7","e8"],bounds:[-560,-34,1825,1155]},
-  ws:{ids:["w1","w2","s2","s1"],bounds:[-12,-951,1010,1799]}
+  business:{dx:3020,ids:["w","s"],bounds:[3030,-1080,1290,2040]},
+  east:{dx:0,ids:["e3","e2","e1","e7","e8"],bounds:[-560,-34,1825,1155]},
+  ws:{dx:1590,ids:["w1","w2","s2","s1"],bounds:[1578,-951,1010,1799]}
  };
  const origin={w:[0,0],s:[713,-1090],e3:[0,0],e2:[396,0],e1:[856,0],e7:[-550,483],e8:[-402,210],
   w1:[0,0],w2:[554,0],s2:[549,-908],s1:[539,-519]};
  const sheet=id=>sheets.east.ids.includes(id)?sheets.east:sheets.ws.ids.includes(id)?sheets.ws:sheets.business;
- const group=id=>sheet(id)?.ids||[id];
+ const halls=Object.values(sheets).flatMap(s=>s.ids);
+ for(const id of halls)origin[id][0]+=sheet(id).dx;
+ // One camera covers all levels. Only schematic transfer lines cross level boundaries.
+ const atlas=[-675,-1260,5260,2540];
+ const westHub=[2082,790],transfer=[2082,957];
+ const eastBridge=[[1222,450],[1405,450],[1405,957],transfer,westHub];
+ const upperBridge=[westHub,transfer,[2830,957],[3530,957],[3530,477],[3420,477]];
+ const lineData=pts=>"M"+pts.map(q=>q.join(" ")).join("L");
+ function transferLeg(p,q){
+  const a=sheet(hallOf(p)),b=sheet(hallOf(q));
+  const exit=arrivalLink(q,p),enter=arrivalLink(p,q);
+  const links=a===sheets.ws||b===sheets.ws?
+   (a===sheets.east||b===sheets.east?eastBridge:upperBridge):
+   [...eastBridge.slice(0,-1),...upperBridge.slice(2)];
+  const bridge=a===sheets.east||b===sheets.business?links:[...links].reverse();
+  return {out:aisles(a)(p,exit),bridge,into:aisles(b)(enter,q)};
+ }
+ function atlasBackdrop(){
+  const put=(tag,attrs,label)=>{const n=svgNode(tag,attrs,label);layer.append(n);return n};
+  for(const bridge of [eastBridge,upperBridge]){
+   put("path",{d:lineData(bridge),stroke:"#fff","stroke-width":62,fill:"none","stroke-linejoin":"round"});
+   put("path",{d:lineData(bridge),stroke:"#6b84a6","stroke-width":6,fill:"none","stroke-dasharray":"14 12"});
+  }
+  const caption=(u,v,label,color="#1f4769",font=45)=>{
+   put("text",{x:u,y:v,fill:color,"font-size":font,"font-weight":750,"text-anchor":"middle","paint-order":"stroke",stroke:"#eaf2f9","stroke-width":9},label);
+  };
+  caption(1700,905,"2F 东西通道");
+  caption(2082,1063,"2F 入口大厅");
+  caption(3005,1070,"换层至 4F","#84401c");
+  for(const [u,v] of [[1405,450],[2082,957],[2830,957]]){
+   put("circle",{cx:u,cy:v,r:37,fill:"#975220",stroke:"white","stroke-width":6});
+   put("text",{x:u,y:v+17,fill:"white","text-anchor":"middle","font-size":53,"font-weight":800},"↕");
+  }
+  for(const [u,v,tag,txt,col] of [[345,-129,"east","1F  东区","#225c95"],[1822,-165,"west","1F  西南区","#086956"],[3500,-1144,"corp","4F  企业区","#794728"]]){
+   const g=put("g",{"data-focus":tag,role:"button",tabindex:0,"aria-label":"放大"+txt});
+   g.append(svgNode("rect",{x:u-285,y:v-74,width:570,height:132,rx:32,fill:col}),
+    svgNode("text",{x:u,y:v+16,"font-weight":800,fill:"white","font-size":74,"text-anchor":"middle"},txt));
+  }
+  caption(2260,-1003,"南 1 / 2","#086956",55);
+  caption(3935,-31,"西 3 / 4","#794728",49);
+  caption(3442,-628,"南 3 / 4","#794728",49);
+  caption(-165,1191,"东 7 / 8","#225c95",52);
+  caption(2065,-28,"西 1 / 2","#086956",45);
+  caption(590,721,"东 4–6 施工停用","#657b91",44);
+  const inset=put("g",{transform:"translate(-470 -1150) scale(2.85)","data-focus":"arrival",role:"button",tabindex:0,"aria-label":"查看入场示意图",class:"lk-inset"});
+  const outline=ui("arrival-map").querySelector("svg").cloneNode(true);
+  outline.setAttribute("width","640");outline.setAttribute("height","282");
+  inset.append(outline,svgNode("text",{x:14,y:-11,"font-size":19,"font-weight":750,fill:"#244867"},"场外入场示意 · 点此查看"));
+ }
+ function focusAtlasPart(id){
+  if(id==="arrival"){
+   ui("arrival-map").hidden=false;ui("arrival").setAttribute("aria-expanded","true");
+   ui("arrival-map").scrollIntoView({block:"center"});return;
+  }
+  if(id==="east"){gotoHall("e2");frame(sheets.east.bounds)}
+  else if(id==="west"){gotoHall("w1");frame(sheets.ws.bounds)}
+  else ui("corp").click();
+ }
+
  function world(id,u,v){
   const [a,b]=origin[id]||[0,0];
   return id==="e7"?[id,a+505-u,b+626-v]:[id,a+u,b+v];
  }
  function localPin(u,v){
-  const nearest=group(side).map(id=>{
+  const nearest=halls.map(id=>{
    const [a,b]=origin[id]||[0,0], [l,t,w,h]=defs[id].box.split(" ").map(Number);
    const dx=u-a,dy=v-b;
    const distance=Math.hypot(Math.max(l-dx,dx-l-w,0),Math.max(t-dy,dy-t-h,0));
@@ -2522,11 +2600,12 @@ const lookup=(()=>{
   }).sort((a,b)=>a.distance-b.distance)[0];
   return {side:nearest.side,x:nearest.x,y:nearest.y};
  }
- function backdrop(){
-  const path=(d,fill="#fff",stroke="#7896b0")=>layer.append(svgNode("path",{d,fill,stroke,"stroke-width":1.6}));
-  const title=(u,v,t,size=20,color="#204d70")=>layer.append(svgNode("text",{x:u,y:v,"text-anchor":"middle",fill:color,"font-weight":800,"font-size":size},t));
-  const seam=d=>layer.append(svgNode("path",{d,fill:"none",stroke:"#709cbd","stroke-dasharray":"5 5","stroke-width":1.5}));
-  if(sheet(side)===sheets.east){
+ function backdrop(region){
+  const bg=svgNode("g",{transform:"translate("+region.dx+" 0)"});region.bg=bg;layer.append(bg);
+  const path=(d,fill="#fff",stroke="#7896b0")=>bg.append(svgNode("path",{d,fill,stroke,"stroke-width":1.6}));
+  const title=(u,v,t,size=20,color="#204d70")=>bg.append(svgNode("text",{x:u,y:v,"text-anchor":"middle",fill:color,"font-weight":800,"font-size":size},t));
+  const seam=d=>bg.append(svgNode("path",{d,fill:"none",stroke:"#709cbd","stroke-dasharray":"5 5","stroke-width":1.5}));
+  if(region===sheets.east){
    path("M-347 411H1249V476H-146V488H-370Z","#d4e8f6");
    path("M0 0H1251V414H0Z");
    seam("M395 6V408M854 6V408");
@@ -2537,7 +2616,7 @@ const lookup=(()=>{
    title(-257,462,"↓ 东 7",18);
    path("M-360 415L-264 244H-48L-122 415Z","#c9f0e7");
    title(-207,324,"东 8");title(-207,356,"COS 摄影区",15);
-  }else if(sheet(side)===sheets.ws){
+  }else if(region===sheets.ws){
    path("M740 -108V0H894V-108Z","#d4e8f6");
    title(817,-47,"西南连接通道",15);
    path("M538 -910H952V-99H538Z");
@@ -2571,20 +2650,21 @@ const lookup=(()=>{
   const [l,t,w,h]=defs[side].box.split(" ").map(Number);
   frame([a+l,b+t,w,h]);
  }
- let lastSheet,lastCatalog,pinLayer,firstDraw=true;
+ let lastSheet,lastCatalog,pinLayer,firstDraw=true,lastPicked,lastFavKey,areaNodes;
  const drawn=new Map();
  function draw(center=false){
   if(!visible()||!map.clientWidth)return;
-  box=sheet(side)?.bounds||defs[side].box.split(" ").map(Number);
+  box=atlas;
   fit=Math.min(map.clientWidth/box[2],map.clientHeight/box[3])*.97;
   // Moving between adjacent halls only changes the camera.
-  const activeSheet=sheet(side)||side;
+  const activeSheet=atlas,favKey=JSON.stringify([...favoriteBooths]);
   if(lastSheet!==activeSheet||lastCatalog!==catalog){
    lastSheet=activeSheet;lastCatalog=catalog;drawn.clear();
    layer=svgNode("g",{});map.replaceChildren(layer);
-   backdrop();
-   for(const p of grid[side]||side==="e8"?catalog:companies){
-    const [hall,u,v]=point(p);if(!group(side).includes(hall))continue;
+   for(const region of Object.values(sheets))backdrop(region);
+   atlasBackdrop();
+   for(const p of places){
+    const [hall,u,v]=point(p);
     const [w,h]=p.pos?[9.5,9.5]:sizes[p.booth]||[11,10];
     const g=svgNode("g",{"data-hall":hall,"data-key":p.booth,class:"lk-cell"+(p.pos?" lk-space":"")+(saved(p)?" saved":"")+(selected===p.booth?" picked":""),role:"button",tabindex:p.pos?-1:0,"aria-label":p.booth+" "+mapName(p)});
     g.append(svgNode("title",{},p.booth+" "+mapName(p)),
@@ -2592,7 +2672,7 @@ const lookup=(()=>{
      svgNode("text",{x:u,y:v,"text-anchor":"middle","dominant-baseline":"central","font-size":p.pos?3.85:Math.min(15,h*.68,w/(p.booth.length*.72))},p.booth));
     layer.append(g);drawn.set(p.booth,[g,p]);
    }
-   for(const hall of group(side))if(grid[hall]){
+   for(const hall of halls)if(grid[hall]){
     // Keep the section letters in the centre aisles at overview scale.
     for(const [letter,[runs]] of Object.entries(grid[hall][2])){
      if("アAあめa".includes(letter)||!openOn({block:letter},day))continue;
@@ -2602,19 +2682,25 @@ const lookup=(()=>{
      if(hall[0]==="s"){cx=hall==="s1"?238:228;cy=v+5}
      if(hall[0]==="w")cy=v>400?668:170;
      const [,gx,gy]=world(hall,cx,cy);
-     layer.append(svgNode("text",{x:gx,y:gy,fill:"#1b5077","font-size":15,"font-weight":800,"text-anchor":"middle","dominant-baseline":"central"},letter));
+     layer.append(svgNode("text",{class:"lk-block",x:gx,y:gy,fill:"#1b5077","font-size":15,"font-weight":800,"text-anchor":"middle","dominant-baseline":"central"},letter));
     }
    }
    pinLayer=svgNode("g",{});layer.append(pinLayer);
+   areaNodes=layer.querySelectorAll(".lk-inset [data-area-key]");
   }else{
-   for(const [code,[node,p]] of drawn){
-    node.classList.toggle("picked",selected===code);
-    node.classList.toggle("saved",saved(p));
+   if(lastPicked!==selected){
+    drawn.get(lastPicked)?.[0].classList.remove("picked");
+    drawn.get(selected)?.[0].classList.add("picked");
+   }
+   if(lastFavKey!==favKey)for(const [node,p] of drawn.values()){
+    if(node.classList.contains("saved")!==saved(p))node.classList.toggle("saved",saved(p));
    }
   }
+  lastPicked=selected;lastFavKey=favKey;
+  for(const n of areaNodes)n.classList.toggle("chosen",!manual[day]&&n.dataset.areaKey===admission[tickets[day]][0]);
   pinLayer.replaceChildren();paintRoute();paintDoors();
   for(const p of [...pins.filter(p=>p.key!==draft?.key),...(draft?[draft]:[])]){
-   if(!group(side).includes(p.side))continue;
+   if(!origin[p.side])continue;
    const [,px,py]=point(p);
    const g=svgNode("g",{transform:"translate("+px+" "+py+")","data-key":p.key,role:"button","aria-label":p.name||"新标签"});
    const mark=svgNode("g",{class:"lk-pin"});
@@ -2736,10 +2822,10 @@ const lookup=(()=>{
   ui("door-tip").hidden=true;side=id;selected="";draft=null;adding=false;filter="all";ui("query").value="";
   update(true);ui("list").scrollTop=0;
  }
- ui("corp").onclick=()=>{gotoHall("w");reset()};
+ ui("corp").onclick=()=>{gotoHall("w");frame(sheets.business.bounds)};
  for(const id of Object.keys(names))ui(id).onclick=()=>gotoHall(id);
  for(const [id,target,rect] of [["east","e2",[-6,-6,1263,482]],["west","w1",[-10,-10,1004,830]],["south","s2",[527,-920,438,832]]]){
-  ui(id).onclick=()=>{gotoHall(target);frame(rect)};
+  ui(id).onclick=()=>{gotoHall(target);frame([rect[0]+sheet(target).dx,...rect.slice(1)])};
  }
  for(const d of ["29","30","31"])ui(d).onclick=()=>{
   if(guiding&&ui("scope").value==="today"){startDay=d;routeKey="";stops=[];cursor=0}
@@ -2798,7 +2884,7 @@ const lookup=(()=>{
    "同人区 · a/b 共用位置，按日收藏"+(day==="30"?" · 今日无 き 区":day==="31"?" · 今日无 イ、N、O 区":""):"企业区 · 三天共用";
   ui("joined").hidden=!sheet(side);
   ui("joined").textContent=sheet(side)===sheets.east?"东区连图":grid[side]?"西南连图":"企业连图";
-  ui("spread").textContent=sheet(side)===sheets.east?"东 3 · 2 · 1  ↔  东 7 · 8":sheet(side)===sheets.ws?"西 1 · 2  ↔  南 1 · 2":"西 3 · 4  ↔  南 3 · 4  /  4F";
+  ui("spread").textContent="全馆联图 · ↕ 换层";
   if(sheet(side))ui("info").textContent+=" · 通道示意"+(side==="e7"?" · 东7单馆图已旋转 180°":"");
   pressed("add",adding);
   map.classList.toggle("marking",adding);
@@ -2819,7 +2905,7 @@ const lookup=(()=>{
   ui("delete").hidden=!pins.includes(p);update();ui("label").focus();
  }
  function choose(p,locate){
-  const [hall,u,v]=point(p),changed=!group(side).includes(hall);
+  const [hall,u,v]=point(p),changed=false;
   side=hall;adding=false;draft=null;selected=key(p);update(changed);
   if(p.booth&&fieldMobile.matches)(guiding?ui("guide"):map).scrollIntoView({block:"start"});
   if(locate){
@@ -2844,7 +2930,8 @@ const lookup=(()=>{
  ui("query").oninput=()=>{if(selected&&!draft){selected="";update()}list();ui("list").scrollTop=0};
  ui("query").onkeydown=e=>{if(!e.isComposing&&e.key==="Enter")ui("list").querySelector("button")?.click()};
  ui("in").onclick=()=>zoom(1.4);ui("out").onclick=()=>zoom(1/1.4);ui("fit").onclick=()=>sheet(side)?focusHall():reset();
- ui("joined").onclick=reset;
+ ui("joined").onclick=()=>frame(sheet(side).bounds);
+ ui("home").onclick=()=>{selected="";draft=null;adding=false;update();reset();map.scrollIntoView({block:"center"})};
  ui("fit").textContent="本馆";
  const pointers=new Map();
  let start,moved;
@@ -2871,6 +2958,8 @@ const lookup=(()=>{
   if(!pointers.delete(e.pointerId)||moved||pointers.size)return;
   const [u,v]=local(e);
   if(adding)return edit({...localPin((u-x)/scale,(v-y)/scale),key:crypto.randomUUID?.()||"pin-"+Date.now(),name:""});
+  const focus=document.elementFromPoint(e.clientX,e.clientY)?.closest("[data-focus]");
+  if(focus)return focusAtlasPart(focus.dataset.focus);
   const marker=document.elementFromPoint(e.clientX,e.clientY)?.closest("[data-door]");
   if(marker)return inspectDoor(marker.dataset.door);
   const id=document.elementFromPoint(e.clientX,e.clientY)?.closest("[data-key]")?.dataset.key;
@@ -2879,6 +2968,7 @@ const lookup=(()=>{
  };
  map.addEventListener("wheel",e=>{e.preventDefault();zoom(Math.exp(-e.deltaY*.002),...local(e))},{passive:false});
  map.onkeydown=e=>{
+  if(e.target.dataset.focus&&["Enter"," "].includes(e.key)){e.preventDefault();focusAtlasPart(e.target.dataset.focus);return}
   if(e.target.dataset.door&&["Enter"," "].includes(e.key)){e.preventDefault();inspectDoor(e.target.dataset.door);return}
   const p=places.find(p=>p.booth===e.target.dataset.key);
   if(p&&["Enter"," "].includes(e.key)){e.preventDefault();choose(p,true);return}
