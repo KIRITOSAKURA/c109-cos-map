@@ -31,3 +31,21 @@ const people = data.people.map(person => ({
 3. [缓存读写](https://github.com/Desgard/comike109-map/blob/APP1.8.4/src/state/data.tsx#L50-L74) 要能往返：缓存写出 `schemaVersion: 1`（或让规范化结果一直保留它），因为读回仍经 `parseCosers`。同一个 `eventsUpdated` 下，仅照片改变也应触发更新；`sameCosers` 现有人员比较需看到这三个字段。
 
 验收示例：**飴乃かれん（@43___Karen）** 在「名单」「出演」和详情都应显示[这张 WebP](https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/43___karen-3302e6a458d3.webp)，并关联原摊位和日期；可用[本人公告](https://x.com/43___Karen/status/2130282690817692113)检查来源。再测一次仅换照片的响应、断网重启读回名录、同名不同账号、无图条目。内置 JSON 只缓存图片 URL，不等于离线已有图片文件。Android 需要出新版并在手机验收；iOS 的行为请在新的 TestFlight 构建上另验。
+
+## 同人摊位关联（新增，可选）
+
+同一个 `GET /api/cosers` 返回 `people`、`events` 和 `circleBooths`，不需要再请求一个接口。
+
+| 字段 | 读取方式 |
+| --- | --- |
+| `circleBooths[]` | 摊位关联对象。用 `id` 去重，`date` 为 JST 的 ISO 日期，`boothCode` 保留桌号及 a/b，`booth` 是展示位置，有地图依据时包含馆名。 |
+| `circleBooths[].hall` | 可选地图馆标识：`e1/e2/e3/e7`（东）、`w1/w2`（西）、`s1/s2`（南）。缺省时不要推断馆。 |
+| `circleBooths[].xHandle` / `xUrl` | 公开 X 账号。关联人物时可用小写 handle，优先使用人物的 `circleBoothIds`。 |
+| `accountStatus` / `coserCandidate` | 分别表示协作者核对状态、是否为 Coser 相关资料，**都不表示本人确认到场**。 |
+| `circleName` / `source` / `menuSources?` | 社团名、摊位资料来源、可选的品书线索。 |
+| `people[].circleBoothIds?` | 对应 `circleBooths[].id`。旧缓存缺该字段时读取为空数组。 |
+| `people[].photo?` / `followersX?` | 有来源时才附照片 URL 和 X 粉丝数（整数）；缺省不代表 0。 |
+
+**不要**用 `circleBoothIds` 生成出演或时段。出演仍由 `appearanceEventIds` 对接原有 `events`；旧 App 可以忽略新增字段。不同日期的摊位关联应分别显示。
+
+示例：用 X 账号 `maikasan_oo` 找到其人物，再用 `circleBoothIds` 打开 2026-12-30 西1 つ25b 的摊位资料，不生成出演。感谢 [eziozh115](https://github.com/eziozh115) 的 [摊位资料贡献](https://github.com/KIRITOSAKURA/c109-cos-map/pull/1)。
