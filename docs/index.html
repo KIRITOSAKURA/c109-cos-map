@@ -758,6 +758,14 @@ body:not([data-field-view="lookup"]) #lookup,body[data-field-view="lookup"] main
 .download-link-c109:hover,.download-link-c109:focus-visible{text-decoration:underline}
 .download-release-c109{font-size:.75rem;color:#305775}
 @media(max-width:420px){#c109-downloads{padding:12px}.download-card-c109{padding:5px}.download-grid-c109{gap:6px}.download-head-c109 h2{font-size:1.06rem}.site-social #open-c109-download{padding-inline:.58rem}}
+</style><style id="profile-single-card-styles">
+.profile-card-schedule{display:grid;gap:5px;margin-top:6px;min-width:0}
+.profile-card-appearance{display:grid;grid-template-columns:max-content minmax(0,1fr);align-items:start;gap:5px;color:#324c63;min-width:0;font-size:.77rem;line-height:1.35}
+.profile-card-kind{border-radius:5px;padding:1px 4px;font-weight:750;color:#24587b;background:#e6f0fa}
+.profile-card-appearance[data-appearance-kind="circle"] .profile-card-kind{color:#633a80;background:#f0e8f7}
+.profile-card-appearance[data-appearance-kind="other"] .profile-card-kind{color:#426250;background:#edf5ef}
+.profile-card-meta{min-width:0;overflow-wrap:anywhere;padding-top:1px}
+@media(max-width:380px){.profile-card-appearance{gap:4px;font-size:.73rem}.profile-card-kind{padding-inline:3px}}
 </style></head><body>
 <header><div><div>COMIC MARKET 109 · 东京国际展示场</div><h1>C109 COS 摄影情报</h1><p>2026 年 12 月 29–31 日 · 日本时间 JST</p><p class="muted">企业区 10:30–17:00，31 日至 16:00 · <span id="checked" aria-live="polite">正在加载</span></p><nav class="site-social" aria-label="作者与应用下载"><a href="#about">关于作者 <span aria-hidden="true">›</span></a><button type="button" id="open-c109-download" aria-haspopup="dialog" aria-controls="c109-downloads">App 下载 <span aria-hidden="true">↓</span></button></nav><figure class="rei-header-art rei-portrait">
   <div class="rei-insignia"><b>00</b><span>UNIT-00</span><small>綾波レイ / REI AYANAMI</small></div>
@@ -910,7 +918,7 @@ body:not([data-field-view="lookup"]) #lookup,body[data-field-view="lookup"] main
 </section>
 <section class="panel" id="person-index" aria-labelledby="profile-section-title">
 <h2 id="profile-section-title">Coser 资料</h2>
-<p class="muted">查看每位 Coser 的 C109 出演和已核实的本人公开主页。没显示的平台不代表没有账号，主页还在逐步补全。账号与出展分别核实。</p>
+<p class="muted">每位 Coser 只显示一张卡，企业出演、同人出展及其他公开行程会列在同一张卡里。点姓名查看完整资料和本人公开主页。</p>
 <div class="profile-layout">
 <div class="profile-directory">
 <h3>Coser 名单 <span id="person-count" class="muted"></span></h3>
@@ -1986,6 +1994,36 @@ function paintProfile(x,{pane=get("profile-pane"),preview=null}={}){
  if(!visible.length)pane.append(el("p","这一天暂无已确认出展。","muted"));
  if(selectedDay&&x.events.some(({e})=>!e.dates.length))pane.append(el("p","日期尚未公布的活动可在「全部」里看。","muted"));
 }
+function personCardAppearances(x,day="",booth="",kind="",hour=""){
+ const groups=new Map();
+ for(const row of x.events){
+  if(!directoryEventMatches(row,day,booth,kind,hour))continue;
+  const {p,e}=row;
+  const type=p.hall==="circle"?"circle":p.type==="企业展台"?"corporate":"other";
+  const circleNote=e.character==="作品寄售"?"作品寄售":e.character==="摊位帮手"?"摊位帮手":"同人出展";
+  const caption=type==="circle"?circleNote:type==="corporate"?"企业出演":"公开活动";
+  const venue=mapName(p);
+  const place=type==="circle"?[p.booth,venue].filter((s,i)=>s&&(i===0||!p.booth||!s.startsWith(p.booth))).join(" · ")||"摊位待公布"
+   :[type==="corporate"&&p.booth?(zones[p.hall]||"")+" #"+p.booth:"",venue].filter(Boolean).join(" · ");
+  const role=type!=="circle"&&isNamedRole(e.character)?chineseRole(e)||e.character:"";
+  const status=e.state==="cancelled"?"已取消":e.state==="pending"?"待核实":"";
+  const key=JSON.stringify([type,caption,place,role,status]);
+  if(!groups.has(key))groups.set(key,{type,caption,place,role,status,dates:new Set(),slots:new Set()});
+  const g=groups.get(key);
+  const slots=hour!==""?hourSlots(e,day,hour).map(t=>t.slot):(e.slots||[]).filter(s=>!day||s.startsWith(day+" "));
+  for(const slot of slots)g.slots.add(slot);
+  for(const d of (hour!==""?slots.map(s=>s.slice(0,2)):(e.dates||[])))if(!day||d===day)g.dates.add(d);
+  for(const slot of slots)g.dates.add(slot.slice(0,2));
+ }
+ return [...groups.values()].map(g=>{
+  const dates=[...g.dates].sort(),slots=[...g.slots].sort();
+  const when=dates.map(d=>{
+   const times=slots.filter(s=>s.startsWith(d+" ")).map(s=>s.slice(3).replace("-","–"));
+   return "12/"+d+(times.length?" "+times.join("、"):"");
+  }).join("、")||"日期待公布";
+  return {...g,when,first:dates[0]||"99"};
+ }).sort((a,b)=>a.first.localeCompare(b.first)||a.place.localeCompare(b.place,"zh")||a.role.localeCompare(b.role,"zh"));
+}
 function appendPersonRowSummary(link,x){
  const inDirectory=link.classList.contains("profile-index-row");
  const portrait=(inDirectory||link.classList.contains("favorite-coser-summary")||fieldMobile.matches)?publishedPortrait(x):null;
@@ -2001,14 +2039,17 @@ function appendPersonRowSummary(link,x){
   const xAccounts=accountsFor(x).filter(account=>account.label==="X"),stats=xAccounts.map(account=>xFollowerSummary(account,xAccounts.length>1)).filter(Boolean);
   if(stats.length){const strip=el("span",undefined,"profile-x-stats");strip.append(...stats);copy.append(strip);}
   const day=get("cos-date").value,booth=get("cos-booth").value,kind=get("cos-kind").value,hour=get("cos-hour").value;
-  if(hour!==""){
-   const when=x.events.filter(r=>directoryEventMatches(r,day,booth,kind,hour)).flatMap(r=>hourSlots(r.e,day,hour).map(t=>t.label+" · "+mapName(r.p)+(r.p.booth?" #"+r.p.booth:"")));
-   if(when.length)copy.append(el("small",[...new Set(when)].join("／"),"profile-hour-slot"));
-  }
-  const sample=x.events.find(r=>r.e.state==="confirmed"&&directoryEventMatches(r,day,booth,kind,hour));
-  if(sample){
-   const {p,e}=sample, when=e.dates.length?e.dates.map(d=>"12/"+d).join("、"):"日期待公布";
-   copy.append(el("small",[p.hall==="circle"&&p.booth?p.booth+" · "+mapName(p):mapName(p),e.character&&p.hall!=="circle"?chineseRole(e)||e.character:"",when].filter(Boolean).join(" · "),"profile-index-preview"));
+  const groups=personCardAppearances(x,day,booth,kind,hour);
+  if(groups.length){
+   const schedule=el("span",undefined,"profile-card-schedule");
+   schedule.setAttribute("role","list");schedule.setAttribute("aria-label","该 Coser 的公开行程");
+   for(const g of groups){
+    const row=el("span",undefined,"profile-card-appearance");
+    row.dataset.appearanceKind=g.type;row.setAttribute("role","listitem");
+    row.append(el("span",g.caption,"profile-card-kind"),el("span",g.place+" · "+g.when+(g.role?" · "+g.role:"")+(g.status?" · "+g.status:""),"profile-card-meta"));
+    schedule.append(row);
+   }
+   copy.append(schedule);
   }
  }
  link.append(copy);
