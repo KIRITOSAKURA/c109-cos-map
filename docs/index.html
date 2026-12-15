@@ -3231,11 +3231,11 @@ const lookup=(()=>{
      route.push({pts:[here(a),...pts.map(pos),here(b)],dash:pts.length<2});
     }
     rect(0,0,595,842,white);
-    const source=from.gate?"起点 "+from.code:"接 "+from.order+" · "+names[hallOf(from)]+"馆";
+    const source=from.gate?(from.brand==="馆内自选起点"?"自选起点 ":"入场门 ")+from.code+"  "+from.label:"接 "+from.order+" · "+names[hallOf(from)]+"馆";
     const start=source+(entry!==from?" → "+entry.code:"");
     const finish=dest?(exit!==dest?exit.code+" → "+arrivalLink(last,dest).code+"   ":"")+"往 "+dest.order+" · "+names[hallOf(dest)]+"馆":"终点 "+last.order;
     label("12/"+date+"   "+names[h]+"馆",29,33,16,ink,true);
-    label(start+"    /    "+finish,566,33,11,teal,true,"right",385);
+    label(start,566,33,12,from.gate?"#af4106":teal,true,"right",385);
     rect(29,48,537,1,ink);
     c.save();c.beginPath();c.rect(X-4,Y-4,W*k+8,H*k+8);c.clip();
     rect(X-4,Y-4,W*k+8,H*k+8,"#f1f5f7");
@@ -3320,13 +3320,57 @@ const lookup=(()=>{
     }
     short.forEach(a=>arrow(...a));
     c.restore();
-    const inside=([x,y])=>x>=X-3&&x<=X+W*k+3&&y>=Y-3&&y<=Y+H*k+3;
+    const inside=([x,y])=>x>=X-4&&x<=X+W*k+4&&y>=Y-4&&y<=Y+H*k+4;
     const badges=[];
-    for(const gate of [entry,exit])if(gate?.gate&&inside(here(gate))){
-     const [x,y]=here(gate);
-     const u=Math.min(541,Math.max(54,x)),v=Math.max(64,Math.min(778,y));
-     badges.push([u,v]);rect(u-21,v-9,42,18,rust);label(gate.code,u,v,11,white,true,"center");
+    // A transfer gate can be off this hall's sheet. Pin the point where
+    // the walking path actually enters the printed viewport in that case.
+    function crossing(pts){
+     for(let j=1;j<pts.length;j++){
+      const [a,b]=pts[j-1],[x,y]=pts[j],dx=x-a,dy=y-b;
+      let lo=0,hi=1;
+      for(const [v,d,min,max] of [[a,dx,X-4,X+W*k+4],[b,dy,Y-4,Y+H*k+4]]){
+       if(!d){if(v<min||v>max)hi=-1;continue}
+       const f=(min-v)/d,g=(max-v)/d;
+       lo=Math.max(lo,Math.min(f,g));hi=Math.min(hi,Math.max(f,g));
+      }
+      if(lo<=hi)return [a+lo*dx,b+lo*dy];
+     }
+     return pts.at(-1);
     }
+    function pin([x,y],text,color,main){
+     font(11,true);
+     const width=main?Math.max(72,Math.ceil(c.measureText(text).width)+14):28;
+     let pick,best=Infinity;
+     for(const r of [20,35,55,78,102,130])for(const [dx,dy] of [[0,-1],[0,1],[-1,0],[1,0],[-1,-1],[1,-1],[1,1],[-1,1]]){
+      const u=Math.max(29+width/2,Math.min(566-width/2,x+dx*(r+width/2))),v=Math.max(63,Math.min(777,y+dy*r));
+      const near=([a,b],w=0,t=0)=>Math.abs(a-u)<width/2+w&&Math.abs(b-v)<(main?11:7)+t;
+      if(near([x,y],4,4)||active.some(p=>near(p,10,10))||badges.some(p=>near(p,p[2]+4,p[3]+4)))continue;
+      const overLine=spans.some(([a,b,i,j])=>Math.min(a,i)<u+width/2+3&&Math.max(a,i)>u-width/2-3&&Math.min(b,j)<v+12&&Math.max(b,j)>v-12);
+      const cost=Math.hypot(u-x,v-y)+(overLine?145:0)+arrows.filter(p=>near(p,5,5)).length*65+tables.filter(t=>t.h===h&&near(pos([t.x,t.y]),4,4)).length*6;
+      if(cost<best){best=cost;pick=[u,v]}
+     }
+     if(!pick&&!main)return;
+     const [u,v]=pick||[Math.max(85,Math.min(510,x)),Math.max(64,Math.min(777,y-26))],hh=main?11:7;
+     badges.push([u,v,width/2,hh]);
+     line([[x,y],[u,v]],white,3);line([[x,y],[u,v]],color,1.4);
+     dot(x,y,main?6:3.8,white);dot(x,y,main?4.7:2.7,color);
+     rect(u-width/2-1,v-hh-1,width+2,hh*2+2,white);
+     rect(u-width/2,v-hh,width,hh*2,color);
+     label(text,u,v,main?11:8.5,white,true,"center");
+    }
+    const onMap=g=>g?.gate&&hallOf(g)===h&&inside(here(g));
+    const direct=from.gate&&entry===from&&onMap(entry);
+    const incoming=onMap(entry)?here(entry):crossing(route[0].pts);
+    const outgoing=exit&&(onMap(exit)?here(exit):crossing([...route.at(-1).pts].reverse()));
+    const same=outgoing&&Math.hypot(incoming[0]-outgoing[0],incoming[1]-outgoing[1])<11;
+    const orange="#af4106",blue="#306086";
+    if(direct)pin(incoming,(from.brand==="馆内自选起点"?"起点 ":"入场门 ")+entry.code,orange,true);
+    else if(entry.gate||hallOf(entry)!==h)
+     pin(incoming,onMap(entry)?"转入 "+entry.code:entry.gate?"从 "+entry.code+" 进入":"由 "+names[hallOf(entry)]+"馆进入",orange,true);
+    if(exit&&!same&&(exit.gate||hallOf(exit)!==h))
+     pin(outgoing,onMap(exit)?"转出 "+exit.code:exit.gate?"往 "+exit.code:"往 "+names[hallOf(exit)]+"馆",blue,true);
+    for(const g of doors)if(onMap(g)&&g.code!==entry.code&&g.code!==exit?.code&&
+     ![incoming,outgoing].some(q=>q&&Math.hypot(q[0]-here(g)[0],q[1]-here(g)[1])<12))pin(here(g),g.code,blue,false);
     // Keep adjacent stops in coordinate order, with separate labels and leader lines.
     const tags=[],steps=[],pending=marks.slice();
     while(pending.length){
@@ -3336,7 +3380,7 @@ const lookup=(()=>{
      const vert=Math.max(...xs)-Math.min(...xs)<=Math.max(...ys)-Math.min(...ys);
      group.sort((a,b)=>a.pt[+vert]-b.pt[+vert]);
      const cx=(Math.min(...xs)+Math.max(...xs))/2,cy=(Math.min(...ys)+Math.max(...ys))/2;
-     const clash=(x,y)=>x<63||x>532||y<65||y>779||badges.some(([u,v])=>Math.abs(x-u)<66&&Math.abs(y-v)<23)||active.some(([u,v])=>Math.abs(x-u)<41&&Math.abs(y-v)<19);
+     const clash=(x,y)=>x<63||x>532||y<65||y>779||badges.some(([u,v,w=32,h=10])=>Math.abs(x-u)<34+w&&Math.abs(y-v)<13+h)||active.some(([u,v])=>Math.abs(x-u)<41&&Math.abs(y-v)<19);
      function place(m,x,y){badges.push([x,y]);tags.push({...m,x,y})}
      let ok=false;
      for(let d=0;d<=190&&!ok;d+=14)for(const dir of [1,-1]){
@@ -3380,7 +3424,8 @@ const lookup=(()=>{
      arrow(x+u*4,y+v*4,a,3.6);
     }
     label("C109    /    "+(i+1)+"  ·  "+pages.length,29,809,10,muted,true);
-    label("路线示意   ·   以现场通行指引为准",566,809,9,muted,false,"right");
+    label("门号为图内标记，以现场为准",143,809,9,muted,false);
+    label(finish,566,809,11,teal,true,"right",270);
     const blob=await new Promise(resolve=>canvas.toBlob(resolve,"image/jpeg",.94));
     if(!blob)throw Error("canvas");
     images.push(new Uint8Array(await blob.arrayBuffer()));
