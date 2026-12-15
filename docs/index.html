@@ -996,21 +996,34 @@ const portraitCrops={"bd2-kinako":["https://prcdn.freetls.fastly.net/release_ima
 const nonPortraits=new Set(["https://pbs.twimg.com/media/HZK-r3easAAkrUl.jpg?name=small","https://pbs.twimg.com/media/HZP_DSGbwAAMga4.jpg?name=orig","https://pbs.twimg.com/media/HY7BdEQbAAA4Csp.jpg","https://pbs.twimg.com/media/HY_EVWNawAA3DI0.jpg"]);
 const boothPortraitGallery={"1111":[["Yostar 展台公开图","https://pbs.twimg.com/media/HZK-r3easAAkrUl.jpg?name=small"]],"1123":[["小包包一枚拍立得会海报","https://pbs.twimg.com/media/HZK-uZAbYAA6eHz.jpg?name=orig"]],"1161":[["战姬绝唱 C109 公告附图","https://pbs.twimg.com/media/HZD0wnlagAEb8qt.jpg?name=small"]],"1331":[["TERBIS C109 官方阵容图","https://pbs.twimg.com/media/HY575QXaEAAiD-B.jpg?name=orig"]],"1423":[["着彩の庭 C109 展台图","https://pbs.twimg.com/media/HZPYQTRbAAEZdkt.jpg?name=small"]],"2541":[["棕色尘埃2 官方阵容图","https://prcdn.freetls.fastly.net/release_image/10988/1896/10988-1896-561a31db34fa32c1173cea67a37a968e-3000x1500.jpg"]]};
 const groupPhotoLabel=/合图|阵容图|海报|群像|参考图|非 Coser|不是 Coser|展方 C109 宣传图/;
+const soloXPortraits=Object.freeze({"nam_man3":"https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/nam_man3-11811eafb8d2.webp","ayanon_usami":"https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/ayanon_usami-32abbdf653d9.webp","gyavaaaaa":"https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/gyavaaaaa-47e60c2f61cc.webp","2ponlove":"https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/2ponlove-6e1463674fbe.webp","udon_chan8":"https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/udon_chan8-ea6f6bed99df.webp","kino_coo0":"https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/kino_coo0-3f912b933a11.webp","sakura_oni3":"https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/sakura_oni3-dd4727b8a5d9.webp","nagai_mayo":"https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/nagai_mayo-5859e140e70e.webp","ptns_xxx":"https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/ptns_xxx-01d12d48612b.webp","raimu_charlotte":"https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/raimu_charlotte-b1dd2d9f9d88.webp","lazulinescent":"https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/lazulinescent-876ba1ad300c.webp","_echo_11":"https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/_echo_11-51677be03151.webp","hikaru06kon":"https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/hikaru06kon-fe117c079c14.webp","senzu0":"https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/senzu0-e1b1f9b6afa0.webp","k1nakom":"https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/k1nakom-c705328ec372.webp","mashironano_":"https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/mashironano_-02305269c07a.webp","3rd_kafkaf":"https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/3rd_kafkaf-b629c5c93713.webp","kasyou3roshieru":"https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/kasyou3roshieru-589631134d02.webp","saaya_cosplay":"https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/saaya_cosplay-cabb481963ac.webp","yuyuxcos":"https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/yuyuxcos-3bd5d6123b8d.webp","noatan_cos":"https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/noatan_cos-b9fbe867373a.webp","yumeyua0314":"https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/yumeyua0314-1b1d576ea192.webp","kujoamani":"https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/kujoamani-e26b0ee6607c.webp","iamcherylxx":"https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/iamcherylxx-a8e8e636f81d.webp","mima2ko":"https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/mima2ko-b8bed958651f.webp","xixiximochi":"https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/xixiximochi-151b59017681.webp","_iyoko_":"https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/_iyoko_-bc5d5206ceb2.webp","yuko_qwq_":"https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/yuko_qwq_-c15a4d17b903.webp","xbb54188m":"https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/xbb54188m-52330b5f26c5.webp","alice_mocoo":"https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/alice_mocoo-fa4a92a42dc7.webp","nya_cos":"https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/nya_cos-ddbde89bc5c2.webp","yukinedaihuku":"https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/yukinedaihuku-290f700ff67a.webp","sithle011":"https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/sithle011-aa3dd1e6808a.webp","kaineee170":"https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/kaineee170-cff0f1d0f53c.webp","rissoft344":"https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/rissoft344-ccb12e6d2742.webp","amichan_0907":"https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/amichan_0907-2513c0744391.webp","enako_cos":"https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/enako_cos-3eb1b1c4a458.webp","ayunochan_":"https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/ayunochan_-7a9d5075455b.webp"});
+const promoPortraitLabel=/企划|企画|合图|多人|阵容|群像|海报|宣传图|展方|展商公开肖像|官方出演照|SANYO 公开肖像/;
+const soloBlockedUrls=new Set(Object.values(portraitCrops).map(a=>a[0]));
+function xAvatarFromAccount(url,name){
+ if(!url)return null;
+ let h;try{const u=new URL(url);if(!/^(?:www\.)?(?:x|twitter)\.com$/i.test(u.hostname))return null;h=u.pathname.match(/^\/([\w]{1,15})(?:\/|$)/)?.[1]?.toLowerCase()}catch{return null}
+ const pic=h&&Object.hasOwn(soloXPortraits,h)?soloXPortraits[h]:null;
+ return pic?{url:pic,label:displayPerson(name)+" · X 头像",credit:"https://x.com/"+h}:null;
+}
 function portraitInfo(e){
  if(!isNamedPerson(e))return null;
- const c=portraitCrops[e.id];
- if(c&&(e.photo===c[0]||(c[3]&&e.photo===c[3])))return {url:c[0],size:c[1],box:c[2],label:displayPerson(e.coser)+" · C109 公告肖像"};
- if(e.photo&&!nonPortraits.has(e.photo)&&!groupPhotoLabel.test(e.photoLabel||"")&&e.photo!==e.characterImage)return {url:e.photo,label:(koreanName(e.coser)&&e.photoLabel?e.photoLabel.replaceAll(e.coser,displayPerson(e.coser)):e.photoLabel)||displayPerson(e.coser)+" · 公开照片"};
- return null;
+ const fallback=xAvatarFromAccount(e.profile,e.coser);
+ const promo=!e.photo||nonPortraits.has(e.photo)||soloBlockedUrls.has(e.photo)||groupPhotoLabel.test(e.photoLabel||"")||promoPortraitLabel.test(e.photoLabel||"")||e.photo===e.characterImage||/^https:\/\/(?:sunbornjapan\.co\.jp|neilo\.co\.jp)\//i.test(e.photo);
+ if(promo)return fallback;
+ return {url:e.photo,label:(koreanName(e.coser)&&e.photoLabel?e.photoLabel.replaceAll(e.coser,displayPerson(e.coser)):e.photoLabel)||displayPerson(e.coser)+" · 公开照片",backup:fallback?.url!==e.photo?fallback?.url:null};
 }
 function portraitNode(p,cls){
- if(!p.box)return quickPhoto(p.url,p.label,cls);
+ if(!p.box){const img=quickPhoto(p.url,p.label,cls);if(p.backup&&p.backup!==p.url)img.addEventListener("error",()=>{img.hidden=false;img.src=p.backup},{once:true});return img;}
  const frame=svgNode("svg",{viewBox:p.box.join(" "),role:"img","aria-label":p.label,class:cls+" crop-portrait",preserveAspectRatio:"xMidYMid meet"});
  frame.append(svgNode("image",{href:p.url,x:0,y:0,width:p.size[0],height:p.size[1],referrerpolicy:"no-referrer"}));
  return frame;
 }
 function portraitMedia(p){
- if(!p.box)return media(p.url,p.label);
+ if(!p.box){
+  if(!p.backup)return media(p.url,p.label);
+  const f=el("figure",undefined,"media"),a=external(p.label,p.url),img=portraitNode(p,"photo");
+  img.addEventListener("error",()=>{a.href=p.backup},{once:true});a.replaceChildren(img);f.append(a,el("figcaption",p.label,"muted"));return f;
+ }
  const f=el("figure",undefined,"media"), a=external(p.label,p.url);
  a.replaceChildren(portraitNode(p,"photo"));f.append(a,el("figcaption",p.label,"muted"));return f;
 }
@@ -1434,11 +1447,10 @@ function quickCards(target,rows,day=""){
   faces.className="quick-images"+(person?" quick-person-open":"");
   if(person){faces.setAttribute("aria-label","查看 "+person.name+" 的 Coser 资料");faces.setAttribute("aria-expanded","false");}
   const ref=e.booth==="1111"?yostarCrops[e.coser]:null;
-  if(ref){faces.append(posterThumb(ref[0],e.coser+"：Yostar C109 官方阵容宣传照","quick-person"),posterThumb(ref[1],e.character+"：Yostar C109 官方角色图","quick-character"))}
-  else{
-   const portrait=portraitInfo(e);if(portrait)faces.append(portraitNode(portrait,"quick-person"));
-   if(e.characterImage&&e.characterImage!==e.photo)faces.append(quickPhoto(e.characterImage,e.characterImageLabel||"官方角色参考图","quick-character"));
-  }
+  const portrait=person?publishedPortrait(person):portraitInfo(e);
+  if(portrait)faces.append(portraitNode(portrait,"quick-person"));
+  if(ref)faces.append(posterThumb(ref[1],e.character+"：Yostar C109 官方角色图","quick-character"));
+  else if(e.characterImage&&e.characterImage!==e.photo)faces.append(quickPhoto(e.characterImage,e.characterImageLabel||"官方角色参考图","quick-character"));
   if(faces.querySelector(".quick-person")&&faces.querySelector(".quick-character"))faces.classList.add("paired");
   if(faces.children.length)card.append(faces);
   const copy=el("div",undefined,"quick-copy");
@@ -1900,6 +1912,8 @@ const recentPublicAvatars=Object.freeze({"natsuko233":["https://pbs.twimg.com/pr
 const crossPlatformPortraits=Object.freeze({"kiriko_celia":["https://ugc.production.linktr.ee/7e95d303-3c5b-4a08-89cf-4436604572a3_DLZ06047------3.jpeg","本人公开主页头像","https://linktr.ee/kiriko_celia"],"shino_nome22":["https://storage.googleapis.com/studio-cms-assets/projects/d7WlQywKOV/s-1920x1080_v-frms_webp_606900e2-f317-4e89-884b-ec35ddf8db97.png","mate 官方公开活动肖像","https://www.mate-creator.net/news/VL7w7C8P"]});
 const crossPlatformAccounts=Object.freeze({"切切キリコ":[["https://www.instagram.com/kiriko_celia/","https://linktr.ee/kiriko_celia"]],"東雲はる":[["https://www.youtube.com/channel/UCrOV-crqUmRluPVOjjVs-Xw","https://www.youtube.com/channel/UCrOV-crqUmRluPVOjjVs-Xw"],["https://www.tiktok.com/@shino_nome22","https://urlebird.com/user/shino_nome22/"]],"桜群 Sakuragun":[["https://www.instagram.com/sakura.gun/","https://linktr.ee/sakuragun"],["https://www.youtube.com/@cosplayersakuragun-491","https://linktr.ee/sakuragun"]],"幼愛Yume":[["https://www.tiktok.com/@_kawayami_","https://linktr.ee/_kawayami_"],["https://www.instagram.com/yume_ono/","https://linktr.ee/_kawayami_"]],"ないる":[["https://www.instagram.com/nairuru.i/","https://12company.co.jp/news/%E6%A5%AD%E5%8B%99%E6%8F%90%E6%90%BA%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/"]]});
 function newDirectoryPortrait(x){
+ for(const a of accountsFor(x)){const pic=a.label==="X"?xAvatarFromAccount(a.url,x.name):null;if(pic)return pic;}
+
  for(const a of accountsFor(x)){
   const handle=handleName(a.url).toLowerCase(),p=a.label==="X"&&Object.hasOwn(crossPlatformPortraits,handle)?crossPlatformPortraits[handle]:null;
   if(p)return {url:p[0],label:displayPerson(x.name)+" · "+p[1],credit:p[2]};
@@ -1908,7 +1922,7 @@ function newDirectoryPortrait(x){
  return null;
 }
 function publishedPortrait(x){
- const pics=x.events.map(r=>portraitInfo(r.e)).filter(Boolean);return pics.find(p=>p.box||!/头像/.test(p.label))||pics[0]||newDirectoryPortrait(x)||(x.name==="しょこらさぶ"?{url:"https://peta.co.jp/wp-content/uploads/2023/09/%E3%81%97%E3%82%87%E3%81%93%E3%82%89%E3%83%AC%E3%82%BF%E3%83%83%E3%83%81%E6%B8%88%E3%81%BF%EF%BC%93-scaled-e1695818190121.jpeg",label:"しょこらさぶ · ぺた株式会社公开肖像",credit:"https://peta.co.jp/talent/chocolat/"}:x.name==="KITARO 绮太郎"?{url:"https://ppe.jp/wp-content/uploads/2024/12/kitaro.jpg",label:"KITARO 绮太郎 · PP EnterPrise 公开肖像",credit:"https://ppe.jp/talent/kitaro/"}:null);
+ const override=newDirectoryPortrait(x);const pics=x.events.map(r=>portraitInfo(r.e)).filter(Boolean);const top=pics.find(p=>!/头像/.test(p.label))||pics[0]||override;return (top&&override&&top.url!==override.url?{...top,backup:override.url}:top)||(x.name==="しょこらさぶ"?{url:"https://peta.co.jp/wp-content/uploads/2023/09/%E3%81%97%E3%82%87%E3%81%93%E3%82%89%E3%83%AC%E3%82%BF%E3%83%83%E3%83%81%E6%B8%88%E3%81%BF%EF%BC%93-scaled-e1695818190121.jpeg",label:"しょこらさぶ · ぺた株式会社公开肖像",credit:"https://peta.co.jp/talent/chocolat/"}:x.name==="KITARO 绮太郎"?{url:"https://ppe.jp/wp-content/uploads/2024/12/kitaro.jpg",label:"KITARO 绮太郎 · PP EnterPrise 公开肖像",credit:"https://ppe.jp/talent/kitaro/"}:null);
 }
 function eventPanel(p,e,d,{embedded=false}={}){
  const card=el("article",undefined,"profile-event");
