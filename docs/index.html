@@ -541,6 +541,12 @@ body:not([data-field-view="lookup"]) #lookup,body[data-field-view="lookup"] main
 #lk-detail{margin-top:8px;min-height:42px;overflow-wrap:anywhere}
 #lk-detail strong,#lk-label{flex:1;min-width:100px}
 #lk-query{width:100%;margin-bottom:8px;font-size:16px!important}
+.lk-search-controls{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.25rem 0 .55rem;font-size:.85rem}
+.lk-search-controls select{min-height:2.3rem}
+.lk-entry.is-target-circle{outline:2px solid #1c638e;outline-offset:-2px;background:#edf7ff}
+.c109-person-booths{margin:.65rem 0;display:flex;flex-wrap:wrap;gap:.6rem}
+.c109-person-booths a{display:inline-flex;align-items:center;min-height:44px;padding:.2rem .55rem;border:1px solid #a8c4da;border-radius:.45rem}
+
 .lk-side .lk-tools button{flex:1}
 #lk-list{max-height:calc(var(--lh) - 98px);overflow:auto;overscroll-behavior:contain}
 #lookup #lk-list button{display:flex;gap:9px;align-items:center;text-align:left;width:100%;border:0;border-radius:0;border-bottom:1px solid #dae5ee;overflow-wrap:anywhere}
@@ -962,7 +968,9 @@ body:not([data-field-view="lookup"]) #lookup,body[data-field-view="lookup"] main
     <footer><button id="lk-star"></button><small id="lk-status" role="status"></small></footer>
    </section>
 
-   <input type="search" id="lk-query" placeholder="搜索摊号、社团或 @账号" aria-label="搜索摊号、社团或 @账号">
+   <label for="lk-query" class="sr-only">搜索 Coser、@账号、社团或摊号</label>
+   <input type="search" id="lk-query" placeholder="搜索 Coser、@账号、社团或摊号" aria-label="搜索 Coser、@账号、社团或摊号">
+   <div class="lk-search-controls"><label for="lk-search-scope">搜索日期</label><select id="lk-search-scope"><option value="day">当前日期</option><option value="all">三天</option></select><small id="lk-search-results" role="status"></small></div>
    <div class="lk-tools"><button id="lk-all">全部</button><button id="lk-fav">收藏</button><button id="lk-pins">标签</button></div>
    <div id="lk-list"></div>
   </div>
@@ -2028,6 +2036,33 @@ function closeInlineProfile({clearHash=true,focus=true}={}){
  paintPeople();
  if(focus)[...get("person-list").querySelectorAll(".profile-index-row")].find(a=>a.getAttribute("href")===personHash(key))?.focus({preventScroll:true});
 }
+const c109CircleMapByX=Object.freeze({"iorimoe_five":[["30","め34ab","西1 め34ab","りんりんいおりん"]],"kikka_cos":[["30","め39ab","西1 め39ab","キッカニッキ"]],"kuroha142":[["30","め25ab","西1 め25ab","lapin noir"]],"kujoamani":[["30","む25ab","西1 む25ab","あまに屋"]],"yuko_qwq_":[["30","ね29ab","西1 ね29ab","睡眠研究所"]],"aoyanagi_cos":[["30","み35ab","西1 み35ab","あおやなギルド"]],"shikiii_vvv":[["30","む46ab","西1 む46ab","しきにゃん季録店"]],"usagicos":[["30","め55ab","西1 め55ab","Rabbit hutch"]],"nekopikou":[["30","つ01b","西1 つ01b","ねこのらぼ"]],"_lilyur1":[["30","ふ23b","西1 ふ23b","ゆりはまいぺーす"]],"seika_ruru":[["30","め06ab","西1 め06ab","Amanogawa Station"]],"alice_mocoo":[["30","ふ12a","西1 ふ12a","ひまわりありす畑"]],"nya_cos":[["30","ひ02b","西1 ひ02b","猫猫だいふく"]],"ayunochan_":[["30","め42ab","西1 め42ab","#あゆのちゃーじ！"]],"enako_cos":[["30","め21b","西1 め21b","えなこみゅ"],["30","め21a","西1 め21a","えなこみゅ"]],"mitanoe_tan":[["30","ひ48ab","西1 ひ48ab","のえぐら"]],"amichan_0907":[["30","め12a","西1 め12a","あみったけ"],["30","め12b","西1 め12b","あみったけ"]],"sinonome_umi":[["30","め19b","西1 め19b","うみの家"],["30","め19a","西1 め19a","うみの家"]],"kokoro777pp":[["30","め16b","西1 め16b","金髪ショー党"],["30","め16a","西1 め16a","金髪ショー党"]],"snhr_minami":[["30","め05ab","西1 め05ab","篠原みなみのかわいい屋さん"]],"nao_takami1128":[["30","め17b","西1 め17b","高見と山本"],["30","め17a","西1 め17a","高見と山本"]],"irohautkt_cos":[["29","m07b","南1 m07b","色は匂へど"]],"sayaaaa_owo":[["30","は38b","西1 は38b","さやのおくすり"]],"tohka_cos":[["30","な28a","西1 な28a","ＮＳ"]],"chirin_sakura":[["30","ま14b","西1 ま14b","ぷちめいと"]],"ayanon_usami":[["30","み10b","西1 み10b","うさみ列島"]],"gyavaaaaa":[["30","て13a","西1 て13a","お酒ニコニコパーク"]],"kino_coo0":[["30","つ09a","西1 つ09a","こもれびさんちーむ！"]],"nagai_mayo":[["30","ほ43ab","西1 ほ43ab","やみつきつなまよ！"]],"ptns_xxx":[["30","む04a","西1 む04a","ぺてんし(屋)"]],"lazulinescent":[["30","ね05ab","西1 ね05ab","東雲邸"]],"3rd_kafkaf":[["30","ひ19ab","西1 ひ19ab","うろもち本舗広報課"]],"kasyou3roshieru":[["30","め24ab","西1 め24ab","猫耳メイド屋"]],"yuyuxcos":[["30","む30ab","西1 む30ab","ゆゆこす"]],"xaiabp":[["30","め43ab","西1 め43ab","つくねわーるど"]],"_vouyu_":[["30","み45ab","西1 み45ab","redleaves"]],"tokio0131":[["30","の26ab","西1 の26ab","cyocyoalbum"]],"_taka_nene21":[["30","め13ab","西1 め13ab","たかねっとわーく"]],"takomayuyi":[["30","め45ab","西1 め45ab","TAKOMAYUYI"]],"sithle011":[["30","め35ab","西1 め35ab","Genesith"]],"akanacos710":[["30","と09b","西1 と09b","Akana88"]],"aqua_cosplay":[["30","め33ab","西1 め33ab","AquaArea"]],"aqua28551264":[["30","め33ab","西1 め33ab","AquaArea"]],"banbanko_":[["30","ね46b","西1 ね46b","BANBANKO"]],"nagomitei_chu3":[["30","め38ab","西1 め38ab","ChuChuMAGIC"]],"ely_eee":[["30","み52ab","西1 み52ab","Ely Cosplay"]],"kaneko_coser":[["30","ぬ22a","西1 ぬ22a","カネコ"]],"angelia_lapin":[["30","め08ab","西1 め08ab","lapinAngelia"]],"lunananya":[["30","の18b","西1 の18b","lunananya"]],"megunozi":[["30","め60ab","西1 め60ab","megaromaniac"]],"tennensui_cos":[["30","め41ab","西1 め41ab","TENNENSUI"]],"umimiii030":[["30","ね42ab","西1 ね42ab","Umimi"]],"chanbaekkailu1":[["30","め22ab","西1 め22ab","yamiの王"]],"yukimurayy2":[["30","ふ52b","西1 ふ52b","YUKIMURA SHOP"]],"minaseairi_cos":[["30","み40ab","西1 み40ab","あいりんどろーむ"]],"akase_official":[["30","め70ab","西1 め70ab","あかせ堂"]],"cosplay_rabbit2":[["30","め02b","西1 め02b","うさこみゅ"]],"shizuku_chun":[["30","め40a","西1 め40a","ぺろぺろどろっぷす"]],"catxiu233":[["30","は45ab","西1 は45ab","しゅーのショップ"]],"se_iram":[["30","ね30a","西1 ね30a","せいランド！"]],"nairuru":[["30","め04ab","西1 め04ab","ないるーむ"]],"yamo8cos":[["30","め72ab","西1 め72ab","ねこのあくびとあさのいろ"]],"hanasakimakura":[["30","つ20ab","西1 つ20ab","まくらーめん"]],"masyocos":[["30","ね02b","西1 ね02b","ましょうのうどんやさん"]],"3mime_":[["30","の17a","西1 の17a","みめみめ"]],"0__ymxx":[["30","ひ20b","西1 ひ20b","ゆもりゆもと"]],"mishirudo":[["30","む20a","西1 む20a","レイラのアトリエ"]],"chimurin333":[["30","ひ39b","西1 ひ39b","千夢千無双"]],"t_cos_214":[["30","み25b","西1 み25b","塩分過多"]],"_kawayami_":[["30","の02a","西1 の02a","幼愛Yume"]],"hakonyanya":[["30","は27ab","西1 は27ab","猫の箱"]],"nekota_ashu":[["30","め23ab","西1 め23ab","猫田にまたたび"]],"kamise847":[["30","ね26b","西1 ね26b","神説クラブ"]],"nyonye_nya":[["30","つ12b","西1 つ12b","ニョニェニャ"]],"hayasemiru":[["30","め03ab","西1 め03ab","陰キャランド"]],"rissoft344":[["30","ね41a","西1 ね41a","少女の甘み"]],"shino_nome22":[["30","め44ab","西1 め44ab","ゆかはる"]],"optiversehikari":[["30","は04b","西1 は04b","OptiVerse"]],"chimachima_maru":[["30","ね48a","西1 ね48a","ロリポップうさぎ"]],"cos_miyamiya":[["30","の15b","西1 の15b","Beautiful Night"]],"pii_0202":[["30","の48a","西1 の48a","ぴなつびより"]],"chacoopi22":[["30","て09b","西1 て09b","ちゃこるーむ。"]],"_suisui8":[["30","の08b","西1 の08b","すいはにこーぽれーしょん"]],"nimo_mizuumi":[["30","む02ab","西1 む02ab","にもりうむ"]],"monapi_0":[["30","は16a","西1 は16a","Napi flap!"]],"pomecos":[["30","な06b","西1 な06b","亀は万年 犬十年 金は無いねん"]],"sakanasan_5":[["30","の39b","西1 の39b","おさかなマーケット"]],"the_ku_jw24":[["30","ね40a","西1 ね40a","Melagrana Family"]],"kosame_cccs":[["30","て02b","西1 て02b","ねこ×さめ="]],"cos_peach_":[["30","の39a","西1 の39a","ぐれーとぴいち。"]],"_ne5ne_uni":[["30","の37a","西1 の37a","ねむねむにゃんこ"]],"nagisha___cos":[["30","み26ab","西1 み26ab","なぎしゃさんのお家"]],"yuna_a__a___a":[["30","ぬ03b","西1 ぬ03b","みなりんこのおみせ"]],"mst_128_":[["30","の45b","西1 の45b","TM CAT."]],"kurotaituk_n":[["30","へ04a","西1 へ04a","ウィズタイツ"]],"ayaseako_cos":[["30","む40b","西1 む40b","あやせあこやさん"]],"bunnycos_":[["30","は46ab","西1 は46ab","バニーcosplay"]],"mik___o_":[["30","の25a","西1 の25a","3RUKY PROJECT"]],"yztainment":[["30","つ17ab","西1 つ17ab","ゆずちゃばこ"]],"kirakiradashi_":[["30","む22a","西1 む22a","きら星"]],"rin53__03":[["30","ね32b","西1 ね32b","桃猫りんごのおみせやさん"]],"cos_11ne":[["30","の50b","西1 の50b","さとうだいこん"]],"yuyu_cosp":[["30","の50a","西1 の50a","あいさか屋"]],"purinn_cos":[["30","つ12a","西1 つ12a","プリンアラモード"]],"xxxuxx_oxxo":[["30","つ06ab","西1 つ06ab","Hinata collection"]],"mikuru_cos_":[["30","は01b","西1 は01b","ホシノギフト"]],"arknkrknsd":[["30","の42a","西1 の42a","emmasalon"]],"mmmlll00n":[["29","m04b","南1 m04b","ももうさぎ"]],"kri_cos":[["30","む07a","西1 む07a","東雲酒店"]],"rukarukacan":[["30","の23a","西1 の23a","光寧録"]],"eat_meat_neet":[["30","の42b","西1 の42b","Mon kure monde"]],"noa___o912":[["30","つ14b","西1 つ14b","のあしっく"]],"haruka_myx":[["30","の35b","西1 の35b","遥HARUKA"]],"43___karen":[["30","つ26b","西1 つ26b","めるてぃキャンディ"]],"maoam_cs":[["30","は03a","西1 は03a","Maoam"]],"ltl_ph_86":[["30","む07b","西1 む07b","りとるたうん"]],"ayl_n92":[["30","と16a","西1 と16a","Ayl be back !!"]],"apu0u0":[["30","の45a","西1 の45a","apricot*apricot"]],"tsubaki_112":[["30","つ24b","西1 つ24b","camelliya"]],"yuayua_yu02":[["30","は08a","西1 は08a","ゆあふぇす！"]],"muffin3cos":[["30","の29a","西1 の29a","まふぃん堂"]],"kyomu_0523":[["30","ひ46ab","西1 ひ46ab","きょむ日和"]],"0hvwc":[["30","の24a","西1 の24a","つきことすっぽん"]],"nonbiricos":[["30","ぬ05a","西1 ぬ05a","とがみん第一王朝α"]],"riha_amase":[["30","つ22a","西1 つ22a","天世コーポレーション"]],"xl03mu":[["30","む18b","西1 む18b","うとどっとこむ。"]],"toyosama0":[["30","め32ab","西1 め32ab","とよのおさむらい"]],"nemutan__zz":[["30","つ05ab","西1 つ05ab","のんねむ睡眠"]],"rk883300":[["30","の47a","西1 の47a","らんranみるくてぃ"]],"amane_rumii":[["30","は21b","西1 は21b","あまね家"]],"tsunamel":[["30","に18b","西1 に18b","徒歩５分"]],"1106_shiratama":[["30","は05b","西1 は05b","きゃっとている"]],"1120mananan":[["30","み44a","西1 み44a","MANA塩分補給会"]],"184ram":[["30","の14a","西1 の14a","１８４丁目"]],"193ikkyu3":[["30","め18ab","西1 め18ab","iKkyu3"]],"1oo__ten":[["30","ね17a","西1 ね17a","おもひで倶楽部。"]],"328chiharun":[["30","ま01a","西1 ま01a","はっぴーおしゃれ痴女ちはるん"]],"444lll777":[["30","ま02b","西1 ま02b","四一七 Shiina"]],"4ip_3ip":[["30","の22a","西1 の22a","ひつじのねごと"]],"7fusi":[["30","は20a","西1 は20a","kabaya"]],"86bam86":[["30","む21b","西1 む21b","とっとこバムちゃんず"]],"91422ssa":[["30","み14ab","西1 み14ab","好きすぎて墓"]],"_104channn":[["30","む38b","西1 む38b","天上会"]],"__htny__":[["30","む47ab","西1 む47ab","＃Herbie"]],"__kkr____":[["30","ほ24a","西1 ほ24a","ぷりんあらもーど"]],"_isumin_":[["30","み15a","西1 み15a","いすみんち。"]],"_yume_zzz":[["30","と23b","西1 と23b","夢見ごこち病棟"]],"a9t123":[["30","へ38a","西1 へ38a","openingＡ9T"]],"adonyaaan":[["30","ね10a","西1 ね10a","Adonyaaan"]],"aira_ouob":[["30","の10a","西1 の10a","AIRA"]],"aki_kyonyu":[["30","ふ42ab","西1 ふ42ab","アキはここ！"]],"akiraharinezumi":[["30","な14b","西1 な14b","めがねのめがみ"]],"alice_cos_group":[["30","ほ20a","西1 ほ20a","アリス偽娘団"]],"anniecos0323":[["30","み01b","西1 み01b","AnnieMeow凛花"]],"anpan_dorayaki":[["30","は40a","西1 は40a","妄装処おちゃづけ庵"]],"aoi_mituri":[["30","ね49b","西1 ね49b","BunnyRabbit"]],"araragi_sinobu_":[["30","む34b","西1 む34b","やまらぎワールド"]],"aromanaox":[["30","ほ45b","西1 ほ45b","蒼い同窓会"]],"ayako_dan_":[["30","ひ51b","西1 ひ51b","あやこれくしょん"]],"blaze_m32":[["30","の15a","西1 の15a","ぶれ亭"]],"bokuno_purin":[["30","ふ34ab","西1 ふ34ab","美味しいプリン屋さん"]],"c9_ynk":[["30","つ13ab","西1 つ13ab","ゆにゃかふぇオーナー"]],"catiescos":[["30","ひ25ab","西1 ひ25ab","Caties"]],"chamomile_chami":[["30","め66ab","西1 め66ab","カモミールFreiheit"]],"chihiro_changtw":[["30","は12b","西1 は12b","Chihiroちひろ様"]],"cindychi_88":[["30","の41a","西1 の41a","Hatori Sama"]],"cos_okazu":[["30","の08a","西1 の08a","今日もコスプレがおかず"]],"datenroa":[["30","み42b","西1 み42b","堕天すとあ"]],"ellie__a":[["30","て25a","西1 て25a","#あきやまさんち。"]],"eriza_freya":[["30","ほ39ab","西1 ほ39ab","エラ・フレイ屋"]],"goshiki_moka":[["30","ね30b","西1 ね30b","しゅわもかふろーと"]],"hanakiminato":[["30","ふ33b","西1 ふ33b","２次元大好きヲタク気質メーカ"]],"hananosumika_":[["30","み36a","西1 み36a","ハナノスミカ"]],"haru_no_inu":[["30","ね31a","西1 ね31a","WAN WAN SHOP"]],"haseo0409":[["30","め01ab","西1 め01ab","H&M"]],"heatblue1":[["30","に25a","西1 に25a","青い閃光＿広報部"]],"hieey_heika":[["30","ぬ23ab","西1 ぬ23ab","丁海　リフェクション"]],"hinaki335":[["30","む01a","西1 む01a","みみみっきゅ"]],"hiro_fu_zi_no4":[["30","ね11b","西1 ね11b","緋色々"]],"hoshinaharu":[["30","ひ10a","西1 ひ10a","はるやさん"]],"huyu_bomb":[["30","み43a","西1 み43a","Bomb sell out"]],"ice_cream_j":[["30","は18a","西1 は18a","Mignonette"]],"icenekopie8":[["30","む15b","西1 む15b","Peach Time"]],"iciclerain1":[["30","ね28b","西1 ね28b","あいしくるらんど"]],"ilovely1007_":[["30","と07a","西1 と07a","じりにすた☆CLUB"]],"inchimyu":[["30","ひ12b","西1 ひ12b","めろメロクラブ"]],"jennybellycos":[["30","ね10b","西1 ね10b","Jennybelly"]],"kanameai":[["30","み12a","西1 み12a","かなめ大明神"]],"kapi_827mp":[["30","な26a","西1 な26a","かぴたぶるぞーん"]],"kathy_618":[["30","に12b","西1 に12b","きゃしーわーるど"]],"kei1_camera":[["30","ぬ10b","西1 ぬ10b","ケーイチWORKS"]],"ketolu016":[["30","む19b","西1 む19b","でんきけとる"]],"kirarachandesu_":[["30","み04b","西1 み04b","きらてんおふぃしゃる"]],"kockachm":[["30","ふ16b","西1 ふ16b","こしゅふぇち"]],"koo_san07":[["30","て22a","西1 て22a","あまねハウス"]],"krage_lib":[["30","て11b","西1 て11b","くらげ標本室"]],"kuri_cos_p":[["30","ね38a","西1 ね38a","くりの金魚屋"]],"kuro_7n":[["30","ね46a","西1 ね46a","絶対領域"]],"kuroyuki0419":[["30","ま50a","西1 ま50a","日本酒先輩。"]],"kururikururu":[["30","ふ17b","西1 ふ17b","くるりのしっぽ"]],"kururu_45":[["30","む26a","西1 む26a","くるーじゅ"]],"lovemomosweet":[["30","め48ab","西1 め48ab","MOMO Cosplay"]],"lucaxxx666":[["30","ほ49a","西1 ほ49a","くぃーんさいず☆"]],"mac5121":[["30","ね36b","西1 ね36b","Third-Person"]],"madogaakane":[["30","の01a","西1 の01a","Razberry Holic"]],"maikasan_oo":[["30","つ25b","西1 つ25b","しゅーまい"]],"maira0127":[["30","な18a","西1 な18a","ぱるぱる通信局"]],"manatmnt":[["30","み19a","西1 み19a","まなてぃファミリー"]],"mapoyo_221":[["30","の51a","西1 の51a","まぽわーるど"]],"mari_2646":[["30","ぬ26b","西1 ぬ26b","マリストテレス"]],"maru_rinna":[["30","ま21b","西1 ま21b","まるかじりんな"]],"matsu_kig":[["30","ほ14b","西1 ほ14b","matsu the works"]],"meleah_cos01":[["30","む06ab","西1 む06ab","メロン農家"]],"meli65536":[["30","ま10a","西1 ま10a","You Look So Good"]],"mero_akibadh":[["30","む51a","西1 む51a","しゃろめろ"]],"meruru_aoi":[["30","み32b","西1 み32b","めるいろ水族館"]],"mii_ice_love":[["30","ほ48a","西1 ほ48a","みいのお胸様"]],"miinyan73":[["30","ま45a","西1 ま45a","みーにゃんぐ"]],"milkis_drop":[["30","む33b","西1 む33b","ゆとゆと湯"]],"mimihiyo33":[["30","み16a","西1 み16a","けもみみこんぷれっくす！"]],"minagi_o0":[["30","ま14a","西1 ま14a","心凪せあ"]],"minoru_azusa429":[["30","の30b","西1 の30b","Azusa's house"]],"mionight0321":[["30","ふ15b","西1 ふ15b","MionTime"]],"mitsuhashi_sab":[["30","め14ab","西1 め14ab","なまみつはし"]],"mmkmm1005":[["30","ま27a","西1 ま27a","まきゅあ"]],"mmm_appleland":[["30","む21a","西1 む21a","紅鮭海U館"]],"moka_chan46":[["30","ほ42a","西1 ほ42a","モカちゃんのお部屋"]],"momo_hitomosi":[["30","む32b","西1 む32b","もしもしひともし"]],"monamonamonami":[["30","ほ36a","西1 ほ36a","もなふぁーむ"]],"mqh0re":[["30","む29b","西1 む29b","Sweet sweetS"]],"muffet1010":[["30","つ02ab","西1 つ02ab","ありさちゃん"]],"mura_teya":[["30","ふ46a","西1 ふ46a","唐揚げもりもり。"]],"naaamuumm":[["30","ね03b","西1 ね03b","小楠Nam"]],"nako_lovepani":[["30","ひ30a","西1 ひ30a","なこわーるど"]],"nana_kyogoku":[["30","ま29a","西1 ま29a","京極屋"]],"nana_mathuoka4":[["30","ひ23a","西1 ひ23a","奈々の尻尾"]],"nanamichan_74":[["30","に16a","西1 に16a","ひなたぼっこxガチコス☆"]],"nananeko32":[["30","の51b","西1 の51b","ナナヌーンティー"]],"nano_cats0923":[["30","ふ20ab","西1 ふ20ab","なのちゃんち"]],"nanoann_":[["30","ぬ24a","西1 ぬ24a","からしの芥子"]],"narug0d":[["30","め10b","西1 め10b","ごねちゃんほんぽ"]],"natumikann02111":[["30","ね34a","西1 ね34a","ころ抹茶"]],"nekoneko_003":[["30","め73ab","西1 め73ab","吾輩は猫である。"]],"nekoze__tt":[["30","ほ41ab","西1 ほ41ab","ねこぜ矯正屋さん"]],"nomiya_an":[["30","む42b","西1 む42b","甘味処あん"]],"noraneko_skmz":[["30","な12b","西1 な12b","ねこべや"]],"nyan01w":[["30","み29a","西1 み29a","おやすみ研究所"]],"oniasari01":[["30","へ42a","西1 へ42a","あさりのひろし狩り"]],"onitukinemu_cos":[["30","つ09b","西1 つ09b","ハンターズ"]],"orikasareiko":[["30","へ08b","西1 へ08b","あさくさ☆ふろんてぃあ"]],"peachmilky_":[["30","に13ab","西1 に13ab","Peachmilky"]],"pendori2525":[["30","ひ12a","西1 ひ12a","P地点"]],"pon7_star":[["30","ふ21a","西1 ふ21a","ぽんすたー☆らんど"]],"r_ap8_":[["30","め15ab","西1 め15ab","スカートの中"]],"reo_cosplay":[["30","の34b","西1 の34b","れお茶屋"]],"rinoa_kanzaki":[["30","ひ31a","西1 ひ31a","神崎ファミリー"]],"rinyanpassan":[["30","む03a","西1 む03a","りなしすてむ"]],"risa_mitsui":[["30","ほ47ab","西1 ほ47ab","宮田みほ×三井里彩"]],"ritsudayooon21":[["30","ふ48a","西1 ふ48a","瀬戸りつライフ"]],"rnamigc":[["30","ぬ03a","西1 ぬ03a","アカイカラス"]],"ruia7ig":[["30","む10ab","西1 む10ab","水無月亭"]],"ruu_nyan_nyan":[["30","ぬ19b","西1 ぬ19b","るうるうむ"]],"saitaniyaume00":[["30","ほ05b","西1 ほ05b","武器工房うめ"]],"saki_miyamoto":[["30","め27ab","西1 め27ab","みゃーのもと"]],"sakura_maru_810":[["30","つ15b","西1 つ15b","さくらもちっ"]],"sakurasakuchii":[["30","な18b","西1 な18b","ちぃず工房"]],"shia122930":[["30","ね45a","西1 ね45a","のーすふぃーるど"]],"shiyuneko":[["30","ね14a","西1 ね14a","ふらいtoポテト"]],"sin_photo_jp":[["30","へ34b","西1 へ34b","sin photo"]],"souaono":[["30","ふ38ab","西1 ふ38ab","まるっとちゃそまる"]],"starbow_camera":[["30","に14b","西1 に14b","黒の記憶"]],"stityo":[["30","と13b","西1 と13b","STITYO"]],"sutanmijpn":[["30","め53ab","西1 め53ab","スタンミじゃぱん"]],"suzukifumina":[["30","て15ab","西1 て15ab","鈴木ふみ奈サークル"]],"takanashihanari":[["30","は31ab","西1 は31ab","はなりん"]],"tenma_kira":[["30","む05a","西1 む05a","天魔と秘密の部屋"]],"teterucameranko":[["30","て19a","西1 て19a","蛇の道はheavy"]],"tikaya1909":[["30","へ37b","西1 へ37b","ちか屋"]],"tirotiromaru":[["30","に11a","西1 に11a","ねことタン塩"]],"tksww":[["30","は33a","西1 は33a","TKS"]],"tomitake_photo":[["30","へ17b","西1 へ17b","CLUB TOMITAKE"]],"tomotakaaiz":[["30","ま08b","西1 ま08b","Tomotaka's Factory"]],"toto_ototo":[["30","て12a","西1 て12a","ととのおうち"]],"tsunko_p":[["30","め10a","西1 め10a","#人生詰んだを信じろ"]],"tubasa_cosplay":[["30","な02b","西1 な02b","ことはねーしょん"]],"ultrablooming":[["30","ひ47b","西1 ひ47b","うるとらぶるーみんぐ"]],"unrealiastudio":[["30","へ01ab","西1 へ01ab","YURELIC"]],"uta_photos33":[["30","ほ26a","西1 ほ26a","#詩は写真に写らない"]],"yu_know_what":[["30","み13ab","西1 み13ab","Horoscope"]],"yu_mechieri":[["30","の22b","西1 の22b","Cherry Jam"]],"yuco_25252":[["30","ね44b","西1 ね44b","カカオ50%"]],"yunox1103":[["30","ね08b","西1 ね08b","おいしいまぐろ亭"]],"yurikotiger":[["30","み33ab","西1 み33ab","ユリコ帝国"]],"yutakomachi_ch":[["30","は50a","西1 は50a","れっどほっとぷりん"]],"yuzu_dempa":[["30","つ03b","西1 つ03b","甘酸日和"]],"yuzukiyzk030":[["30","な09ab","西1 な09ab","Yuzuki柚姫"]],"yuzuno_rika":[["30","ひ39a","西1 ひ39a","さいえんす倶楽部"]],"yyy_hipogurifu":[["30","へ19b","西1 へ19b","あかふぁみ！"]],"zinnno_enn":[["30","と20a","西1 と20a","Ｈｎｙ　Ｅｂｉｅｎｇｅｌｕｎ"]]});
+const c109CircleCode=/^([A-Zぁ-んァ-ン])([0-9]{2})(ab|a|b)?$/i;
+function c109CircleHash(day,code){return "#circle="+day+"/"+encodeURIComponent(code);}
+function c109ParseCircleHash(hash){
+ const m=/^#circle=(29|30|31)\/([^/]+)$/.exec(hash);if(!m)return null;
+ try{const code=decodeURIComponent(m[2]);return c109CircleCode.test(code)?[m[1],code]:null;}catch{return null}
+}
+function c109CircleMapLink(day,code,label){const a=el("a",label);a.href=c109CircleHash(day,code);return a;}
+function c109BoothRows(x){
+ const byKey=new Map(), confirmed=new Set();
+ for(const {p,e} of x.events){
+  if(p.hall!=="circle"||e.state!=="confirmed")continue;
+  const m=/([A-Zぁ-んァ-ン]\d{2}(?:ab|a|b)?)$/i.exec(String(e.booth||"").normalize("NFKC").replace(/\s+/g,""));
+  if(m)for(const day of e.dates||[])if(/^(29|30|31)$/.test(day)){
+   const key=day+"/"+m[1];confirmed.add(key);byKey.set(key,[day,m[1],e.booth,e.brand,false]);
+  }
+ }
+ for(const a of accountsFor(x)){
+  if(a.label!=="X")continue;
+  const key=handleName(a.url).toLowerCase();
+  if(!Object.hasOwn(c109CircleMapByX,key))continue;
+  for(const row of c109CircleMapByX[key]){
+   const id=row[0]+"/"+row[1];if(!confirmed.has(id))byKey.set(id,[...row,true]);
+  }
+ }
+ return [...byKey.values()].sort((a,b)=>a[0].localeCompare(b[0])||a[2].localeCompare(b[2],"ja",{numeric:true}));
+}
 function profilePlaceLink(p,e,d){
  const name=p.type==="企业展台"?mapName(p)+" · #"+p.booth:mapName(p);
  if(p.hall==="circle")return e.reference?.startsWith("https://comicmarket-labo.com/c109/")?external(name,e.reference):el("strong",name);
@@ -2116,6 +2151,17 @@ function paintProfile(x,{pane=get("profile-pane"),preview=null}={}){
   for(const [label,url] of [...new Map(socials.filter(x=>x.source).map(x=>[x.source,x.label])).entries()])l.append(external(url+" 来源",label));
   if(!l.children.length)l.append(el("p","来自已核实的本人公开主页。","muted"));ev.append(l);pane.append(ev);
  }else pane.append(el("p","暂未核实公开账号。","muted"));
+ const mapRows=c109BoothRows(x).filter(r=>!selectedDay||r[0]===selectedDay);
+ if(mapRows.length){
+  pane.append(el("h4","同人摊位地图"));
+  const mapLinks=el("div",undefined,"c109-person-booths");
+  for(const [d,code,booth,brand,related] of mapRows){
+   const link=c109CircleMapLink(d,code,"12/"+d+" · "+booth+(related?" · 关联摊位":" · 地图定位"));
+   if(brand)link.title=brand;mapLinks.append(link);
+  }
+  pane.append(mapLinks);
+  if(mapRows.some(r=>r[4]))pane.append(el("p","关联摊位不代表本人确认到场。","muted"));
+ }
  pane.append(el("h4","C109 公开出展 · JST"));
  if(!x.events.length){pane.append(el("p",x.rosterCandidate?"目前仅收录公开 X 主页，不代表已确认参加 C109。":x.name==="ぐりこ"?"本人 X 简介提到三天参加，尚无核实的摊位、区内时间或活动。":"暂未找到本届公开出展公告。","muted"));return}
  const dates=el("div",undefined,"profile-dates");
@@ -3396,6 +3442,21 @@ const lookup=(()=>{
  const [genres,directory]=JSON.parse(ui("directory").textContent);
  const contributedAccounts=JSON.parse(ui("contributed-accounts").textContent);
  const contributedMenus={"24003432":{"sourceUrl":"https://comicmarket-labo.com/promo/24003432/1d853320-ad13-459b-51ff-08df4aba989a.webp","currency":"JPY","items":[{"name":"本","priceJpy":1500,"priceType":"from"},{"name":"ROM","priceJpy":2500,"priceType":"from"},{"name":"チェキ","priceJpy":1500,"priceType":"from"},{"name":"ブロマイド3枚セット","priceJpy":1000,"priceType":"fixed"}]},"24000712":{"sourceUrl":"https://comicmarket-labo.com/promo/24000712/65adf8f3-c46c-44c6-7ded-08df5703940a.webp","currency":"JPY","items":[{"name":"穂乃果の放課後ライフ！","priceJpy":1200,"priceType":"fixed"},{"name":"An art-hunting trip","priceJpy":1200,"priceType":"fixed"},{"name":"ポストカード","priceJpy":250,"priceType":"fixed","variants":2},{"name":"しおり","priceJpy":200,"priceType":"fixed","variants":2}]},"24006099":{"sourceUrl":"https://comicmarket-labo.com/promo/24006099/041c0a14-95f0-49e5-4456-08df44892beb.webp","currency":"JPY","items":[{"name":"蛍ちゃんののびのびバカンス","priceJpy":1000,"priceType":"fixed"},{"name":"私たちは必ず","priceJpy":1000,"priceType":"fixed"},{"name":"新刊セット（2冊＋クリアファイル）","priceJpy":2500,"priceType":"fixed","quantityLimit":15},{"name":"無配ポストカード","priceJpy":0,"priceType":"fixed"}],"notes":"每单随机透明卡 1 张；购买新刊套装为 2 张。"}};
+ const c109FoldQuery=s=>fold(String(s||"").normalize("NFKC").replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-0x60)).replace(/[東]/g,"东").replace(/[@＠]/g,""));
+ let focusSuffix="";
+ let indexedProfiles=null,accountPeople=new Map();
+ function c109LookupAccounts(){
+  const all=indexProfiles();if(all===indexedProfiles)return accountPeople;
+  indexedProfiles=all;accountPeople=new Map();
+  for(const x of all.values()){
+   for(const a of accountsFor(x))if(a.label==="X")accountPeople.set(handleName(a.url).toLowerCase(),x);
+  }
+  return accountPeople;
+ }
+ function c109LookupNames(name){
+  if(!name)return [];
+  const m=personMeta(name);return [name,displayPerson(name),m[0],romanize(m[0]||kanaRead(name)),...aliases(m[1])];
+ }
  const boothTitle=p=>p.pos?names[p.pos[0]]+"馆 · "+p.booth:p.booth+" · "+mapName(p);
  function closeDetails(){
   selected="";update();map.focus({preventScroll:true});
@@ -3419,11 +3480,15 @@ const lookup=(()=>{
    for(const [suffix,brand,author,genre,id] of p.circles){
     const item=el("article",undefined,"lk-entry");
     item.append(el("span",p.booth+suffix,"lk-tag"),el("h4",brand));
+    if(focusSuffix&&focusSuffix===suffix)item.classList.add("is-target-circle");
     if(author)item.append(el("p","笔名 · "+author));
     if(genres[genre])item.append(el("p","分类 · "+genres[genre]));
     const supplied=contributedAccounts[id];
     if(supplied){
-     if(supplied.coser) item.append(el("p","Coser 资料 · "+(supplied.name||"@"+supplied.x),"muted"));
+     const person=c109LookupAccounts().get(supplied.x);
+     if(person){
+      const link=el("a","查看 Coser · "+displayPerson(person.name));link.href=personHash(person.key);item.append(link,el("br"));
+     }else if(supplied.coser)item.append(el("p","Coser 资料 · "+(supplied.name||"@"+supplied.x),"muted"));
      item.append(external("@"+supplied.x+" ↗","https://x.com/"+supplied.x));
      item.append(el("small"," · "+(supplied.contributorChecked?"协作者已核对账号":"协作者提供 · 账号待核")+"（不代表确认出演）","muted"));
      const menu=contributedMenus[id];
@@ -3481,20 +3546,30 @@ const lookup=(()=>{
  }
  ui("close").onclick=closeDetails;
 
- function rebuild(){
-  const exhibitors=new Map();
-  for(const e of records.filter(e=>e.hall==="circle"&&e.dates.includes(day))){
+ let c109CatalogSource=null,c109CatalogCache=new Map();
+ function catalogFor(d){
+  if(c109CatalogSource!==records){c109CatalogSource=records;c109CatalogCache=new Map()}
+  if(c109CatalogCache.has(d))return c109CatalogCache.get(d);
+  const people=c109LookupAccounts(),exhibitors=new Map();
+  for(const e of records.filter(e=>e.hall==="circle"&&e.dates.includes(d))){
    const code=e.booth.normalize("NFKC").match(/([A-Za-zぁ-んァ-ン]\d{2})(?:ab|[ab])?$/)?.[1];
    if(code)exhibitors.set(code,[...(exhibitors.get(code)||[]),e]);
   }
-  companies=byPlace(records).filter(p=>p.type==="企业展台"&&officialPositions[p.booth]);
-  catalog=cells.filter(p=>openOn(p,day)).map(p=>{
-   const circles=directory[day][p.booth]||[],entries=exhibitors.get(p.booth)||[];
+  const rows=cells.filter(p=>openOn(p,d)).map(p=>{
+   const circles=directory[d][p.booth]||[],entries=exhibitors.get(p.booth)||[];
    const labels=[...new Set([...circles.map(row=>row[1]),...entries.map(e=>e.brand)])];
-   return {...p,id:"space/"+day+"/"+p.booth,circles,entries,brand:labels.join(" / ")||"未列出社团",
-    search:fold([p.booth,...labels,...circles.flatMap(row=>[row[2],genres[row[3]],contributedAccounts[row[4]]?.x,contributedAccounts[row[4]]?.name]),...entries.map(e=>e.coser)].join(" "))};
+   const terms=[p.booth,names[p.pos[0]]+p.booth,...labels,...circles.flatMap(row=>{
+    const supplied=contributedAccounts[row[4]],person=supplied&&people.get(supplied.x);
+    return [p.booth+row[0],names[p.pos[0]]+p.booth+row[0],row[2],genres[row[3]],supplied?.x,supplied?.name,...c109LookupNames(person?.name)];
+   }),...entries.flatMap(e=>[e.booth,handleName(e.profile||""),...c109LookupNames(e.coser)])];
+   return {...p,id:"space/"+d+"/"+p.booth,lookupDay:d,circles,entries,brand:labels.join(" / ")||"未列出社团",
+    search:c109FoldQuery(terms.filter(Boolean).join(" "))};
   });
-  places=[...companies,...catalog];
+  c109CatalogCache.set(d,rows);return rows;
+ }
+ function rebuild(){
+  companies=byPlace(records).filter(p=>p.type==="企业展台"&&officialPositions[p.booth]);
+  catalog=catalogFor(day);places=[...companies,...catalog];
  }
  function gotoHall(id){
   ui("door-tip").hidden=true;side=id;selected="";draft=null;adding=false;filter="all";ui("query").value="";
@@ -3521,23 +3596,30 @@ const lookup=(()=>{
   const q=raw.replace(/^(?:东|東|西|南)\s*\d?\s*(?:馆|ホール)?\s*(?=[ぁ-んァ-ンa-zA-Z]\d)/,"").replace(/\s/g,"");
   const code=q.match(/^([ぁ-んァ-ンa-zA-Z])(\d{1,2})(?:ab|[ab])?$/);
   const target=code?code[1]+code[2].padStart(2,"0"):q;
+  const suffix=code?q.match(/(ab|a|b)$/i)?.[1]?.toLowerCase()||"":"";
+  const across=raw&&filter==="all"&&ui("search-scope").value==="all";
   root.replaceChildren();
   for(const t of ["all","fav","pins"])pressed(t,filter===t);
-  let rows=filter==="pins"?pins:filter==="fav"?places.filter(saved):raw?[...places,...pins]:
+  let rows=filter==="pins"?pins:filter==="fav"?places.filter(saved):across?[...companies,...["29","30","31"].flatMap(catalogFor),...pins]:raw?[...places,...pins]:
    grid[side]?catalog.filter(p=>p.pos[0]===side):side==="e8"?pins.filter(p=>p.side==="e8"):companies;
-  const term=fold(q.replace(/^@/,""));
+  const term=c109FoldQuery(q);
   if(raw)rows=rows.filter(p=>{
-   if(code&&p.booth)return p.booth===target;
+   if(code&&p.booth)return c109FoldQuery(p.booth)===c109FoldQuery(target)&&(!p.pos||!suffix||p.circles.some(r=>r[0]===suffix||(r[0]==="ab"&&(suffix==="a"||suffix==="b"))));
    if(p.pos&&q.length===1&&/[a-zA-Zぁ-んァ-ン]/.test(q))return p.block===q;
    if(p.pos)return p.search.includes(term);
    const text=p.booth?[p.booth,mapName(p),originalName(p),p.brand].join(" "):p.name;
    return fold(text).includes(term);
-  }).sort((a,b)=>Number(b.booth===target)-Number(a.booth===target));
+  }).sort((a,b)=>Number(b.booth===target)-Number(a.booth===target)||Number(b.lookupDay===day)-Number(a.lookupDay===day));
+  ui("search-results").textContent=raw?rows.length+" 个结果"+(across?" · 三天":" · 12/"+day):"";
   let start=0;
   function more(){
    for(const p of rows.slice(start,start+150)){
-    const b=button("",()=>choose(p,true));
-    b.append(el("b",p.booth||"标签"),el("span",p.pos?p.brand:p.booth?mapName(p):p.name),
+    const b=button("",()=>{
+     if(p.lookupDay&&p.lookupDay!==day){day=p.lookupDay;rebuild()}
+     if(p.pos){const r=p.circles.find(r=>r[0]===suffix||r[0]==="ab"&&(suffix==="a"||suffix==="b"));focusSuffix=r?.[0]||suffix;}
+     choose(p,true);
+    });
+    b.append(el("b",(across&&p.lookupDay?"12/"+p.lookupDay+" · ":"")+(p.booth||"标签")+(p.pos?suffix:"")),el("span",p.pos?p.brand:p.booth?mapName(p):p.name),
      el("i",(p.booth&&saved(p)?"★ ":"")+names[point(p)[0]]));
     b.setAttribute("aria-pressed",String(selected===key(p)));root.append(b);
    }
@@ -3605,7 +3687,8 @@ const lookup=(()=>{
  ui("cancel").onclick=()=>{draft=null;selected="";update()};
  ui("add").onclick=()=>{draft=null;selected="";adding=!adding;update()};
  for(const id of ["all","fav","pins"])ui(id).onclick=()=>{if(selected&&!draft){selected="";update()}filter=id;ui("query").value="";list();ui("list").scrollTop=0};
- ui("query").oninput=()=>{if(selected&&!draft){selected="";update()}list();ui("list").scrollTop=0};
+ ui("query").oninput=()=>{focusSuffix="";if(selected&&!draft){selected="";update()}list();ui("list").scrollTop=0};
+ ui("search-scope").onchange=()=>{focusSuffix="";list();ui("list").scrollTop=0};
  ui("query").onkeydown=e=>{if(!e.isComposing&&e.key==="Enter")ui("list").querySelector("button")?.click()};
  ui("in").onclick=()=>zoom(1.4);ui("out").onclick=()=>zoom(1/1.4);ui("fit").onclick=()=>sheet(side)?focusHall():reset();
  ui("joined").onclick=()=>frame(sheet(side).bounds);
@@ -3667,6 +3750,15 @@ const lookup=(()=>{
   }
   width=map.clientWidth;height=map.clientHeight;
  }).observe(map);
+ update.openCircle=(d,code)=>{
+  const m=c109CircleCode.exec(code);if(!m)return false;
+  day=d;rebuild();filter="all";ui("query").value=code;ui("search-scope").value="day";
+  const item=catalog.find(p=>c109FoldQuery(p.booth)===c109FoldQuery(m[1]+m[2]));
+  if(!item){update();return false}
+  const exact=item.circles.find(r=>r[0]===m[3]||r[0]==="ab"&&(m[3]==="a"||m[3]==="b"));
+  focusSuffix=exact?.[0]||m[3]||"";
+  choose(item,true);return true;
+ };
  update.fromSaved=fromSaved;
  update.day2=()=>{day="30";rebuild();gotoHall("w1");};
  return update;
@@ -3675,7 +3767,11 @@ const lookup=(()=>{
 function fieldView(mode,{close=true,destination=location.hash}={}){
  if(!["booths","detail","map","coser","saved","about","lookup"].includes(mode))return;
  document.body.dataset.fieldView=mode;
- if(mode==="lookup"){get("lk-title").textContent=destination==="#circle-map"?"DAY2 · 12/30 同人摊位地图":"摊位查询";if(destination==="#circle-map")lookup.day2();else lookup(true);}
+ if(mode==="lookup"){
+  const target=c109ParseCircleHash(destination);
+  get("lk-title").textContent=target?"12/"+target[0]+" · 同人摊位地图":destination==="#circle-map"?"DAY2 · 12/30 同人摊位地图":"摊位查询";
+  if(target)lookup.openCircle(...target);else if(destination==="#circle-map")lookup.day2();else lookup(true);
+ }
  const mapMode=destination==="#cos-areas"?"cos":["#circle-map","#circle-pdf"].includes(destination)?"circle":"expo";document.body.dataset.mapView=mapMode;
  for(const a of document.querySelectorAll("[data-map-tab]"))a.setAttribute("aria-current",String(a.dataset.mapTab===mapMode));
  get("about").hidden=mode!=="about";
@@ -3683,7 +3779,7 @@ function fieldView(mode,{close=true,destination=location.hash}={}){
  const dlg=get("booth-dialog");if(close&&mode!=="map"&&fieldMobile.matches&&dlg.open)dlg.close();
 }
 function fieldHash(){
- if(["#lookup","#circle-map"].includes(location.hash))return "lookup";
+ if(["#lookup","#circle-map"].includes(location.hash)||c109ParseCircleHash(location.hash))return "lookup";
  const id=location.hash.slice(1);
  if(/^coser=/.test(id)||id==="person-index")return "coser";
  if(id==="expo-map"||id==="cos-areas"||id==="circle-pdf")return "map";
