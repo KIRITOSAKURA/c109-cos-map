@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T01:27:41.358Z",
+  "updated": "2026-12-15T02:30:39.220Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -2947,6 +2947,28 @@
       ],
       "slots": [],
       "updatedAt": "2026-12-14T13:50:22.739Z"
+    },
+    {
+      "id": "circle-aliceflag-leesu-d1",
+      "hall": "circle",
+      "booth": "东1 ア03ab",
+      "brand": "AliceFlag",
+      "coser": "이수（Leesu）",
+      "character": "",
+      "state": "confirmed",
+      "notes": "韩国 Coser。本人 X 简介标注 C109 第 1 天东1「ア03ab」AliceFlag；同人目录与摊号一致。本人具体在摊时段、角色、合照及签名规则未公布。X 同账号粉丝约 21,000（公开快照，2026-12-15 复核）；本人简介：https://linktr.ee/leesu_cos",
+      "source": "https://x.com/Leesu_cos",
+      "profile": "https://x.com/Leesu_cos",
+      "reference": "https://comicmarket-labo.com/c109/circle/24000374/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-15T02:30:39.220Z"
     },
     {
       "id": "circle-amani-ya",
