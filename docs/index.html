@@ -3878,4 +3878,32 @@ async function refresh(){
 window.addEventListener("hashchange",()=>{if(keyedHash()){openProfile(keyedHash(),{push:false,scroll:true});return;}if(profileOpen)closeInlineProfile({clearHash:false,focus:false});const id=placeKey(location.hash.slice(1));if(byPlace(records).some(p=>p.id===id)){active=id;activeTab=requestedTab();render();get("detail").scrollIntoView({block:"nearest"})}});
 window.addEventListener("pageshow",e=>{if(e.persisted)refreshLocalFavorites()});
 initDaySwitch();initSearchControls();fieldSetup();footer();initCircle();refreshLocalFavorites();refresh();setInterval(refresh,90000);document.addEventListener("visibilitychange",()=>{if(!document.hidden){refresh();refreshLocalFavorites();}});
-</script><script>(()=>{const open=document.getElementById('open-c109-download'),dialog=document.getElementById('c109-downloads');open.addEventListener('click',()=>{if(!dialog.open)dialog.showModal()});document.getElementById('close-c109-download').addEventListener('click',()=>dialog.close());dialog.addEventListener('close',()=>open.focus());})();</script></body></html>
+</script><script>(()=>{const open=document.getElementById('open-c109-download'),dialog=document.getElementById('c109-downloads');open.addEventListener('click',()=>{if(!dialog.open)dialog.showModal()});document.getElementById('close-c109-download').addEventListener('click',()=>dialog.close());dialog.addEventListener('close',()=>open.focus());})();</script><script>
+(()=>{
+  if(location.hostname!=="c109-cos-photo-watch.mellowcastle64.chatgpt.site"||navigator.globalPrivacyControl||navigator.doNotTrack==="1"||new URLSearchParams(location.search).get("stats")==="off")return;
+  const sections=new Set(["browse","circle-map","circle-pdf","cos-areas","expo-map","favorites","lookup","person-index","about"]);
+  const formatter=new Intl.DateTimeFormat("sv-SE",{timeZone:"Asia/Tokyo",year:"numeric",month:"2-digit",day:"2-digit"});
+  function visitor(){
+    try{
+      const day=formatter.format(), key="c109-stat-day";
+      const stored=JSON.parse(localStorage.getItem(key)||"null");
+      if(stored?.day===day&&/^[a-f0-9-]{36}$/.test(stored.id))return stored.id;
+      const id=crypto.randomUUID();localStorage.setItem(key,JSON.stringify({day,id}));return id;
+    }catch{return null;}
+  }
+  let first=true,last="";
+  function count(){
+    if(document.visibilityState!=="visible")return;
+    const raw=location.hash.slice(1).split(/[=/]/,1)[0];
+    const page=raw==="circle"?"circle-map":raw==="booth"?"expo-map":sections.has(raw)?raw:"browse";
+    if(!first&&last===page)return;
+    const body=JSON.stringify({page,load:first,id:visitor()});
+    first=false;last=page;
+    fetch("/api/traffic-view",{method:"POST",headers:{"content-type":"application/json"},body,keepalive:true,credentials:"omit"}).catch(()=>{});
+  }
+  addEventListener("hashchange",count);
+  document.addEventListener("visibilitychange",count);
+  count();
+})();
+</script>
+</body></html>
