@@ -2589,7 +2589,8 @@
       "xAccounts": [
         "https://x.com/ozyou33"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "followersX": 6847
     },
     {
       "name": "みな",
@@ -3797,7 +3798,11 @@
       "xAccounts": [
         "https://x.com/chekexxxsavovi"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-d969241ab5125f49.webp",
+      "photoSource": "https://x.com/chekexxxsavovi",
+      "photoLabel": "X 头像",
+      "followersX": 2234
     },
     {
       "name": "雨音るみ",
