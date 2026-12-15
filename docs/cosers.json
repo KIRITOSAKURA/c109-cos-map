@@ -3755,7 +3755,11 @@
       "xAccounts": [
         "https://x.com/ellie__a"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-ab49ad1aa864aa4b.webp",
+      "photoSource": "https://x.com/ellie__a",
+      "photoLabel": "X 头像",
+      "followersX": 42032
     },
     {
       "name": "Ella Freya エラ・フレイヤ",
@@ -3937,14 +3941,16 @@
       "xAccounts": [
         "https://x.com/koo_san07"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "followersX": 1397
     },
     {
       "name": "ｾﾒﾝﾄ・くらげ📷/C109 2日目 西て11b/PcPQ主催",
       "xAccounts": [
         "https://x.com/krage_lib"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "followersX": 845
     },
     {
       "name": "栗乃 くり🌰 C109・2日目ね38a",
@@ -4015,7 +4021,10 @@
         "https://x.com/maikasan_oo"
       ],
       "appearanceEventIds": [],
-      "followersX": 9150
+      "followersX": 9150,
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-b84058ebf6c04b59.webp",
+      "photoSource": "https://x.com/maikasan_oo",
+      "photoLabel": "X 头像"
     },
     {
       "name": "舞羅㌠@C109 2日目 西な18ab",
