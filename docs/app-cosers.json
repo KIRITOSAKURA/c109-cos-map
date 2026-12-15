@@ -2655,7 +2655,8 @@
         "https://x.com/Ayl_N92"
       ],
       "appearanceEventIds": [
-        "circle-d2-ayl-n92"
+        "circle-d2-ayl-n92",
+        "circle-d1-ayl-n92"
       ]
     },
     {
@@ -2663,7 +2664,10 @@
       "xAccounts": [
         "https://x.com/nuninuni22"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d1-nuninuni22",
+        "circle-d2-nuninuni22"
+      ]
     },
     {
       "name": "千暁 ゆり",
@@ -3099,7 +3103,7 @@
       "appearanceEventIds": []
     }
   ],
-  "eventsUpdated": "2026-12-15T08:13:26.220Z",
+  "eventsUpdated": "2026-12-15T13:05:51.215Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -6222,6 +6226,51 @@
       "state": "confirmed",
       "source": "https://x.com/ZZZ_JP/status/2127745893222981853",
       "reference": "https://x.com/natsume0v0/status/2130612909709676844"
+    },
+    {
+      "id": "circle-d1-ayl-n92",
+      "coser": "Ayl",
+      "character": "同人出展",
+      "brand": "Ayl be back !!",
+      "hall": "circle",
+      "booth": "东7 I16b",
+      "dates": [
+        "29"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://x.com/Ayl_N92",
+      "reference": "https://comicmarket-labo.com/en/c109/day1/east7-i/"
+    },
+    {
+      "id": "circle-d1-nuninuni22",
+      "coser": "ぬに",
+      "character": "同人出展",
+      "brand": "あとで見るやつ。",
+      "hall": "circle",
+      "booth": "东2 ネ47b",
+      "dates": [
+        "29"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://x.com/nuninuni22",
+      "reference": "https://comicmarket-labo.com/en/c109/circle/24003326/"
+    },
+    {
+      "id": "circle-d2-nuninuni22",
+      "coser": "ぬに",
+      "character": "同人出展",
+      "brand": "台風２１３号",
+      "hall": "circle",
+      "booth": "西2 せ28a",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://x.com/nuninuni22",
+      "reference": "https://comicmarket-labo.com/c109/circle/24021006/"
     }
   ]
 }

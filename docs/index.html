@@ -1970,7 +1970,8 @@ function indexProfiles(){
  for(const [base,data] of pending){
   // Keep identical stage names separate when the verified profile accounts disagree.
   for(const row of data.rows){
-   const k=data.accounts.size>1?base+"~"+(handleName(row.u).toLowerCase()||row.p.id):base;
+   const h=handleName(row.u).toLowerCase();
+   const k=h==="nuninuni22"?"x-nuninuni22":data.accounts.size>1?base+"~"+(h||row.p.id):base;
    if(!profiles.has(k))profiles.set(k,{key:k,name:data.name,events:[],watchLink:""});
    profiles.get(k).events.push(row);byProfileEvent.set(row.e.id,k);
   }
@@ -2263,6 +2264,7 @@ function nationalityFor(x){
   if(Object.hasOwn(nationalityByProfile,handle))names.push(nationalityByProfile[handle]);
  }
  if(names.length)return new Set(names.map(n=>n[0])).size===1?names[0]:null;
+ if(x.key==="x-nuninuni22")return null;
  return x.name&&metadataKeys(x.name)!==metadataKeys("小西mochi")?["日本",null,"provisional"]:null;
 }
 const nationalityFlags=Object.freeze({"日本":"🇯🇵","中国":"🇨🇳","韩国":"🇰🇷","马来西亚":"🇲🇾","新加坡":"🇸🇬","美国":"🇺🇸","泰国":"🇹🇭","菲律宾":"🇵🇭","印度尼西亚":"🇮🇩","越南":"🇻🇳","加拿大":"🇨🇦","法国":"🇫🇷","英国":"🇬🇧","德国":"🇩🇪","澳大利亚":"🇦🇺"});
