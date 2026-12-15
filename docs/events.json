@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T03:32:26.395Z",
+  "updated": "2026-12-15T04:03:56.998Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -8091,6 +8091,28 @@
       ],
       "slots": [],
       "updatedAt": "2026-12-14T09:43:52.912Z"
+    },
+    {
+      "id": "circle-akase-akari-d2",
+      "hall": "circle",
+      "booth": "西1 め70ab",
+      "brand": "あかせ堂",
+      "coser": "あかせあかり",
+      "character": "",
+      "state": "confirmed",
+      "notes": "日本 Coser（唱片公司公开资料为爱知出身）。本人公开账号写明 C109 西1 め70ab，分日摊位目录确认 12/30，同人摊「あかせ堂」。本人在摊时段、角色、签售及合照规则未公布，无企业出演推定。X：约 518K（公开账号历史快照；2026-12-15 复核，非实时）。粉丝数来源：https://mobile.twstalker.com/Akase_Official\n身份来源：https://prtimes.jp/main/html/rd/p/000004219.000013546.html\n照片来源：https://linktr.ee/AkaseAkari",
+      "source": "https://ja.twitcasting.tv/akase_official",
+      "profile": "https://x.com/Akase_Official",
+      "reference": "https://comicmarket-labo.com/c109/circle/24031757/",
+      "photo": "https://ugc.production.linktr.ee/edJiHUjWRKWHiCQeIapm_kTVx9OnJP55m9881?io=true&size=avatar-v3_0",
+      "characterImage": "",
+      "photoLabel": "あかせあかり本人公开的单人头像",
+      "characterImageLabel": "",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-15T04:03:56.998Z"
     }
   ],
   "mapUrl": "https://www2.comiket.co.jp/info-a/C109/C109kigyou/C109_Kigyou_Booth_Pamphlet.pdf"
