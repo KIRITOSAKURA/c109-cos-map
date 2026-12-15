@@ -1,100 +1,6 @@
 {
-  "updated": "2026-12-15T04:09:38.179Z",
+  "updated": "2026-12-15T06:10:46.230Z",
   "events": [
-    {
-      "id": "zzz-tsukune",
-      "hall": "south4",
-      "booth": "2621",
-      "brand": "绝区零",
-      "coser": "月海つくね",
-      "character": "艾莲·乔 / エレン・ジョー",
-      "state": "confirmed",
-      "notes": "南4馆是展示展台，不是物贩 #2511。时段待公布。照片来自本人 C109 公告；角色参考图为官方 PV 缩略图。",
-      "source": "https://x.com/XaiabP/status/2129910487903338810",
-      "profile": "https://x.com/XaiabP",
-      "reference": "https://zenless.hoyoverse.com/m/ja-jp/character/detail?id=113671",
-      "photo": "https://pbs.twimg.com/media/HY7eyqpbAAAbPGO.jpg",
-      "characterImage": "https://i.ytimg.com/vi/aDjLXFAgsmA/hqdefault.jpg",
-      "photoLabel": "月海つくね本人 C109 艾莲公开照",
-      "characterImageLabel": "官方艾莲角色 PV 缩略图",
-      "dates": [
-        "29",
-        "31"
-      ],
-      "slots": [],
-      "updatedAt": "2026-12-10T02:31:45.692Z"
-    },
-    {
-      "id": "yostar-iori",
-      "hall": "west3",
-      "booth": "1111",
-      "brand": "Yostar",
-      "coser": "伊織もえ",
-      "character": "",
-      "state": "confirmed",
-      "notes": "本人也确认 12/31 在 Yostar 展台出演。仅部分时段，准确时间、角色及参与摄影会或合照均待公布。",
-      "source": "https://plus.yostar.co.jp/goods_c109/",
-      "profile": "https://x.com/iorimoe_five",
-      "reference": "https://x.com/iorimoe_five/status/2130975243179274315",
-      "photo": "https://static.wixstatic.com/media/756f69_951d78044fb14903aafd668ee815cc84~mv2.png",
-      "characterImage": "",
-      "photoLabel": "伊織もえ · 所属公司公开肖像",
-      "characterImageLabel": "",
-      "dates": [
-        "31"
-      ],
-      "slots": [],
-      "updatedAt": "2026-12-14T05:52:25.234Z"
-    },
-    {
-      "id": "miresi-enako",
-      "hall": "west4",
-      "booth": "1461",
-      "brand": "MIRESI",
-      "coser": "えなこ",
-      "character": "",
-      "state": "confirmed",
-      "notes": "确认出席，具体日期、时段、角色未公布。照片为经纪公司公开肖像，不是本届角色照。",
-      "source": "https://prtimes.jp/main/html/rd/p/000000248.000137745.html",
-      "profile": "https://x.com/enako_cos",
-      "reference": "https://miresi.onstove.com/ja/comiket109",
-      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/enako_cos-3eb1b1c4a458.webp",
-      "characterImage": "",
-      "photoLabel": "えなこ · 本人 X 头像",
-      "characterImageLabel": "",
-      "dates": [],
-      "slots": [],
-      "updatedAt": "2026-12-15T03:32:26.395Z"
-    },
-    {
-      "id": "im-ayu",
-      "hall": "west4",
-      "booth": "1422",
-      "brand": "アイマリンプロジェクト++",
-      "coser": "あゆの",
-      "character": "アイマリン",
-      "state": "confirmed",
-      "notes": "相机或手机均可拍照；禁止录像和录音。请遵照现场工作人员指示，闪光灯规则未核实。照片为 SANYO 过去活动公开肖像；角色图为项目官网立绘。",
-      "source": "https://www.sanyobussan.co.jp/information/pdf/sanyo_press_release_20261207.pdf#page=3",
-      "profile": "https://x.com/ayunochan_",
-      "reference": "https://imarine-project.jp/",
-      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/ayunochan_-7a9d5075455b.webp",
-      "characterImage": "https://imarine-project.jp/_astro/chara_view_01.frLwkzxQ.png",
-      "photoLabel": "あゆの · 本人 X 头像",
-      "characterImageLabel": "アイマリン · 官方角色立绘",
-      "dates": [
-        "29",
-        "31"
-      ],
-      "slots": [
-        "29 12:00-12:30",
-        "29 14:30-15:00",
-        "29 16:00-16:30",
-        "31 12:00-12:30",
-        "31 14:00-14:30"
-      ],
-      "updatedAt": "2026-12-15T03:32:26.395Z"
-    },
     {
       "id": "bd2-ami",
       "hall": "south4",
@@ -2949,6 +2855,28 @@
       "updatedAt": "2026-12-15T03:13:36.821Z"
     },
     {
+      "id": "circle-akase-akari-d2",
+      "hall": "circle",
+      "booth": "西1 め70ab",
+      "brand": "あかせ堂",
+      "coser": "あかせあかり",
+      "character": "",
+      "state": "confirmed",
+      "notes": "日本 Coser（唱片公司公开资料为爱知出身）。本人公开账号写明 C109 西1 め70ab，分日摊位目录确认 12/30，同人摊「あかせ堂」。本人在摊时段、角色、签售及合照规则未公布，无企业出演推定。X：约 518K（公开账号历史快照；2026-12-15 复核，非实时）。粉丝数来源：https://mobile.twstalker.com/Akase_Official\n身份来源：https://prtimes.jp/main/html/rd/p/000004219.000013546.html\n照片来源：https://linktr.ee/AkaseAkari",
+      "source": "https://ja.twitcasting.tv/akase_official",
+      "profile": "https://x.com/Akase_Official",
+      "reference": "https://comicmarket-labo.com/c109/circle/24031757/",
+      "photo": "https://ugc.production.linktr.ee/edJiHUjWRKWHiCQeIapm_kTVx9OnJP55m9881?io=true&size=avatar-v3_0",
+      "characterImage": "",
+      "photoLabel": "あかせあかり本人公开的单人头像",
+      "characterImageLabel": "",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-15T04:03:56.998Z"
+    },
+    {
       "id": "circle-aliceflag-leesu-d1",
       "hall": "circle",
       "booth": "东1 ア03ab",
@@ -3475,6 +3403,50 @@
       "updatedAt": "2026-12-14T15:19:33.916Z"
     },
     {
+      "id": "circle-mashironano-d2",
+      "hall": "circle",
+      "booth": "西1 と08ab",
+      "brand": "ましまろ",
+      "coser": "相良ましろ",
+      "character": "",
+      "state": "confirmed",
+      "notes": "本人公告 12/30 参加自己的同人摊，在企业出演间隙到摊；在摊钟点待本人公布。南4 #2541 的企业出演是独立记录。",
+      "source": "https://x.com/mashironano_",
+      "profile": "https://x.com/mashironano_",
+      "reference": "https://comicmarket-labo.com/c109/circle/24011173/",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/mashironano_-02305269c07a.webp",
+      "characterImage": "",
+      "photoLabel": "相良ましろ · 本人 X 头像",
+      "characterImageLabel": "",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-15T06:10:46.230Z"
+    },
+    {
+      "id": "circle-masyo-d2",
+      "hall": "circle",
+      "booth": "西1 ね02b",
+      "brand": "ましょうのうどんやさん",
+      "coser": "ましょこ",
+      "character": "",
+      "state": "confirmed",
+      "notes": "本人 X 公开昵称列出 C109 12/30 西1 ね02b，同人目录的摊名与本人账号一致。只确认同人出摊，具体在摊时段、拍摄和合照规则未公布。",
+      "source": "https://x.com/MasyoCos",
+      "profile": "https://x.com/MasyoCos",
+      "reference": "https://comicmarket-labo.com/c109/circle/24003077/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-15T06:10:46.230Z"
+    },
+    {
       "id": "circle-megunozhi",
       "hall": "circle",
       "booth": "西 め60ab",
@@ -3869,6 +3841,50 @@
       ],
       "slots": [],
       "updatedAt": "2026-12-15T03:16:49.141Z"
+    },
+    {
+      "id": "circle-shizuku-chun-d1",
+      "hall": "circle",
+      "booth": "东7 D24ab",
+      "brand": "しずくま",
+      "coser": "穂南しずく",
+      "character": "",
+      "state": "confirmed",
+      "notes": "日本 Coser（公开专业资料）。本人 X 昵称列出 C109 第 1 天摊号，与同人目录一致。具体本人在摊钟点、当日角色、签售和合照规则未公布，非企业出演。X 粉丝约 379K（2026-12-15 公开快照，非实时）：https://workingww.twstalker.com/shizuku_chun\n身份来源：https://nerz.jp/2017/12/13/introducing-japanese-cosplayer-vol-2-shizuku\n照片来源：https://x.com/shizuku_chun/status/2132416722632392801",
+      "source": "https://x.com/shizuku_chun",
+      "profile": "https://x.com/shizuku_chun",
+      "reference": "https://comicmarket-labo.com/en/c109/circle/24034832/",
+      "photo": "https://pbs.twimg.com/media/HZfdtLJaUAAKiFf.jpg?name=orig",
+      "characterImage": "",
+      "photoLabel": "穂南しずく本人公开的高清单人 COS 照（非当日角色确认）",
+      "characterImageLabel": "",
+      "dates": [
+        "29"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-15T04:09:38.179Z"
+    },
+    {
+      "id": "circle-shizuku-chun-d2",
+      "hall": "circle",
+      "booth": "西1 め40a",
+      "brand": "ぺろぺろどろっぷす",
+      "coser": "穂南しずく",
+      "character": "",
+      "state": "confirmed",
+      "notes": "日本 Coser（公开专业资料）。本人 X 昵称列出 C109 第 2 天摊号，与同人目录一致。具体本人在摊钟点、当日角色、签售和合照规则未公布，非企业出演。X 粉丝约 379K（2026-12-15 公开快照，非实时）：https://workingww.twstalker.com/shizuku_chun\n身份来源：https://nerz.jp/2017/12/13/introducing-japanese-cosplayer-vol-2-shizuku\n照片来源：https://x.com/shizuku_chun/status/2132416722632392801",
+      "source": "https://x.com/shizuku_chun",
+      "profile": "https://x.com/shizuku_chun",
+      "reference": "https://comicmarket-labo.com/c109/circle/24034805/",
+      "photo": "https://pbs.twimg.com/media/HZfdtLJaUAAKiFf.jpg?name=orig",
+      "characterImage": "",
+      "photoLabel": "穂南しずく本人公开的高清单人 COS 照（非当日角色确认）",
+      "characterImageLabel": "",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-15T04:09:38.179Z"
     },
     {
       "id": "circle-tennensui",
@@ -4382,6 +4398,35 @@
       ],
       "slots": [],
       "updatedAt": "2026-12-15T01:27:41.358Z"
+    },
+    {
+      "id": "im-ayu",
+      "hall": "west4",
+      "booth": "1422",
+      "brand": "アイマリンプロジェクト++",
+      "coser": "あゆの",
+      "character": "アイマリン",
+      "state": "confirmed",
+      "notes": "相机或手机均可拍照；禁止录像和录音。请遵照现场工作人员指示，闪光灯规则未核实。照片为 SANYO 过去活动公开肖像；角色图为项目官网立绘。",
+      "source": "https://www.sanyobussan.co.jp/information/pdf/sanyo_press_release_20261207.pdf#page=3",
+      "profile": "https://x.com/ayunochan_",
+      "reference": "https://imarine-project.jp/",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/ayunochan_-7a9d5075455b.webp",
+      "characterImage": "https://imarine-project.jp/_astro/chara_view_01.frLwkzxQ.png",
+      "photoLabel": "あゆの · 本人 X 头像",
+      "characterImageLabel": "アイマリン · 官方角色立绘",
+      "dates": [
+        "29",
+        "31"
+      ],
+      "slots": [
+        "29 12:00-12:30",
+        "29 14:30-15:00",
+        "29 16:00-16:30",
+        "31 12:00-12:30",
+        "31 14:00-14:30"
+      ],
+      "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
       "id": "keroq-xbb",
@@ -4901,6 +4946,26 @@
       "dates": [],
       "slots": [],
       "updatedAt": "2026-12-14T09:49:43.424Z"
+    },
+    {
+      "id": "miresi-enako",
+      "hall": "west4",
+      "booth": "1461",
+      "brand": "MIRESI",
+      "coser": "えなこ",
+      "character": "",
+      "state": "confirmed",
+      "notes": "确认出席，具体日期、时段、角色未公布。照片为经纪公司公开肖像，不是本届角色照。",
+      "source": "https://prtimes.jp/main/html/rd/p/000000248.000137745.html",
+      "profile": "https://x.com/enako_cos",
+      "reference": "https://miresi.onstove.com/ja/comiket109",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/enako_cos-3eb1b1c4a458.webp",
+      "characterImage": "",
+      "photoLabel": "えなこ · 本人 X 头像",
+      "characterImageLabel": "",
+      "dates": [],
+      "slots": [],
+      "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
       "id": "movic-booth",
@@ -7660,6 +7725,28 @@
       "updatedAt": "2026-12-14T05:33:45.061Z"
     },
     {
+      "id": "yostar-iori",
+      "hall": "west3",
+      "booth": "1111",
+      "brand": "Yostar",
+      "coser": "伊織もえ",
+      "character": "",
+      "state": "confirmed",
+      "notes": "本人也确认 12/31 在 Yostar 展台出演。仅部分时段，准确时间、角色及参与摄影会或合照均待公布。",
+      "source": "https://plus.yostar.co.jp/goods_c109/",
+      "profile": "https://x.com/iorimoe_five",
+      "reference": "https://x.com/iorimoe_five/status/2130975243179274315",
+      "photo": "https://static.wixstatic.com/media/756f69_951d78044fb14903aafd668ee815cc84~mv2.png",
+      "characterImage": "",
+      "photoLabel": "伊織もえ · 所属公司公开肖像",
+      "characterImageLabel": "",
+      "dates": [
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-14T05:52:25.234Z"
+    },
+    {
       "id": "yostar-kikka",
       "hall": "west3",
       "booth": "1111",
@@ -8069,6 +8156,29 @@
       "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
+      "id": "zzz-tsukune",
+      "hall": "south4",
+      "booth": "2621",
+      "brand": "绝区零",
+      "coser": "月海つくね",
+      "character": "艾莲·乔 / エレン・ジョー",
+      "state": "confirmed",
+      "notes": "南4馆是展示展台，不是物贩 #2511。时段待公布。照片来自本人 C109 公告；角色参考图为官方 PV 缩略图。",
+      "source": "https://x.com/XaiabP/status/2129910487903338810",
+      "profile": "https://x.com/XaiabP",
+      "reference": "https://zenless.hoyoverse.com/m/ja-jp/character/detail?id=113671",
+      "photo": "https://pbs.twimg.com/media/HY7eyqpbAAAbPGO.jpg",
+      "characterImage": "https://i.ytimg.com/vi/aDjLXFAgsmA/hqdefault.jpg",
+      "photoLabel": "月海つくね本人 C109 艾莲公开照",
+      "characterImageLabel": "官方艾莲角色 PV 缩略图",
+      "dates": [
+        "29",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-10T02:31:45.692Z"
+    },
+    {
       "id": "zzz-zaogao",
       "hall": "south4",
       "booth": "2621",
@@ -8091,72 +8201,6 @@
       ],
       "slots": [],
       "updatedAt": "2026-12-14T09:43:52.912Z"
-    },
-    {
-      "id": "circle-akase-akari-d2",
-      "hall": "circle",
-      "booth": "西1 め70ab",
-      "brand": "あかせ堂",
-      "coser": "あかせあかり",
-      "character": "",
-      "state": "confirmed",
-      "notes": "日本 Coser（唱片公司公开资料为爱知出身）。本人公开账号写明 C109 西1 め70ab，分日摊位目录确认 12/30，同人摊「あかせ堂」。本人在摊时段、角色、签售及合照规则未公布，无企业出演推定。X：约 518K（公开账号历史快照；2026-12-15 复核，非实时）。粉丝数来源：https://mobile.twstalker.com/Akase_Official\n身份来源：https://prtimes.jp/main/html/rd/p/000004219.000013546.html\n照片来源：https://linktr.ee/AkaseAkari",
-      "source": "https://ja.twitcasting.tv/akase_official",
-      "profile": "https://x.com/Akase_Official",
-      "reference": "https://comicmarket-labo.com/c109/circle/24031757/",
-      "photo": "https://ugc.production.linktr.ee/edJiHUjWRKWHiCQeIapm_kTVx9OnJP55m9881?io=true&size=avatar-v3_0",
-      "characterImage": "",
-      "photoLabel": "あかせあかり本人公开的单人头像",
-      "characterImageLabel": "",
-      "dates": [
-        "30"
-      ],
-      "slots": [],
-      "updatedAt": "2026-12-15T04:03:56.998Z"
-    },
-    {
-      "id": "circle-shizuku-chun-d1",
-      "hall": "circle",
-      "booth": "东7 D24ab",
-      "brand": "しずくま",
-      "coser": "穂南しずく",
-      "character": "",
-      "state": "confirmed",
-      "notes": "日本 Coser（公开专业资料）。本人 X 昵称列出 C109 第 1 天摊号，与同人目录一致。具体本人在摊钟点、当日角色、签售和合照规则未公布，非企业出演。X 粉丝约 379K（2026-12-15 公开快照，非实时）：https://workingww.twstalker.com/shizuku_chun\n身份来源：https://nerz.jp/2017/12/13/introducing-japanese-cosplayer-vol-2-shizuku\n照片来源：https://x.com/shizuku_chun/status/2132416722632392801",
-      "source": "https://x.com/shizuku_chun",
-      "profile": "https://x.com/shizuku_chun",
-      "reference": "https://comicmarket-labo.com/en/c109/circle/24034832/",
-      "photo": "https://pbs.twimg.com/media/HZfdtLJaUAAKiFf.jpg?name=orig",
-      "characterImage": "",
-      "photoLabel": "穂南しずく本人公开的高清单人 COS 照（非当日角色确认）",
-      "characterImageLabel": "",
-      "dates": [
-        "29"
-      ],
-      "slots": [],
-      "updatedAt": "2026-12-15T04:09:38.179Z"
-    },
-    {
-      "id": "circle-shizuku-chun-d2",
-      "hall": "circle",
-      "booth": "西1 め40a",
-      "brand": "ぺろぺろどろっぷす",
-      "coser": "穂南しずく",
-      "character": "",
-      "state": "confirmed",
-      "notes": "日本 Coser（公开专业资料）。本人 X 昵称列出 C109 第 2 天摊号，与同人目录一致。具体本人在摊钟点、当日角色、签售和合照规则未公布，非企业出演。X 粉丝约 379K（2026-12-15 公开快照，非实时）：https://workingww.twstalker.com/shizuku_chun\n身份来源：https://nerz.jp/2017/12/13/introducing-japanese-cosplayer-vol-2-shizuku\n照片来源：https://x.com/shizuku_chun/status/2132416722632392801",
-      "source": "https://x.com/shizuku_chun",
-      "profile": "https://x.com/shizuku_chun",
-      "reference": "https://comicmarket-labo.com/c109/circle/24034805/",
-      "photo": "https://pbs.twimg.com/media/HZfdtLJaUAAKiFf.jpg?name=orig",
-      "characterImage": "",
-      "photoLabel": "穂南しずく本人公开的高清单人 COS 照（非当日角色确认）",
-      "characterImageLabel": "",
-      "dates": [
-        "30"
-      ],
-      "slots": [],
-      "updatedAt": "2026-12-15T04:09:38.179Z"
     }
   ],
   "mapUrl": "https://www2.comiket.co.jp/info-a/C109/C109kigyou/C109_Kigyou_Booth_Pamphlet.pdf"
