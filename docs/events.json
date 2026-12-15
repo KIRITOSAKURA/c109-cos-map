@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T03:17:11.169Z",
+  "updated": "2026-12-15T03:32:26.395Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -58,13 +58,13 @@
       "source": "https://prtimes.jp/main/html/rd/p/000000248.000137745.html",
       "profile": "https://x.com/enako_cos",
       "reference": "https://miresi.onstove.com/ja/comiket109",
-      "photo": "https://ppe.jp/wp-content/uploads/2020/05/enako_01.jpg",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/enako_cos-3eb1b1c4a458.webp",
       "characterImage": "",
-      "photoLabel": "えなこ · PPE 官方肖像",
+      "photoLabel": "えなこ · 本人 X 头像",
       "characterImageLabel": "",
       "dates": [],
       "slots": [],
-      "updatedAt": "2026-12-14T05:33:32.663Z"
+      "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
       "id": "im-ayu",
@@ -76,11 +76,11 @@
       "state": "confirmed",
       "notes": "相机或手机均可拍照；禁止录像和录音。请遵照现场工作人员指示，闪光灯规则未核实。照片为 SANYO 过去活动公开肖像；角色图为项目官网立绘。",
       "source": "https://www.sanyobussan.co.jp/information/pdf/sanyo_press_release_20261207.pdf#page=3",
-      "profile": "",
+      "profile": "https://x.com/ayunochan_",
       "reference": "https://imarine-project.jp/",
-      "photo": "https://www.sanyobussan.co.jp/chokaigi2026/assets/img/components/pages/index/stage-container/img/cast_ayuno_sm-cb01470e.webp",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/ayunochan_-7a9d5075455b.webp",
       "characterImage": "https://imarine-project.jp/_astro/chara_view_01.frLwkzxQ.png",
-      "photoLabel": "あゆの · SANYO 公开肖像",
+      "photoLabel": "あゆの · 本人 X 头像",
       "characterImageLabel": "アイマリン · 官方角色立绘",
       "dates": [
         "29",
@@ -93,7 +93,7 @@
         "31 12:00-12:30",
         "31 14:00-14:30"
       ],
-      "updatedAt": "2026-12-14T05:33:32.663Z"
+      "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
       "id": "bd2-ami",
@@ -107,15 +107,15 @@
       "source": "https://prtimes.jp/main/html/rd/p/000001896.000010988.html",
       "profile": "https://x.com/nam_man3",
       "reference": "https://x.com/BROWNDUST2_JP/status/2123400305509605565",
-      "photo": "https://prcdn.freetls.fastly.net/release_image/10988/1896/10988-1896-561a31db34fa32c1173cea67a37a968e-3000x1500.jpg",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/nam_man3-11811eafb8d2.webp",
       "characterImage": "",
-      "photoLabel": "Brown Dust 2 官方阵容合图",
+      "photoLabel": "穂波あみ · 本人 X 头像",
       "characterImageLabel": "",
       "dates": [
         "30"
       ],
       "slots": [],
-      "updatedAt": "2026-12-10T14:05:20.642Z"
+      "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
       "id": "bd2-bunny-ayano",
@@ -129,9 +129,9 @@
       "source": "https://x.com/BROWNDUST2_JP/status/2123403517008200019",
       "profile": "https://x.com/ayanon_usami",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
-      "photo": "https://pbs.twimg.com/media/HXeKf7HaEAApDMe.jpg?name=orig",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/ayanon_usami-32abbdf653d9.webp",
       "characterImage": "",
-      "photoLabel": "宇佐美彩乃 · C109 展商公开肖像",
+      "photoLabel": "宇佐美彩乃 · 本人 X 头像",
       "characterImageLabel": "",
       "dates": [
         "29",
@@ -139,7 +139,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-14T05:33:32.663Z"
+      "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
       "id": "bd2-bunny-gyava",
@@ -153,9 +153,9 @@
       "source": "https://x.com/BROWNDUST2_JP/status/2123403517008200019",
       "profile": "https://x.com/gyavaaaaa",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
-      "photo": "https://pbs.twimg.com/media/HXeKdmjbYAAW7o4.jpg?name=orig",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/gyavaaaaa-47e60c2f61cc.webp",
       "characterImage": "",
-      "photoLabel": "Gyava · C109 展商公开肖像",
+      "photoLabel": "Gyava · 本人 X 头像",
       "characterImageLabel": "",
       "dates": [
         "29",
@@ -163,7 +163,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-14T05:33:32.663Z"
+      "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
       "id": "bd2-bunny-kachasu",
@@ -177,15 +177,15 @@
       "source": "https://x.com/BROWNDUST2_JP/status/2123403517008200019",
       "profile": "https://x.com/2ponlove",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
-      "photo": "https://pbs.twimg.com/media/HXeKjTGbIAAAzx7.jpg?name=orig",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/2ponlove-6e1463674fbe.webp",
       "characterImage": "",
-      "photoLabel": "かちゃす · C109 展商公开肖像",
+      "photoLabel": "かちゃす · 本人 X 头像",
       "characterImageLabel": "",
       "dates": [
         "30"
       ],
       "slots": [],
-      "updatedAt": "2026-12-14T05:33:32.663Z"
+      "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
       "id": "bd2-bunny-karen",
@@ -199,16 +199,16 @@
       "source": "https://x.com/BROWNDUST2_JP/status/2123403517008200019",
       "profile": "https://x.com/udon_chan8",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
-      "photo": "https://pbs.twimg.com/media/HXeKRJRaAAAcmL6.jpg?name=orig",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/udon_chan8-ea6f6bed99df.webp",
       "characterImage": "",
-      "photoLabel": "薺かれん · C109 展商公开肖像",
+      "photoLabel": "薺かれん · 本人 X 头像",
       "characterImageLabel": "",
       "dates": [
         "29",
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-14T05:33:32.663Z"
+      "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
       "id": "bd2-bunny-kino",
@@ -222,16 +222,16 @@
       "source": "https://x.com/BROWNDUST2_JP/status/2123403517008200019",
       "profile": "https://x.com/kino_coo0",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
-      "photo": "https://pbs.twimg.com/media/HXeKhX2bkAAOQAm.jpg?name=orig",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/kino_coo0-3f912b933a11.webp",
       "characterImage": "",
-      "photoLabel": "木下サンチーム · C109 展商公开肖像",
+      "photoLabel": "木下サンチーム · 本人 X 头像",
       "characterImageLabel": "",
       "dates": [
         "29",
         "30"
       ],
       "slots": [],
-      "updatedAt": "2026-12-14T05:33:32.663Z"
+      "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
       "id": "bd2-bunny-konoha",
@@ -245,16 +245,16 @@
       "source": "https://x.com/BROWNDUST2_JP/status/2123403517008200019",
       "profile": "https://x.com/Sakura_Oni3",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
-      "photo": "https://pbs.twimg.com/media/HXeKUpBa8AA-WZN.jpg?name=orig",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/sakura_oni3-dd4727b8a5d9.webp",
       "characterImage": "",
-      "photoLabel": "鬼木このは · C109 展商公开肖像",
+      "photoLabel": "鬼木このは · 本人 X 头像",
       "characterImageLabel": "",
       "dates": [
         "30",
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-14T05:33:32.663Z"
+      "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
       "id": "bd2-bunny-mayo",
@@ -268,15 +268,15 @@
       "source": "https://x.com/BROWNDUST2_JP/status/2123403517008200019",
       "profile": "https://x.com/nagai_mayo",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
-      "photo": "https://pbs.twimg.com/media/HXeKk14bcAA3o05.jpg?name=orig",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/nagai_mayo-5859e140e70e.webp",
       "characterImage": "",
-      "photoLabel": "長生まよ · C109 展商公开肖像",
+      "photoLabel": "長生まよ · 本人 X 头像",
       "characterImageLabel": "",
       "dates": [
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-14T05:33:32.663Z"
+      "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
       "id": "bd2-bunny-petenshi",
@@ -290,16 +290,16 @@
       "source": "https://x.com/BROWNDUST2_JP/status/2123403517008200019",
       "profile": "https://x.com/ptns_xxx",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
-      "photo": "https://pbs.twimg.com/media/HXeKX1jbsAAEDgr.jpg?name=orig",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/ptns_xxx-01d12d48612b.webp",
       "characterImage": "",
-      "photoLabel": "ぺてんし · C109 展商公开肖像",
+      "photoLabel": "ぺてんし · 本人 X 头像",
       "characterImageLabel": "",
       "dates": [
         "29",
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-14T05:33:32.663Z"
+      "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
       "id": "bd2-bunny-raimu",
@@ -313,16 +313,16 @@
       "source": "https://x.com/BROWNDUST2_JP/status/2123403517008200019",
       "profile": "https://x.com/raimu_charlotte",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
-      "photo": "https://pbs.twimg.com/media/HXeKTLGbwAAIVZS.jpg?name=orig",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/raimu_charlotte-b1dd2d9f9d88.webp",
       "characterImage": "",
-      "photoLabel": "らいむたそ · C109 展商公开肖像",
+      "photoLabel": "らいむたそ · 本人 X 头像",
       "characterImageLabel": "",
       "dates": [
         "29",
         "30"
       ],
       "slots": [],
-      "updatedAt": "2026-12-14T05:33:32.663Z"
+      "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
       "id": "bd2-bunny-rika",
@@ -336,9 +336,9 @@
       "source": "https://x.com/BROWNDUST2_JP/status/2123403517008200019",
       "profile": "https://x.com/lazulinescent",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
-      "photo": "https://pbs.twimg.com/media/HXeKcX3bwAA1eIG.jpg?name=orig",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/lazulinescent-876ba1ad300c.webp",
       "characterImage": "",
-      "photoLabel": "東雲りか · C109 展商公开肖像",
+      "photoLabel": "東雲りか · 本人 X 头像",
       "characterImageLabel": "",
       "dates": [
         "29",
@@ -346,7 +346,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-14T05:33:32.663Z"
+      "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
       "id": "bd2-ekopi",
@@ -360,9 +360,9 @@
       "source": "https://prtimes.jp/main/html/rd/p/000001896.000010988.html",
       "profile": "https://x.com/_echo_11",
       "reference": "https://x.com/BROWNDUST2_JP/status/2123400305509605565",
-      "photo": "https://prcdn.freetls.fastly.net/release_image/10988/1896/10988-1896-561a31db34fa32c1173cea67a37a968e-3000x1500.jpg",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/_echo_11-51677be03151.webp",
       "characterImage": "",
-      "photoLabel": "Brown Dust 2 官方阵容合图",
+      "photoLabel": "えこぴ · 本人 X 头像",
       "characterImageLabel": "",
       "dates": [
         "29",
@@ -370,7 +370,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-10T14:05:20.642Z"
+      "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
       "id": "bd2-hikaru",
@@ -384,9 +384,9 @@
       "source": "https://prtimes.jp/main/html/rd/p/000001896.000010988.html",
       "profile": "https://x.com/hikaru06kon",
       "reference": "https://x.com/BROWNDUST2_JP/status/2123400305509605565",
-      "photo": "https://prcdn.freetls.fastly.net/release_image/10988/1896/10988-1896-561a31db34fa32c1173cea67a37a968e-3000x1500.jpg",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/hikaru06kon-fe117c079c14.webp",
       "characterImage": "",
-      "photoLabel": "Brown Dust 2 官方阵容合图",
+      "photoLabel": "青山ひかる · 本人 X 头像",
       "characterImageLabel": "",
       "dates": [
         "29",
@@ -394,7 +394,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-10T14:05:20.642Z"
+      "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
       "id": "bd2-karin",
@@ -408,15 +408,15 @@
       "source": "https://x.com/senzu0/status/2123410197708472488",
       "profile": "https://x.com/senzu0",
       "reference": "https://prtimes.jp/main/html/rd/p/000001896.000010988.html",
-      "photo": "https://prcdn.freetls.fastly.net/release_image/10988/1896/10988-1896-561a31db34fa32c1173cea67a37a968e-3000x1500.jpg",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/senzu0-e1b1f9b6afa0.webp",
       "characterImage": "",
-      "photoLabel": "Brown Dust 2 官方阵容合图",
+      "photoLabel": "かりんちゃま · 本人 X 头像",
       "characterImageLabel": "",
       "dates": [
         "29"
       ],
       "slots": [],
-      "updatedAt": "2026-12-10T14:05:20.642Z"
+      "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
       "id": "bd2-karin-30",
@@ -430,15 +430,15 @@
       "source": "https://x.com/senzu0/status/2123410197708472488",
       "profile": "https://x.com/senzu0",
       "reference": "https://prtimes.jp/main/html/rd/p/000001896.000010988.html",
-      "photo": "https://prcdn.freetls.fastly.net/release_image/10988/1896/10988-1896-561a31db34fa32c1173cea67a37a968e-3000x1500.jpg",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/senzu0-e1b1f9b6afa0.webp",
       "characterImage": "",
-      "photoLabel": "Brown Dust 2 官方阵容合图",
+      "photoLabel": "かりんちゃま · 本人 X 头像",
       "characterImageLabel": "",
       "dates": [
         "30"
       ],
       "slots": [],
-      "updatedAt": "2026-12-10T14:05:20.642Z"
+      "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
       "id": "bd2-karin-31",
@@ -452,15 +452,15 @@
       "source": "https://x.com/senzu0/status/2123410197708472488",
       "profile": "https://x.com/senzu0",
       "reference": "https://prtimes.jp/main/html/rd/p/000001896.000010988.html",
-      "photo": "https://prcdn.freetls.fastly.net/release_image/10988/1896/10988-1896-561a31db34fa32c1173cea67a37a968e-3000x1500.jpg",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/senzu0-e1b1f9b6afa0.webp",
       "characterImage": "",
-      "photoLabel": "Brown Dust 2 官方阵容合图",
+      "photoLabel": "かりんちゃま · 本人 X 头像",
       "characterImageLabel": "",
       "dates": [
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-10T14:05:20.642Z"
+      "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
       "id": "bd2-kinako",
@@ -474,9 +474,9 @@
       "source": "https://prtimes.jp/main/html/rd/p/000001896.000010988.html",
       "profile": "https://x.com/k1nakoM",
       "reference": "https://x.com/BROWNDUST2_JP/status/2123400305509605565",
-      "photo": "https://prcdn.freetls.fastly.net/release_image/10988/1896/10988-1896-561a31db34fa32c1173cea67a37a968e-3000x1500.jpg",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/k1nakom-c705328ec372.webp",
       "characterImage": "",
-      "photoLabel": "Brown Dust 2 官方阵容合图",
+      "photoLabel": "きなこもち · 本人 X 头像",
       "characterImageLabel": "",
       "dates": [
         "29",
@@ -484,7 +484,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-10T14:05:20.642Z"
+      "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
       "id": "bd2-mashiro",
@@ -498,9 +498,9 @@
       "source": "https://prtimes.jp/main/html/rd/p/000001896.000010988.html",
       "profile": "https://x.com/mashironano_",
       "reference": "https://x.com/BROWNDUST2_JP/status/2123400305509605565",
-      "photo": "https://prcdn.freetls.fastly.net/release_image/10988/1896/10988-1896-561a31db34fa32c1173cea67a37a968e-3000x1500.jpg",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/mashironano_-02305269c07a.webp",
       "characterImage": "",
-      "photoLabel": "Brown Dust 2 官方阵容合图",
+      "photoLabel": "相良ましろ · 本人 X 头像",
       "characterImageLabel": "",
       "dates": [
         "29",
@@ -508,7 +508,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-10T14:05:20.642Z"
+      "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
       "id": "bd2-omochi",
@@ -522,9 +522,9 @@
       "source": "https://prtimes.jp/main/html/rd/p/000001896.000010988.html",
       "profile": "https://x.com/3rd_kafkaf",
       "reference": "https://x.com/BROWNDUST2_JP/status/2123400305509605565",
-      "photo": "https://prcdn.freetls.fastly.net/release_image/10988/1896/10988-1896-561a31db34fa32c1173cea67a37a968e-3000x1500.jpg",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/3rd_kafkaf-b629c5c93713.webp",
       "characterImage": "",
-      "photoLabel": "Brown Dust 2 官方阵容合图",
+      "photoLabel": "おもちちゃん · 本人 X 头像",
       "characterImageLabel": "",
       "dates": [
         "29",
@@ -532,7 +532,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-10T14:05:20.642Z"
+      "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
       "id": "bd2-rosiel",
@@ -546,16 +546,16 @@
       "source": "https://prtimes.jp/main/html/rd/p/000001896.000010988.html",
       "profile": "https://x.com/Kasyou3roshieru",
       "reference": "https://x.com/BROWNDUST2_JP/status/2123400305509605565",
-      "photo": "https://prcdn.freetls.fastly.net/release_image/10988/1896/10988-1896-561a31db34fa32c1173cea67a37a968e-3000x1500.jpg",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/kasyou3roshieru-589631134d02.webp",
       "characterImage": "",
-      "photoLabel": "Brown Dust 2 官方阵容合图",
+      "photoLabel": "火将ロシエル · 本人 X 头像",
       "characterImageLabel": "",
       "dates": [
         "29",
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-10T14:05:20.642Z"
+      "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
       "id": "bd2-sayapi",
@@ -569,9 +569,9 @@
       "source": "https://prtimes.jp/main/html/rd/p/000001896.000010988.html",
       "profile": "https://x.com/saaya_cosplay",
       "reference": "https://x.com/BROWNDUST2_JP/status/2123400305509605565",
-      "photo": "https://prcdn.freetls.fastly.net/release_image/10988/1896/10988-1896-561a31db34fa32c1173cea67a37a968e-3000x1500.jpg",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/saaya_cosplay-cabb481963ac.webp",
       "characterImage": "",
-      "photoLabel": "Brown Dust 2 官方阵容合图",
+      "photoLabel": "さやぴ · 本人 X 头像",
       "characterImageLabel": "",
       "dates": [
         "29",
@@ -579,7 +579,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-10T14:05:20.642Z"
+      "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
       "id": "bd2-yuyu",
@@ -593,9 +593,9 @@
       "source": "https://prtimes.jp/main/html/rd/p/000001896.000010988.html",
       "profile": "https://x.com/Yuyuxcos",
       "reference": "https://x.com/BROWNDUST2_JP/status/2123400305509605565",
-      "photo": "https://prcdn.freetls.fastly.net/release_image/10988/1896/10988-1896-561a31db34fa32c1173cea67a37a968e-3000x1500.jpg",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/yuyuxcos-3bd5d6123b8d.webp",
       "characterImage": "",
-      "photoLabel": "Brown Dust 2 官方阵容合图",
+      "photoLabel": "ゆゆ · 本人 X 头像",
       "characterImageLabel": "",
       "dates": [
         "29",
@@ -603,7 +603,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-10T14:05:20.642Z"
+      "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
       "id": "catalog-111",
@@ -2849,13 +2849,13 @@
       "source": "https://x.com/chakuniwa/status/2131285537894093010",
       "profile": "https://x.com/Noatan_cos",
       "reference": "",
-      "photo": "https://pbs.twimg.com/media/HZPYQTRbAAEZdkt.jpg?name=small",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/noatan_cos-b9fbe867373a.webp",
       "characterImage": "",
-      "photoLabel": "展方 C109 宣传图／含嘉宾肖像",
+      "photoLabel": "あのねのあ · 本人 X 头像",
       "characterImageLabel": "",
       "dates": [],
       "slots": [],
-      "updatedAt": "2026-12-14T05:33:32.663Z"
+      "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
       "id": "chakuniwa-yua",
@@ -2869,9 +2869,9 @@
       "source": "https://x.com/yumeyua0314/status/2131329790636613793",
       "profile": "https://x.com/yumeyua0314",
       "reference": "https://x.com/chakuniwa/status/2131285537894093010",
-      "photo": "https://pbs.twimg.com/media/HZPYQTRbAAEZdkt.jpg?name=small",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/yumeyua0314-1b1d576ea192.webp",
       "characterImage": "https://pbs.twimg.com/media/HZQBJXVbcAADGHS.jpg?name=small",
-      "photoLabel": "展方 C109 宣传图／含嘉宾肖像",
+      "photoLabel": "夢彩（ゆあ） · 本人 X 头像",
       "characterImageLabel": "夢彩本人 C109 公告附图（角色设定，非 COS 实拍）",
       "dates": [
         "29",
@@ -2879,7 +2879,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-14T05:33:32.663Z"
+      "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
       "id": "cielumei-mumei",
@@ -2982,15 +2982,15 @@
       "source": "https://x.com/kujoamani",
       "profile": "https://x.com/kujoamani",
       "reference": "https://comicmarket-labo.com/c109/day2/west12-mu/",
-      "photo": "https://sunbornjapan.co.jp/event/df2-c109/assets/cast/faelin-amani.jpg",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/kujoamani-e26b0ee6607c.webp",
       "characterImage": "",
-      "photoLabel": "あまに · 公开照片",
+      "photoLabel": "あまに · 本人 X 头像",
       "characterImageLabel": "",
       "dates": [
         "30"
       ],
       "slots": [],
-      "updatedAt": "2026-12-15T03:16:49.141Z"
+      "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
       "id": "circle-aquaarea",
@@ -4206,9 +4206,9 @@
       "source": "https://sunbornjapan.co.jp/event/df2-c109/",
       "profile": "https://x.com/kujoamani",
       "reference": "",
-      "photo": "https://sunbornjapan.co.jp/event/df2-c109/assets/cast/faelin-amani.jpg",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/kujoamani-e26b0ee6607c.webp",
       "characterImage": "https://sunbornjapan.co.jp/event/df2-c109/assets/cast/faelin.webp",
-      "photoLabel": "C109 官方出演照（非现场照）",
+      "photoLabel": "あまに · 本人 X 头像",
       "characterImageLabel": "官方角色参考图",
       "dates": [
         "29",
@@ -4216,7 +4216,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-12T02:00:32.872Z"
+      "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
       "id": "gfl2-booth",
@@ -4254,16 +4254,16 @@
       "source": "https://sunbornjapan.co.jp/event/df2-c109/",
       "profile": "https://x.com/iamcherylxx",
       "reference": "",
-      "photo": "https://sunbornjapan.co.jp/event/df2-c109/assets/cast/alva-cheryl.jpg",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/iamcherylxx-a8e8e636f81d.webp",
       "characterImage": "https://sunbornjapan.co.jp/event/df2-c109/assets/cast/alva.webp",
-      "photoLabel": "C109 官方出演照（非现场照）",
+      "photoLabel": "骨头Cheryl · 本人 X 头像",
       "characterImageLabel": "官方角色参考图",
       "dates": [
         "29",
         "30"
       ],
       "slots": [],
-      "updatedAt": "2026-12-12T02:00:32.872Z"
+      "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
       "id": "gfl2-mimari",
@@ -4277,9 +4277,9 @@
       "source": "https://sunbornjapan.co.jp/event/df2-c109/",
       "profile": "https://x.com/mima2ko",
       "reference": "",
-      "photo": "https://sunbornjapan.co.jp/event/df2-c109/assets/cast/colleda-mimari.jpg",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/mima2ko-b8bed958651f.webp",
       "characterImage": "https://sunbornjapan.co.jp/event/df2-c109/assets/cast/colleda.webp",
-      "photoLabel": "C109 官方出演照（非现场照）",
+      "photoLabel": "MIMARI · 本人 X 头像",
       "characterImageLabel": "官方角色参考图",
       "dates": [
         "29",
@@ -4287,7 +4287,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-12T02:00:32.872Z"
+      "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
       "id": "gfl2-mochi",
@@ -4301,16 +4301,16 @@
       "source": "https://sunbornjapan.co.jp/event/df2-c109/",
       "profile": "https://x.com/xixiximochi",
       "reference": "",
-      "photo": "https://sunbornjapan.co.jp/event/df2-c109/assets/cast/basti-mochi.jpg",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/xixiximochi-151b59017681.webp",
       "characterImage": "https://sunbornjapan.co.jp/event/df2-c109/assets/cast/basti.webp",
-      "photoLabel": "C109 官方出演照（非现场照）",
+      "photoLabel": "小西mochi · 本人 X 头像",
       "characterImageLabel": "官方角色参考图",
       "dates": [
         "29",
         "30"
       ],
       "slots": [],
-      "updatedAt": "2026-12-12T02:00:32.872Z"
+      "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
       "id": "gfl2-yoko",
@@ -4324,9 +4324,9 @@
       "source": "https://sunbornjapan.co.jp/event/df2-c109/",
       "profile": "https://x.com/_iYoko_",
       "reference": "",
-      "photo": "https://sunbornjapan.co.jp/event/df2-c109/assets/cast/sop-yoko.jpg",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/_iyoko_-bc5d5206ceb2.webp",
       "characterImage": "https://sunbornjapan.co.jp/event/df2-c109/assets/cast/sop.webp",
-      "photoLabel": "C109 官方出演照（非现场照）",
+      "photoLabel": "翊Yoko · 本人 X 头像",
       "characterImageLabel": "官方角色参考图",
       "dates": [
         "29",
@@ -4334,7 +4334,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-12T02:00:32.872Z"
+      "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
       "id": "gfl2-yuko",
@@ -4348,9 +4348,9 @@
       "source": "https://sunbornjapan.co.jp/event/df2-c109/",
       "profile": "https://x.com/YUKO_qwq_",
       "reference": "",
-      "photo": "https://sunbornjapan.co.jp/event/df2-c109/assets/cast/asteria-yuko.jpg",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/yuko_qwq_-c15a4d17b903.webp",
       "characterImage": "https://sunbornjapan.co.jp/event/df2-c109/assets/cast/asteria.webp",
-      "photoLabel": "C109 官方出演照（非现场照）",
+      "photoLabel": "YUKO喵_ · 本人 X 头像",
       "characterImageLabel": "官方角色参考图",
       "dates": [
         "29",
@@ -4358,7 +4358,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-12T02:00:32.872Z"
+      "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
       "id": "hojumaru-tohka",
@@ -4395,9 +4395,9 @@
       "source": "https://www.keromakura.net/event/comiket/c109/img/pc/event/event_2_3.png",
       "profile": "https://x.com/xbb54188M",
       "reference": "https://www.keromakura.net/event/comiket/c109/",
-      "photo": "https://pbs.twimg.com/media/HZK-uZAbYAA6eHz.jpg?name=orig",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/xbb54188m-52330b5f26c5.webp",
       "characterImage": "",
-      "photoLabel": "小包包一枚 · C109 展商公开肖像",
+      "photoLabel": "小包包一枚 · 本人 X 头像",
       "characterImageLabel": "",
       "dates": [
         "31"
@@ -4406,7 +4406,7 @@
         "31 14:00-14:30",
         "31 14:30-15:00"
       ],
-      "updatedAt": "2026-12-14T10:00:58.659Z"
+      "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
       "id": "lastorigin-myo",
@@ -4614,13 +4614,13 @@
       "source": "https://neilo.co.jp/event/comiket109",
       "profile": "https://x.com/alice_mocoo",
       "reference": "https://x.com/future_ki_labs/status/2130981160549527590",
-      "photo": "https://neilo.co.jp/event/comiket109/images/cast/himawari.webp",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/alice_mocoo-fa4a92a42dc7.webp",
       "characterImage": "",
-      "photoLabel": "",
+      "photoLabel": "ひまわりありす · 本人 X 头像",
       "characterImageLabel": "",
       "dates": [],
       "slots": [],
-      "updatedAt": "2026-12-12T10:04:17.240Z"
+      "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
       "id": "locol-nyaa",
@@ -4634,13 +4634,13 @@
       "source": "https://neilo.co.jp/event/comiket109",
       "profile": "https://x.com/Nya_Cos",
       "reference": "https://x.com/future_ki_labs/status/2130981160549527590",
-      "photo": "https://neilo.co.jp/event/comiket109/images/cast/nyaa.webp",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/nya_cos-ddbde89bc5c2.webp",
       "characterImage": "",
-      "photoLabel": "",
+      "photoLabel": "にゃあ＊ · 本人 X 头像",
       "characterImageLabel": "",
       "dates": [],
       "slots": [],
-      "updatedAt": "2026-12-12T10:04:17.240Z"
+      "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
       "id": "miresi-c109-10",
@@ -7278,9 +7278,9 @@
       "source": "https://x.com/SYMPHOGEAR/status/2130950666814194017",
       "profile": "https://x.com/yukinedaihuku",
       "reference": "https://symphogear-next.com/event/c109",
-      "photo": "https://pbs.twimg.com/media/HZD0wnlagAEb8qt.jpg?name=small",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/yukinedaihuku-290f700ff67a.webp",
       "characterImage": "",
-      "photoLabel": "展方 C109 公告附图（ゆきね COS 示意，非现场实拍；不代表当天服装）",
+      "photoLabel": "ゆきね · 本人 X 头像",
       "characterImageLabel": "",
       "dates": [
         "29",
@@ -7298,7 +7298,7 @@
         "31 12:45-14:00",
         "31 14:45-16:00"
       ],
-      "updatedAt": "2026-12-13T11:02:05.148Z"
+      "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
       "id": "terbis-aoyanagi",
@@ -8014,15 +8014,15 @@
       "source": "https://x.com/ZZZ_JP/status/2127745893222981853",
       "profile": "https://x.com/Sithle011",
       "reference": "https://x.com/Sithle011/status/2129891761346740398",
-      "photo": "https://pbs.twimg.com/media/HY7S1Hba4AAHb71.jpg",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/sithle011-aa3dd1e6808a.webp",
       "characterImage": "",
-      "photoLabel": "シスル · 本人 C109 出演宣传图（不按角色指认）",
+      "photoLabel": "シスル · 本人 X 头像",
       "characterImageLabel": "",
       "dates": [
         "29"
       ],
       "slots": [],
-      "updatedAt": "2026-12-14T09:42:53.729Z"
+      "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
       "id": "zzz-thistle30",
@@ -8036,15 +8036,15 @@
       "source": "https://x.com/ZZZ_JP/status/2127745893222981853",
       "profile": "https://x.com/Sithle011",
       "reference": "https://x.com/Sithle011/status/2129891761346740398",
-      "photo": "https://pbs.twimg.com/media/HY7S1Hba4AAHb71.jpg",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/sithle011-aa3dd1e6808a.webp",
       "characterImage": "",
-      "photoLabel": "シスル · 本人 C109 出演宣传图（不按角色指认）",
+      "photoLabel": "シスル · 本人 X 头像",
       "characterImageLabel": "",
       "dates": [
         "30"
       ],
       "slots": [],
-      "updatedAt": "2026-12-14T09:42:53.729Z"
+      "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
       "id": "zzz-thistle31",
@@ -8058,15 +8058,15 @@
       "source": "https://x.com/ZZZ_JP/status/2127745893222981853",
       "profile": "https://x.com/Sithle011",
       "reference": "https://x.com/Sithle011/status/2129891761346740398",
-      "photo": "https://pbs.twimg.com/media/HY7S1Hba4AAHb71.jpg",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/sithle011-aa3dd1e6808a.webp",
       "characterImage": "",
-      "photoLabel": "シスル · 本人 C109 出演宣传图（不按角色指认）",
+      "photoLabel": "シスル · 本人 X 头像",
       "characterImageLabel": "",
       "dates": [
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-14T09:42:53.729Z"
+      "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
       "id": "zzz-zaogao",
