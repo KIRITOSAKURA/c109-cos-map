@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T04:03:56.998Z",
+  "updated": "2026-12-15T04:09:38.179Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -8113,6 +8113,50 @@
       ],
       "slots": [],
       "updatedAt": "2026-12-15T04:03:56.998Z"
+    },
+    {
+      "id": "circle-shizuku-chun-d1",
+      "hall": "circle",
+      "booth": "东7 D24ab",
+      "brand": "しずくま",
+      "coser": "穂南しずく",
+      "character": "",
+      "state": "confirmed",
+      "notes": "日本 Coser（公开专业资料）。本人 X 昵称列出 C109 第 1 天摊号，与同人目录一致。具体本人在摊钟点、当日角色、签售和合照规则未公布，非企业出演。X 粉丝约 379K（2026-12-15 公开快照，非实时）：https://workingww.twstalker.com/shizuku_chun\n身份来源：https://nerz.jp/2017/12/13/introducing-japanese-cosplayer-vol-2-shizuku\n照片来源：https://x.com/shizuku_chun/status/2132416722632392801",
+      "source": "https://x.com/shizuku_chun",
+      "profile": "https://x.com/shizuku_chun",
+      "reference": "https://comicmarket-labo.com/en/c109/circle/24034832/",
+      "photo": "https://pbs.twimg.com/media/HZfdtLJaUAAKiFf.jpg?name=orig",
+      "characterImage": "",
+      "photoLabel": "穂南しずく本人公开的高清单人 COS 照（非当日角色确认）",
+      "characterImageLabel": "",
+      "dates": [
+        "29"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-15T04:09:38.179Z"
+    },
+    {
+      "id": "circle-shizuku-chun-d2",
+      "hall": "circle",
+      "booth": "西1 め40a",
+      "brand": "ぺろぺろどろっぷす",
+      "coser": "穂南しずく",
+      "character": "",
+      "state": "confirmed",
+      "notes": "日本 Coser（公开专业资料）。本人 X 昵称列出 C109 第 2 天摊号，与同人目录一致。具体本人在摊钟点、当日角色、签售和合照规则未公布，非企业出演。X 粉丝约 379K（2026-12-15 公开快照，非实时）：https://workingww.twstalker.com/shizuku_chun\n身份来源：https://nerz.jp/2017/12/13/introducing-japanese-cosplayer-vol-2-shizuku\n照片来源：https://x.com/shizuku_chun/status/2132416722632392801",
+      "source": "https://x.com/shizuku_chun",
+      "profile": "https://x.com/shizuku_chun",
+      "reference": "https://comicmarket-labo.com/c109/circle/24034805/",
+      "photo": "https://pbs.twimg.com/media/HZfdtLJaUAAKiFf.jpg?name=orig",
+      "characterImage": "",
+      "photoLabel": "穂南しずく本人公开的高清单人 COS 照（非当日角色确认）",
+      "characterImageLabel": "",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-15T04:09:38.179Z"
     }
   ],
   "mapUrl": "https://www2.comiket.co.jp/info-a/C109/C109kigyou/C109_Kigyou_Booth_Pamphlet.pdf"
