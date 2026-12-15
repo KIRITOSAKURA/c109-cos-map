@@ -3173,7 +3173,7 @@ const lookup=(()=>{
   let from;
   for(const p of snapshot){
    if(p.gate){from=p;continue}
-   if(from.gate||pages.at(-1).rows.length===4)pages.push({from,rows:[]});
+   if(from.gate||hallOf(from)!==hallOf(p)||pages.at(-1).rows.length>=24)pages.push({from,rows:[]});
    pages.at(-1).rows.push(p);from=p;
   }
   if(!pages.length)return;
@@ -3216,93 +3216,171 @@ const lookup=(()=>{
      if(!paths.has(region))paths.set(region,aisles(region,tables));
      return paths.get(region)(p,q);
     };
-    const seq=[from,...rows],legs=[],hints=[];
-    function leg(p,q){
-     const pts=walk(p,q);
-     legs.push({pts:[xy(p),...pts,xy(q)],dash:pts.length<2});
+    const h=hallOf(rows[0]),region=sheet(h),[ox,oy]=origin[h];
+    const [left,top,w,hgt]=defs[h].box.split(" ").map(Number);
+    const west=h==="w1"||h==="w2",L=ox+left-(h==="w2"?70:0),T=oy+top;
+    const W=w+(west?70:0),H=hgt;
+    const k=Math.min(526/W,725/H),X=(595-W*k)/2,Y=(842-H*k)/2;
+    const pos=([x,y])=>[X+(x-L)*k,Y+(y-T)*k];
+    const here=p=>pos(xy(p)),entry=arrivalLink(from,rows[0])||from;
+    const dest=next?.when===date?next:null,exit=dest&&(arrivalLink(dest,last)||dest);
+    const seq=[entry,...rows,...(exit?[exit]:[])];
+    const route=[];
+    for(let j=1;j<seq.length;j++){
+     const a=seq[j-1],b=seq[j],pts=walk(a,b);
+     route.push({pts:[here(a),...pts.map(pos),here(b)],dash:pts.length<2});
     }
-    rows.forEach((q,j)=>{
-     const p=seq[j],enter=arrivalLink(p,q);
-     let tip="";
-     if(enter){
-      const exit=arrivalLink(q,p);
-      leg(p,exit);leg(enter,q);
-      legs.push({pts:[xy(exit),...transferLeg(p,q,walk).bridge,xy(enter)],dash:true});
-      tip=exit.code+" → "+enter.code+"  "+enter.note;
-     }else if(hallOf(p)!==hallOf(q))tip=names[hallOf(p)]+" → "+names[hallOf(q)]+"  跨馆";
-     hints.push(tip);
-    });
     rect(0,0,595,842,white);
-    label("C109   /   参观路线",36,52,21,ink,true);
-    label("12 月 "+date+" 日",559,52,19,teal,true,"right");
-    label("第 "+rows[0].order+" – "+last.order+" 站    /    共 "+snapshot.at(-1).order+" 站",36,81,11,muted,true);
-    label("第 "+(i+1)+" 页   /   "+pages.length,559,81,11,muted,false,"right");
-    rect(36,96,523,1.5,ink);
-    label(from.gate?"起点   "+stopName(from):"接上页   "+from.order+"  ·  "+station(from),36,114,12,rust,true,"left",521);
-    const cloud=legs.flatMap(l=>l.pts),xx=cloud.map(p=>p[0]),yy=cloud.map(p=>p[1]);
-    const a=Math.min(...xx),b=Math.max(...xx),d=Math.min(...yy),e=Math.max(...yy);
-    const k=Math.min(4,463/Math.max(b-a,1),220/Math.max(e-d,1));
-    const pos=([x,y])=>[297.5+(x-(a+b)/2)*k,268+(y-(d+e)/2)*k];
-    box(36,130,523,276);
-    c.save();c.beginPath();c.rect(36,130,523,276);c.clip();
+    const source=from.gate?"起点 "+from.code:"接 "+from.order+" · "+names[hallOf(from)]+"馆";
+    const start=source+(entry!==from?" → "+entry.code:"");
+    const finish=dest?(exit!==dest?exit.code+" → "+arrivalLink(last,dest).code+"   ":"")+"往 "+dest.order+" · "+names[hallOf(dest)]+"馆":"终点 "+last.order;
+    label("12/"+date+"   "+names[h]+"馆",29,33,16,ink,true);
+    label(start+"    /    "+finish,566,33,11,teal,true,"right",385);
+    rect(29,48,537,1,ink);
+    c.save();c.beginPath();c.rect(X-4,Y-4,W*k+8,H*k+8);c.clip();
+    rect(X-4,Y-4,W*k+8,H*k+8,"#f1f5f7");
+    function outline(d,x,y,fill){
+     c.save();c.translate(...pos([x,y]));c.scale(k,k);
+     const path=new Path2D(d);c.fillStyle=fill;c.fill(path);
+     c.strokeStyle="#718da3";c.lineWidth=1/k;c.stroke(path);c.restore();
+    }
+    for(const node of region.bg.children)if(node.localName==="path"&&node.getAttribute("fill")!=="none")
+     outline(node.getAttribute("d"),region.dx,0,node.getAttribute("fill")==="#fff"?white:"#e2eef5");
+    if(region===sheets.business)outline(defs[h].shapes[0][1].d,ox,oy,white);
+    const blocks=new Map();
     for(const t of tables){
-     const [x,y]=pos([t.x,t.y]),w=t.w*k,h=t.l*k;
-     if(x+w/2<36||x-w/2>559||y+h/2<130||y-h/2>406)continue;
-     rect(x-w/2,y-h/2,w,h,"#d3dfe6");
-     if(w>29&&h>13)label(t.code,x,y,9,muted,false,"center",w-1);
+     if(t.h!==h)continue;
+     const [x,y]=pos([t.x,t.y]),u=t.w*k,v=t.l*k;
+     const block=t.code.slice(0,-2);
+     if(grid[h]&&!blocks.has(block))blocks.set(block,[x,y]);
+     rect(x-u/2,y-v/2,u,v,"#91a9bb");
+     rect(x-u/2+.35,y-v/2+.35,u-.7,v-.7,"#f4f8fb");
+     const s=grid[h]?t.code.slice(-2):t.code;
+     const n=Math.min(grid[h]?8.5:9,v*.8,(u-.4)/(s.length*.59));
+     if(n>=5.2)label(s,x,y,n,"#304b61",false,"center");
     }
-    for(const l of legs){const pts=l.pts.map(pos);line(pts,white,5);line(pts,l.dash?rust:teal,2.3,l.dash?[5,4]:[])}
-    const dots=seq.map(p=>pos(xy(p))),tags=[];
-    dots.forEach(([x,y],j)=>{
-     const color=j?teal:rust;
-     let X=x,Y=y;
-     search:for(let r=0;r<160;r+=8)for(let m=0;m<16;m++){
-      const t=m*Math.PI/8,u=x+r*Math.sin(t),v=y-r*Math.cos(t);
-      if(u<51||u>544||v<145||v>391||tags.some(([a,b])=>Math.hypot(a-u,b-v)<29)||dots.some(([a,b],z)=>z!==j&&Math.hypot(a-u,b-v)<16))continue;
-      X=u;Y=v;break search;
+    const marks=rows.map(p=>({p,pt:here(p)}));
+    const active=marks.map(m=>m.pt);
+    for(const [block,[x,y]] of blocks){
+     const t=9.5*k;
+     const opts=[[0,-1],[0,1],[-1,0],[1,0],[-1,-1],[1,-1],[1,1],[-1,1]];
+     for(const [dx,dy] of opts){
+      const u=x+dx*(t/2+7),v=y+dy*(t/2+7);
+      if(tables.some(b=>b.h===h&&Math.abs(X+(b.x-L)*k-u)<t/2+5&&Math.abs(Y+(b.y-T)*k-v)<t/2+5))continue;
+      label(block,u,v,10,"#3d6180",true,"center");break;
      }
-     line([[x,y],[X,Y]],ink,1);dot(x,y,2.5,ink);tags.push([X,Y,color]);
-    });
-    tags.forEach(([x,y,color],j)=>{
-     dot(x,y,13.5,white);dot(x,y,12,color);
-     const v=seq[j].gate?"起":String(seq[j].order);label(v,x,y,v.length>3?8.5:v.length>2?10:12,white,true,"center");
-    });
+    }
+    const insideMap=(u,v)=>u>X+3&&u<X+W*k-3&&v>Y+3&&v<Y+H*k-3;
+    const arrows=[],spans=[],short=[];
+    for(const {pts} of route)for(let j=1;j<pts.length;j++){
+     const [a,b]=pts[j-1],[x,y]=pts[j];
+     if(Math.hypot(x-a,y-b)>7)spans.push([a,b,x,y]);
+    }
+    for(const {pts,dash} of route){
+     line(pts,white,4.6);line(pts,teal,2.6,dash?[5,4]:[]);
+     const before=arrows.length;
+     for(let j=1;j<pts.length;j++){
+      const [a,b]=pts[j-1],[x,y]=pts[j],len=Math.hypot(x-a,y-b);
+      if(len<9)continue;
+      const count=Math.max(1,Math.round(len/62));
+      for(let m=0;m<count;m++){
+       const f=(m+.5)/count,u=a+(x-a)*f,v=b+(y-b)*f;
+       if(active.some(([i,j])=>Math.hypot(i-u,j-v)<8)||arrows.some(([i,j])=>Math.hypot(i-u,j-v)<12))continue;
+       if(!insideMap(u,v))continue;
+       arrows.push([u,v,Math.atan2(y-b,x-a),len<18?3:4.5]);
+      }
+     }
+     if(before===arrows.length){
+      const choices=[];
+      for(let j=1;j<pts.length;j++){
+       const [a,b]=pts[j-1],[x,y]=pts[j],len=Math.hypot(x-a,y-b);
+       if(len<5)continue;
+       for(let z=3;z<=len-2;z+=2){
+        const u=a+z*(x-a)/len,v=b+z*(y-b)/len;
+        if(insideMap(u,v)&&!active.some(([i,l])=>Math.hypot(i-u,l-v)<6))
+         choices.push([u,v,Math.atan2(y-b,x-a),2.6]);
+       }
+      }
+      if(choices.length)short.push(choices[Math.floor(choices.length/2)]);
+     }
+    }
+    function arrow(x,y,ang,r){
+     c.save();c.translate(x,y);c.rotate(ang);
+     c.beginPath();c.moveTo(r+1,0);c.lineTo(-r,-r);c.lineTo(-r,r);c.closePath();
+     c.strokeStyle=white;c.lineWidth=1.2;c.stroke();c.fillStyle="#00473f";c.fill();c.restore();
+    }
+    // Split arrows on a retraced aisle, so neither direction hides the other.
+    for(const [x,y,ang,r] of arrows){
+     const u=Math.cos(ang),v=Math.sin(ang);
+     const both=spans.some(([a,b,i,j])=>Math.abs((a-x)*v-(b-y)*u)<1.1&&
+      (a-x)*u+(b-y)*v>3&&(i-x)*u+(j-y)*v< -3);
+     if(both){
+      arrow(x-v*3.6,y+u*3.6,ang,3.2);arrow(x+v*3.6,y-u*3.6,ang+Math.PI,3.2);
+     }else arrow(x,y,ang,r);
+    }
+    short.forEach(a=>arrow(...a));
     c.restore();
-    label("实线  馆内路线      虚线  转场或方向示意      右图  目标摊位及周边",36,423,10,muted);
-    rows.forEach((p,j)=>{
-     const top=440+j*79;
-     rect(36,top,523,.6,"#b6c9d1");c.strokeStyle=ink;c.lineWidth=1;c.strokeRect(37,top+13,12,12);
-     label(String(p.order).padStart(2,"0"),60,top+19,13,teal,true);
-     label(station(p),98,top+19,14,ink,true);
-     label(hints[j],416,top+19,10,rust,true,"right",186);
-     const text=p.pos?(directory[date][p.booth]||[]).map(r=>r[0]+"  "+r[1]).join("   /   ")||p.brand:mapName(p);
-     const chars=Array.from(text);font(11.5,false);let first="";
-     while(chars.length&&c.measureText(first+chars[0]).width<=377)first+=chars.shift();
-     label(first,37,top+42,11.5);label(chars.join(""),37,top+60,11.5,ink,false,"left",377);
-     const [x,y]=xy(p),[w,h]=p.pos?[9.5,9.5]:sizes[p.booth]||[11,10];
-     const z=p.pos?2.55:Math.min(3.75,74/w,32/h);
-     box(429,top+6,130,66);c.save();c.beginPath();c.rect(429,top+6,130,66);c.clip();
-     for(const t of tables){
-      const u=(t.x-x)*z,v=(t.y-y)*z,W=t.w*z,H=t.l*z;
-      if(Math.abs(u)>65+W/2||Math.abs(v)>33+H/2)continue;
-      if(t.code===p.booth)continue;
-      rect(494+u-W/2,top+39+v-H/2,W,H,"#dae5eb");
-      if(Math.abs(u)<52&&Math.abs(v)<28&&W>19&&H>10)label(t.code,494+u,top+39+v,9,ink,false,"center",W);
-     }
-     font(10,true);
-     const bw=Math.max(w*z,c.measureText(p.booth).width+2),bh=Math.max(16,h*z);
-     rect(494-bw/2,top+39-bh/2,bw,bh,ink);
-     label(p.booth,494,top+39,10,white,true,"center");
-     c.restore();
-    });
-    if(rows.length<4){
-     const y=440+79*rows.length;
-     rect(36,y,523,.6,"#b6c9d1");label("随行笔记",36,y+19,11,muted,true);
-     for(let j=y+48;j<750;j+=30)rect(36,j,523,.55,"#bdcbd3");
+    const inside=([x,y])=>x>=X-3&&x<=X+W*k+3&&y>=Y-3&&y<=Y+H*k+3;
+    const badges=[];
+    for(const gate of [entry,exit])if(gate?.gate&&inside(here(gate))){
+     const [x,y]=here(gate);
+     const u=Math.min(541,Math.max(54,x)),v=Math.max(64,Math.min(778,y));
+     badges.push([u,v]);rect(u-21,v-9,42,18,rust);label(gate.code,u,v,11,white,true,"center");
     }
-    rect(36,760,523,1.2,ink);
-    label(next?.when===date?"下页继续   "+next.order+"  ·  "+station(next):"12/"+date+"  当日行程结束",36,777,12,teal,true);
-    label("通道、换层及门标为示意，请遵守现场单向通行与排队指引。",36,799,10,muted);
+    // Keep adjacent stops in coordinate order, with separate labels and leader lines.
+    const tags=[],steps=[],pending=marks.slice();
+    while(pending.length){
+     const group=[pending.shift()];
+     while(group.length<8&&pending.length&&Math.hypot(...pending[0].pt.map((v,i)=>v-group.at(-1).pt[i]))<23)group.push(pending.shift());
+     const xs=group.map(m=>m.pt[0]),ys=group.map(m=>m.pt[1]);
+     const vert=Math.max(...xs)-Math.min(...xs)<=Math.max(...ys)-Math.min(...ys);
+     group.sort((a,b)=>a.pt[+vert]-b.pt[+vert]);
+     const cx=(Math.min(...xs)+Math.max(...xs))/2,cy=(Math.min(...ys)+Math.max(...ys))/2;
+     const clash=(x,y)=>x<63||x>532||y<65||y>779||badges.some(([u,v])=>Math.abs(x-u)<66&&Math.abs(y-v)<23)||active.some(([u,v])=>Math.abs(x-u)<41&&Math.abs(y-v)<19);
+     function place(m,x,y){badges.push([x,y]);tags.push({...m,x,y})}
+     let ok=false;
+     for(let d=0;d<=190&&!ok;d+=14)for(const dir of [1,-1]){
+      const trial=group.map((m,j)=>{
+       const off=j-(group.length-1)/2;
+       return vert?[cx+dir*(53+d),cy+off*24]:[cx+off*68,cy+dir*(34+d)];
+      });
+      if(trial.some(([x,y])=>clash(x,y)||(d<42&&arrows.some(([u,v])=>Math.abs(u-x)<34&&Math.abs(v-y)<12))))continue;
+      group.forEach((m,j)=>{
+       place(m,...trial[j]);
+       if(!j||Math.abs(group[j-1].p.order-m.p.order)!==1)return;
+       const [x,y]=trial[j],sign=Math.sign(m.p.order-group[j-1].p.order);
+       steps.push(vert?[x+dir*37,y-12,sign*Math.PI/2]:[x-34,y+dir*16,sign>0?0:Math.PI]);
+      });ok=true;break;
+     }
+     if(!ok)for(const m of group){
+      const [a,b]=m.pt;let best=Infinity,pick;
+      for(let y=66;y<=779;y+=6)for(let x=64;x<=532;x+=6){
+       const cost=Math.hypot(x-a,y-b);if(cost>=best||clash(x,y))continue;
+       best=cost;pick=[x,y];
+      }
+      place(m,...pick);
+     }
+    }
+    for(const {pt,x,y} of tags){
+     const end=[x+Math.sign(pt[0]-x)*Math.min(30,Math.abs(pt[0]-x)),y+Math.sign(pt[1]-y)*Math.min(9,Math.abs(pt[1]-y))];
+     line([pt,end],white,2.8);line([pt,end],"#952e11",1.25);
+    }
+    for(const {pt:[a,b],x,y,p} of tags){
+     const r=Math.min(5.1,k*4.4);
+     rect(a-r,b-r,2*r,2*r,"#ad3814");dot(a,b,1.65,white);
+     rect(x-32,y-11,64,22,white);rect(x-31,y-10,62,20,ink);
+     rect(x-31,y-10,23,20,"#a13512");
+     label(p.order,x-19.5,y,p.order>99?9.5:12,white,true,"center");
+     label(p.booth,x+11.5,y,11.5,white,true,"center",38);
+    }
+    for(const [x,y,a] of steps){
+     const u=Math.cos(a),v=Math.sin(a);
+     line([[x-u*8,y-v*8],[x+u*4,y+v*4]],white,4);
+     line([[x-u*8,y-v*8],[x+u*4,y+v*4]],teal,2);
+     arrow(x+u*4,y+v*4,a,3.6);
+    }
+    label("C109    /    "+(i+1)+"  ·  "+pages.length,29,809,10,muted,true);
+    label("路线示意   ·   以现场通行指引为准",566,809,9,muted,false,"right");
     const blob=await new Promise(resolve=>canvas.toBlob(resolve,"image/jpeg",.94));
     if(!blob)throw Error("canvas");
     images.push(new Uint8Array(await blob.arrayBuffer()));
