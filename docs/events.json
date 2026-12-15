@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T15:38:08.937Z",
+  "updated": "2026-12-15T01:27:41.358Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -4337,6 +4337,29 @@
       ],
       "slots": [],
       "updatedAt": "2026-12-12T02:00:32.872Z"
+    },
+    {
+      "id": "hojumaru-tohka",
+      "hall": "south3",
+      "booth": "2334",
+      "brand": "甲冑・武具 宝珠丸",
+      "coser": "とうか",
+      "character": "江户时代甲胄展示",
+      "state": "confirmed",
+      "notes": "本人 12/14 发帖确认 12/29、12/31 将穿真实的江户时期甲胄出展，并邀请观众拍摄，未公布具体钟点、角色名或合照规则。本人帖写南4，主办方配置图与秋叶原 Basecamp 均把 #2334 标为南3，地图按主办方摊号定位。12/30 的西馆同人摊另列。",
+      "source": "https://x.com/Tohka_cos/status/2132451855322230873",
+      "profile": "https://x.com/Tohka_cos",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "https://pbs.twimg.com/media/HZf9qBhbQAAXSNN.jpg?name=orig",
+      "characterImage": "",
+      "photoLabel": "とうか本人公开照片",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-15T01:27:41.358Z"
     },
     {
       "id": "keroq-xbb",
