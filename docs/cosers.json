@@ -1228,7 +1228,9 @@
       "xAccounts": [
         "https://x.com/Glico_happy"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-glico-happy"
+      ]
     },
     {
       "name": "東雲はる",
@@ -1277,7 +1279,9 @@
       "xAccounts": [
         "https://x.com/OptiverseHikari"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-optiversehikari"
+      ]
     },
     {
       "name": "えくあ🧸‎",
@@ -1291,14 +1295,18 @@
       "xAccounts": [
         "https://x.com/chimachima_maru"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-chimachima-maru"
+      ]
     },
     {
       "name": "美夜",
       "xAccounts": [
         "https://x.com/cos_miyamiya"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-cos-miyamiya"
+      ]
     },
     {
       "name": "Karina",
@@ -1326,7 +1334,9 @@
       "xAccounts": [
         "https://x.com/pii_0202"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-pii-0202"
+      ]
     },
     {
       "name": "大川みくる",
@@ -1375,7 +1385,9 @@
       "xAccounts": [
         "https://x.com/chacoopi22"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-chacoopi22"
+      ]
     },
     {
       "name": "海月ぽんず",
@@ -1522,7 +1534,9 @@
       "xAccounts": [
         "https://x.com/Nimo_mizuumi"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-nimo-mizuumi"
+      ]
     },
     {
       "name": "ちだ",
@@ -1543,7 +1557,9 @@
       "xAccounts": [
         "https://x.com/monapi_0"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-monapi-0"
+      ]
     },
     {
       "name": "きすか",
@@ -1557,14 +1573,18 @@
       "xAccounts": [
         "https://x.com/pomecos"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-pomecos"
+      ]
     },
     {
       "name": "海崎さかな",
       "xAccounts": [
         "https://x.com/sakanasan_5"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-sakanasan-5"
+      ]
     },
     {
       "name": "海豹",
@@ -1585,7 +1605,9 @@
       "xAccounts": [
         "https://x.com/the_ku_jw24"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-the-ku-jw24"
+      ]
     },
     {
       "name": "りりか",
@@ -1599,7 +1621,9 @@
       "xAccounts": [
         "https://x.com/kosame_cccs"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-kosame-cccs"
+      ]
     },
     {
       "name": "桃寧くるみ",
@@ -1613,14 +1637,18 @@
       "xAccounts": [
         "https://x.com/cos_peach_"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-cos-peach"
+      ]
     },
     {
       "name": "はての",
       "xAccounts": [
         "https://x.com/hateno_cos"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-hateno-cos"
+      ]
     },
     {
       "name": "霜月みくる",
@@ -1634,7 +1662,9 @@
       "xAccounts": [
         "https://x.com/_ne5ne_uni"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2--ne5ne-uni"
+      ]
     },
     {
       "name": "ねぅ",
@@ -1648,7 +1678,9 @@
       "xAccounts": [
         "https://x.com/nagisha___cos"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-nagisha---cos"
+      ]
     },
     {
       "name": "白月",
@@ -1669,7 +1701,9 @@
       "xAccounts": [
         "https://x.com/yuna_a__a___a"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-yuna-a--a---a"
+      ]
     },
     {
       "name": "8",
@@ -1697,7 +1731,9 @@
       "xAccounts": [
         "https://x.com/MST_128_"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-mst-128"
+      ]
     },
     {
       "name": "めいめい 18a",
@@ -1746,7 +1782,9 @@
       "xAccounts": [
         "https://x.com/ayaseako_cos"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-ayaseako-cos"
+      ]
     },
     {
       "name": "真野めい",
@@ -1767,7 +1805,9 @@
       "xAccounts": [
         "https://x.com/mik___o_"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-mik---o"
+      ]
     },
     {
       "name": "イトウ",
@@ -1816,7 +1856,9 @@
       "xAccounts": [
         "https://x.com/kirakiradashi_"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-kirakiradashi"
+      ]
     },
     {
       "name": "しゃけ",
@@ -1837,7 +1879,9 @@
       "xAccounts": [
         "https://x.com/Rin53__03"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-rin53--03"
+      ]
     },
     {
       "name": "袴",
@@ -1858,21 +1902,27 @@
       "xAccounts": [
         "https://x.com/yuyu_cosp"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-yuyu-cosp"
+      ]
     },
     {
       "name": "プリンちゃん",
       "xAccounts": [
         "https://x.com/purinn_cos"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-purinn-cos"
+      ]
     },
     {
       "name": "ゆちゃぺそ",
       "xAccounts": [
         "https://x.com/yutyapeso_oO"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-yutyapeso-oo"
+      ]
     },
     {
       "name": "ひなた",
@@ -1900,14 +1950,18 @@
       "xAccounts": [
         "https://x.com/MIKURU_cos_"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-mikuru-cos"
+      ]
     },
     {
       "name": "椿紅イリス",
       "xAccounts": [
         "https://x.com/Tubai_Iris_cos"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-tubai-iris-cos"
+      ]
     },
     {
       "name": "仁夏",
@@ -1921,7 +1975,9 @@
       "xAccounts": [
         "https://x.com/arknkrknsd"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-arknkrknsd"
+      ]
     },
     {
       "name": "餅乃せいか",
@@ -1942,21 +1998,27 @@
       "xAccounts": [
         "https://x.com/kri_cos"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-kri-cos"
+      ]
     },
     {
       "name": "こうね",
       "xAccounts": [
         "https://x.com/rukarukacan"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-rukarukacan"
+      ]
     },
     {
       "name": "しゅんすけ",
       "xAccounts": [
         "https://x.com/91_suke"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-91-suke"
+      ]
     },
     {
       "name": "YURI",
@@ -1970,7 +2032,9 @@
       "xAccounts": [
         "https://x.com/eat_meat_neet"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-eat-meat-neet"
+      ]
     },
     {
       "name": "ゆずくら",
@@ -1984,7 +2048,9 @@
       "xAccounts": [
         "https://x.com/Noa___O912"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-noa---o912"
+      ]
     },
     {
       "name": "浅葱ひまり",
@@ -2019,14 +2085,18 @@
       "xAccounts": [
         "https://x.com/HARUKA_MYX"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-haruka-myx"
+      ]
     },
     {
       "name": "飴乃かれん",
       "xAccounts": [
         "https://x.com/43___Karen"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-43---karen"
+      ]
     },
     {
       "name": "なっぱ ▷",
@@ -2054,14 +2124,18 @@
       "xAccounts": [
         "https://x.com/ltl_ph_86"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-ltl-ph-86"
+      ]
     },
     {
       "name": "Ayl",
       "xAccounts": [
         "https://x.com/Ayl_N92"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-ayl-n92"
+      ]
     },
     {
       "name": "ぬに",
@@ -2096,7 +2170,9 @@
       "xAccounts": [
         "https://x.com/apu0u0"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-apu0u0"
+      ]
     },
     {
       "name": "牛牛",
@@ -2110,7 +2186,9 @@
       "xAccounts": [
         "https://x.com/tsubaki_112"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-tsubaki-112"
+      ]
     },
     {
       "name": "すず",
@@ -2131,7 +2209,9 @@
       "xAccounts": [
         "https://x.com/yuayua_yu02"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-yuayua-yu02"
+      ]
     },
     {
       "name": "めあ",
@@ -2152,7 +2232,9 @@
       "xAccounts": [
         "https://x.com/muffin3cos"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-muffin3cos"
+      ]
     },
     {
       "name": "超合金 あゆ",
@@ -2194,7 +2276,9 @@
       "xAccounts": [
         "https://x.com/kyomu_0523"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-kyomu-0523"
+      ]
     },
     {
       "name": "なこ",
@@ -2208,7 +2292,9 @@
       "xAccounts": [
         "https://x.com/0hvWc"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-0hvwc"
+      ]
     },
     {
       "name": "Hana 姫み",
@@ -2243,7 +2329,9 @@
       "xAccounts": [
         "https://x.com/nonbiricos"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-nonbiricos"
+      ]
     },
     {
       "name": "慧ぺぐもん",
@@ -2257,14 +2345,18 @@
       "xAccounts": [
         "https://x.com/riha_amase"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-riha-amase"
+      ]
     },
     {
       "name": "卯兎‎‎‎",
       "xAccounts": [
         "https://x.com/XL03mu"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-xl03mu"
+      ]
     },
     {
       "name": "すーみん⭐💫→",
@@ -2285,7 +2377,9 @@
       "xAccounts": [
         "https://x.com/toyosama0"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-toyosama0"
+      ]
     },
     {
       "name": "ふにあ",
@@ -2313,7 +2407,9 @@
       "xAccounts": [
         "https://x.com/Nemutan__zZ"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-nemutan--zz"
+      ]
     },
     {
       "name": "Anise(あにす)",
@@ -2348,7 +2444,9 @@
       "xAccounts": [
         "https://x.com/rk883300"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-rk883300"
+      ]
     },
     {
       "name": "ぼの",
@@ -2432,7 +2530,9 @@
       "xAccounts": [
         "https://x.com/tsunamel"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-tsunamel"
+      ]
     },
     {
       "name": "さめのち",

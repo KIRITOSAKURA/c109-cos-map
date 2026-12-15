@@ -1228,7 +1228,9 @@
       "xAccounts": [
         "https://x.com/Glico_happy"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-glico-happy"
+      ]
     },
     {
       "name": "東雲はる",
@@ -1277,7 +1279,9 @@
       "xAccounts": [
         "https://x.com/OptiverseHikari"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-optiversehikari"
+      ]
     },
     {
       "name": "えくあ🧸‎",
@@ -1291,14 +1295,18 @@
       "xAccounts": [
         "https://x.com/chimachima_maru"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-chimachima-maru"
+      ]
     },
     {
       "name": "美夜",
       "xAccounts": [
         "https://x.com/cos_miyamiya"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-cos-miyamiya"
+      ]
     },
     {
       "name": "Karina",
@@ -1326,7 +1334,9 @@
       "xAccounts": [
         "https://x.com/pii_0202"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-pii-0202"
+      ]
     },
     {
       "name": "大川みくる",
@@ -1375,7 +1385,9 @@
       "xAccounts": [
         "https://x.com/chacoopi22"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-chacoopi22"
+      ]
     },
     {
       "name": "海月ぽんず",
@@ -1522,7 +1534,9 @@
       "xAccounts": [
         "https://x.com/Nimo_mizuumi"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-nimo-mizuumi"
+      ]
     },
     {
       "name": "ちだ",
@@ -1543,7 +1557,9 @@
       "xAccounts": [
         "https://x.com/monapi_0"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-monapi-0"
+      ]
     },
     {
       "name": "きすか",
@@ -1557,14 +1573,18 @@
       "xAccounts": [
         "https://x.com/pomecos"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-pomecos"
+      ]
     },
     {
       "name": "海崎さかな",
       "xAccounts": [
         "https://x.com/sakanasan_5"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-sakanasan-5"
+      ]
     },
     {
       "name": "海豹",
@@ -1585,7 +1605,9 @@
       "xAccounts": [
         "https://x.com/the_ku_jw24"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-the-ku-jw24"
+      ]
     },
     {
       "name": "りりか",
@@ -1599,7 +1621,9 @@
       "xAccounts": [
         "https://x.com/kosame_cccs"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-kosame-cccs"
+      ]
     },
     {
       "name": "桃寧くるみ",
@@ -1613,14 +1637,18 @@
       "xAccounts": [
         "https://x.com/cos_peach_"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-cos-peach"
+      ]
     },
     {
       "name": "はての",
       "xAccounts": [
         "https://x.com/hateno_cos"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-hateno-cos"
+      ]
     },
     {
       "name": "霜月みくる",
@@ -1634,7 +1662,9 @@
       "xAccounts": [
         "https://x.com/_ne5ne_uni"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2--ne5ne-uni"
+      ]
     },
     {
       "name": "ねぅ",
@@ -1648,7 +1678,9 @@
       "xAccounts": [
         "https://x.com/nagisha___cos"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-nagisha---cos"
+      ]
     },
     {
       "name": "白月",
@@ -1669,7 +1701,9 @@
       "xAccounts": [
         "https://x.com/yuna_a__a___a"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-yuna-a--a---a"
+      ]
     },
     {
       "name": "8",
@@ -1697,7 +1731,9 @@
       "xAccounts": [
         "https://x.com/MST_128_"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-mst-128"
+      ]
     },
     {
       "name": "めいめい 18a",
@@ -1746,7 +1782,9 @@
       "xAccounts": [
         "https://x.com/ayaseako_cos"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-ayaseako-cos"
+      ]
     },
     {
       "name": "真野めい",
@@ -1767,7 +1805,9 @@
       "xAccounts": [
         "https://x.com/mik___o_"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-mik---o"
+      ]
     },
     {
       "name": "イトウ",
@@ -1816,7 +1856,9 @@
       "xAccounts": [
         "https://x.com/kirakiradashi_"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-kirakiradashi"
+      ]
     },
     {
       "name": "しゃけ",
@@ -1837,7 +1879,9 @@
       "xAccounts": [
         "https://x.com/Rin53__03"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-rin53--03"
+      ]
     },
     {
       "name": "袴",
@@ -1858,21 +1902,27 @@
       "xAccounts": [
         "https://x.com/yuyu_cosp"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-yuyu-cosp"
+      ]
     },
     {
       "name": "プリンちゃん",
       "xAccounts": [
         "https://x.com/purinn_cos"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-purinn-cos"
+      ]
     },
     {
       "name": "ゆちゃぺそ",
       "xAccounts": [
         "https://x.com/yutyapeso_oO"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-yutyapeso-oo"
+      ]
     },
     {
       "name": "ひなた",
@@ -1900,14 +1950,18 @@
       "xAccounts": [
         "https://x.com/MIKURU_cos_"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-mikuru-cos"
+      ]
     },
     {
       "name": "椿紅イリス",
       "xAccounts": [
         "https://x.com/Tubai_Iris_cos"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-tubai-iris-cos"
+      ]
     },
     {
       "name": "仁夏",
@@ -1921,7 +1975,9 @@
       "xAccounts": [
         "https://x.com/arknkrknsd"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-arknkrknsd"
+      ]
     },
     {
       "name": "餅乃せいか",
@@ -1942,21 +1998,27 @@
       "xAccounts": [
         "https://x.com/kri_cos"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-kri-cos"
+      ]
     },
     {
       "name": "こうね",
       "xAccounts": [
         "https://x.com/rukarukacan"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-rukarukacan"
+      ]
     },
     {
       "name": "しゅんすけ",
       "xAccounts": [
         "https://x.com/91_suke"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-91-suke"
+      ]
     },
     {
       "name": "YURI",
@@ -1970,7 +2032,9 @@
       "xAccounts": [
         "https://x.com/eat_meat_neet"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-eat-meat-neet"
+      ]
     },
     {
       "name": "ゆずくら",
@@ -1984,7 +2048,9 @@
       "xAccounts": [
         "https://x.com/Noa___O912"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-noa---o912"
+      ]
     },
     {
       "name": "浅葱ひまり",
@@ -2019,14 +2085,18 @@
       "xAccounts": [
         "https://x.com/HARUKA_MYX"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-haruka-myx"
+      ]
     },
     {
       "name": "飴乃かれん",
       "xAccounts": [
         "https://x.com/43___Karen"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-43---karen"
+      ]
     },
     {
       "name": "なっぱ ▷",
@@ -2054,14 +2124,18 @@
       "xAccounts": [
         "https://x.com/ltl_ph_86"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-ltl-ph-86"
+      ]
     },
     {
       "name": "Ayl",
       "xAccounts": [
         "https://x.com/Ayl_N92"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-ayl-n92"
+      ]
     },
     {
       "name": "ぬに",
@@ -2096,7 +2170,9 @@
       "xAccounts": [
         "https://x.com/apu0u0"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-apu0u0"
+      ]
     },
     {
       "name": "牛牛",
@@ -2110,7 +2186,9 @@
       "xAccounts": [
         "https://x.com/tsubaki_112"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-tsubaki-112"
+      ]
     },
     {
       "name": "すず",
@@ -2131,7 +2209,9 @@
       "xAccounts": [
         "https://x.com/yuayua_yu02"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-yuayua-yu02"
+      ]
     },
     {
       "name": "めあ",
@@ -2152,7 +2232,9 @@
       "xAccounts": [
         "https://x.com/muffin3cos"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-muffin3cos"
+      ]
     },
     {
       "name": "超合金 あゆ",
@@ -2194,7 +2276,9 @@
       "xAccounts": [
         "https://x.com/kyomu_0523"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-kyomu-0523"
+      ]
     },
     {
       "name": "なこ",
@@ -2208,7 +2292,9 @@
       "xAccounts": [
         "https://x.com/0hvWc"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-0hvwc"
+      ]
     },
     {
       "name": "Hana 姫み",
@@ -2243,7 +2329,9 @@
       "xAccounts": [
         "https://x.com/nonbiricos"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-nonbiricos"
+      ]
     },
     {
       "name": "慧ぺぐもん",
@@ -2257,14 +2345,18 @@
       "xAccounts": [
         "https://x.com/riha_amase"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-riha-amase"
+      ]
     },
     {
       "name": "卯兎‎‎‎",
       "xAccounts": [
         "https://x.com/XL03mu"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-xl03mu"
+      ]
     },
     {
       "name": "すーみん⭐💫→",
@@ -2285,7 +2377,9 @@
       "xAccounts": [
         "https://x.com/toyosama0"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-toyosama0"
+      ]
     },
     {
       "name": "ふにあ",
@@ -2313,7 +2407,9 @@
       "xAccounts": [
         "https://x.com/Nemutan__zZ"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-nemutan--zz"
+      ]
     },
     {
       "name": "Anise(あにす)",
@@ -2348,7 +2444,9 @@
       "xAccounts": [
         "https://x.com/rk883300"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-rk883300"
+      ]
     },
     {
       "name": "ぼの",
@@ -2432,7 +2530,9 @@
       "xAccounts": [
         "https://x.com/tsunamel"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [
+        "circle-d2-tsunamel"
+      ]
     },
     {
       "name": "さめのち",
@@ -2442,7 +2542,7 @@
       "appearanceEventIds": []
     }
   ],
-  "eventsUpdated": "2026-12-15T06:10:46.230Z",
+  "eventsUpdated": "2026-12-15T08:13:26.220Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -3046,6 +3146,756 @@
       "state": "confirmed",
       "source": "https://x.com/nagomitei_chu3",
       "reference": "https://comicmarket-labo.com/c109/day2/west12-me/"
+    },
+    {
+      "id": "circle-d2--ne5ne-uni",
+      "coser": "猫寝うに",
+      "character": "",
+      "brand": "ねむねむにゃんこ",
+      "hall": "circle",
+      "booth": "西 の37a",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24026585/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24026585/"
+    },
+    {
+      "id": "circle-d2-0hvwc",
+      "coser": "つきこ ☾",
+      "character": "",
+      "brand": "つきことすっぽん",
+      "hall": "circle",
+      "booth": "西 の24a",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24034063/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24034063/"
+    },
+    {
+      "id": "circle-d2-43---karen",
+      "coser": "飴乃かれん",
+      "character": "",
+      "brand": "めるてぃキャンディ",
+      "hall": "circle",
+      "booth": "西1 つ26b",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://x.com/43___Karen/status/2130282690817692113",
+      "reference": "https://comicmarket-labo.com/c109/circle/24034812/"
+    },
+    {
+      "id": "circle-d2-91-suke",
+      "coser": "しゅんすけ",
+      "character": "",
+      "brand": "みゅーしゅんどっとこむ",
+      "hall": "circle",
+      "booth": "東 L27a",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24014315/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24014315/"
+    },
+    {
+      "id": "circle-d2-apu0u0",
+      "coser": "あぷ",
+      "character": "",
+      "brand": "apricot*apricot",
+      "hall": "circle",
+      "booth": "西 の45a",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24034149/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24034149/"
+    },
+    {
+      "id": "circle-d2-arknkrknsd",
+      "coser": "えまりん",
+      "character": "",
+      "brand": "emmasalon",
+      "hall": "circle",
+      "booth": "西 の42a",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24011875/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24011875/"
+    },
+    {
+      "id": "circle-d2-ayaseako-cos",
+      "coser": "あやせあこ",
+      "character": "",
+      "brand": "あやせあこやさん",
+      "hall": "circle",
+      "booth": "西 む40b",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24032999/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24032999/"
+    },
+    {
+      "id": "circle-d2-ayl-n92",
+      "coser": "Ayl",
+      "character": "",
+      "brand": "Ayl be back !!",
+      "hall": "circle",
+      "booth": "西 と16a",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24019347/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24019347/"
+    },
+    {
+      "id": "circle-d2-chacoopi22",
+      "coser": "ちゃこ",
+      "character": "",
+      "brand": "ちゃこるーむ。",
+      "hall": "circle",
+      "booth": "西 て09b",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24023449/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24023449/"
+    },
+    {
+      "id": "circle-d2-chimachima-maru",
+      "coser": "きう",
+      "character": "",
+      "brand": "ロリポップうさぎ",
+      "hall": "circle",
+      "booth": "西 ね48a",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24022652/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24022652/"
+    },
+    {
+      "id": "circle-d2-cos-miyamiya",
+      "coser": "美夜",
+      "character": "",
+      "brand": "Beautiful Night",
+      "hall": "circle",
+      "booth": "西 の15b",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24029589/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24029589/"
+    },
+    {
+      "id": "circle-d2-cos-peach",
+      "coser": "ぴいち。",
+      "character": "",
+      "brand": "ぐれーとぴいち。",
+      "hall": "circle",
+      "booth": "西 の39a",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24004304/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24004304/"
+    },
+    {
+      "id": "circle-d2-eat-meat-neet",
+      "coser": "く れ ▶︎",
+      "character": "",
+      "brand": "Mon kure monde",
+      "hall": "circle",
+      "booth": "西 の42b",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24013071/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24013071/"
+    },
+    {
+      "id": "circle-d2-glico-happy",
+      "coser": "ぐりこ",
+      "character": "",
+      "brand": "ぐり工房",
+      "hall": "circle",
+      "booth": "東 シ01ab",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24016672/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24016672/"
+    },
+    {
+      "id": "circle-d2-haruka-myx",
+      "coser": "遥HARUKA",
+      "character": "",
+      "brand": "遥HARUKA",
+      "hall": "circle",
+      "booth": "西 の35b",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://x.com/HARUKA_MYX",
+      "reference": "https://comicmarket-labo.com/c109/circle/24014784/"
+    },
+    {
+      "id": "circle-d2-hateno-cos",
+      "coser": "はての",
+      "character": "",
+      "brand": "Atelier HATENO",
+      "hall": "circle",
+      "booth": "西 い16b",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24030028/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24030028/"
+    },
+    {
+      "id": "circle-d2-kirakiradashi",
+      "coser": "きら星",
+      "character": "",
+      "brand": "きら星",
+      "hall": "circle",
+      "booth": "西 む22a",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24012578/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24012578/"
+    },
+    {
+      "id": "circle-d2-kosame-cccs",
+      "coser": "こさめ",
+      "character": "",
+      "brand": "ねこ×さめ=",
+      "hall": "circle",
+      "booth": "西 て02b",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24013906/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24013906/"
+    },
+    {
+      "id": "circle-d2-kri-cos",
+      "coser": "東雲氷",
+      "character": "",
+      "brand": "東雲酒店",
+      "hall": "circle",
+      "booth": "西 む07a",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24002950/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24002950/"
+    },
+    {
+      "id": "circle-d2-kyomu-0523",
+      "coser": "鮫波 きょむ。",
+      "character": "",
+      "brand": "きょむ日和",
+      "hall": "circle",
+      "booth": "西 ひ46ab",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24014756/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24014756/"
+    },
+    {
+      "id": "circle-d2-ltl-ph-86",
+      "coser": "りとる",
+      "character": "",
+      "brand": "りとるたうん",
+      "hall": "circle",
+      "booth": "西 む07b",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24025352/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24025352/"
+    },
+    {
+      "id": "circle-d2-mik---o",
+      "coser": "3k0/ミコ",
+      "character": "",
+      "brand": "3RUKY PROJECT",
+      "hall": "circle",
+      "booth": "西 の25a",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24004118/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24004118/"
+    },
+    {
+      "id": "circle-d2-mikuru-cos",
+      "coser": "星乃 みくる",
+      "character": "",
+      "brand": "ホシノギフト",
+      "hall": "circle",
+      "booth": "西 は01b",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24020774/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24020774/"
+    },
+    {
+      "id": "circle-d2-monapi-0",
+      "coser": "napi",
+      "character": "",
+      "brand": "Napi flap!",
+      "hall": "circle",
+      "booth": "西 は16a",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24002427/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24002427/"
+    },
+    {
+      "id": "circle-d2-mst-128",
+      "coser": "まさむ",
+      "character": "",
+      "brand": "TM CAT.",
+      "hall": "circle",
+      "booth": "西 の45b",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24014026/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24014026/"
+    },
+    {
+      "id": "circle-d2-muffin3cos",
+      "coser": "まふぃんପ🧸ଓ",
+      "character": "",
+      "brand": "まふぃん堂",
+      "hall": "circle",
+      "booth": "西 の29a",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24003314/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24003314/"
+    },
+    {
+      "id": "circle-d2-nagisha---cos",
+      "coser": "なぎしゃ",
+      "character": "",
+      "brand": "なぎしゃさんのお家",
+      "hall": "circle",
+      "booth": "西1 み26a",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://x.com/nagisha___cos",
+      "reference": "https://comicmarket-labo.com/c109/circle/24015563/"
+    },
+    {
+      "id": "circle-d2-nemutan--zz",
+      "coser": "甘利ねむ🦭舞台",
+      "character": "",
+      "brand": "のんねむ睡眠",
+      "hall": "circle",
+      "booth": "西 つ05ab",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24011324/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24011324/"
+    },
+    {
+      "id": "circle-d2-nimo-mizuumi",
+      "coser": "瑞海 にも🪼ྀི",
+      "character": "",
+      "brand": "にもりうむ",
+      "hall": "circle",
+      "booth": "西 む02ab",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24003297/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24003297/"
+    },
+    {
+      "id": "circle-d2-noa---o912",
+      "coser": "月野のあ",
+      "character": "",
+      "brand": "のあしっく",
+      "hall": "circle",
+      "booth": "西 つ14b",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24023823/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24023823/"
+    },
+    {
+      "id": "circle-d2-nonbiricos",
+      "coser": "とがみ☾ ໋",
+      "character": "",
+      "brand": "とがみん第一王朝α",
+      "hall": "circle",
+      "booth": "西 ぬ05a",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24030372/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24030372/"
+    },
+    {
+      "id": "circle-d2-optiversehikari",
+      "coser": "有栖川光織-",
+      "character": "",
+      "brand": "OptiVerse",
+      "hall": "circle",
+      "booth": "西 は04b",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24000431/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24000431/"
+    },
+    {
+      "id": "circle-d2-pii-0202",
+      "coser": "ぴなつ",
+      "character": "",
+      "brand": "ぴなつびより",
+      "hall": "circle",
+      "booth": "西 の48a",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24025680/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24025680/"
+    },
+    {
+      "id": "circle-d2-pomecos",
+      "coser": "白雪ぽめ",
+      "character": "",
+      "brand": "亀は万年 犬十年 金は無いねん",
+      "hall": "circle",
+      "booth": "西 な06b",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24028146/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24028146/"
+    },
+    {
+      "id": "circle-d2-purinn-cos",
+      "coser": "プリンちゃん",
+      "character": "",
+      "brand": "プリンアラモード",
+      "hall": "circle",
+      "booth": "西 つ12a",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24002809/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24002809/"
+    },
+    {
+      "id": "circle-d2-riha-amase",
+      "coser": "天世りは",
+      "character": "",
+      "brand": "天世コーポレーション",
+      "hall": "circle",
+      "booth": "西 つ22a",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24007036/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24007036/"
+    },
+    {
+      "id": "circle-d2-rin53--03",
+      "coser": "桃猫りんご",
+      "character": "",
+      "brand": "桃猫りんごのおみせやさん",
+      "hall": "circle",
+      "booth": "西 ね32b",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24013507/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24013507/"
+    },
+    {
+      "id": "circle-d2-rk883300",
+      "coser": "ran",
+      "character": "",
+      "brand": "らんranみるくてぃ",
+      "hall": "circle",
+      "booth": "西 の47a",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24000752/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24000752/"
+    },
+    {
+      "id": "circle-d2-rukarukacan",
+      "coser": "こうね",
+      "character": "",
+      "brand": "光寧録",
+      "hall": "circle",
+      "booth": "西 の23a",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24006486/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24006486/"
+    },
+    {
+      "id": "circle-d2-sakanasan-5",
+      "coser": "海崎さかな",
+      "character": "",
+      "brand": "おさかなマーケット",
+      "hall": "circle",
+      "booth": "西 の39b",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24015290/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24015290/"
+    },
+    {
+      "id": "circle-d2-the-ku-jw24",
+      "coser": "ざくまるくん",
+      "character": "",
+      "brand": "Melagrana Family",
+      "hall": "circle",
+      "booth": "西 ね40a",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24019122/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24019122/"
+    },
+    {
+      "id": "circle-d2-toyosama0",
+      "coser": "とよ様",
+      "character": "",
+      "brand": "とよのおさむらい",
+      "hall": "circle",
+      "booth": "西 め32ab",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24019588/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24019588/"
+    },
+    {
+      "id": "circle-d2-tsubaki-112",
+      "coser": "つばき",
+      "character": "",
+      "brand": "camelliya",
+      "hall": "circle",
+      "booth": "西 つ24b",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24010558/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24010558/"
+    },
+    {
+      "id": "circle-d2-tsunamel",
+      "coser": "つなめる(⁠・⁠-・⁠✤)1",
+      "character": "",
+      "brand": "徒歩５分",
+      "hall": "circle",
+      "booth": "西 に18b",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24021568/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24021568/"
+    },
+    {
+      "id": "circle-d2-tubai-iris-cos",
+      "coser": "椿紅イリス",
+      "character": "",
+      "brand": "落ツバキ",
+      "hall": "circle",
+      "booth": "東 テ16a",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24023697/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24023697/"
+    },
+    {
+      "id": "circle-d2-xl03mu",
+      "coser": "卯兎‎‎‎",
+      "character": "",
+      "brand": "うとどっとこむ。",
+      "hall": "circle",
+      "booth": "西1 む18b",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://x.com/XL03mu",
+      "reference": "https://comicmarket-labo.com/c109/circle/24030139/"
+    },
+    {
+      "id": "circle-d2-yuayua-yu02",
+      "coser": "ゆあゆ。",
+      "character": "",
+      "brand": "ゆあふぇす！",
+      "hall": "circle",
+      "booth": "西1 は08a",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://x.com/yuayua_yu02",
+      "reference": "https://comicmarket-labo.com/c109/circle/24013720/"
+    },
+    {
+      "id": "circle-d2-yuna-a--a---a",
+      "coser": "みな",
+      "character": "",
+      "brand": "みなりんこのおみせ",
+      "hall": "circle",
+      "booth": "西 ぬ03b",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24001627/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24001627/"
+    },
+    {
+      "id": "circle-d2-yutyapeso-oo",
+      "coser": "ゆちゃぺそ",
+      "character": "",
+      "brand": "ゆちゃあるばむ",
+      "hall": "circle",
+      "booth": "南 l40b",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24029140/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24029140/"
+    },
+    {
+      "id": "circle-d2-yuyu-cosp",
+      "coser": "逢坂ゆゆ",
+      "character": "",
+      "brand": "あいさか屋",
+      "hall": "circle",
+      "booth": "西 の50a",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://comicmarket-labo.com/c109/circle/24026667/",
+      "reference": "https://comicmarket-labo.com/c109/circle/24026667/"
     },
     {
       "id": "circle-dekomori-takane",
