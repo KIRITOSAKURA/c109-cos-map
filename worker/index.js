@@ -103,27 +103,70 @@ async function trafficView(req,env){
  if(Math.random()<1/64)jobs.push(db.prepare("DELETE FROM c109_traffic_daily_visitors WHERE day < ?").bind(trafficDay(Date.now()-34*86400000)));
  try{await db.batch(jobs);return done(204);}catch{return done(503);}
 }
-async function trafficReport(req,env){
- const reject=(status)=>new Response(null,{status,headers:trafficHeaders});
- if(req.method!=="GET")return reject(405);
- const key=env.C109_ANALYTICS_READ_KEY, auth=req.headers.get("x-c109-traffic-key")||"";
- if(typeof key!=="string"||!(/^[a-f0-9]{64}$/).test(key)||!/^[a-f0-9]{64}$/.test(auth))return reject(404);
- let diff=0;for(let i=0;i<64;i++)diff|=auth.charCodeAt(i)^key.charCodeAt(i);
- if(diff)return reject(404);
- const today=trafficDay(),since=trafficDay(Date.now()-29*86400000);
- try{
-   const [views,visitors]=await env.DB.batch([
-     env.DB.prepare("SELECT day,section,views FROM c109_traffic_views WHERE day BETWEEN ? AND ? ORDER BY day").bind(since,today),
-     env.DB.prepare("SELECT day,COUNT(*) AS visitors FROM c109_traffic_daily_visitors WHERE day BETWEEN ? AND ? GROUP BY day").bind(since,today)
-   ]);
-   return Response.json({today,views:views.results,visitors:visitors.results},{headers:trafficHeaders});
- }catch{return reject(503);}
+const PUBLIC="https://c109-cos-photo-watch.mellowcastle64.chatgpt.site";
+const sectionNames={browse:"展台总览","expo-map":"企业展台地图","circle-map":"同人摊位地图","circle-pdf":"摊位 PDF","cos-areas":"摄影区域",favorites:"收藏日程",lookup:"展台搜索","person-index":"Coser 名录",about:"关于作者"};
+const num=new Intl.NumberFormat("zh-CN");
+const n=v=>Math.max(0,Math.floor(Number(v)||0));
+function dayJst(){return new Date(Date.now()+32400000).toISOString().slice(0,10);}
+function days(today,period){return Array.from({length:period},(_,i)=>new Date(Date.parse(today+"T00:00:00Z")-86400000*(period-1-i)).toISOString().slice(0,10));}
+function render(d,period){
+ const today=d&&/^\d{4}-\d{2}-\d{2}$/.test(d.today)?d.today:dayJst(), range=days(today,period), loads={}, uv={}, sections={};
+ for(const row of d?.views||[]){
+   if(!range.includes(row.day))continue;
+   if(row.section==="_loads")loads[row.day]=n(row.views);
+   else if(Object.hasOwn(sectionNames,row.section))sections[row.section]=(sections[row.section]||0)+n(row.views);
+ }
+ for(const row of d?.visitors||[])if(range.includes(row.day))uv[row.day]=n(row.visitors);
+ const ranks=Object.entries(sections).sort((a,b)=>b[1]-a[1]), sum=Object.values(loads).reduce((a,b)=>a+b,0);
+ const max=Math.max(1,...Object.values(loads));
+ const chart=range.map((day,i)=>`<div class="tick" title="${day}：${num.format(loads[day]||0)} 次浏览"><div class="track"><div class="bar ${day===today?"today":""}" style="height:${Math.round((loads[day]||0)/max*100)}%"></div></div><span>${period===7||i%5===0||day===today?day.slice(5).replace("-","/"):""}</span></div>`).join("");
+ return `<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>C109 访问统计</title><style>
+ :root{color-scheme:light;--ink:#172a43;--sub:#516476;--line:#cfdeeb;--paper:#f2f7fc;--blue:#25669e;--a:#e5f3ff}*{box-sizing:border-box}
+ body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}.wrap{width:min(1080px,100% - 36px);margin:auto;padding:34px 0 40px}
+ header{display:flex;justify-content:space-between;align-items:flex-end;gap:1rem;margin-bottom:23px}.eyebrow{color:var(--blue);font-size:.9rem;font-weight:750;letter-spacing:.13em}h1{font-size:clamp(2rem,6vw,3rem);margin:1px 0 0;line-height:1.2}h2{font-size:1.23rem;margin:0 0 4px}.sub{color:var(--sub);margin:6px 0 0}.flag{color:#1e4e72;background:var(--a);border-radius:20px;padding:5px 12px;font-size:.88rem;white-space:nowrap}.controls{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:0 0 17px;flex-wrap:wrap}.tabs{display:flex;gap:7px}.tabs a,.map{font-size:.89rem;text-decoration:none;padding:6px 12px;border:1px solid #a8bcd0;border-radius:7px;color:var(--ink);background:#fff}.tabs [aria-current]{color:white;background:#235c8b;border-color:#235c8b}.foot a{color:#285a88}
+ .metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.card,.panel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:17px 19px}.card>span{display:block;color:var(--sub);font-size:.94rem}.card>strong{display:block;margin:5px 0;font-size:2rem;line-height:1.2}.card small{color:var(--sub)}.grid{display:grid;grid-template-columns:1.65fr 1fr;gap:12px;margin-top:12px}.panel .sub{font-size:.89rem}.chart{display:flex;align-items:end;gap:4px;height:128px;margin-top:12px}.tick{min-width:0;flex:1;text-align:center;font-size:.75rem;color:var(--sub);white-space:nowrap}.track{height:99px;display:flex;align-items:flex-end;justify-content:center;border-bottom:1px solid var(--line)}.bar{width:min(28px,75%);background:#79aad9;border-radius:4px 4px 0 0}.bar.today{background:var(--blue)}.tick span{display:block;height:21px}.ranks{padding:0;margin:14px 0 0;list-style:none}.ranks li{display:flex;justify-content:space-between;gap:8px;border-bottom:1px solid var(--line);padding:7px 0;font-size:.92rem}.empty{margin:12px 0;color:var(--sub);font-size:.9rem}.notice{background:#fff5da;padding:10px 14px;border-radius:8px}.foot{font-size:.84rem;color:var(--sub);margin:15px 0}.map{white-space:nowrap}
+ @media(max-width:640px){.wrap{width:calc(100% - 22px);padding-top:23px}.card,.panel{padding:12px}.metrics{gap:7px}.card>span{font-size:.83rem}.card>strong{font-size:1.55rem}.card small{font-size:.75rem}.grid{grid-template-columns:1fr}.chart{gap:2px}.tick{font-size:.66rem}}
+ </style><div class="wrap"><header><div><div class="eyebrow">C109 摄影地图</div><h1>访问统计</h1><p class="sub">按日本时间（JST）统计 · ${today.replaceAll("-","/")}</p></div><span class="flag">仅站主可见</span></header><main>
+ <nav class="controls" aria-label="统计范围"><div class="tabs"><a href="?days=7" ${period===7?'aria-current="page"':""}>近 7 天</a><a href="?days=30" ${period===30?'aria-current="page"':""}>近 30 天</a></div><a class="map" href="${PUBLIC}/?stats=off">查看公开地图</a></nav>
+ ${d?"":'<p role="status" class="notice">暂时无法读取统计，请稍后刷新。下方横线不是零。</p>'}
+ <div class="metrics"><div class="card"><span>今日浏览量</span><strong>${d?num.format(loads[today]||0):"—"}</strong><small>网页加载次数</small></div>
+ <div class="card"><span>今日访客数（估算）</span><strong>${d?num.format(uv[today]||0):"—"}</strong><small>按浏览器去重</small></div>
+ <div class="card"><span>近 ${period} 天浏览量</span><strong>${d?num.format(sum):"—"}</strong><small>截至今天</small></div></div>
+ <div class="grid"><section class="panel"><h2>每日浏览量</h2><p class="sub">刷新网页会计入浏览量，切换栏目另计。</p><div class="chart" role="img" aria-label="每日浏览量趋势">${chart}</div>
+ ${d&&!sum?'<p class="empty">暂无记录。只统计上线后的访问，不回填历史。</p>':""}</section>
+ <section class="panel"><h2>栏目访问排行</h2><p class="sub">含直接打开栏目和站内切换。</p>${ranks.length?`<ol class="ranks">${ranks.map(([page,v])=>`<li><span>${sectionNames[page]}</span><strong>${num.format(v)}</strong></li>`).join("")}</ol>`:'<p class="empty">暂无栏目记录。</p>'}</section></div>
+ <p class="foot">不记录原始 IP、搜索词或账号资料。同一浏览器当天只计一次访客；换设备或清除浏览器数据可能重复计算。</p>
+ </main></div></html>`;
 }
 
+async function ownerTrafficPage(req,env){
+  const lockedHeaders={...trafficHeaders,"content-type":"text/html; charset=utf-8","x-robots-tag":"noindex, nofollow","referrer-policy":"no-referrer","content-security-policy":"default-src 'none'; style-src 'unsafe-inline'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'"};
+  if(req.method!=="GET")return new Response(null,{status:405,headers:lockedHeaders});
+  const period=new URL(req.url).searchParams.get("days")==="30"?30:7;
+  const id=req.headers.get("oai-authenticated-user-id");
+  const email=(req.headers.get("oai-authenticated-user-email")||"").trim().toLowerCase();
+  const owner=typeof env.C109_ANALYTICS_OWNER_EMAIL==="string"?env.C109_ANALYTICS_OWNER_EMAIL.trim().toLowerCase():"";
+  if(!id){
+    const back=encodeURIComponent("/statistics?days="+period);
+    const body='<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>C109 访问统计</title><main style="max-width:36rem;margin:5rem auto;padding:1.2rem;color:#172a43;font:1rem/1.6 system-ui"><h1>C109 访问统计</h1><p>这个页面仅站主可查看。请用创建地图的 ChatGPT 账号登录。</p><a target="_top" href="/signin-with-chatgpt?return_to='+back+'">用 ChatGPT 登录</a></main></html>';
+    return new Response(body,{status:401,headers:lockedHeaders});
+  }
+  if(!owner||email!==owner)return new Response(null,{status:403,headers:lockedHeaders});
+  const today=trafficDay(),since=trafficDay(Date.now()-29*86400000);
+  let data=null;
+  try{
+    const [views,visitors]=await env.DB.batch([
+      env.DB.prepare("SELECT day,section,views FROM c109_traffic_views WHERE day BETWEEN ? AND ? ORDER BY day").bind(since,today),
+      env.DB.prepare("SELECT day,COUNT(*) AS visitors FROM c109_traffic_daily_visitors WHERE day BETWEEN ? AND ? GROUP BY day").bind(since,today)
+    ]);
+    data={today,views:views.results,visitors:visitors.results};
+  }catch{}
+  return new Response(render(data,period),{headers:lockedHeaders});
+}
 export default {async fetch(request,env){
   const {pathname}=new URL(request.url);
   if(pathname==="/api/traffic-view")return trafficView(request,env);
-  if(pathname==="/api/traffic-report")return trafficReport(request,env);
+  if(pathname==="/statistics")return ownerTrafficPage(request,env);
   if((request.method==="GET"||request.method==="HEAD")&&pathname.startsWith("/portrait-x/")){
     const key=pathname.slice("/portrait-x/".length);
     const encoded=Object.hasOwn(SOLO_X_IMAGE_DATA,key)?SOLO_X_IMAGE_DATA[key]:Object.hasOwn(WEB_PORTRAIT_ASSETS,key)?WEB_PORTRAIT_ASSETS[key]:null;
