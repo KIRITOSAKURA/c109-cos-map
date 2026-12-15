@@ -616,6 +616,10 @@ body:not([data-field-view="lookup"]) #lookup,body[data-field-view="lookup"] main
 .lk-run{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-bottom:6px}
 .lk-run[hidden],#lk-guide[hidden],#lk-card[hidden]{display:none!important}
 #lk-guide select{min-height:40px;min-width:0;max-width:100%;font-size:14px;padding:5px}
+#lookup #lk-pdf{background:#124e6c;color:white;border:1px solid #124e6c;font-weight:700;min-height:40px}
+#lookup #lk-pdf:disabled{opacity:.52}
+#lk-pdf-status:empty{display:none}
+#lk-pdf-status{font-size:13px;color:#154766;margin:4px 0}
 #lk-count{font-size:14px;flex:1;color:#075e58}
 #lk-stop{flex:1;width:0}
 #lk-direction{font-size:14px;font-weight:650;color:#07554f}
@@ -943,11 +947,13 @@ body:not([data-field-view="lookup"]) #lookup,body[data-field-view="lookup"] main
   <div class="lk-run">
    <select id="lk-scope" aria-label="路线范围"><option value="today">当前日期</option><option value="all" selected>全部收藏</option></select>
    <strong id="lk-count"></strong>
+   <button type="button" id="lk-pdf" disabled>下载 PDF</button>
    <button id="lk-end">结束路线</button>
   </div>
   <div class="lk-run" id="lk-steps">
    <button id="lk-prev">上一站</button><select id="lk-stop" aria-label="选择途经摊位"></select><button id="lk-next">下一站</button>
   </div>
+  <div id="lk-pdf-status" role="status"></div>
   <div id="lk-direction" role="status"></div>
   <small>按馆区规划，连线仅示意参观顺序。换层、排队与单向通行请遵守现场指引。</small>
  </section>
@@ -2995,7 +3001,7 @@ const lookup=(()=>{
   const signature=[all?startDay:day,all,dataTime,JSON.stringify(tickets),JSON.stringify(manual),...favoriteBooths].join("|");
   if(routeKey!==signature){
    const keep=stops[cursor]?.id;
-   stops=plan();let order=0;for(const stop of stops)if(!stop.gate)stop.order=++order;routeKey=signature;
+   stops=plan();ui("pdf").disabled=!stops.length||ui("pdf").dataset.busy==="1";ui("pdf-status").textContent="";let order=0;for(const stop of stops)if(!stop.gate)stop.order=++order;routeKey=signature;
    cursor=Math.max(0,stops.findIndex(p=>p.id===keep));
    ui("stop").replaceChildren(...stops.map((p,i)=>{
     const option=el("option",(p.gate?"起点":p.order+".")+" 12/"+p.when+" · "+stopName(p));option.value=i;return option;
@@ -3041,8 +3047,8 @@ const lookup=(()=>{
  // Rasterize the schematic floor boundaries and occupied tables. A breadth-first
  // search joins accessible edges of the two booths, never their interiors.
  const walks=new WeakMap();
- function aisles(region){
-  if(walks.has(region.bg))return walks.get(region.bg);
+ function aisles(region,tables){
+  if(!tables&&walks.has(region.bg))return walks.get(region.bg);
   const [left,top,w,h]=region.bounds,step=2,W=Math.ceil(w/step),H=Math.ceil(h/step);
   const open=new Uint8Array(W*H),queue=new Int32Array(W*H),parent=new Int32Array(W*H);
   function fill(d,ox=0,oy=0){
@@ -3076,7 +3082,9 @@ const lookup=(()=>{
    return [l,r,a,b];
   }
   if(region===sheets.business)obstacle(region.dx+801,-1017,377,108);
-  for(const [code,[g]] of drawn){
+  if(tables){
+   for(const t of tables)if(sheet(t.h)===region)edges.set(t.code,obstacle(t.x-t.w/2,t.y-t.l/2,t.w,t.l));
+  }else for(const [code,[g]] of drawn){
    if(sheet(g.dataset.hall)!==region)continue;
    const rect=g.querySelector("rect");
    edges.set(code,obstacle(...["x","y","width","height"].map(k=>Number(rect.getAttribute(k)))));
@@ -3129,9 +3137,184 @@ const lookup=(()=>{
    }
    const result=pts.reverse();cache.set(key,result);return result;
   };
-  walks.set(region.bg,walk);return walk;
+  if(!tables)walks.set(region.bg,walk);return walk;
  }
 
+ // Local A4 export. Use point units for layout and rasterize at 288 dpi so
+ // Japanese / Chinese names keep the browser's fonts even when printed offline.
+ function routeDocument(images){
+  const enc=new TextEncoder(),chunks=[],offsets=[0];let size=0;
+  function put(v){const bytes=typeof v==="string"?enc.encode(v):v;chunks.push(bytes);size+=bytes.length}
+  function obj(id,head,body){
+   offsets[id]=size;put(id+" 0 obj\n<< "+head);
+   if(body){put(" /Length "+body.length+" >>\nstream\n");put(body);put("\nendstream")}
+   else put(" >>");
+   put("\nendobj\n");
+  }
+  put("%PDF-1.4\n");
+  obj(1,"/Type /Catalog /Pages 2 0 R");
+  obj(2,"/Type /Pages /Count "+images.length+" /Kids ["+images.map((_,i)=>(3+i*3)+" 0 R").join(" ")+"]");
+  images.forEach((data,i)=>{
+   const n=3+i*3;
+   obj(n,"/Type /Page /Parent 2 0 R /MediaBox [0 0 595.276 841.89] /Resources << /XObject << /Map "+(n+2)+" 0 R >> >> /Contents "+(n+1)+" 0 R");
+   obj(n+1,"",enc.encode("q 595.276 0 0 841.89 0 0 cm /Map Do Q"));
+   obj(n+2,"/Type /XObject /Subtype /Image /Width 2380 /Height 3368 /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode",data);
+  });
+  const start=size;
+  put("xref\n0 "+offsets.length+"\n0000000000 65535 f \n");
+  offsets.slice(1).forEach(o=>put(String(o).padStart(10,"0")+" 00000 n \n"));
+  put("trailer\n<< /Size "+offsets.length+" /Root 1 0 R >>\nstartxref\n"+start+"\n%%EOF\n");
+  return new Blob(chunks,{type:"application/pdf"});
+ }
+ async function exportRoute(){
+  const btn=ui("pdf"),status=ui("pdf-status");
+  if(btn.disabled||!guiding||!stops.length)return;
+  const pages=[],snapshot=stops.slice(),firms=companies.slice();
+  let from;
+  for(const p of snapshot){
+   if(p.gate){from=p;continue}
+   if(from.gate||pages.at(-1).rows.length===4)pages.push({from,rows:[]});
+   pages.at(-1).rows.push(p);from=p;
+  }
+  if(!pages.length)return;
+  btn.dataset.busy="1";btn.disabled=true;status.textContent="正在准备 A4 路线图…";
+  const canvas=document.createElement("canvas");
+  try{
+   canvas.width=2380;canvas.height=3368;
+   const c=canvas.getContext("2d",{alpha:false});
+   c.scale(4,4);c.textBaseline="middle";c.lineCap="round";c.lineJoin="round";
+   const ink="#122f46",teal="#00665d",rust="#994018",muted="#405c70",white="#fff";
+   function rect(x,y,w,h,color){c.fillStyle=color;c.fillRect(x,y,w,h)}
+   function line(points,color,width,dash=[]){
+    c.beginPath();points.forEach(([x,y],i)=>i?c.lineTo(x,y):c.moveTo(x,y));
+    c.strokeStyle=color;c.lineWidth=width;c.setLineDash(dash);c.stroke();c.setLineDash([]);
+   }
+   function font(n,b){c.font=(b?"700 ":"400 ")+n+'px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Yu Gothic",sans-serif'}
+   function label(s,x,y,n,color=ink,b=false,align="left",max=Infinity){
+    font(n,b);s=String(s);
+    if(c.measureText(s).width>max){const a=Array.from(s);while(a.length&&c.measureText(a.join("")+"…").width>max)a.pop();s=a.join("")+"…"}
+    c.fillStyle=color;c.textAlign=align;c.fillText(s,x,y);
+   }
+   function dot(x,y,r,color){c.beginPath();c.arc(x,y,r,0,2*Math.PI);c.fillStyle=color;c.fill()}
+   function box(x,y,w,h){rect(x,y,w,h,"#f4f7f9");c.strokeStyle="#9bacb7";c.lineWidth=.6;c.strokeRect(x,y,w,h)}
+   const xy=p=>point(p).slice(1);
+   const station=p=>(p.pos?names[hallOf(p)]+"馆":zones[p.hall]||names[hallOf(p)]+"馆")+"  "+p.booth;
+   const images=[],paths=new Map();let date,tables;
+   await document.fonts.ready;
+   for(let i=0;i<pages.length;i++){
+    const {from,rows}=pages[i],last=rows.at(-1),next=pages[i+1]?.rows[0];
+    status.textContent="正在生成 A4 路线图  "+(i+1)+" / "+pages.length;
+    if(date!==from.when){
+     date=from.when;paths.clear();
+     tables=[...cells.filter(p=>openOn(p,date)),...firms].map(p=>{
+      const [h,x,y]=point(p),[w,l]=p.pos?[9.5,9.5]:sizes[p.booth]||[11,10];
+      return {h,x,y,w,l,code:p.booth};
+     });
+    }
+    const walk=(p,q)=>{
+     const region=sheet(hallOf(p));
+     if(!paths.has(region))paths.set(region,aisles(region,tables));
+     return paths.get(region)(p,q);
+    };
+    const seq=[from,...rows],legs=[],hints=[];
+    function leg(p,q){
+     const pts=walk(p,q);
+     legs.push({pts:[xy(p),...pts,xy(q)],dash:pts.length<2});
+    }
+    rows.forEach((q,j)=>{
+     const p=seq[j],enter=arrivalLink(p,q);
+     let tip="";
+     if(enter){
+      const exit=arrivalLink(q,p);
+      leg(p,exit);leg(enter,q);
+      legs.push({pts:[xy(exit),...transferLeg(p,q,walk).bridge,xy(enter)],dash:true});
+      tip=exit.code+" → "+enter.code+"  "+enter.note;
+     }else if(hallOf(p)!==hallOf(q))tip=names[hallOf(p)]+" → "+names[hallOf(q)]+"  跨馆";
+     hints.push(tip);
+    });
+    rect(0,0,595,842,white);
+    label("C109   /   参观路线",36,52,21,ink,true);
+    label("12 月 "+date+" 日",559,52,19,teal,true,"right");
+    label("第 "+rows[0].order+" – "+last.order+" 站    /    共 "+snapshot.at(-1).order+" 站",36,81,11,muted,true);
+    label("第 "+(i+1)+" 页   /   "+pages.length,559,81,11,muted,false,"right");
+    rect(36,96,523,1.5,ink);
+    label(from.gate?"起点   "+stopName(from):"接上页   "+from.order+"  ·  "+station(from),36,114,12,rust,true,"left",521);
+    const cloud=legs.flatMap(l=>l.pts),xx=cloud.map(p=>p[0]),yy=cloud.map(p=>p[1]);
+    const a=Math.min(...xx),b=Math.max(...xx),d=Math.min(...yy),e=Math.max(...yy);
+    const k=Math.min(4,463/Math.max(b-a,1),220/Math.max(e-d,1));
+    const pos=([x,y])=>[297.5+(x-(a+b)/2)*k,268+(y-(d+e)/2)*k];
+    box(36,130,523,276);
+    c.save();c.beginPath();c.rect(36,130,523,276);c.clip();
+    for(const t of tables){
+     const [x,y]=pos([t.x,t.y]),w=t.w*k,h=t.l*k;
+     if(x+w/2<36||x-w/2>559||y+h/2<130||y-h/2>406)continue;
+     rect(x-w/2,y-h/2,w,h,"#d3dfe6");
+     if(w>29&&h>13)label(t.code,x,y,9,muted,false,"center",w-1);
+    }
+    for(const l of legs){const pts=l.pts.map(pos);line(pts,white,5);line(pts,l.dash?rust:teal,2.3,l.dash?[5,4]:[])}
+    const dots=seq.map(p=>pos(xy(p))),tags=[];
+    dots.forEach(([x,y],j)=>{
+     const color=j?teal:rust;
+     let X=x,Y=y;
+     search:for(let r=0;r<160;r+=8)for(let m=0;m<16;m++){
+      const t=m*Math.PI/8,u=x+r*Math.sin(t),v=y-r*Math.cos(t);
+      if(u<51||u>544||v<145||v>391||tags.some(([a,b])=>Math.hypot(a-u,b-v)<29)||dots.some(([a,b],z)=>z!==j&&Math.hypot(a-u,b-v)<16))continue;
+      X=u;Y=v;break search;
+     }
+     line([[x,y],[X,Y]],ink,1);dot(x,y,2.5,ink);tags.push([X,Y,color]);
+    });
+    tags.forEach(([x,y,color],j)=>{
+     dot(x,y,13.5,white);dot(x,y,12,color);
+     const v=seq[j].gate?"起":String(seq[j].order);label(v,x,y,v.length>3?8.5:v.length>2?10:12,white,true,"center");
+    });
+    c.restore();
+    label("实线  馆内路线      虚线  转场或方向示意      右图  目标摊位及周边",36,423,10,muted);
+    rows.forEach((p,j)=>{
+     const top=440+j*79;
+     rect(36,top,523,.6,"#b6c9d1");c.strokeStyle=ink;c.lineWidth=1;c.strokeRect(37,top+13,12,12);
+     label(String(p.order).padStart(2,"0"),60,top+19,13,teal,true);
+     label(station(p),98,top+19,14,ink,true);
+     label(hints[j],416,top+19,10,rust,true,"right",186);
+     const text=p.pos?(directory[date][p.booth]||[]).map(r=>r[0]+"  "+r[1]).join("   /   ")||p.brand:mapName(p);
+     const chars=Array.from(text);font(11.5,false);let first="";
+     while(chars.length&&c.measureText(first+chars[0]).width<=377)first+=chars.shift();
+     label(first,37,top+42,11.5);label(chars.join(""),37,top+60,11.5,ink,false,"left",377);
+     const [x,y]=xy(p),[w,h]=p.pos?[9.5,9.5]:sizes[p.booth]||[11,10];
+     const z=p.pos?2.55:Math.min(3.75,74/w,32/h);
+     box(429,top+6,130,66);c.save();c.beginPath();c.rect(429,top+6,130,66);c.clip();
+     for(const t of tables){
+      const u=(t.x-x)*z,v=(t.y-y)*z,W=t.w*z,H=t.l*z;
+      if(Math.abs(u)>65+W/2||Math.abs(v)>33+H/2)continue;
+      if(t.code===p.booth)continue;
+      rect(494+u-W/2,top+39+v-H/2,W,H,"#dae5eb");
+      if(Math.abs(u)<52&&Math.abs(v)<28&&W>19&&H>10)label(t.code,494+u,top+39+v,9,ink,false,"center",W);
+     }
+     font(10,true);
+     const bw=Math.max(w*z,c.measureText(p.booth).width+2),bh=Math.max(16,h*z);
+     rect(494-bw/2,top+39-bh/2,bw,bh,ink);
+     label(p.booth,494,top+39,10,white,true,"center");
+     c.restore();
+    });
+    if(rows.length<4){
+     const y=440+79*rows.length;
+     rect(36,y,523,.6,"#b6c9d1");label("随行笔记",36,y+19,11,muted,true);
+     for(let j=y+48;j<750;j+=30)rect(36,j,523,.55,"#bdcbd3");
+    }
+    rect(36,760,523,1.2,ink);
+    label(next?.when===date?"下页继续   "+next.order+"  ·  "+station(next):"12/"+date+"  当日行程结束",36,777,12,teal,true);
+    label("通道、换层及门标为示意，请遵守现场单向通行与排队指引。",36,799,10,muted);
+    const blob=await new Promise(resolve=>canvas.toBlob(resolve,"image/jpeg",.94));
+    if(!blob)throw Error("canvas");
+    images.push(new Uint8Array(await blob.arrayBuffer()));
+   }
+   const url=URL.createObjectURL(routeDocument(images)),a=document.createElement("a");
+   a.href=url;a.download="C109-Route-"+[...new Set(pages.map(p=>"12"+p.from.when))].join("-")+".pdf";
+   document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);
+   status.textContent="已生成 "+pages.length+" 页 · 建议 A4 纵向、实际大小打印";
+  }catch(err){console.error(err);status.textContent="生成失败，请按当前日期分开下载。"}
+  finally{delete btn.dataset.busy;canvas.width=canvas.height=0;btn.disabled=!stops.length}
+ }
+ ui("pdf").onclick=exportRoute;
  function paintRoute(){
   if(!guiding||!stops.length)return;
   const route=svgNode("g",{class:"lk-path","pointer-events":"none","aria-hidden":"true"});
@@ -3208,14 +3391,14 @@ const lookup=(()=>{
  const eastBridge=[[1222,450],[1405,450],[1405,957],transfer,westHub];
  const upperBridge=[westHub,transfer,[2830,957],[3530,957],[3530,477],[3420,477]];
  const lineData=pts=>"M"+pts.map(q=>q.join(" ")).join("L");
- function transferLeg(p,q){
+ function transferLeg(p,q,walk=(a,b)=>aisles(sheet(hallOf(a)))(a,b)){
   const a=sheet(hallOf(p)),b=sheet(hallOf(q));
   const exit=arrivalLink(q,p),enter=arrivalLink(p,q);
   const links=a===sheets.ws||b===sheets.ws?
    (a===sheets.east||b===sheets.east?eastBridge:upperBridge):
    [...eastBridge.slice(0,-1),...upperBridge.slice(2)];
   const bridge=a===sheets.east||b===sheets.business?links:[...links].reverse();
-  return {out:aisles(a)(p,exit),bridge,into:aisles(b)(enter,q)};
+  return {out:walk(p,exit),bridge,into:walk(enter,q)};
  }
  function atlasBackdrop(){
   const put=(tag,attrs,label)=>{const n=svgNode(tag,attrs,label);layer.append(n);return n};
