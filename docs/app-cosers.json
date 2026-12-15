@@ -10,7 +10,9 @@
       "appearanceEventIds": [
         "circle-iori",
         "yostar-iori"
-      ]
+      ],
+      "photo": "https://static.wixstatic.com/media/756f69_951d78044fb14903aafd668ee815cc84~mv2.png",
+      "photoLabel": "伊織もえ · 所属公司公开肖像"
     },
     {
       "name": "きっか",
@@ -19,7 +21,9 @@
       ],
       "appearanceEventIds": [
         "yostar-kikka"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/media/HZK_1C3aoAA1K72.jpg?name=small",
+      "photoLabel": "きっか 本人本届公告附照（未证实为シンフォーリア服装）"
     },
     {
       "name": "くろは",
@@ -29,7 +33,9 @@
       "appearanceEventIds": [
         "circle-kuroha",
         "yostar-kuroha"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/2083753211744452609/9MsFSD9n_400x400.jpg",
+      "photoLabel": "くろは · X 头像"
     },
     {
       "name": "とみこ",
@@ -38,7 +44,9 @@
       ],
       "appearanceEventIds": [
         "yostar-tomiko"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/2049826674431434752/He7XNTqI_400x400.jpg",
+      "photoLabel": "とみこ · X 头像"
     },
     {
       "name": "兎団子",
@@ -47,7 +55,9 @@
       ],
       "appearanceEventIds": [
         "yostar-usagi"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/1827605941082038273/_B32ZnxA_400x400.jpg",
+      "photoLabel": "兎団子 · X 头像"
     },
     {
       "name": "小包包一枚",
@@ -56,7 +66,10 @@
       ],
       "appearanceEventIds": [
         "keroq-xbb"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/xbb54188m-52330b5f26c5.webp",
+      "photoLabel": "小包包一枚 · X 头像",
+      "photoSource": "https://x.com/xbb54188m"
     },
     {
       "name": "あまに",
@@ -66,7 +79,10 @@
       "appearanceEventIds": [
         "circle-amani-ya",
         "gfl2-amani"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/kujoamani-e26b0ee6607c.webp",
+      "photoLabel": "あまに · X 头像",
+      "photoSource": "https://x.com/kujoamani"
     },
     {
       "name": "骨头Cheryl",
@@ -75,7 +91,10 @@
       ],
       "appearanceEventIds": [
         "gfl2-cheryl"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/iamcherylxx-a8e8e636f81d.webp",
+      "photoLabel": "骨头Cheryl · X 头像",
+      "photoSource": "https://x.com/iamcherylxx"
     },
     {
       "name": "MIMARI",
@@ -84,7 +103,10 @@
       ],
       "appearanceEventIds": [
         "gfl2-mimari"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/mima2ko-b8bed958651f.webp",
+      "photoLabel": "MIMARI · X 头像",
+      "photoSource": "https://x.com/mima2ko"
     },
     {
       "name": "小西mochi",
@@ -93,7 +115,10 @@
       ],
       "appearanceEventIds": [
         "gfl2-mochi"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/xixiximochi-151b59017681.webp",
+      "photoLabel": "小西mochi · X 头像",
+      "photoSource": "https://x.com/xixiximochi"
     },
     {
       "name": "翊Yoko",
@@ -102,7 +127,10 @@
       ],
       "appearanceEventIds": [
         "gfl2-yoko"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/_iyoko_-bc5d5206ceb2.webp",
+      "photoLabel": "翊Yoko · X 头像",
+      "photoSource": "https://x.com/_iyoko_"
     },
     {
       "name": "YUKO喵_",
@@ -111,7 +139,10 @@
       ],
       "appearanceEventIds": [
         "gfl2-yuko"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/yuko_qwq_-c15a4d17b903.webp",
+      "photoLabel": "YUKO喵_ · X 头像",
+      "photoSource": "https://x.com/yuko_qwq_"
     },
     {
       "name": "ゆきね",
@@ -120,7 +151,10 @@
       ],
       "appearanceEventIds": [
         "symphogear-yukine"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/yukinedaihuku-290f700ff67a.webp",
+      "photoLabel": "ゆきね · X 头像",
+      "photoSource": "https://x.com/yukinedaihuku"
     },
     {
       "name": "あおやなぎ",
@@ -129,7 +163,9 @@
       ],
       "appearanceEventIds": [
         "terbis-aoyanagi"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/2054646365658198016/XV9uS9HJ_400x400.jpg",
+      "photoLabel": "あおやなぎ · X 头像"
     },
     {
       "name": "あざみゆこ",
@@ -139,7 +175,10 @@
       "appearanceEventIds": [
         "laststage-azami",
         "terbis-azami"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/1594682512856387584/0RZ0ls6W_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/azamiyuko_cos"
     },
     {
       "name": "あまねひな",
@@ -148,7 +187,9 @@
       ],
       "appearanceEventIds": [
         "terbis-hina"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/1808052183902179330/J35ivZC4_400x400.jpg",
+      "photoLabel": "あまねひな · X 头像"
     },
     {
       "name": "橘こもも",
@@ -157,7 +198,9 @@
       ],
       "appearanceEventIds": [
         "terbis-komomo"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/2037138497354813440/aIgXvyhS_400x400.jpg",
+      "photoLabel": "橘こもも · X 头像"
     },
     {
       "name": "乃街まの",
@@ -166,7 +209,9 @@
       ],
       "appearanceEventIds": [
         "terbis-mano"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/1876499761723015168/CXFUJ49u_400x400.jpg",
+      "photoLabel": "乃街まの · X 头像"
     },
     {
       "name": "し季",
@@ -175,7 +220,10 @@
       ],
       "appearanceEventIds": [
         "terbis-shiki"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/1398962047497347078/b_gPKnn2_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/Shikiii_vvv"
     },
     {
       "name": "うさぉ",
@@ -184,7 +232,9 @@
       ],
       "appearanceEventIds": [
         "terbis-usao"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/1955893061973893120/B3npNXuH_400x400.jpg",
+      "photoLabel": "うさぉ · X 头像"
     },
     {
       "name": "猫乃うた",
@@ -194,7 +244,10 @@
       "appearanceEventIds": [
         "circle-nekono-labo",
         "terbis-uta"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/2018267464233353216/fpsArrCs_400x400.jpg",
+      "photoLabel": "猫乃うた · X 头像",
+      "photoSource": "https://x.com/NekoPikoU"
     },
     {
       "name": "百莉ゆり",
@@ -203,7 +256,9 @@
       ],
       "appearanceEventIds": [
         "terbis-yuri"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/2122689744308154369/6YZ3uOxj_400x400.jpg",
+      "photoLabel": "百莉ゆり · X 头像"
     },
     {
       "name": "あーちょ",
@@ -212,7 +267,9 @@
       ],
       "appearanceEventIds": [
         "laststage-acho"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/1942086151046828032/bBlL2Grq_400x400.jpg",
+      "photoLabel": "あーちょ · X 头像"
     },
     {
       "name": "海ノ塩あいす",
@@ -221,7 +278,9 @@
       ],
       "appearanceEventIds": [
         "laststage-aisu"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/2107210530641620992/izi5qjtm_400x400.jpg",
+      "photoLabel": "海ノ塩あいす · X 头像"
     },
     {
       "name": "キジュ",
@@ -230,7 +289,9 @@
       ],
       "appearanceEventIds": [
         "laststage-kiju"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/1914342851993038848/1sbeNCLz_400x400.jpg",
+      "photoLabel": "キジュ · X 头像"
     },
     {
       "name": "天川星夏",
@@ -240,7 +301,9 @@
       "appearanceEventIds": [
         "circle-seika",
         "laststage-seika"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/1922145083383808000/7lA8wT7H_400x400.jpg",
+      "photoLabel": "天川星夏 · X 头像"
     },
     {
       "name": "ウェル",
@@ -249,7 +312,9 @@
       ],
       "appearanceEventIds": [
         "laststage-wel"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/2095343405341794304/Jq2-suMs_400x400.jpg",
+      "photoLabel": "ウェル · X 头像"
     },
     {
       "name": "ヤンイ",
@@ -258,7 +323,10 @@
       ],
       "appearanceEventIds": [
         "laststage-yangi"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/1637124657848684546/i7ubGJ2Q_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/DyangYi"
     },
     {
       "name": "ひまわりありす",
@@ -267,7 +335,10 @@
       ],
       "appearanceEventIds": [
         "locol-alice"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/alice_mocoo-fa4a92a42dc7.webp",
+      "photoLabel": "ひまわりありす · X 头像",
+      "photoSource": "https://x.com/alice_mocoo"
     },
     {
       "name": "にゃあ＊",
@@ -276,7 +347,10 @@
       ],
       "appearanceEventIds": [
         "locol-nyaa"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/nya_cos-ddbde89bc5c2.webp",
+      "photoLabel": "にゃあ＊ · X 头像",
+      "photoSource": "https://x.com/nya_cos"
     },
     {
       "name": "あゆの",
@@ -285,7 +359,10 @@
       ],
       "appearanceEventIds": [
         "im-ayu"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/ayunochan_-7a9d5075455b.webp",
+      "photoLabel": "あゆの · X 头像",
+      "photoSource": "https://x.com/ayunochan_"
     },
     {
       "name": "あのねのあ",
@@ -294,7 +371,10 @@
       ],
       "appearanceEventIds": [
         "chakuniwa-noa"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/noatan_cos-b9fbe867373a.webp",
+      "photoLabel": "あのねのあ · X 头像",
+      "photoSource": "https://x.com/noatan_cos"
     },
     {
       "name": "夢彩（ゆあ）",
@@ -303,7 +383,10 @@
       ],
       "appearanceEventIds": [
         "chakuniwa-yua"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/yumeyua0314-1b1d576ea192.webp",
+      "photoLabel": "夢彩（ゆあ） · X 头像",
+      "photoSource": "https://x.com/yumeyua0314"
     },
     {
       "name": "えなこ",
@@ -313,7 +396,10 @@
       "appearanceEventIds": [
         "circle-enako",
         "miresi-enako"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/enako_cos-3eb1b1c4a458.webp",
+      "photoLabel": "えなこ · X 头像",
+      "photoSource": "https://x.com/enako_cos"
     },
     {
       "name": "三田のえ",
@@ -322,7 +408,9 @@
       ],
       "appearanceEventIds": [
         "miresi-c109-10"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/2108146358024880128/zPAS4q00_400x400.jpg",
+      "photoLabel": "三田のえ · X 头像"
     },
     {
       "name": "南あみ",
@@ -331,14 +419,19 @@
       ],
       "appearanceEventIds": [
         "miresi-c109-11"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/amichan_0907-2513c0744391.webp",
+      "photoLabel": "南あみ · X 头像",
+      "photoSource": "https://x.com/amichan_0907"
     },
     {
       "name": "山中おくら",
       "xAccounts": [],
       "appearanceEventIds": [
         "miresi-c109-12"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/2130602417096208384/a50AAj2p_200x200.jpg",
+      "photoLabel": "山中おくら · 公开头像"
     },
     {
       "name": "山本栞",
@@ -347,7 +440,9 @@
       ],
       "appearanceEventIds": [
         "miresi-c109-13"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/1871527055810314240/nlChM03l_400x400.jpg",
+      "photoLabel": "山本栞 · X 头像"
     },
     {
       "name": "吉田早希",
@@ -356,7 +451,10 @@
       ],
       "appearanceEventIds": [
         "miresi-c109-14"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/1643923436014804992/xglD6Wgl_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/yoshida_saki"
     },
     {
       "name": "東雲うみ",
@@ -366,21 +464,27 @@
       "appearanceEventIds": [
         "circle-shinonome-umi",
         "miresi-c109-2"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/1839206342977814529/FSHLsjoI_400x400.jpg",
+      "photoLabel": "東雲うみ · X 头像"
     },
     {
       "name": "安藤笑",
       "xAccounts": [],
       "appearanceEventIds": [
         "miresi-c109-3"
-      ]
+      ],
+      "photo": "https://abion-pro.jp/wp-content/uploads/2026/02/ando_emi.jpeg",
+      "photoLabel": "安藤笑 · 所属机构公开肖像"
     },
     {
       "name": "うたたね翠",
       "xAccounts": [],
       "appearanceEventIds": [
         "miresi-c109-4"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/1942791041871966208/fns-rsfC_200x200.jpg",
+      "photoLabel": "うたたね翠 · 公开头像"
     },
     {
       "name": "篠崎こころ",
@@ -390,7 +494,9 @@
       "appearanceEventIds": [
         "circle-shinozaki-kokoro",
         "miresi-c109-5"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/2088250992584462336/h5hQJRU7_400x400.jpg",
+      "photoLabel": "篠崎こころ · X 头像"
     },
     {
       "name": "篠原みなみ",
@@ -400,14 +506,18 @@
       "appearanceEventIds": [
         "circle-shinohara-minami",
         "miresi-c109-6"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/2076640073504980992/h8ruHWDH_400x400.jpg",
+      "photoLabel": "篠原みなみ · X 头像"
     },
     {
       "name": "JILL",
       "xAccounts": [],
       "appearanceEventIds": [
         "miresi-c109-7"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/1897290001181704192/HDRfKwgz_200x200.jpg",
+      "photoLabel": "JILL · 公开头像"
     },
     {
       "name": "高見奈央",
@@ -416,14 +526,18 @@
       ],
       "appearanceEventIds": [
         "miresi-c109-8"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/2128743059835981824/TkDDqT-J_400x400.jpg",
+      "photoLabel": "高見奈央 · X 头像"
     },
     {
       "name": "チロルちゃん",
       "xAccounts": [],
       "appearanceEventIds": [
         "miresi-c109-9"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/2106666201732849664/2jSFZAGp_200x200.jpg",
+      "photoLabel": "チロルちゃん · 公开头像"
     },
     {
       "name": "あしやみさき",
@@ -432,7 +546,9 @@
       ],
       "appearanceEventIds": [
         "trompe-ashiya"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/2110336381147123712/qj9SSNaT_400x400.jpg",
+      "photoLabel": "あしやみさき · X 头像"
     },
     {
       "name": "泡沫いろは",
@@ -441,7 +557,9 @@
       ],
       "appearanceEventIds": [
         "trompe-iroha"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/2101000837179088896/6sgZ-HlQ_400x400.jpg",
+      "photoLabel": "泡沫いろは · X 头像"
     },
     {
       "name": "かえるちゃん",
@@ -450,7 +568,9 @@
       ],
       "appearanceEventIds": [
         "trompe-kaeru"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/2034920558757126145/yDoaYlut_400x400.jpg",
+      "photoLabel": "かえるちゃん · X 头像"
     },
     {
       "name": "さや",
@@ -459,7 +579,9 @@
       ],
       "appearanceEventIds": [
         "trompe-saya"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/1972963271096606720/5l8ZpcZA_400x400.jpg",
+      "photoLabel": "さや · X 头像"
     },
     {
       "name": "うちの",
@@ -468,7 +590,9 @@
       ],
       "appearanceEventIds": [
         "trompe-uchino"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/1943929536447684608/GBm-DIqv_400x400.jpg",
+      "photoLabel": "うちの · X 头像"
     },
     {
       "name": "よあけ",
@@ -477,7 +601,9 @@
       ],
       "appearanceEventIds": [
         "trompe-yoake"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/2092948548329549824/EhSPjW6U_400x400.jpg",
+      "photoLabel": "よあけ · X 头像"
     },
     {
       "name": "Mumei",
@@ -486,7 +612,9 @@
       ],
       "appearanceEventIds": [
         "cielumei-mumei"
-      ]
+      ],
+      "photo": "https://mumeixxx.margaux-works.com/wp-content/uploads/2025/05/egwegesw-500x500.png",
+      "photoLabel": "Mumei（むめい）· 官方个人网站公开肖像"
     },
     {
       "name": "とうか",
@@ -496,7 +624,10 @@
       "appearanceEventIds": [
         "circle-tohka",
         "hojumaru-tohka"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/2039176138279542784/Pnl2VPj1_400x400.jpg",
+      "photoLabel": "とうか · X 头像",
+      "photoSource": "https://x.com/Tohka_cos"
     },
     {
       "name": "Myo ゆき",
@@ -505,7 +636,9 @@
       ],
       "appearanceEventIds": [
         "lastorigin-myo"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/2130310556880195585/iRKLKgLu_400x400.jpg",
+      "photoLabel": "Myo ゆき · X 头像"
     },
     {
       "name": "千凛さくら",
@@ -514,7 +647,10 @@
       ],
       "appearanceEventIds": [
         "lastorigin-warg"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/1548914873785954304/ZIoKA4jK_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/chirin_sakura"
     },
     {
       "name": "穂波あみ",
@@ -523,7 +659,10 @@
       ],
       "appearanceEventIds": [
         "bd2-ami"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/nam_man3-11811eafb8d2.webp",
+      "photoLabel": "穂波あみ · X 头像",
+      "photoSource": "https://x.com/nam_man3"
     },
     {
       "name": "宇佐美彩乃",
@@ -532,7 +671,10 @@
       ],
       "appearanceEventIds": [
         "bd2-bunny-ayano"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/ayanon_usami-32abbdf653d9.webp",
+      "photoLabel": "宇佐美彩乃 · X 头像",
+      "photoSource": "https://x.com/ayanon_usami"
     },
     {
       "name": "Gyava",
@@ -541,7 +683,10 @@
       ],
       "appearanceEventIds": [
         "bd2-bunny-gyava"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/gyavaaaaa-47e60c2f61cc.webp",
+      "photoLabel": "Gyava · X 头像",
+      "photoSource": "https://x.com/gyavaaaaa"
     },
     {
       "name": "かちゃす",
@@ -550,7 +695,10 @@
       ],
       "appearanceEventIds": [
         "bd2-bunny-kachasu"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/2ponlove-6e1463674fbe.webp",
+      "photoLabel": "かちゃす · X 头像",
+      "photoSource": "https://x.com/2ponlove"
     },
     {
       "name": "薺かれん",
@@ -559,7 +707,10 @@
       ],
       "appearanceEventIds": [
         "bd2-bunny-karen"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/udon_chan8-ea6f6bed99df.webp",
+      "photoLabel": "薺かれん · X 头像",
+      "photoSource": "https://x.com/udon_chan8"
     },
     {
       "name": "木下サンチーム",
@@ -568,7 +719,10 @@
       ],
       "appearanceEventIds": [
         "bd2-bunny-kino"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/kino_coo0-3f912b933a11.webp",
+      "photoLabel": "木下サンチーム · X 头像",
+      "photoSource": "https://x.com/kino_coo0"
     },
     {
       "name": "鬼木このは",
@@ -577,7 +731,10 @@
       ],
       "appearanceEventIds": [
         "bd2-bunny-konoha"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/sakura_oni3-dd4727b8a5d9.webp",
+      "photoLabel": "鬼木このは · X 头像",
+      "photoSource": "https://x.com/sakura_oni3"
     },
     {
       "name": "長生まよ",
@@ -586,7 +743,10 @@
       ],
       "appearanceEventIds": [
         "bd2-bunny-mayo"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/nagai_mayo-5859e140e70e.webp",
+      "photoLabel": "長生まよ · X 头像",
+      "photoSource": "https://x.com/nagai_mayo"
     },
     {
       "name": "ぺてんし",
@@ -595,7 +755,10 @@
       ],
       "appearanceEventIds": [
         "bd2-bunny-petenshi"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/ptns_xxx-01d12d48612b.webp",
+      "photoLabel": "ぺてんし · X 头像",
+      "photoSource": "https://x.com/ptns_xxx"
     },
     {
       "name": "らいむたそ",
@@ -604,7 +767,10 @@
       ],
       "appearanceEventIds": [
         "bd2-bunny-raimu"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/raimu_charlotte-b1dd2d9f9d88.webp",
+      "photoLabel": "らいむたそ · X 头像",
+      "photoSource": "https://x.com/raimu_charlotte"
     },
     {
       "name": "東雲りか",
@@ -613,7 +779,10 @@
       ],
       "appearanceEventIds": [
         "bd2-bunny-rika"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/lazulinescent-876ba1ad300c.webp",
+      "photoLabel": "東雲りか · X 头像",
+      "photoSource": "https://x.com/lazulinescent"
     },
     {
       "name": "えこぴ",
@@ -622,7 +791,10 @@
       ],
       "appearanceEventIds": [
         "bd2-ekopi"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/_echo_11-51677be03151.webp",
+      "photoLabel": "えこぴ · X 头像",
+      "photoSource": "https://x.com/_echo_11"
     },
     {
       "name": "青山ひかる",
@@ -631,7 +803,10 @@
       ],
       "appearanceEventIds": [
         "bd2-hikaru"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/hikaru06kon-fe117c079c14.webp",
+      "photoLabel": "青山ひかる · X 头像",
+      "photoSource": "https://x.com/hikaru06kon"
     },
     {
       "name": "かりんちゃま",
@@ -642,7 +817,10 @@
         "bd2-karin",
         "bd2-karin-30",
         "bd2-karin-31"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/senzu0-e1b1f9b6afa0.webp",
+      "photoLabel": "かりんちゃま · X 头像",
+      "photoSource": "https://x.com/senzu0"
     },
     {
       "name": "きなこもち",
@@ -651,7 +829,10 @@
       ],
       "appearanceEventIds": [
         "bd2-kinako"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/k1nakom-c705328ec372.webp",
+      "photoLabel": "きなこもち · X 头像",
+      "photoSource": "https://x.com/k1nakom"
     },
     {
       "name": "相良ましろ",
@@ -661,7 +842,10 @@
       "appearanceEventIds": [
         "bd2-mashiro",
         "circle-mashironano-d2"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/mashironano_-02305269c07a.webp",
+      "photoLabel": "相良ましろ · X 头像",
+      "photoSource": "https://x.com/mashironano_"
     },
     {
       "name": "おもちちゃん",
@@ -670,7 +854,10 @@
       ],
       "appearanceEventIds": [
         "bd2-omochi"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/3rd_kafkaf-b629c5c93713.webp",
+      "photoLabel": "おもちちゃん · X 头像",
+      "photoSource": "https://x.com/3rd_kafkaf"
     },
     {
       "name": "火将ロシエル",
@@ -680,7 +867,10 @@
       "appearanceEventIds": [
         "bd2-rosiel",
         "circle-kasyou-rosiel"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/kasyou3roshieru-589631134d02.webp",
+      "photoLabel": "火将ロシエル · X 头像",
+      "photoSource": "https://x.com/kasyou3roshieru"
     },
     {
       "name": "さやぴ",
@@ -689,7 +879,10 @@
       ],
       "appearanceEventIds": [
         "bd2-sayapi"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/saaya_cosplay-cabb481963ac.webp",
+      "photoLabel": "さやぴ · X 头像",
+      "photoSource": "https://x.com/saaya_cosplay"
     },
     {
       "name": "ゆゆ",
@@ -698,7 +891,10 @@
       ],
       "appearanceEventIds": [
         "bd2-yuyu"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/yuyuxcos-3bd5d6123b8d.webp",
+      "photoLabel": "ゆゆ · X 头像",
+      "photoSource": "https://x.com/yuyuxcos"
     },
     {
       "name": "月海つくね",
@@ -708,7 +904,9 @@
       "appearanceEventIds": [
         "circle-tsukune-world",
         "zzz-tsukune"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/media/HY7eyqpbAAAbPGO.jpg",
+      "photoLabel": "月海つくね本人 C109 艾莲公开照"
     },
     {
       "name": "Aguni",
@@ -717,7 +915,9 @@
       ],
       "appearanceEventIds": [
         "zzz-aguni"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/2121586914528739329/ANtAGbOq_200x200.jpg",
+      "photoLabel": "Aguni · 公开头像"
     },
     {
       "name": "楪くれは",
@@ -727,7 +927,9 @@
       "appearanceEventIds": [
         "circle-redleaves",
         "zzz-kureha"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/2117818714888486912/O6HYcWUM_200x200.jpg",
+      "photoLabel": "楪くれは · 公开头像"
     },
     {
       "name": "宮本桜",
@@ -737,7 +939,9 @@
       "appearanceEventIds": [
         "zzz-miyamoto2931",
         "zzz-miyamoto30"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/1800467743373975552/4HD5iZxR_200x200.jpg",
+      "photoLabel": "宮本桜 · 公开头像"
     },
     {
       "name": "おじぎ",
@@ -746,7 +950,9 @@
       ],
       "appearanceEventIds": [
         "zzz-ojigi"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/1962474650459639808/wuPd-f3B_200x200.jpg",
+      "photoLabel": "おじぎ · 公开头像"
     },
     {
       "name": "千阳",
@@ -766,7 +972,9 @@
       "appearanceEventIds": [
         "zzz-suyu29",
         "zzz-suyu3031"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/2129254283040428032/Zj8B1o5u_200x200.jpg",
+      "photoLabel": "肃雨 · 公开头像"
     },
     {
       "name": "凸守たかね",
@@ -776,7 +984,9 @@
       "appearanceEventIds": [
         "circle-dekomori-takane",
         "zzz-takane"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/1741528107394486272/YuYEHHtX_200x200.jpg",
+      "photoLabel": "凸守たかね · 公开头像"
     },
     {
       "name": "菌烨tako",
@@ -785,7 +995,10 @@
       ],
       "appearanceEventIds": [
         "zzz-tako"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/1029664262199758848/xDgEYWlr_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/Takomayuyi"
     },
     {
       "name": "シスル",
@@ -796,7 +1009,10 @@
         "zzz-thistle29",
         "zzz-thistle30",
         "zzz-thistle31"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/sithle011-aa3dd1e6808a.webp",
+      "photoLabel": "シスル · X 头像",
+      "photoSource": "https://x.com/sithle011"
     },
     {
       "name": "枣糕",
@@ -805,7 +1021,10 @@
       ],
       "appearanceEventIds": [
         "zzz-zaogao"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/1447983528793100290/Eg69xr9l_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/natsume0v0"
     },
     {
       "name": "あかな",
@@ -815,7 +1034,10 @@
       "appearanceEventIds": [
         "circle-akana-d1",
         "circle-akana-d2"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/2083862752653918208/DaBoFxFM_400x400.jpg",
+      "photoLabel": "あかな · X 头像",
+      "photoSource": "https://x.com/akanacos710"
     },
     {
       "name": "이수（Leesu）",
@@ -824,7 +1046,9 @@
       ],
       "appearanceEventIds": [
         "circle-aliceflag-leesu-d1"
-      ]
+      ],
+      "photo": "https://ugc.production.linktr.ee/02651ee5-3dd4-4a0a-aa2c-8d923ea9d456_Fo54FYkaIAEKrju.jpeg",
+      "photoLabel": "이수（Leesu） · 本人公开主页头像"
     },
     {
       "name": "水淼Aqua",
@@ -834,7 +1058,9 @@
       ],
       "appearanceEventIds": [
         "circle-aquaarea"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/2014219279919714304/sZ0DXN6F_200x200.jpg",
+      "photoLabel": "水淼Aqua · 公开头像"
     },
     {
       "name": "半半子 BANBANKO",
@@ -843,7 +1069,10 @@
       ],
       "appearanceEventIds": [
         "circle-banbanko"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/1780617507281502208/o9EYzkY8_400x400.jpg",
+      "photoLabel": "半半子 BANBANKO · X 头像",
+      "photoSource": "https://x.com/Banbanko_"
     },
     {
       "name": "なごみ亭ちゅちゅ",
@@ -852,7 +1081,10 @@
       ],
       "appearanceEventIds": [
         "circle-chuchu"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/2035179337432145920/u4Xe39Ft_400x400.jpg",
+      "photoLabel": "なごみ亭ちゅちゅ · X 头像",
+      "photoSource": "https://x.com/nagomitei_chu3"
     },
     {
       "name": "Ely",
@@ -861,7 +1093,9 @@
       ],
       "appearanceEventIds": [
         "circle-ely-cosplay"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/media/GvymsyqWUAAJhLz.jpg?name=orig",
+      "photoLabel": "Ely · 本人 X 公开 COS 照"
     },
     {
       "name": "KANEKO咔喵",
@@ -870,7 +1104,10 @@
       ],
       "appearanceEventIds": [
         "circle-kaneko"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/1908413302272909313/FyogNjHi_400x400.jpg",
+      "photoLabel": "KANEKO咔喵 · X 头像",
+      "photoSource": "https://x.com/kaneko_coser"
     },
     {
       "name": "尊みを感じて桜井",
@@ -879,7 +1116,9 @@
       ],
       "appearanceEventIds": [
         "circle-sakurai"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/2064904310279036928/q5nu_TR0_400x400.jpg",
+      "photoLabel": "尊みを感じて桜井 · X 头像"
     },
     {
       "name": "lunana",
@@ -888,7 +1127,9 @@
       ],
       "appearanceEventIds": [
         "circle-lunana"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/media/HZaX1vIbMAAgk7C.jpg?name=orig",
+      "photoLabel": "lunana · 本人公开 COS 照"
     },
     {
       "name": "めぐのじ",
@@ -897,7 +1138,9 @@
       ],
       "appearanceEventIds": [
         "circle-megunozhi"
-      ]
+      ],
+      "photo": "https://baseec-img-mng.akamaized.net/images/item/origin/1b80df98157c57257c9eaa3fa0e0e22d.jpg?im=Resize%2Cwidth%3D1280%2Ctype%3Dnormal&imformat=generic&q=90",
+      "photoLabel": "めぐのじ · 本人商店公开的 C109 2B 写真预览"
     },
     {
       "name": "桜群 Sakuragun",
@@ -906,7 +1149,9 @@
       ],
       "appearanceEventIds": [
         "circle-sakuragun-d2"
-      ]
+      ],
+      "photo": "https://ugc.production.linktr.ee/f3ce99f4-cd42-4f16-85ea-a765bf6be9b3_TIP-3662------.jpeg",
+      "photoLabel": "桜群 Sakuragun · 本人公开主页照片"
     },
     {
       "name": "天然水",
@@ -915,7 +1160,10 @@
       ],
       "appearanceEventIds": [
         "circle-tennensui"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/1925121141557088256/ListF4Ik_400x400.jpg",
+      "photoLabel": "天然水 · X 头像",
+      "photoSource": "https://x.com/tennensui_cos"
     },
     {
       "name": "Umimi海み",
@@ -924,7 +1172,9 @@
       ],
       "appearanceEventIds": [
         "circle-umimi"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/1725192280578138112/1-By6STy.jpg",
+      "photoLabel": "Umimi海み · 本人 X 头像（原尺寸 400×400）"
     },
     {
       "name": "yami",
@@ -933,7 +1183,10 @@
       ],
       "appearanceEventIds": [
         "circle-yami-no-ou"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/1809266437678415872/RfoVlwQ4_mini.jpg",
+      "photoLabel": "yami · X 头像",
+      "photoSource": "https://x.com/chanbaekkailu1"
     },
     {
       "name": "雪村ユノ",
@@ -942,7 +1195,9 @@
       ],
       "appearanceEventIds": [
         "circle-yukimura-shop"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/media/Gqfk57FWMAAFNxf.jpg?name=orig",
+      "photoLabel": "雪村ユノ · 本人 X 公开 COS 照"
     },
     {
       "name": "水瀬あいり",
@@ -952,7 +1207,10 @@
       "appearanceEventIds": [
         "circle-minase-airi-d1",
         "circle-minase-airi-d2"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/1690353860798554114/i6_yXSZ2_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/minaseairi_cos"
     },
     {
       "name": "あかせあかり",
@@ -961,7 +1219,9 @@
       ],
       "appearanceEventIds": [
         "circle-akase-akari-d2"
-      ]
+      ],
+      "photo": "https://ugc.production.linktr.ee/edJiHUjWRKWHiCQeIapm_kTVx9OnJP55m9881?io=true&size=avatar-v3_0",
+      "photoLabel": "あかせあかり本人公开的单人头像"
     },
     {
       "name": "くろうさぎ",
@@ -970,7 +1230,9 @@
       ],
       "appearanceEventIds": [
         "circle-kuro-usagi"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/media/GvqArgYWcAAReeZ.jpg?name=orig",
+      "photoLabel": "くろうさぎ · 本人 X 公开 COS 照"
     },
     {
       "name": "大大卷卷小卷",
@@ -979,7 +1241,9 @@
       ],
       "appearanceEventIds": [
         "circle-komaki"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/media/HXsfvobakAA0kz6.jpg?name=orig",
+      "photoLabel": "大大卷卷小卷 · 本人 X 冬Comi 新刊 COS 照"
     },
     {
       "name": "穂南しずく",
@@ -989,7 +1253,10 @@
       "appearanceEventIds": [
         "circle-shizuku-chun-d1",
         "circle-shizuku-chun-d2"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/1799125585870069762/2MDnPTSV_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/shizuku_chun"
     },
     {
       "name": "修修猫ww",
@@ -998,7 +1265,9 @@
       ],
       "appearanceEventIds": [
         "circle-xiuxiucat"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/media/HWhN-DJa0AAj8rt.jpg?name=orig",
+      "photoLabel": "修修猫ww · 本人 X C109 摊位公告 COS 照"
     },
     {
       "name": "セイラ",
@@ -1007,7 +1276,9 @@
       ],
       "appearanceEventIds": [
         "circle-seira"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/media/Gzg9TfYbkAQ6UUt.jpg?name=orig",
+      "photoLabel": "セイラ · 本人 X 公开 COS 照"
     },
     {
       "name": "ないる",
@@ -1016,7 +1287,9 @@
       ],
       "appearanceEventIds": [
         "circle-nairu"
-      ]
+      ],
+      "photo": "https://booth.pximg.net/95bf5729-c6f3-4ed1-ae5a-d60d918addd1/i/9156334/a57e2892-de7b-4f29-b1f7-bdca28e4e599_base_resized.jpg",
+      "photoLabel": "ないる · 本人公开写真预览"
     },
     {
       "name": "やもはちこ",
@@ -1025,7 +1298,9 @@
       ],
       "appearanceEventIds": [
         "circle-yamo"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/media/HWcWx4WaoAAXDgv.jpg?name=orig",
+      "photoLabel": "やもはちこ · 本人 X C109 新刊预告 COS 照"
     },
     {
       "name": "花崎Makura",
@@ -1034,7 +1309,9 @@
       ],
       "appearanceEventIds": [
         "circle-makura"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/media/HPzP5Z4acAABZ4w.jpg?name=orig",
+      "photoLabel": "花崎Makura · 本人 X 公开 COS 照"
     },
     {
       "name": "ましょこ",
@@ -1052,7 +1329,10 @@
       ],
       "appearanceEventIds": [
         "circle-mime"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/1490735329082372096/L6IrMWnt_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/3MimE_"
     },
     {
       "name": "癒守ゆも",
@@ -1061,7 +1341,9 @@
       ],
       "appearanceEventIds": [
         "circle-yumori"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/media/HUqysnoasAEN6pR.jpg?name=orig",
+      "photoLabel": "癒守ゆも · 本人 X 公开 COS 照 · 摄影 @azarashi0862"
     },
     {
       "name": "レイラ",
@@ -1070,7 +1352,9 @@
       ],
       "appearanceEventIds": [
         "circle-laila"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/media/HWcAi9QboAE8k2F.jpg?name=orig",
+      "photoLabel": "レイラ · 本人 C109 公告照片"
     },
     {
       "name": "えび",
@@ -1079,7 +1363,9 @@
       ],
       "appearanceEventIds": [
         "circle-ebi"
-      ]
+      ],
+      "photo": "https://prd.storage.lit.link/images/creators/22bc3a37-b3ad-4216-8d0b-1c7f69d4fb5b/aa63bf70-1fe9-444f-8ebf-5b3057bc4d47.png",
+      "photoLabel": "えび · 本人公开主页 COS 照"
     },
     {
       "name": "千夢-chimu-",
@@ -1088,7 +1374,9 @@
       ],
       "appearanceEventIds": [
         "circle-chimu"
-      ]
+      ],
+      "photo": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:bbymuclkreu25odablbkeflc/bafkreihupjxpxsgvy2fbivwqnlwbgoint4y6u7vhjrrnyatrn6k4753k7u",
+      "photoLabel": "千夢-chimu- · 本人 Bluesky 公开 COS 照"
     },
     {
       "name": "小塩てる",
@@ -1097,7 +1385,10 @@
       ],
       "appearanceEventIds": [
         "circle-oshio-teru"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/1943040581162135552/5jRogctC_400x400.jpg",
+      "photoLabel": "小塩てる · X 头像",
+      "photoSource": "https://x.com/t_cos_214"
     },
     {
       "name": "幼愛Yume",
@@ -1106,7 +1397,9 @@
       ],
       "appearanceEventIds": [
         "circle-yume"
-      ]
+      ],
+      "photo": "https://ugc.production.linktr.ee/886dc33d-77d7-41a9-92ac-2c3ddd057763_YJ5hvP1I-400x400.jpeg",
+      "photoLabel": "幼愛Yume · 本人公开主页头像"
     },
     {
       "name": "箱猫",
@@ -1115,7 +1408,9 @@
       ],
       "appearanceEventIds": [
         "circle-hakonyanya"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/1784413498178699264/KotUflU__400x400.jpg",
+      "photoLabel": "箱猫 · X 头像"
     },
     {
       "name": "猫田あしゅ",
@@ -1124,7 +1419,9 @@
       ],
       "appearanceEventIds": [
         "circle-nekota-ashu"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/media/G7UeRp7aYAA6qOB.jpg?name=orig",
+      "photoLabel": "猫田あしゅ · 本人 X 公开 COS 照"
     },
     {
       "name": "神説kamise",
@@ -1133,7 +1430,9 @@
       ],
       "appearanceEventIds": [
         "circle-kamise"
-      ]
+      ],
+      "photo": "https://s.inside-games.jp/imgs/p/6KrKB_I-GbaTEBWLec5LLcMLiAcGBQQDAgEA/1649733.jpg",
+      "photoLabel": "神説kamise本人提供的《绝区零》铃 COS 照 · インサイド"
     },
     {
       "name": "ひめい",
@@ -1142,7 +1441,9 @@
       ],
       "appearanceEventIds": [
         "circle-himei"
-      ]
+      ],
+      "photo": "https://booth.pximg.net/users/20040356/icon_image/45c3ab46-fbc4-4aa9-ab28-59454cb8a328_base_resized.jpg",
+      "photoLabel": "ひめい · 本人 BOOTH 头像"
     },
     {
       "name": "掛宮",
@@ -1151,7 +1452,9 @@
       ],
       "appearanceEventIds": [
         "circle-kakemiya-helper"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/media/HRYnS4saAAAyVbH.jpg?name=orig",
+      "photoLabel": "掛宮 · 本人 X 公开 COS 照 · 摄影 @Li_4038_ion"
     },
     {
       "name": "ニョ",
@@ -1160,7 +1463,9 @@
       ],
       "appearanceEventIds": [
         "circle-nyo"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/media/GYePsIsbwAAcN8l.jpg?name=orig",
+      "photoLabel": "ニョ · 本人 X 公开 COS 照"
     },
     {
       "name": "Natsuko夏夏子",
@@ -1169,7 +1474,10 @@
       ],
       "appearanceEventIds": [
         "circle-natsuko-consignment"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/2052327216743362560/bhMoji7i_400x400.jpg",
+      "photoLabel": "Natsuko夏夏子 · X 头像",
+      "photoSource": "https://x.com/Natsuko233"
     },
     {
       "name": "早瀬みる",
@@ -1178,14 +1486,20 @@
       ],
       "appearanceEventIds": [
         "circle-hayase-miru"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/2087466291116605440/sTPLX4XG_400x400.jpg",
+      "photoLabel": "早瀬みる · X 头像",
+      "photoSource": "https://x.com/hayasemiru"
     },
     {
       "name": "KITARO 绮太郎",
       "xAccounts": [
         "https://x.com/kitaro_cos"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "photo": "https://ppe.jp/wp-content/uploads/2024/12/kitaro.jpg",
+      "photoLabel": "KITARO 绮太郎 · PP EnterPrise 公开肖像",
+      "photoSource": "https://ppe.jp/talent/kitaro/"
     },
     {
       "name": "しょこらさぶ",
@@ -1193,35 +1507,50 @@
         "https://x.com/Chocolat_cos0",
         "https://x.com/chocolatdayo00"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "photo": "https://peta.co.jp/wp-content/uploads/2023/09/%E3%81%97%E3%82%87%E3%81%93%E3%82%89%E3%83%AC%E3%82%BF%E3%83%83%E3%83%81%E6%B8%88%E3%81%BF%EF%BC%93-scaled-e1695818190121.jpeg",
+      "photoLabel": "しょこらさぶ · ぺた株式会社公开肖像",
+      "photoSource": "https://peta.co.jp/talent/chocolat/"
     },
     {
       "name": "カイネ（海音）",
       "xAccounts": [
         "https://x.com/kaineee170"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/kaineee170-cff0f1d0f53c.webp",
+      "photoLabel": "カイネ（海音） · X 头像",
+      "photoSource": "https://x.com/kaineee170"
     },
     {
       "name": "百合欧皇子",
       "xAccounts": [
         "https://x.com/Lilium725"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "photo": "https://pbs.twimg.com/profile_images/1688812421887229952/O0BxXlR5_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/Lilium725"
     },
     {
       "name": "前羽MaeHane",
       "xAccounts": [
         "https://x.com/rissoft344"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/rissoft344-ccb12e6d2742.webp",
+      "photoLabel": "前羽MaeHane · X 头像",
+      "photoSource": "https://x.com/rissoft344"
     },
     {
       "name": "切切キリコ",
       "xAccounts": [
         "https://x.com/kiriko_celia"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "photo": "https://ugc.production.linktr.ee/7e95d303-3c5b-4a08-89cf-4436604572a3_DLZ06047------3.jpeg",
+      "photoLabel": "切切キリコ · 本人公开主页头像",
+      "photoSource": "https://linktr.ee/kiriko_celia"
     },
     {
       "name": "ぐりこ",
@@ -1230,14 +1559,20 @@
       ],
       "appearanceEventIds": [
         "circle-d2-glico-happy"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/1739421160763494400/-VqIj3al_400x400.jpg",
+      "photoLabel": "ぐりこ · X 头像",
+      "photoSource": "https://x.com/Glico_happy"
     },
     {
       "name": "東雲はる",
       "xAccounts": [
         "https://x.com/shino_nome22"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "photo": "https://pbs.twimg.com/profile_images/1962472984117161984/ycz94354_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/shino_nome22"
     },
     {
       "name": "のなめ。",
@@ -1258,7 +1593,10 @@
       "xAccounts": [
         "https://x.com/teno_ily"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "photo": "https://pbs.twimg.com/profile_images/2073683293565005824/pAHlVJmr_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/teno_ily"
     },
     {
       "name": "恋珀ここね",
@@ -1327,7 +1665,10 @@
       "xAccounts": [
         "https://x.com/suzucos0"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "photo": "https://pbs.twimg.com/profile_images/2042519265660788736/9Pz5x1g3_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/suzucos0"
     },
     {
       "name": "ぴなつ",
@@ -1350,7 +1691,10 @@
       "xAccounts": [
         "https://x.com/yoizuki_yoa"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "photo": "https://pbs.twimg.com/profile_images/2097528244593725440/hFrKHngf_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/yoizuki_yoa"
     },
     {
       "name": "ねこまる(25.0)",
@@ -1408,7 +1752,10 @@
       "xAccounts": [
         "https://x.com/caL__zzz"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "photo": "https://pbs.twimg.com/profile_images/1936746704927432704/98e0QCq4_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/caL__zzz"
     },
     {
       "name": "ニル",
@@ -1436,7 +1783,10 @@
       "xAccounts": [
         "https://x.com/apcos__nya"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "photo": "https://pbs.twimg.com/profile_images/2097958579877847040/_GDMc3L6_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/apcos__nya"
     },
     {
       "name": "Ann",
@@ -1450,7 +1800,10 @@
       "xAccounts": [
         "https://x.com/wacha1_8"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "photo": "https://pbs.twimg.com/profile_images/2103204057074880512/DrllXqvy_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/wacha1_8"
     },
     {
       "name": "おきちぃ",
@@ -1471,7 +1824,10 @@
       "xAccounts": [
         "https://x.com/karin_cos09"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "photo": "https://pbs.twimg.com/profile_images/1948384829562908672/Cr4SgDQ2_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/karin_cos09"
     },
     {
       "name": "ひばり",
@@ -1527,7 +1883,10 @@
       "xAccounts": [
         "https://x.com/yu_shinkun"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "photo": "https://pbs.twimg.com/profile_images/2105243718752362496/arQqwYzj_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/yu_shinkun"
     },
     {
       "name": "瑞海 にも🪼ྀི",
@@ -1591,7 +1950,10 @@
       "xAccounts": [
         "https://x.com/azarashi_cos"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "photo": "https://pbs.twimg.com/profile_images/2079217839349919745/-Qct20Ml_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/azarashi_cos"
     },
     {
       "name": "飴宮リア☘︎",
@@ -1607,7 +1969,10 @@
       ],
       "appearanceEventIds": [
         "circle-d2-the-ku-jw24"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/2090743723483357184/j1hU_Y8n_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/the_ku_jw24"
     },
     {
       "name": "りりか",
@@ -1648,7 +2013,10 @@
       ],
       "appearanceEventIds": [
         "circle-d2-hateno-cos"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/2124741102192467968/mFIAL_QK_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/hateno_cos"
     },
     {
       "name": "霜月みくる",
@@ -1703,28 +2071,40 @@
       ],
       "appearanceEventIds": [
         "circle-d2-yuna-a--a---a"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/2028706397148631040/dH00Ne79_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/yuna_a__a___a"
     },
     {
       "name": "8",
       "xAccounts": [
         "https://x.com/yam1010cosplay"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "photo": "https://pbs.twimg.com/profile_images/2090045535608836097/5hAry-Xe_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/yam1010cosplay"
     },
     {
       "name": "いえのそ",
       "xAccounts": [
         "https://x.com/ienoso_777"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "photo": "https://pbs.twimg.com/profile_images/2106354077814960128/EVvApufU_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/ienoso_777"
     },
     {
       "name": "えびせんべい",
       "xAccounts": [
         "https://x.com/ebisen_bei_kosu"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "photo": "https://pbs.twimg.com/profile_images/2086116255833128960/W0YAcRIq_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/ebisen_bei_kosu"
     },
     {
       "name": "まさむ",
@@ -1761,7 +2141,10 @@
       "xAccounts": [
         "https://x.com/erisa_new0913"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "photo": "https://pbs.twimg.com/profile_images/2054897761364090880/_e0UlWi__400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/erisa_new0913"
     },
     {
       "name": "Kon",
@@ -1775,7 +2158,10 @@
       "xAccounts": [
         "https://x.com/iihitocos"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "photo": "https://pbs.twimg.com/profile_images/2112128776176119808/QYWVjRkA_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/iihitocos"
     },
     {
       "name": "あやせあこ",
@@ -1865,7 +2251,10 @@
       "xAccounts": [
         "https://x.com/c05pe_"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "photo": "https://pbs.twimg.com/profile_images/2076595465907507201/S0PmAUmK_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/c05pe_"
     },
     {
       "name": "pearl◆",
@@ -1904,7 +2293,10 @@
       ],
       "appearanceEventIds": [
         "circle-d2-yuyu-cosp"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/2002887761972670464/rpDmmtqv_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/yuyu_cosp"
     },
     {
       "name": "プリンちゃん",
@@ -1922,21 +2314,30 @@
       ],
       "appearanceEventIds": [
         "circle-d2-yutyapeso-oo"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/2131071385523163137/d_n6k-rR_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/yutyapeso_oO"
     },
     {
       "name": "ひなた",
       "xAccounts": [
         "https://x.com/xxxUxx_OxxO"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "photo": "https://pbs.twimg.com/profile_images/2131024566101364738/s8BBA7cf_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/xxxUxx_OxxO"
     },
     {
       "name": "陽汰",
       "xAccounts": [
         "https://x.com/hinata_cos_00"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "photo": "https://pbs.twimg.com/profile_images/2085267217927827456/MgYEguPX_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/hinata_cos_00"
     },
     {
       "name": "桜虎 Sakurako",
@@ -1977,7 +2378,10 @@
       ],
       "appearanceEventIds": [
         "circle-d2-arknkrknsd"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/2099716274809184256/cFgH06QT_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/arknkrknsd"
     },
     {
       "name": "餅乃せいか",
@@ -2041,7 +2445,10 @@
       "xAccounts": [
         "https://x.com/yuzu42213"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "photo": "https://pbs.twimg.com/profile_images/2039765007534305280/-xCKQyBk_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/yuzu42213"
     },
     {
       "name": "月野のあ",
@@ -2110,7 +2517,10 @@
       "xAccounts": [
         "https://x.com/yumeno_lyle"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "photo": "https://pbs.twimg.com/profile_images/2041860565874962436/RULkB0hx_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/yumeno_lyle"
     },
     {
       "name": "マオ/Mao",
@@ -2156,7 +2566,10 @@
       "xAccounts": [
         "https://x.com/yn_9rk"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "photo": "https://pbs.twimg.com/profile_images/1778645864141180928/xsCgV8vC_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/yn_9rk"
     },
     {
       "name": "ひやニキ",
@@ -2188,21 +2601,30 @@
       ],
       "appearanceEventIds": [
         "circle-d2-tsubaki-112"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/1915793408742002688/grkxPlDV_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/tsubaki_112"
     },
     {
       "name": "すず",
       "xAccounts": [
         "https://x.com/szm0722"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "photo": "https://pbs.twimg.com/profile_images/2084917245567021056/ivU1o8WV_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/szm0722"
     },
     {
       "name": "ういごま",
       "xAccounts": [
         "https://x.com/ui_goma_cos"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "photo": "https://pbs.twimg.com/profile_images/2077057444208152576/vDtb8iWM_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/ui_goma_cos"
     },
     {
       "name": "ゆあゆ。",
@@ -2211,7 +2633,10 @@
       ],
       "appearanceEventIds": [
         "circle-d2-yuayua-yu02"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/2129941533122351105/cKU13i02_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/yuayua_yu02"
     },
     {
       "name": "めあ",
@@ -2255,7 +2680,10 @@
       "xAccounts": [
         "https://x.com/syat_cos"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "photo": "https://pbs.twimg.com/profile_images/2028800803050545152/FjIDLHZE_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/syat_cos"
     },
     {
       "name": "ごまな🦭ྀི",
@@ -2322,7 +2750,10 @@
       "xAccounts": [
         "https://x.com/ceylontea_suk"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "photo": "https://pbs.twimg.com/profile_images/1932722085090172928/5IVUdQXb_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/ceylontea_suk"
     },
     {
       "name": "とがみ☾ ໋",
@@ -2379,7 +2810,10 @@
       ],
       "appearanceEventIds": [
         "circle-d2-toyosama0"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/1882107463320981505/AAYuVJy-_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/toyosama0"
     },
     {
       "name": "ふにあ",
@@ -2400,7 +2834,10 @@
       "xAccounts": [
         "https://x.com/hartyu_tyan"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "photo": "https://pbs.twimg.com/profile_images/1979963499523477504/NMUID99Q_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/hartyu_tyan"
     },
     {
       "name": "甘利ねむ🦭舞台",
@@ -2488,7 +2925,10 @@
       "xAccounts": [
         "https://x.com/hoyoyukich19134"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "photo": "https://pbs.twimg.com/profile_images/2118509049155403776/KnLarqgH_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/hoyoyukich19134"
     },
     {
       "name": "あくび",
@@ -2532,7 +2972,10 @@
       ],
       "appearanceEventIds": [
         "circle-d2-tsunamel"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/2111182582843097088/guUKSQGj_400x400.jpg",
+      "photoLabel": "本人 X 头像",
+      "photoSource": "https://x.com/tsunamel"
     },
     {
       "name": "さめのち",
