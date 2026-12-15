@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T08:13:26.220Z",
+  "updated": "2026-12-15T11:06:40.879Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -7732,6 +7732,30 @@
       "updatedAt": "2026-12-10T03:44:12.615Z"
     },
     {
+      "id": "perks-pearl-in-blue-c109-booklet",
+      "hall": "west4",
+      "booth": "1341",
+      "brand": "月刊ラブコメ「パールインブルー」",
+      "coser": "免费领取《パールインブルー》C109 增刊",
+      "character": "无料",
+      "state": "confirmed",
+      "notes": "西4馆 #1341 免费发放 C109 限定增刊；数量有限，领完即止。具体派发时间及每人限领数量未公布。",
+      "source": "https://www.comiket.co.jp/info-a/C109/C109kigyou/C109_Kigyou_Booth_Pamphlet.pdf#page=41",
+      "profile": "",
+      "reference": "https://akihabara-bc.jp/comiket-novelty-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-15T11:06:40.879Z"
+    },
+    {
       "id": "perks-phase-goods",
       "hall": "south4",
       "booth": "2431",
@@ -8022,6 +8046,30 @@
       ],
       "slots": [],
       "updatedAt": "2026-12-13T11:02:05.148Z"
+    },
+    {
+      "id": "perks-terbis-c109-missions",
+      "hall": "west4",
+      "booth": "1331",
+      "brand": "TERBIS",
+      "coser": "展台任务赠品＋集齐任务追加转盘",
+      "character": "条件无料",
+      "state": "confirmed",
+      "notes": "参加原声带活动可领迷你 CD 造型钥匙扣；关注 TERBIS 官方 X 可领徽章；参加 YouTube 活动可领贴纸包；在社交平台发布展台照片可领 A2 海报。完成全部任务可额外参加转盘。奖品数量有限，时段未公布；拍摄展台不等于可与 Coser 合照。",
+      "source": "https://x.com/Terbis_official/status/2132400203168620788",
+      "profile": "",
+      "reference": "https://akihabara-bc.jp/comiket-novelty-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-15T11:06:40.879Z"
     },
     {
       "id": "perks-trickcal-crown",
