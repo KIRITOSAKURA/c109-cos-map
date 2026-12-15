@@ -49,3 +49,10 @@ const people = data.people.map(person => ({
 **不要**用 `circleBoothIds` 生成出演或时段。出演仍由 `appearanceEventIds` 对接原有 `events`；旧 App 可以忽略新增字段。不同日期的摊位关联应分别显示。
 
 示例：用 X 账号 `maikasan_oo` 找到其人物，再用 `circleBoothIds` 打开 2026-12-30 西1 つ25b 的摊位资料，不生成出演。感谢 [eziozh115](https://github.com/eziozh115) 的 [摊位资料贡献](https://github.com/KIRITOSAKURA/c109-cos-map/pull/1)。
+
+### 已核对的 C109 品书（可选）
+
+- `circleBooths[].menu` 存在时才展示正式品书，包含 `sourceUrl`（原图）和 `currency: "JPY"`。
+- `items[].name` 为原商品名，`priceJpy` 为整数；`priceType` 是 `fixed` 或 `from`。0 代表免费，`from` 在价格后显示“起”。`variants`、`quantityLimit` 和 `menu.notes` 按原图有据才给。
+- 只有 `menuSources`、没有 `menu` 的摊位只显示资料来源，不推断价格或到场。
+- `people[].photo` 仍是人物头像；标记“协作者存档”的是按同一 X 账号从公开分支补录的缩略图，不等同于原片。
