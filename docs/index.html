@@ -938,7 +938,7 @@ body:not([data-field-view="lookup"]) #lookup,body[data-field-view="lookup"] main
     <text x="181" y="260" font-size="15">国际展示场站</text><text x="480" y="193" font-size="14">东京Big Sight站</text>
    </g>
   </svg>
-  <p>场外位置示意，不按比例。蓝色门标表示馆内出入口或通道参考点，橙色表示路线起点。门标为本图自编，开放情况以现场为准。</p>
+  <p>场外位置示意，不按比例。蓝色短线表示出入口或通道，橙色短线表示选定起点。点按色条可查看位置，开放情况以现场为准。</p>
   <a href="https://www.comiket.co.jp/info-a/C109/C109CtlgNotes.pdf#page=18" target="_blank" rel="noopener">官方入场说明及等候图 · 第 18–19 页 ↗</a>
  </section>
  <div id="lk-door-tip" hidden></div>
@@ -2924,16 +2924,25 @@ const lookup=(()=>{
   tip.append(button("已在馆内，从这里出发",()=>{manual[day]=g;replan()}),button("关闭",()=>tip.hidden=true));
   tip.scrollIntoView({block:"nearest"});
  }
+ // The route uses an accessible interior point. Mark the corresponding wall opening.
+ const thresholdOffsets={W01:[-16,0],W02:[-21,0],W03:[-18,0],W04:[14,0],W05:[12,0],W06:[0,11],W07:[0,8],W08:[0,-16],W09:[0,-16],W10:[0,-16],
+  S01:[0,13],S02:[-29,0],S03:[-12,0],S04:[15,0],S05:[15,0],S06:[-13,0],S07:[-13,0],G04:[0,-4],G06:[1,0],G08:[0,2]};
+ function threshold(g){
+  const [,x,y]=world(...g.local),[dx,dy]=thresholdOffsets[g.code]||[0,0];
+  return [x+dx,y+dy];
+ }
+ const verticalDoor=g=>/^(W0[1-5]|S0[2-7]|G0[679])$/.test(g.code);
  function paintDoors(){
   const start=guiding?stops.find(p=>p.gate&&p.when===day):manual[day];
   for(const g of doors){
    const active=start?.code===g.code;
    if(!doorsVisible&&!active)continue;
-   const [,u,v]=world(...g.local),tag=svgNode("g",{"data-door":g.code,role:"button",tabindex:0,"aria-label":g.code+" "+g.label,transform:"translate("+u+" "+v+")"});
+   const [u,v]=threshold(g),tag=svgNode("g",{"data-door":g.code,role:"button",tabindex:0,"aria-label":g.code+" "+g.label,transform:"translate("+u+" "+v+")"});
    const icon=svgNode("g",{class:"lk-door"+(active?" lk-origin":"")});
-   const text=active?"起点 "+g.code:g.code,w=active?70:36;
-   icon.append(svgNode("title",{},g.label),svgNode("rect",{x:-w/2,y:-10,width:w,height:20,rx:5,fill:active?"#b0440d":"#155780",stroke:"white","stroke-width":1.5}),
-    svgNode("text",{x:0,y:4,"text-anchor":"middle",fill:"white","font-weight":750,"font-size":12},text));
+   const vertical=verticalDoor(g),len=active?14:11;
+   icon.append(svgNode("title",{},g.label),
+    svgNode("rect",{x:-13,y:-13,width:26,height:26,fill:"transparent"}),
+    svgNode("line",{x1:vertical?0:-len,y1:vertical?-len:0,x2:vertical?0:len,y2:vertical?len:0,stroke:active?"#dc590e":"#0088de","stroke-width":active?6:5,"stroke-linecap":"round"}));
    tag.append(icon);pinLayer.append(tag);
   }
  }
@@ -3257,9 +3266,8 @@ const lookup=(()=>{
      route.push({pts:[here(a),...pts.map(pos),here(b)],dash:pts.length<2});
     }
     rect(0,0,595,842,white);
-    const source=from.gate?(from.brand==="馆内自选起点"?"自选起点 ":"入场门 ")+from.code+"  "+from.label:"接 "+from.order+" · "+names[hallOf(from)]+"馆";
-    const start=source+(entry!==from?" → "+entry.code:"");
-    const finish=!routed?"本页收藏  "+rows.length+"  个摊位":dest?(exit!==dest?exit.code+" → "+arrivalLink(last,dest).code+"   ":"")+"往 "+dest.order+" · "+names[hallOf(dest)]+"馆":"终点 "+last.order;
+    const start=from.gate?(from.brand==="馆内自选起点"?"自选起点  ":"入场  ")+from.label:"接 "+from.order+" · "+names[hallOf(from)]+"馆";
+    const finish=!routed?"本页收藏  "+rows.length+"  个摊位":dest?"往 "+dest.order+" · "+names[hallOf(dest)]+"馆":"终点 "+last.order;
     label("12/"+date+"   "+names[h]+"馆",29,33,16,ink,true);
     label(routed?start:"收藏地图   /   "+start,566,33,12,from.gate?"#af4106":teal,true,"right",385);
     rect(29,48,537,1,ink);
@@ -3363,47 +3371,30 @@ const lookup=(()=>{
      }
      return pts.at(-1);
     }
-    function pin([x,y],text,color,main){
-     font(11,true);
-     const width=main?Math.max(72,Math.ceil(c.measureText(text).width)+14):28;
-     let pick,best=Infinity;
-     for(const r of [20,35,55,78,102,130])for(const [dx,dy] of [[0,-1],[0,1],[-1,0],[1,0],[-1,-1],[1,-1],[1,1],[-1,1]]){
-      const u=Math.max(29+width/2,Math.min(566-width/2,x+dx*(r+width/2))),v=Math.max(63,Math.min(777,y+dy*r));
-      const near=([a,b],w=0,t=0)=>Math.abs(a-u)<width/2+w&&Math.abs(b-v)<(main?11:7)+t;
-      if(near([x,y],4,4)||active.some(p=>near(p,10,10))||badges.some(p=>near(p,p[2]+4,p[3]+4)))continue;
-      const overLine=spans.some(([a,b,i,j])=>Math.min(a,i)<u+width/2+3&&Math.max(a,i)>u-width/2-3&&Math.min(b,j)<v+12&&Math.max(b,j)>v-12);
-      const cost=Math.hypot(u-x,v-y)+(overLine?145:0)+arrows.filter(p=>near(p,5,5)).length*65+tables.filter(t=>t.h===h&&near(pos([t.x,t.y]),4,4)).length*6;
-      if(cost<best){best=cost;pick=[u,v]}
-     }
-     if(!pick&&!main)return;
-     const [u,v]=pick||[Math.max(85,Math.min(510,x)),Math.max(64,Math.min(777,y-26))],hh=main?11:7;
-     badges.push([u,v,width/2,hh]);
-     line([[x,y],[u,v]],white,3);line([[x,y],[u,v]],color,1.4);
-     dot(x,y,main?6:3.8,white);dot(x,y,main?4.7:2.7,color);
-     rect(u-width/2-1,v-hh-1,width+2,hh*2+2,white);
-     rect(u-width/2,v-hh,width,hh*2,color);
-     label(text,u,v,main?11:8.5,white,true,"center");
+    // Keep blue and orange strokes on the door threshold, never over booth labels.
+    const strokes=[];
+    function markDoor([x,y],vertical,selected){
+     const length=selected?12:10;
+     const a=vertical?0:length,b=vertical?length:0;
+     const pts=[[x-a,y-b],[x+a,y+b]];
+     strokes.push([pts,selected]);
+     badges.push([x,y,a+3,b+3]);
     }
-    const onMap=g=>g?.gate&&hallOf(g)===h&&inside(here(g));
-    if(!routed){
-     for(const g of doors)if(onMap(g)){
-      const chosen=g.code===from.code;
-      pin(here(g),chosen?(from.brand==="馆内自选起点"?"起点 ":"入场门 ")+g.code:g.code,chosen?"#af4106":"#306086",chosen);
-     }
-    }else{
-    const direct=from.gate&&entry===from&&onMap(entry);
-    const incoming=onMap(entry)?here(entry):crossing(route[0].pts);
-    const outgoing=exit&&(onMap(exit)?here(exit):crossing([...route.at(-1).pts].reverse()));
-    const same=outgoing&&Math.hypot(incoming[0]-outgoing[0],incoming[1]-outgoing[1])<11;
-    const orange="#af4106",blue="#306086";
-    if(direct)pin(incoming,(from.brand==="馆内自选起点"?"起点 ":"入场门 ")+entry.code,orange,true);
-    else if(entry.gate||hallOf(entry)!==h)
-     pin(incoming,onMap(entry)?"转入 "+entry.code:entry.gate?"从 "+entry.code+" 进入":"由 "+names[hallOf(entry)]+"馆进入",orange,true);
-    if(exit&&!same&&(exit.gate||hallOf(exit)!==h))
-     pin(outgoing,onMap(exit)?"转出 "+exit.code:exit.gate?"往 "+exit.code:"往 "+names[hallOf(exit)]+"馆",blue,true);
-    for(const g of doors)if(onMap(g)&&g.code!==entry.code&&g.code!==exit?.code&&
-     ![incoming,outgoing].some(q=>q&&Math.hypot(q[0]-here(g)[0],q[1]-here(g)[1])<12))pin(here(g),g.code,blue,false);
+    function gatePoint(g){return pos(threshold(g))}
+    const onMap=g=>g?.gate&&hallOf(g)===h&&inside(gatePoint(g));
+    const incoming=routed&&(entry.gate||hallOf(entry)!==h)?(onMap(entry)?gatePoint(entry):crossing(route[0].pts)):null;
+    const outgoing=routed&&exit&&(exit.gate||hallOf(exit)!==h)?(onMap(exit)?gatePoint(exit):crossing([...route.at(-1).pts].reverse())):null;
+    function sideEdge([x,y]){
+     return Math.min(Math.abs(x-X),Math.abs(x-X-W*k))<Math.min(Math.abs(y-Y),Math.abs(y-Y-H*k));
     }
+    for(const g of doors)if(onMap(g)){
+     const pt=gatePoint(g);
+     if([incoming,outgoing].some(q=>q&&Math.hypot(q[0]-pt[0],q[1]-pt[1])<15))continue;
+     markDoor(pt,verticalDoor(g),!routed&&g.code===from.code);
+    }
+    if(outgoing&&(!incoming||Math.hypot(incoming[0]-outgoing[0],incoming[1]-outgoing[1])>15))
+     markDoor(outgoing,onMap(exit)?verticalDoor(exit):sideEdge(outgoing),false);
+    if(incoming)markDoor(incoming,onMap(entry)?verticalDoor(entry):sideEdge(incoming),true);
     // Keep adjacent stops in coordinate order, with separate labels and leader lines.
     const tags=[],steps=[],pending=marks.slice();
     while(pending.length){
@@ -3464,8 +3455,12 @@ const lookup=(()=>{
      line([[x-u*8,y-v*8],[x+u*4,y+v*4]],teal,2);
      arrow(x+u*4,y+v*4,a,3.6);
     }
+    for(const [pts,chosen] of strokes)line(pts,chosen?"#dc590e":"#0088de",chosen?5.3:4.2);
     label("C109    /    "+(i+1)+"  ·  "+pages.length,29,809,10,muted,true);
-    label("门号为图内标记，以现场为准",143,809,9,muted,false);
+    line([[148,809],[161,809]],"#dc590e",4.5);
+    label(routed?"入场或转入":"入场起点",168,809,9.5,muted);
+    line([[237,809],[250,809]],"#0088de",4.5);
+    label("出入口或通道",257,809,9.5,muted);
     label(finish,566,809,11,teal,true,"right",270);
     const blob=await new Promise(resolve=>canvas.toBlob(resolve,"image/jpeg",.94));
     if(!blob)throw Error("canvas");
