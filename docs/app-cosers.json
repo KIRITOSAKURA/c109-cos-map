@@ -2236,7 +2236,11 @@
       "xAccounts": [
         "https://x.com/kon_sake"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-670ad9b0d0cf84d8.webp",
+      "photoSource": "https://x.com/kon_sake/status/2128085951264206862",
+      "photoLabel": "本人公开 COS 照",
+      "followersX": 10827
     },
     {
       "name": "かりん",
