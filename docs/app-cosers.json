@@ -2462,7 +2462,9 @@
       "xAccounts": [
         "https://x.com/ririka_6015"
       ],
-      "appearanceEventIds": [],
+      "appearanceEventIds": [
+        "circle-c109-ririka-6015"
+      ],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-883804677d1d01c9.webp",
       "photoLabel": "X 头像",
       "photoSource": "https://x.com/ririka_6015",
@@ -2691,7 +2693,9 @@
       "xAccounts": [
         "https://x.com/koko_ncos"
       ],
-      "appearanceEventIds": [],
+      "appearanceEventIds": [
+        "circle-c109-koko-ncos"
+      ],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-e72352216a0dcc66.webp",
       "photoLabel": "X 头像",
       "photoSource": "https://x.com/koko_ncos",
@@ -2786,7 +2790,9 @@
       "xAccounts": [
         "https://x.com/nakukotogadekin"
       ],
-      "appearanceEventIds": [],
+      "appearanceEventIds": [
+        "circle-c109-nakukotogadekin"
+      ],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-4661490dd9db1266.webp",
       "photoSource": "https://x.com/nakukotogadekin/status/2132872285329711248",
       "photoLabel": "本人公开 COS 照"
@@ -3041,7 +3047,9 @@
       "xAccounts": [
         "https://x.com/CS_naomochi"
       ],
-      "appearanceEventIds": [],
+      "appearanceEventIds": [
+        "circle-c109-cs-naomochi"
+      ],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-825bf2fb34fdd039.webp",
       "photoLabel": "X 头像",
       "photoSource": "https://x.com/cs_naomochi",
@@ -3333,7 +3341,9 @@
       "xAccounts": [
         "https://x.com/miyamoto_fox"
       ],
-      "appearanceEventIds": [],
+      "appearanceEventIds": [
+        "circle-c109-miyamoto-fox"
+      ],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-aa3d2e1a30ab19c7.webp",
       "photoLabel": "X 头像",
       "photoSource": "https://x.com/miyamoto_fox",
@@ -3794,7 +3804,9 @@
       "xAccounts": [
         "https://x.com/Amane_Rumii"
       ],
-      "appearanceEventIds": [],
+      "appearanceEventIds": [
+        "circle-c109-amane-rumii"
+      ],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-f368dbb76522d739.webp",
       "photoLabel": "X 头像",
       "photoSource": "https://x.com/Amane_Rumii",
@@ -4987,7 +4999,9 @@
       "xAccounts": [
         "https://x.com/milkis_drop"
       ],
-      "appearanceEventIds": [],
+      "appearanceEventIds": [
+        "circle-c109-milkis-drop"
+      ],
       "circleBoothIds": [
         "circle:24007114"
       ],
@@ -5977,7 +5991,7 @@
       ]
     }
   ],
-  "eventsUpdated": "2026-12-15T13:05:51.215Z",
+  "eventsUpdated": "2026-12-15T23:05:22.520Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -9145,6 +9159,111 @@
       "state": "confirmed",
       "source": "https://x.com/nuninuni22",
       "reference": "https://comicmarket-labo.com/c109/circle/24021006/"
+    },
+    {
+      "id": "circle-c109-amane-rumii",
+      "coser": "雨音るみ",
+      "character": "同人出展",
+      "brand": "あまね家",
+      "hall": "circle",
+      "booth": "西1 は21b",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://x.com/Amane_Rumii",
+      "reference": "https://comicmarket-labo.com/c109/circle/24015658/"
+    },
+    {
+      "id": "circle-c109-cs-naomochi",
+      "coser": "餅乃せいか",
+      "character": "同人出展",
+      "brand": "もちのせかい",
+      "hall": "circle",
+      "booth": "东7 I21a",
+      "dates": [
+        "29"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://x.com/CS_naomochi",
+      "reference": "https://comicmarket-labo.com/c109/circle/24008421/"
+    },
+    {
+      "id": "circle-c109-koko-ncos",
+      "coser": "Kon",
+      "character": "同人出展",
+      "brand": "こんいろここん",
+      "hall": "circle",
+      "booth": "东7 D20b",
+      "dates": [
+        "29"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://x.com/koko_ncos/status/2131315690246459863",
+      "reference": "https://comicmarket-labo.com/c109/circle/24004146/"
+    },
+    {
+      "id": "circle-c109-milkis-drop",
+      "coser": "yutori",
+      "character": "同人出展",
+      "brand": "ゆとゆと湯",
+      "hall": "circle",
+      "booth": "西1 む33b",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://x.com/milkis_drop/status/2118688402904354998",
+      "reference": "https://comicmarket-labo.com/c109/circle/24007114/"
+    },
+    {
+      "id": "circle-c109-miyamoto-fox",
+      "coser": "ひやニキ",
+      "character": "同人出展",
+      "brand": "天狐書房",
+      "hall": "circle",
+      "booth": "东7 I15a",
+      "dates": [
+        "29"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://x.com/miyamoto_fox",
+      "reference": "https://comicmarket-labo.com/c109/circle/24020273/"
+    },
+    {
+      "id": "circle-c109-nakukotogadekin",
+      "coser": "ひよっこ",
+      "character": "同人出展",
+      "brand": "K/s(カス）",
+      "hall": "circle",
+      "booth": "东7 V15b",
+      "dates": [
+        "29"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://x.com/nakukotogadekin",
+      "reference": "https://comicmarket-labo.com/c109/circle/24032194/"
+    },
+    {
+      "id": "circle-c109-ririka-6015",
+      "coser": "りりか",
+      "character": "同人摊位协作",
+      "brand": "りぶらんど",
+      "hall": "circle",
+      "booth": "西1 は13b",
+      "dates": [
+        "29"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://x.com/ririka_6015",
+      "reference": "https://comicmarket-labo.com/c109/circle/24000770/"
     }
   ],
   "circleBooths": [
