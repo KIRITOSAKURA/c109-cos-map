@@ -1,0 +1,4858 @@
+{
+  "schemaVersion": 1,
+  "source": "https://github.com/KIRITOSAKURA/c109-cos-map/pull/1",
+  "contributor": "eziozh115",
+  "boothAccounts": {
+    "24034231": {
+      "x": "_shirotaku_"
+    },
+    "24014089": {
+      "x": "nekopikou"
+    },
+    "24012207": {
+      "x": "muffet1010",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "ARISA🎀C109水曜 西つ02ab"
+    },
+    "24021938": {
+      "x": "_rnu_o"
+    },
+    "24002980": {
+      "x": "yuzu_dempa",
+      "coser": true,
+      "name": "ゆずれもん"
+    },
+    "24017854": {
+      "x": "rirerere"
+    },
+    "24018723": {
+      "x": "aya_xxxxx_"
+    },
+    "24011324": {
+      "x": "nemutan__zz"
+    },
+    "24015372": {
+      "x": "xxxuxx_oxxo"
+    },
+    "24000378": {
+      "x": "yuzuka_cos"
+    },
+    "24022419": {
+      "x": "noe__0301"
+    },
+    "24021373": {
+      "x": "amane_azusa"
+    },
+    "24021955": {
+      "x": "kino_coo0"
+    },
+    "24006419": {
+      "x": "onitukinemu_cos",
+      "contributorChecked": true,
+      "coser": true,
+      "note": "已核对 C109 摊位",
+      "name": "鬼月ネム　c109 2日目西1『つ』09b"
+    },
+    "24012061": {
+      "x": "rizunya"
+    },
+    "24031378": {
+      "x": "miu_uum"
+    },
+    "24003588": {
+      "x": "niji_to_hoshi"
+    },
+    "24002809": {
+      "x": "purinn_cos"
+    },
+    "24018035": {
+      "x": "nyonye_nya"
+    },
+    "24011146": {
+      "x": "c9_ynk",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "ゆにゃまる🐱C109 2日目西1 つ13ab"
+    },
+    "24012293": {
+      "x": "haru_nokiki_"
+    },
+    "24023823": {
+      "x": "noa___o912"
+    },
+    "24021666": {
+      "x": "48ta_"
+    },
+    "24023938": {
+      "x": "sakura_maru_810",
+      "coser": true,
+      "note": "社团资料匹配 · 本届待核实",
+      "name": "咲良まる🐨🌸"
+    },
+    "24017016": {
+      "x": "emyoi_i"
+    },
+    "24012159": {
+      "x": "chiita_p"
+    },
+    "24011809": {
+      "x": "yztainment"
+    },
+    "24019517": {
+      "x": "okayucchan0222"
+    },
+    "24010750": {
+      "x": "dakutennchann"
+    },
+    "24021818": {
+      "x": "torikawaponzu03"
+    },
+    "24028727": {
+      "x": "shiucos"
+    },
+    "24018173": {
+      "x": "hanasakimakura",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "花崎Makura"
+    },
+    "24020145": {
+      "x": "popiplup_"
+    },
+    "24030790": {
+      "x": "ruuuika"
+    },
+    "24007036": {
+      "x": "riha_amase"
+    },
+    "24011900": {
+      "x": "luxaky920"
+    },
+    "24010968": {
+      "x": "alumi_cos"
+    },
+    "24030813": {
+      "x": "srmmm03"
+    },
+    "24010558": {
+      "x": "tsubaki_112"
+    },
+    "24003039": {
+      "x": "ice_cosplay"
+    },
+    "24022634": {
+      "x": "maikasan_oo",
+      "contributorChecked": true,
+      "coser": true,
+      "note": "合摊成员 まいか · 已核对 C109 摊位",
+      "name": "まいか㌠はC109-1.2日目"
+    },
+    "24029837": {
+      "x": "kagoshimanana"
+    },
+    "24034812": {
+      "x": "43___karen",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "飴乃かれん"
+    },
+    "24015956": {
+      "x": "hinokio_q"
+    },
+    "24028209": {
+      "x": "nayupettan"
+    },
+    "24014035": {
+      "x": "tsun_mikoto"
+    },
+    "24016826": {
+      "x": "atto_yu"
+    },
+    "24026691": {
+      "x": "p10104v"
+    },
+    "24016313": {
+      "x": "azuma00imu"
+    },
+    "24006162": {
+      "x": "n_ay_u"
+    },
+    "24013906": {
+      "x": "kosame_cccs"
+    },
+    "24013356": {
+      "x": "hoshinofujiou"
+    },
+    "24033905": {
+      "x": "xnstts7_7"
+    },
+    "24018971": {
+      "x": "hinanan2018_"
+    },
+    "24031698": {
+      "x": "chiiiiin_xxx02"
+    },
+    "24014277": {
+      "x": "omochi_futaba"
+    },
+    "24014278": {
+      "x": "inu_mfmf_02"
+    },
+    "24002381": {
+      "x": "pudingu_pu"
+    },
+    "24016056": {
+      "x": "kyo0204edf"
+    },
+    "24014135": {
+      "x": "higurakyouji"
+    },
+    "24017493": {
+      "x": "mariposa_mt"
+    },
+    "24022374": {
+      "x": "yuuki_meeeeeeei"
+    },
+    "24027181": {
+      "x": "necosmo"
+    },
+    "24028445": {
+      "x": "enon_hapihapi"
+    },
+    "24023449": {
+      "x": "chacoopi22"
+    },
+    "24003021": {
+      "x": "duotianyuxo"
+    },
+    "24020187": {
+      "x": "ice_creamribbon"
+    },
+    "24020641": {
+      "x": "krage_lib",
+      "contributorChecked": true,
+      "coser": true,
+      "note": "已核对 C109 摊位",
+      "name": "ｾﾒﾝﾄ・くらげ📷/C109 2日目 西て11b/PcPQ主催"
+    },
+    "24026962": {
+      "x": "toto_ototo",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "跳兎-とと🐣🐰"
+    },
+    "24028124": {
+      "x": "sekaihiyo"
+    },
+    "24001658": {
+      "x": "gyavaaaaa"
+    },
+    "24011664": {
+      "x": "red_moon_walk"
+    },
+    "24011855": {
+      "x": "allie_cos"
+    },
+    "24020956": {
+      "x": "suzukifumina",
+      "coser": true,
+      "name": "鈴木ふみ奈"
+    },
+    "24036023": {
+      "x": "celeste_seto48"
+    },
+    "24023010": {
+      "x": "ayumu1cos"
+    },
+    "24024332": {
+      "x": "azusa1248"
+    },
+    "24013315": {
+      "x": "hekypa_"
+    },
+    "24009991": {
+      "x": "momolandoll_",
+      "contributorChecked": true
+    },
+    "24013433": {
+      "x": "teterucameranko",
+      "contributorChecked": true,
+      "coser": true,
+      "note": "已核对 C109 摊位",
+      "name": "てるおC109水曜日西1て19a"
+    },
+    "24033273": {
+      "x": "crouton_camera"
+    },
+    "24028782": {
+      "x": "miyuki_wara"
+    },
+    "24002515": {
+      "x": "tsukita0_4"
+    },
+    "24020966": {
+      "x": "niihai39"
+    },
+    "24023498": {
+      "x": "koo_san07",
+      "contributorChecked": true,
+      "coser": true,
+      "note": "已核对 C109 摊位",
+      "name": "コゥC109 2日目 西1て22a"
+    },
+    "24015893": {
+      "x": "mochacos0630"
+    },
+    "24005045": {
+      "x": "miiya_cos"
+    },
+    "24027938": {
+      "x": "chami_madoka"
+    },
+    "24020696": {
+      "x": "pumpkin6non"
+    },
+    "24034362": {
+      "x": "ellie__a",
+      "contributorChecked": true,
+      "coser": true,
+      "note": "已核对 C109 摊位",
+      "name": "秋山奈々@C109②西1て25a"
+    },
+    "24034986": {
+      "x": "mituyoshi2000"
+    },
+    "24017315": {
+      "x": "____aya17____"
+    },
+    "24018915": {
+      "x": "____aya17____"
+    },
+    "24013423": {
+      "x": "ruto__610"
+    },
+    "24001321": {
+      "x": "aris_cos"
+    },
+    "24000056": {
+      "x": "neti_jp"
+    },
+    "24029315": {
+      "x": "yuahentai"
+    },
+    "24025050": {
+      "x": "monucos"
+    },
+    "24035717": {
+      "x": "___moooooooka"
+    },
+    "24031348": {
+      "x": "hirosi_ppp"
+    },
+    "24035700": {
+      "x": "yinghua_nikke"
+    },
+    "24000813": {
+      "x": "gyouza_omuraisu"
+    },
+    "24001056": {
+      "x": "ouww0s"
+    },
+    "24019732": {
+      "x": "sout_cos"
+    },
+    "24018332": {
+      "x": "sachibudou"
+    },
+    "24030358": {
+      "x": "ilovely1007_",
+      "coser": true,
+      "name": "JILI♡"
+    },
+    "24007554": {
+      "x": "2021ponchan"
+    },
+    "24011173": {
+      "x": "mashiro__s104"
+    },
+    "24010329": {
+      "x": "tetsutetsu1122_"
+    },
+    "24008910": {
+      "x": "akanacos710"
+    },
+    "24008100": {
+      "x": "h51dxe"
+    },
+    "24008244": {
+      "x": "usakimi1"
+    },
+    "24013384": {
+      "x": "heaven15201314"
+    },
+    "24005549": {
+      "x": "neshiro_marin"
+    },
+    "24033724": {
+      "x": "rabbidol"
+    },
+    "24006259": {
+      "x": "yuazzing"
+    },
+    "24029606": {
+      "x": "stityo",
+      "coser": true,
+      "name": "Stityo_悠🌱"
+    },
+    "24009152": {
+      "x": "nzyv7_"
+    },
+    "24029637": {
+      "x": "aynis4nya"
+    },
+    "24011210": {
+      "x": "senyo01jp"
+    },
+    "24003543": {
+      "x": "hotchpotch_uni"
+    },
+    "24019347": {
+      "x": "ayl_n92"
+    },
+    "24028450": {
+      "x": "mochimochimoon3"
+    },
+    "24021991": {
+      "x": "mumumu_muko"
+    },
+    "24035684": {
+      "x": "sora_amehuri"
+    },
+    "24011044": {
+      "x": "erukakundayo"
+    },
+    "24010032": {
+      "x": "mirai_cos_"
+    },
+    "24010033": {
+      "x": "natu_1103"
+    },
+    "24014684": {
+      "x": "zinnno_enn",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "神野えん. c109 2日目 西1 と 20a"
+    },
+    "24030642": {
+      "x": "cos_violet12"
+    },
+    "24032630": {
+      "x": "tokia_cos"
+    },
+    "24010277": {
+      "x": "kuro_neko_cos_"
+    },
+    "24023721": {
+      "x": "johnny_director"
+    },
+    "24010104": {
+      "x": "nyoru_nyokki"
+    },
+    "24034132": {
+      "x": "_yume_zzz",
+      "coser": true,
+      "note": "合摊成员 夢見ゆめ · 社团资料匹配 · 本届待核实",
+      "name": "夢見ゆめ🐑🌙"
+    },
+    "24001457": {
+      "x": "mimiono2"
+    },
+    "24002438": {
+      "x": "abc12692"
+    },
+    "24008664": {
+      "x": "sayukichi227"
+    },
+    "24028414": {
+      "x": "keinoyan"
+    },
+    "24021882": {
+      "x": "aoo_chika"
+    },
+    "24015560": {
+      "x": "mkringokm"
+    },
+    "24025625": {
+      "x": "e90heavycruiser"
+    },
+    "24032157": {
+      "x": "hoiruyaki193"
+    },
+    "24005395": {
+      "x": "yomi_cosplay"
+    },
+    "24018616": {
+      "x": "tasuku_0522"
+    },
+    "24013682": {
+      "x": "wasse_ring"
+    },
+    "24008661": {
+      "x": "senanana_cos"
+    },
+    "24016877": {
+      "x": "nanamimaron_cos"
+    },
+    "24032492": {
+      "x": "tubasa_cosplay",
+      "coser": true,
+      "name": "琴羽つばさ🦄❄12/26パーティ開催🔔"
+    },
+    "24011910": {
+      "x": "puopuo_6"
+    },
+    "24025364": {
+      "x": "rairuki79"
+    },
+    "24002448": {
+      "x": "tukuyomi1220"
+    },
+    "24033537": {
+      "x": "nbhcb"
+    },
+    "24003432": {
+      "x": "ailescns",
+      "menuSources": [
+        "https://comicmarket-labo.com/promo/24003432/1d853320-ad13-459b-51ff-08df4aba989a.webp"
+      ]
+    },
+    "24028146": {
+      "x": "pomecos"
+    },
+    "24017226": {
+      "x": "a_erukun"
+    },
+    "24024262": {
+      "x": "hima_rin00"
+    },
+    "24007183": {
+      "x": "rei_a_1323"
+    },
+    "24013149": {
+      "x": "megurizaka_cos"
+    },
+    "24003011": {
+      "x": "yuzukiyzk030",
+      "contributorChecked": true,
+      "coser": true,
+      "note": "已核对 C109 摊位",
+      "name": "Yuzuki柚姬 C109水曜西1な09ab"
+    },
+    "24001239": {
+      "x": "melons_pan"
+    },
+    "24010153": {
+      "x": "gimi109"
+    },
+    "24012258": {
+      "x": "minami05060914"
+    },
+    "24015622": {
+      "x": "nakurumizuki"
+    },
+    "24030768": {
+      "x": "yoru_cos___"
+    },
+    "24012304": {
+      "x": "noraneko_skmz",
+      "contributorChecked": true,
+      "coser": true,
+      "note": "合摊成员 のらねこ · 已核对 C109 摊位",
+      "name": "🍥のらねこ🍥2日目西な12b"
+    },
+    "24019969": {
+      "x": "egien_e"
+    },
+    "24021380": {
+      "x": "cfloramiu"
+    },
+    "24013078": {
+      "x": "gfproject_aoi"
+    },
+    "24017175": {
+      "x": "akiraharinezumi",
+      "coser": true,
+      "name": "はりねずみ-akira ☍ 🦔12月6日レプリ撮影会"
+    },
+    "24014990": {
+      "x": "aliceoneetama"
+    },
+    "24025570": {
+      "x": "chokoboll"
+    },
+    "24032004": {
+      "x": "amane_siu"
+    },
+    "24031332": {
+      "x": "kawasaki_marron"
+    },
+    "24005840": {
+      "x": "lovfate"
+    },
+    "24023515": {
+      "x": "maira0127",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "舞羅㌠@C109 2日目 西な18ab"
+    },
+    "24023631": {
+      "x": "sakurasakuchii",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "櫻ちぃ㌠@12/30西な18b"
+    },
+    "24010196": {
+      "x": "annkokudaimaou"
+    },
+    "24036459": {
+      "x": "miyu_sakuragi29"
+    },
+    "24036737": {
+      "x": "cafelamiyu"
+    },
+    "24012474": {
+      "x": "szk0121"
+    },
+    "24013146": {
+      "x": "moca070521"
+    },
+    "24005836": {
+      "x": "mt310719"
+    },
+    "24006669": {
+      "x": "azupachislot"
+    },
+    "24023097": {
+      "x": "yurichan_1114"
+    },
+    "24030170": {
+      "x": "__kanatama"
+    },
+    "24000712": {
+      "x": "kaori_sky8",
+      "menuSources": [
+        "https://comicmarket-labo.com/promo/24000712/65adf8f3-c46c-44c6-7ded-08df5703940a.webp"
+      ]
+    },
+    "24017212": {
+      "x": "hibiki_himenoo"
+    },
+    "24023406": {
+      "x": "kapi_827mp",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "KAPI🐋C109二日目西１ホールな26a"
+    },
+    "24035842": {
+      "x": "suuuyuka52"
+    },
+    "24013661": {
+      "x": "kagiikkoo"
+    },
+    "24001272": {
+      "x": "tohka_cos"
+    },
+    "24018543": {
+      "x": "rionsakura"
+    },
+    "24027546": {
+      "x": "miyu_ku"
+    },
+    "24006873": {
+      "x": "kagamisou"
+    },
+    "24034076": {
+      "x": "miyy_my"
+    },
+    "24019738": {
+      "x": "yunomi_ochawan"
+    },
+    "24020827": {
+      "x": "yukiswitch422"
+    },
+    "24005903": {
+      "x": "shioncos"
+    },
+    "24035250": {
+      "x": "negitan518"
+    },
+    "24015905": {
+      "x": "ririnaroom"
+    },
+    "24008613": {
+      "x": "zebra_zx10r"
+    },
+    "24018833": {
+      "x": "red_theresia"
+    },
+    "24018009": {
+      "x": "kishico"
+    },
+    "24012501": {
+      "x": "amh_cos"
+    },
+    "24023247": {
+      "x": "souu_cos"
+    },
+    "24014416": {
+      "x": "nekoha_0321"
+    },
+    "24025904": {
+      "x": "official_hirari"
+    },
+    "24011176": {
+      "x": "atata_dayo"
+    },
+    "24011178": {
+      "x": "ukaru1207"
+    },
+    "24012894": {
+      "x": "renna1208"
+    },
+    "24015792": {
+      "x": "anzaimari"
+    },
+    "24014678": {
+      "x": "tirotiromaru",
+      "coser": true,
+      "note": "社团资料匹配 · 本届待核实",
+      "name": "まる@12月6日脚フェチEXPO→D14"
+    },
+    "24017436": {
+      "x": "ku_rumi_yukyo"
+    },
+    "24009462": {
+      "x": "pekopikozaemon"
+    },
+    "24033209": {
+      "x": "kathy_618",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "きゃしー Kathy コミケ2日目 ブース西に12b"
+    },
+    "24012626": {
+      "x": "peachmilky_",
+      "coser": true,
+      "name": "PeachMilky🩷Cosplay"
+    },
+    "24018812": {
+      "x": "pui_twi"
+    },
+    "24023155": {
+      "x": "starbow_camera",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "すたぼーC109day2西1ブロックに14ｂ"
+    },
+    "24032672": {
+      "x": "kaoru_rd"
+    },
+    "24029722": {
+      "x": "aonomiyazaki"
+    },
+    "24013969": {
+      "x": "nanamichan_74",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "七海ミミ🌺c109 2日目 西1-に16a"
+    },
+    "24027448": {
+      "x": "rai______n"
+    },
+    "24024166": {
+      "x": "imo00_2"
+    },
+    "24017837": {
+      "x": "aida_y"
+    },
+    "24021568": {
+      "x": "tsunamel"
+    },
+    "24016490": {
+      "x": "sawa5834"
+    },
+    "24031931": {
+      "x": "ky0hamabe1001"
+    },
+    "24033493": {
+      "x": "nokimaru_53"
+    },
+    "24024600": {
+      "x": "wolvie_cp"
+    },
+    "24030159": {
+      "x": "john_doe1935"
+    },
+    "24016949": {
+      "x": "gorillater"
+    },
+    "24026862": {
+      "x": "suya0113"
+    },
+    "24012716": {
+      "x": "y_fujino01"
+    },
+    "24018647": {
+      "x": "qd0_0bg"
+    },
+    "24013121": {
+      "x": "zeppin_meatchan"
+    },
+    "24010078": {
+      "x": "baisyuu03"
+    },
+    "24020202": {
+      "x": "heatblue1",
+      "coser": true,
+      "note": "社团资料匹配 · 本届待核实",
+      "name": "蒼い閃光"
+    },
+    "24017727": {
+      "x": "texas_uss"
+    },
+    "24020452": {
+      "x": "taroujirou_c"
+    },
+    "24016140": {
+      "x": "momotino"
+    },
+    "24003305": {
+      "x": "sayapi_1107"
+    },
+    "24021541": {
+      "x": "rnamigc",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "龍姫ナミ📚冬コミ2日目12/30西１ぬ03a"
+    },
+    "24001627": {
+      "x": "yuna_a__a___a"
+    },
+    "24001435": {
+      "x": "seritanyu"
+    },
+    "24029721": {
+      "x": "alfa_inside458"
+    },
+    "24030372": {
+      "x": "nonbiricos"
+    },
+    "24028528": {
+      "x": "sahopy"
+    },
+    "24027666": {
+      "x": "rie1024_"
+    },
+    "24009185": {
+      "x": "3miraai6_cos"
+    },
+    "24018243": {
+      "x": "wakaba_kito_27"
+    },
+    "24011257": {
+      "x": "chloekey0429"
+    },
+    "24006681": {
+      "x": "ya_nagi_nagiko"
+    },
+    "24021526": {
+      "x": "identityv_mon"
+    },
+    "24008205": {
+      "x": "kei1_camera",
+      "contributorChecked": true,
+      "coser": true,
+      "note": "已核对 C109 摊位",
+      "name": "ケーイチ＠C109 12/30(水）西”ぬ”10b"
+    },
+    "24021999": {
+      "x": "hitomicosplayer"
+    },
+    "24027510": {
+      "x": "muku_129"
+    },
+    "24033117": {
+      "x": "harusaki_coss"
+    },
+    "24003533": {
+      "x": "roraion"
+    },
+    "24005516": {
+      "x": "gagau_lii"
+    },
+    "24015946": {
+      "x": "remika_t"
+    },
+    "24004640": {
+      "x": "non_non_b1yor1"
+    },
+    "24001757": {
+      "x": "takamiyukarin"
+    },
+    "24035385": {
+      "x": "aya_s2mh"
+    },
+    "24009768": {
+      "x": "bx5djh"
+    },
+    "24022223": {
+      "x": "costicplus"
+    },
+    "24027765": {
+      "x": "s_____r_____n"
+    },
+    "24033361": {
+      "x": "so1ra1ta1no"
+    },
+    "24034038": {
+      "x": "ruu_nyan_nyan",
+      "coser": true,
+      "note": "社团资料匹配 · 本届待核实",
+      "name": "るうにゃん💗VGGC【E-13】"
+    },
+    "24007848": {
+      "x": "nago_nago75"
+    },
+    "24033127": {
+      "x": "tr0suke_cos"
+    },
+    "24012999": {
+      "x": "mafuyu0624"
+    },
+    "24013959": {
+      "x": "kaneko_coser",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "KANEKO咔喵"
+    },
+    "24019417": {
+      "x": "zerozakisaya"
+    },
+    "24023706": {
+      "x": "hieey_heika",
+      "contributorChecked": true,
+      "coser": true,
+      "note": "合摊成员 海爾陛下 · 已核对 C109 摊位",
+      "name": "Hieey海爾陛下🇭🇰 水曜日 西”ぬ”【23ab】"
+    },
+    "24035830": {
+      "x": "nanoann_",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "なのあん👑 ⚔C109①は01a②ぬ24a👑 ⚔1/10フェチミート撮影会"
+    },
+    "24030938": {
+      "x": "jin_rez220"
+    },
+    "24035225": {
+      "x": "neru_netaro"
+    },
+    "24024033": {
+      "x": "mine_0831",
+      "contributorChecked": true
+    },
+    "24032377": {
+      "x": "sugar_aki_"
+    },
+    "24010130": {
+      "x": "mari_2646",
+      "contributorChecked": true,
+      "coser": true,
+      "note": "已核对 C109 摊位",
+      "name": "マリ C109 ２日目 西1 ぬ26b"
+    },
+    "24021899": {
+      "x": "liju__picos"
+    },
+    "24023790": {
+      "x": "taro1o_o1"
+    },
+    "24008512": {
+      "x": "shakeikurand"
+    },
+    "24003077": {
+      "x": "masyocos"
+    },
+    "24004578": {
+      "x": "erimort_310"
+    },
+    "24020263": {
+      "x": "naaamuumm",
+      "coser": true,
+      "name": "小楠阿嬤/Nam"
+    },
+    "24016655": {
+      "x": "dimmradio_0222"
+    },
+    "24031178": {
+      "x": "osm458m"
+    },
+    "24034677": {
+      "x": "lazulinescent"
+    },
+    "24022602": {
+      "x": "ryusakianzu"
+    },
+    "24013112": {
+      "x": "showchan_typer"
+    },
+    "24017686": {
+      "x": "9_e_d_"
+    },
+    "24002651": {
+      "x": "_futsure_"
+    },
+    "24008617": {
+      "x": "kanohazuku_cos"
+    },
+    "24016665": {
+      "x": "yunox1103",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "来栖川ゆの 🦇おっきー信者！！🦇2日目西1ね08b"
+    },
+    "24012394": {
+      "x": "_lolita_46"
+    },
+    "24021125": {
+      "x": "tokitugukosuiwi"
+    },
+    "24008576": {
+      "x": "adonyaaan",
+      "coser": true,
+      "name": "Adonia ♡ 안도"
+    },
+    "24011082": {
+      "x": "jennybellycos",
+      "coser": true,
+      "name": "Jennybelly 🎀 Holmat"
+    },
+    "24029845": {
+      "x": "nemu_ichii"
+    },
+    "24011496": {
+      "x": "hiro_fu_zi_no4",
+      "contributorChecked": true,
+      "coser": true,
+      "note": "已核对 C109 摊位",
+      "name": "緋色🌙C109(水)西1ね11b"
+    },
+    "24000848": {
+      "x": "koko_ringosan"
+    },
+    "24007109": {
+      "x": "taidaisgood"
+    },
+    "24026803": {
+      "x": "raku_hosokawa"
+    },
+    "24005676": {
+      "x": "chunyaneko"
+    },
+    "24013914": {
+      "x": "shiyuneko",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "しゆ＠C109②日目西ね14a"
+    },
+    "24008587": {
+      "x": "dopero3"
+    },
+    "24022853": {
+      "x": "omraisu_tomato"
+    },
+    "24016092": {
+      "x": "hitou_irh"
+    },
+    "24019521": {
+      "x": "usa_mimi_28"
+    },
+    "24021244": {
+      "x": "reikun_voice"
+    },
+    "24020057": {
+      "x": "1oo__ten",
+      "contributorChecked": true,
+      "coser": true,
+      "note": "合摊成员 tama◎ · 已核对 C109 摊位",
+      "name": "tama◎ c1092日目【西１ね17a】"
+    },
+    "24034283": {
+      "x": "_urusan_"
+    },
+    "24013708": {
+      "x": "yomi_0831"
+    },
+    "24023680": {
+      "x": "yukikaki_cos"
+    },
+    "24021197": {
+      "x": "chitamazon"
+    },
+    "24014979": {
+      "x": "sinano_t"
+    },
+    "24024585": {
+      "x": "re_noir15"
+    },
+    "24012019": {
+      "x": "sakura_z_z0"
+    },
+    "24016297": {
+      "x": "a618mifu"
+    },
+    "24022076": {
+      "x": "hinapinn"
+    },
+    "24029037": {
+      "x": "leeloonya"
+    },
+    "24012876": {
+      "x": "submarudayon"
+    },
+    "24006071": {
+      "x": "nnio_cos"
+    },
+    "24030270": {
+      "x": "cosupom"
+    },
+    "24025672": {
+      "x": "eish_excos"
+    },
+    "24005915": {
+      "x": "labo23108264"
+    },
+    "24033383": {
+      "x": "umm_mlizzm"
+    },
+    "24026338": {
+      "x": "lu_ukcos"
+    },
+    "24002129": {
+      "x": "kamise847"
+    },
+    "24020398": {
+      "x": "hamaohamaoham"
+    },
+    "24020428": {
+      "x": "meomxeu2"
+    },
+    "24018454": {
+      "x": "minamchan17"
+    },
+    "24018440": {
+      "x": "iciclerain1",
+      "coser": true,
+      "name": "あいしくる"
+    },
+    "24011369": {
+      "x": "yuko_qwq_"
+    },
+    "24002511": {
+      "x": "se_iram"
+    },
+    "24011494": {
+      "x": "goshiki_moka",
+      "coser": true,
+      "name": "五色もか"
+    },
+    "24002728": {
+      "x": "haru_no_inu",
+      "coser": true,
+      "name": "はるいぬHaruinu🐾🎈"
+    },
+    "24011229": {
+      "x": "senn_103"
+    },
+    "24026933": {
+      "x": "nyan_o912"
+    },
+    "24013507": {
+      "x": "rin53__03"
+    },
+    "24003070": {
+      "x": "sophilafloracos"
+    },
+    "24003117": {
+      "x": "is060901"
+    },
+    "24002185": {
+      "x": "natumikann02111",
+      "coser": true,
+      "note": "日期及摊号相符 · 社团待核实",
+      "name": "ころいど🦋c109水西1ね34a"
+    },
+    "24010976": {
+      "x": "lilia_merrilys"
+    },
+    "24009437": {
+      "x": "hash_cos"
+    },
+    "24011510": {
+      "x": "hinaasakura"
+    },
+    "24015010": {
+      "x": "mac5121",
+      "contributorChecked": true,
+      "coser": true,
+      "note": "已核对 C109 摊位",
+      "name": "マック / C109 二日目 西1 ね36b"
+    },
+    "24020157": {
+      "x": "ziyuntwofish95"
+    },
+    "24007012": {
+      "x": "kuri_cos_p",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "栗乃 くり🌰 C109・2日目ね38a"
+    },
+    "24016410": {
+      "x": "72me_nadzuna"
+    },
+    "24030296": {
+      "x": "nori_pockets"
+    },
+    "24000146": {
+      "x": "edamame_161"
+    },
+    "24019122": {
+      "x": "the_ku_jw24"
+    },
+    "24025459": {
+      "x": "anri_cos"
+    },
+    "24020944": {
+      "x": "rissoft344"
+    },
+    "24026030": {
+      "x": "yuuki_mshiro"
+    },
+    "24011831": {
+      "x": "umimiii030"
+    },
+    "24013617": {
+      "x": "madokameron"
+    },
+    "24014155": {
+      "x": "hoi_yutenji"
+    },
+    "24015962": {
+      "x": "yuco_25252",
+      "coser": true,
+      "name": "ゆこ"
+    },
+    "24013739": {
+      "x": "shia122930",
+      "coser": true,
+      "name": "SHIAr(しある)▶12/6(日)脚フェチExpo、12/30(水)C109"
+    },
+    "24007627": {
+      "x": "moco2candy"
+    },
+    "24007866": {
+      "x": "kuro_7n",
+      "contributorChecked": true,
+      "coser": true,
+      "note": "已核对 C109 摊位",
+      "name": "くろ❄️C109 2日目 西1-ね46a"
+    },
+    "24017859": {
+      "x": "banbanko_"
+    },
+    "24018433": {
+      "x": "maou_mo"
+    },
+    "24014523": {
+      "x": "zhuixingqaq"
+    },
+    "24022652": {
+      "x": "chimachima_maru"
+    },
+    "24014330": {
+      "x": "ohagii_cos"
+    },
+    "24031310": {
+      "x": "stealthnyancos"
+    },
+    "24002640": {
+      "x": "aoi_mituri",
+      "contributorChecked": true,
+      "coser": true,
+      "note": "已核对 C109 摊位",
+      "name": "あおい･みつり ㈬西1【ね49b】･㈭東7【P11a】"
+    },
+    "24016880": {
+      "x": "cutiefactory"
+    },
+    "24012285": {
+      "x": "kei_omochi"
+    },
+    "24002776": {
+      "x": "29qmichuki"
+    },
+    "24035406": {
+      "x": "photogrope360"
+    },
+    "24017617": {
+      "x": "mery_cosnico"
+    },
+    "24030043": {
+      "x": "madogaakane",
+      "coser": true,
+      "name": "窓賀茜🖼"
+    },
+    "24003399": {
+      "x": "rin_namahu_"
+    },
+    "24006287": {
+      "x": "_kawayami_"
+    },
+    "24009629": {
+      "x": "tsukky290_11"
+    },
+    "24035703": {
+      "x": "inspur_office"
+    },
+    "24011371": {
+      "x": "mojyako0301"
+    },
+    "24025135": {
+      "x": "uruu_cos"
+    },
+    "24006627": {
+      "x": "msronron_"
+    },
+    "24021730": {
+      "x": "simoda39"
+    },
+    "24012438": {
+      "x": "3k___pnt"
+    },
+    "24019570": {
+      "x": "honana_cos"
+    },
+    "24005934": {
+      "x": "mayukumasuki"
+    },
+    "24033260": {
+      "x": "cos_okazu",
+      "coser": true,
+      "name": "今日もコスプレがおかず@同人コスプレAV"
+    },
+    "24013923": {
+      "x": "_suisui8",
+      "contributorChecked": true,
+      "coser": true,
+      "note": "合摊成员 すいは · 已核对 C109 摊位",
+      "name": "すいは"
+    },
+    "24031549": {
+      "x": "yuyuy_uyu"
+    },
+    "24009376": {
+      "x": "nawako123"
+    },
+    "24027703": {
+      "x": "aira_ouob",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "亜羅♡C109水曜西1の10a"
+    },
+    "24027588": {
+      "x": "2reni6"
+    },
+    "24001354": {
+      "x": "k_purarine"
+    },
+    "24002981": {
+      "x": "nanakoqaq"
+    },
+    "24000163": {
+      "x": "necomimi_cos"
+    },
+    "24019791": {
+      "x": "ore_channn"
+    },
+    "24011801": {
+      "x": "184ram",
+      "coser": true,
+      "note": "社团资料匹配 · 本届待核实",
+      "name": "市橋🥢🤍"
+    },
+    "24020678": {
+      "x": "blaze_m32",
+      "coser": true,
+      "note": "日期及摊号相符 · 社团待核实",
+      "name": "ブレイズᕱ⑅︎ᕱ@C109(水)西1の15a"
+    },
+    "24029589": {
+      "x": "cos_miyamiya"
+    },
+    "24035125": {
+      "x": "hbk_cosav"
+    },
+    "24014721": {
+      "x": "3mime_",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "弥美（Mime）"
+    },
+    "24002103": {
+      "x": "chiarincle"
+    },
+    "24012502": {
+      "x": "aki_no_aki_"
+    },
+    "24012554": {
+      "x": "lunananya"
+    },
+    "24010548": {
+      "x": "smkx_x"
+    },
+    "24027949": {
+      "x": "sonson_o3o"
+    },
+    "24014820": {
+      "x": "poison2mui"
+    },
+    "24009611": {
+      "x": "pezant_tao"
+    },
+    "24020258": {
+      "x": "4ip_3ip",
+      "contributorChecked": true,
+      "coser": true,
+      "note": "已核对 C109 摊位",
+      "name": "ねごとひつじ🐏 骨折🩼"
+    },
+    "24018479": {
+      "x": "yu_mechieri",
+      "coser": true,
+      "name": "夢乃ちえり🍒"
+    },
+    "24006486": {
+      "x": "rukarukacan"
+    },
+    "24021268": {
+      "x": "torotoro1120"
+    },
+    "24034063": {
+      "x": "0hvwc"
+    },
+    "24000243": {
+      "x": "ak_camera"
+    },
+    "24004118": {
+      "x": "mik___o_"
+    },
+    "24019184": {
+      "x": "yqmqdq_q"
+    },
+    "24023003": {
+      "x": "tokio0131",
+      "coser": true,
+      "note": "社团资料匹配 · 本届待核实",
+      "name": "千阳"
+    },
+    "24011921": {
+      "x": "nigellizhe"
+    },
+    "24011168": {
+      "x": "x_myuanya_x"
+    },
+    "24003314": {
+      "x": "muffin3cos"
+    },
+    "24013440": {
+      "x": "y_uma_cosplay"
+    },
+    "24026565": {
+      "x": "minoru_azusa429",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "{小鉛梓}小鉛|ω･)و ̑̑༉」@C109水曜日-西1 の30b"
+    },
+    "24023994": {
+      "x": "doseiphoto"
+    },
+    "24002491": {
+      "x": "rabi1046"
+    },
+    "24017460": {
+      "x": "coscos_xia"
+    },
+    "24020403": {
+      "x": "f1023348772"
+    },
+    "24035868": {
+      "x": "maria_e_cos"
+    },
+    "24003209": {
+      "x": "reo_cosplay",
+      "coser": true,
+      "name": "玲於 🍵"
+    },
+    "24016753": {
+      "x": "0612rime"
+    },
+    "24014784": {
+      "x": "haruka_myx",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "遥HARUKA"
+    },
+    "24031435": {
+      "x": "sbcb112829"
+    },
+    "24026585": {
+      "x": "_ne5ne_uni"
+    },
+    "24012110": {
+      "x": "sgk_max229"
+    },
+    "24015958": {
+      "x": "zenzai_atk"
+    },
+    "24004304": {
+      "x": "cos_peach_"
+    },
+    "24015290": {
+      "x": "sakanasan_5"
+    },
+    "24030498": {
+      "x": "nuenue249"
+    },
+    "24029998": {
+      "x": "nao_mitsu23"
+    },
+    "24017120": {
+      "x": "cindychi_88",
+      "coser": true,
+      "name": "Hatori Sama (紀奈奈）Cosplayer"
+    },
+    "24011875": {
+      "x": "arknkrknsd"
+    },
+    "24013071": {
+      "x": "eat_meat_neet"
+    },
+    "24019612": {
+      "x": "hyumanoid"
+    },
+    "24026760": {
+      "x": "titan_5030"
+    },
+    "24017296": {
+      "x": "kurumipan_tk"
+    },
+    "24034149": {
+      "x": "apu0u0"
+    },
+    "24014026": {
+      "x": "mst_128_"
+    },
+    "24015313": {
+      "x": "comonun"
+    },
+    "24000752": {
+      "x": "rk883300"
+    },
+    "24026863": {
+      "x": "kohanyan_03"
+    },
+    "24025680": {
+      "x": "pii_0202"
+    },
+    "24011343": {
+      "x": "suzukacos"
+    },
+    "24012888": {
+      "x": "tasuketetosaki"
+    },
+    "24026667": {
+      "x": "yuyu_cosp"
+    },
+    "24006099": {
+      "x": "cos_11ne",
+      "menuSources": [
+        "https://comicmarket-labo.com/promo/24006099/041c0a14-95f0-49e5-4456-08df44892beb.webp"
+      ]
+    },
+    "24022555": {
+      "x": "mapoyo_221",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "まーぽよ🍓C109② 西1の51a"
+    },
+    "24013126": {
+      "x": "nananeko32",
+      "coser": true,
+      "note": "社团资料匹配 · 本届待核实",
+      "name": "奈々…I˙꒳​˙)"
+    },
+    "24025260": {
+      "x": "_sakura_at"
+    },
+    "24022760": {
+      "x": "kei_akiba"
+    },
+    "24020774": {
+      "x": "mikuru_cos_"
+    },
+    "24008020": {
+      "x": "origamidat"
+    },
+    "24029109": {
+      "x": "kohaqun_"
+    },
+    "24015705": {
+      "x": "maoam_cs"
+    },
+    "24024903": {
+      "x": "hiracolada"
+    },
+    "24026277": {
+      "x": "emuadayo1"
+    },
+    "24000431": {
+      "x": "optiversehikari"
+    },
+    "24011447": {
+      "x": "acyamicyami"
+    },
+    "24012259": {
+      "x": "1106_shiratama",
+      "coser": true,
+      "name": "しらたまみくる🐈‍⬛"
+    },
+    "24021859": {
+      "x": "mei_hitsujino"
+    },
+    "24017540": {
+      "x": "bakxzrmlruqtrox"
+    },
+    "24035075": {
+      "x": "egadragunova703"
+    },
+    "24022887": {
+      "x": "nanacoslove"
+    },
+    "24013720": {
+      "x": "yuayua_yu02",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "ゆあゆ。"
+    },
+    "24027686": {
+      "x": "pokon_pokon_"
+    },
+    "24019629": {
+      "x": "kinop_gui"
+    },
+    "24023727": {
+      "x": "cosplay0929"
+    },
+    "24019941": {
+      "x": "yamiyamiluna7"
+    },
+    "24016694": {
+      "x": "c5_0_1_3_0"
+    },
+    "24026158": {
+      "x": "kombinichan"
+    },
+    "24014331": {
+      "x": "chihiro_changtw",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "CHIHIRO千尋(水)西は-12b"
+    },
+    "24012907": {
+      "x": "poopchaan"
+    },
+    "24018732": {
+      "x": "shino_tiw"
+    },
+    "24034606": {
+      "x": "kei_camekoguy"
+    },
+    "24017616": {
+      "x": "kkttnn28"
+    },
+    "24000473": {
+      "x": "ryoracos"
+    },
+    "24002427": {
+      "x": "monapi_0"
+    },
+    "24011917": {
+      "x": "kenosaka1977"
+    },
+    "24014344": {
+      "x": "ameno_cos"
+    },
+    "24007268": {
+      "x": "yukosama_"
+    },
+    "24002671": {
+      "x": "ice_cream_j",
+      "contributorChecked": true,
+      "coser": true,
+      "note": "已核对 C109 摊位",
+      "name": "あいす🍨C109 2日目(水)西は-18a"
+    },
+    "24007345": {
+      "x": "yuji_etoile"
+    },
+    "24026183": {
+      "x": "7fusi",
+      "contributorChecked": true,
+      "coser": true,
+      "note": "已核对 C109 摊位",
+      "name": "サルトリ C109 -kabaya- 12/30 西は20a"
+    },
+    "24020488": {
+      "x": "tsukadaayaka"
+    },
+    "24023355": {
+      "x": "hinamugi1119"
+    },
+    "24015658": {
+      "x": "amane_rumii"
+    },
+    "24017959": {
+      "x": "gira_giragira"
+    },
+    "24000800": {
+      "x": "unohana_8787"
+    },
+    "24003243": {
+      "x": "nextpys"
+    },
+    "24018768": {
+      "x": "hisuicosplay"
+    },
+    "24012624": {
+      "x": "kao_826826"
+    },
+    "24014694": {
+      "x": "yuyuyuyu_cos"
+    },
+    "24008656": {
+      "x": "arcaloid_nc"
+    },
+    "24016196": {
+      "x": "saku93"
+    },
+    "24016712": {
+      "x": "hakonyanya"
+    },
+    "24022093": {
+      "x": "yomicos0909"
+    },
+    "24032824": {
+      "x": "roikokrode212"
+    },
+    "24021435": {
+      "x": "muunya66"
+    },
+    "24003224": {
+      "x": "9_6ali"
+    },
+    "24024859": {
+      "x": "jiyunamai"
+    },
+    "24015712": {
+      "x": "takanashihanari",
+      "coser": true,
+      "note": "社团资料匹配 · 本届待核实",
+      "name": "はなり🌸"
+    },
+    "24015522": {
+      "x": "himeko074"
+    },
+    "24015720": {
+      "x": "tksww",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "新名つかさ🐈‍⬛🩵冬コミC109 ①12/29 東1ケ43a ②12/30 西1は33a"
+    },
+    "24021650": {
+      "x": "maruma_mikan"
+    },
+    "24010128": {
+      "x": "kuroki_karen"
+    },
+    "24029521": {
+      "x": "kagurayuriacos"
+    },
+    "24017928": {
+      "x": "gmx299"
+    },
+    "24008214": {
+      "x": "sayaaaa_owo",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "さや"
+    },
+    "24001747": {
+      "x": "iaintnguyen"
+    },
+    "24031424": {
+      "x": "0460u0"
+    },
+    "24015432": {
+      "x": "anpan_dorayaki",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "おちゃづけ👉 c109 2日目(水)西1は40a"
+    },
+    "24012339": {
+      "x": "gabrfemto"
+    },
+    "24007363": {
+      "x": "tamohideoo"
+    },
+    "24025718": {
+      "x": "bakuto7727"
+    },
+    "24035417": {
+      "x": "amagi_100"
+    },
+    "24012246": {
+      "x": "selbanny"
+    },
+    "24001266": {
+      "x": "05atan19"
+    },
+    "24019803": {
+      "x": "kur_o_lantern"
+    },
+    "24021247": {
+      "x": "catxiu233"
+    },
+    "24014681": {
+      "x": "bunnycos_"
+    },
+    "24034191": {
+      "x": "yanyan_cos"
+    },
+    "24031760": {
+      "x": "kaedeky"
+    },
+    "24018700": {
+      "x": "wan_wan__k"
+    },
+    "24016927": {
+      "x": "kobata_22"
+    },
+    "24024591": {
+      "x": "mizubeni142202"
+    },
+    "24024492": {
+      "x": "wakanameari"
+    },
+    "24019413": {
+      "x": "yutakomachi_ch",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "湯たこまち社長📷C109 火東 V-32b 水西 は-50a"
+    },
+    "24024126": {
+      "x": "tns828"
+    },
+    "24003365": {
+      "x": "noinoimn"
+    },
+    "24026343": {
+      "x": "dekobokogumi"
+    },
+    "24007960": {
+      "x": "aihanekyouka"
+    },
+    "24011248": {
+      "x": "yanagi_camera"
+    },
+    "24017912": {
+      "x": "gomamama0522"
+    },
+    "24023983": {
+      "x": "hagico8492"
+    },
+    "24033801": {
+      "x": "airu__cos44"
+    },
+    "24032836": {
+      "x": "nya_cos"
+    },
+    "24032236": {
+      "x": "nerosuuu888"
+    },
+    "24031988": {
+      "x": "ojya_ken"
+    },
+    "24003165": {
+      "x": "9wondams"
+    },
+    "24006619": {
+      "x": "cos_maro"
+    },
+    "24012414": {
+      "x": "asiyanorico"
+    },
+    "24005419": {
+      "x": "tokumori_umr"
+    },
+    "24032174": {
+      "x": "hoeko_516"
+    },
+    "24024090": {
+      "x": "shibou_to_tou__"
+    },
+    "24018405": {
+      "x": "looooove74"
+    },
+    "24022081": {
+      "x": "omochi_6v6_"
+    },
+    "24032991": {
+      "x": "dakkiyi"
+    },
+    "24021239": {
+      "x": "yz____kun"
+    },
+    "24016841": {
+      "x": "guten5713"
+    },
+    "24012466": {
+      "x": "hoshinaharu",
+      "coser": true,
+      "name": "星名はる ♡ アイロボ"
+    },
+    "24016807": {
+      "x": "kippu_cosplay"
+    },
+    "24015969": {
+      "x": "chisakitera22"
+    },
+    "24012432": {
+      "x": "slyblue_hobby"
+    },
+    "24027417": {
+      "x": "pendori2525",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "ぺんどり📷️フォトアス横浜12/11〜13 C1092日目西ひ12a"
+    },
+    "24007774": {
+      "x": "inchimyu",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "inchi🪻C109 二日目ひ12b"
+    },
+    "24019083": {
+      "x": "kirarinrin1011"
+    },
+    "24026545": {
+      "x": "suwae_c"
+    },
+    "24023885": {
+      "x": "anon_cos26"
+    },
+    "24003197": {
+      "x": "tokaku966"
+    },
+    "24007686": {
+      "x": "cos_kaede1024"
+    },
+    "24016515": {
+      "x": "maicos_1124"
+    },
+    "24010270": {
+      "x": "rukalee"
+    },
+    "24010761": {
+      "x": "rolan_ajo"
+    },
+    "24013110": {
+      "x": "cos_hinaa"
+    },
+    "24013284": {
+      "x": "yebis_aki"
+    },
+    "24034739": {
+      "x": "kurutenge"
+    },
+    "24012229": {
+      "x": "kamuialice"
+    },
+    "24016258": {
+      "x": "3rd_kafkaf"
+    },
+    "24018328": {
+      "x": "kimunii13"
+    },
+    "24035051": {
+      "x": "0__ymxx"
+    },
+    "24019985": {
+      "x": "momo01_photo"
+    },
+    "24024314": {
+      "x": "_ntm_chan_"
+    },
+    "24024270": {
+      "x": "mirukuti980"
+    },
+    "24024165": {
+      "x": "gugugu00123"
+    },
+    "24009945": {
+      "x": "nana_mathuoka4",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "松岡奈々 12/15 ドスケベチェキ会"
+    },
+    "24015863": {
+      "x": "miumiu66612"
+    },
+    "24013094": {
+      "x": "yamashiro_nene"
+    },
+    "24016481": {
+      "x": "catiescos",
+      "coser": true,
+      "name": "caties"
+    },
+    "24007054": {
+      "x": "r0r0133769"
+    },
+    "24002759": {
+      "x": "tadanoasahi"
+    },
+    "24018260": {
+      "x": "komasaki_mitoko"
+    },
+    "24023202": {
+      "x": "sharururu_sent"
+    },
+    "24015097": {
+      "x": "eimy99kirakira"
+    },
+    "24025337": {
+      "x": "flameworksinfo"
+    },
+    "24015132": {
+      "x": "nako_lovepani",
+      "coser": true,
+      "name": "七湖なこ【LOVE PANIC!】"
+    },
+    "24005608": {
+      "x": "delta_works_jp"
+    },
+    "24024836": {
+      "x": "rinoa_kanzaki",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "神崎りのあ💗🐰🌸【Rinoa】コミケ2日目【西1ひ31a】■コスホリ【K28】"
+    },
+    "24013464": {
+      "x": "muyu_no_suke"
+    },
+    "24015258": {
+      "x": "shino_type"
+    },
+    "24029415": {
+      "x": "imdsan"
+    },
+    "24015734": {
+      "x": "_non_nozomin_"
+    },
+    "24023278": {
+      "x": "_aoinatsuki"
+    },
+    "24017419": {
+      "x": "caferedbump2016"
+    },
+    "24018676": {
+      "x": "ayanopi_"
+    },
+    "24006709": {
+      "x": "gemmalouisejpn"
+    },
+    "24007803": {
+      "x": "moco__orange"
+    },
+    "24009370": {
+      "x": "01kae_____ede07"
+    },
+    "24002397": {
+      "x": "shochan0097"
+    },
+    "24022884": {
+      "x": "shiuk_03"
+    },
+    "24006090": {
+      "x": "yuzuno_rika",
+      "coser": true,
+      "name": "柚乃りか"
+    },
+    "24016242": {
+      "x": "chimurin333",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "千夢-chimu-"
+    },
+    "24025951": {
+      "x": "rise_66"
+    },
+    "24002193": {
+      "x": "ooo0914ooo"
+    },
+    "24001893": {
+      "x": "0630_miyu_"
+    },
+    "24030875": {
+      "x": "tukihara_lgk"
+    },
+    "24006320": {
+      "x": "ly_yj6"
+    },
+    "24033294": {
+      "x": "zi_09"
+    },
+    "24015092": {
+      "x": "ema_inori"
+    },
+    "24021843": {
+      "x": "raila_bluebare"
+    },
+    "24014756": {
+      "x": "kyomu_0523"
+    },
+    "24034295": {
+      "x": "875cos"
+    },
+    "24025638": {
+      "x": "ultrablooming",
+      "coser": true,
+      "name": "うるとらぶるーみんぐ！公式"
+    },
+    "24013946": {
+      "x": "mitanoe_tan",
+      "coser": true,
+      "name": "三田のえ"
+    },
+    "24010435": {
+      "x": "t_miya59525"
+    },
+    "24035523": {
+      "x": "inuyama__pome"
+    },
+    "24016889": {
+      "x": "miuuu1216"
+    },
+    "24024154": {
+      "x": "ayako_dan_",
+      "coser": true,
+      "note": "社团资料匹配 · 本届待核实",
+      "name": "壇 あやこ"
+    },
+    "24008428": {
+      "x": "y_k_r_yoru"
+    },
+    "24020349": {
+      "x": "amaharei"
+    },
+    "24013294": {
+      "x": "_nachika"
+    },
+    "24016095": {
+      "x": "mogamiyuni"
+    },
+    "24017675": {
+      "x": "erimihane"
+    },
+    "24020017": {
+      "x": "aimienm_"
+    },
+    "24025147": {
+      "x": "capsicum_rom",
+      "contributorChecked": true
+    },
+    "24017752": {
+      "x": "kusu_popura"
+    },
+    "24031825": {
+      "x": "tapiko3",
+      "contributorChecked": true
+    },
+    "24002171": {
+      "x": "hirophotolife"
+    },
+    "24014017": {
+      "x": "hkbb_gurabia"
+    },
+    "24025963": {
+      "x": "____hitoyo____"
+    },
+    "24033500": {
+      "x": "suuuukim"
+    },
+    "24011446": {
+      "x": "rui_cos_l"
+    },
+    "24013496": {
+      "x": "maoha_0x0"
+    },
+    "24019170": {
+      "x": "myk_3a",
+      "contributorChecked": true
+    },
+    "24012946": {
+      "x": "minamiairi_cos",
+      "contributorChecked": true
+    },
+    "24025829": {
+      "x": "koumedaisuuuki"
+    },
+    "24027813": {
+      "x": "naoiinari"
+    },
+    "24016147": {
+      "x": "sakusan3939"
+    },
+    "24020877": {
+      "x": "haru__2608"
+    },
+    "24016051": {
+      "x": "373_cos"
+    },
+    "24003027": {
+      "x": "hoshino_kanade_"
+    },
+    "24031445": {
+      "x": "alice_mocoo"
+    },
+    "24024406": {
+      "x": "skayaa2"
+    },
+    "24035158": {
+      "x": "akira_motimaru"
+    },
+    "24034827": {
+      "x": "syou_syumiaka"
+    },
+    "24021617": {
+      "x": "kenkenpautauko"
+    },
+    "24006803": {
+      "x": "mionight0321",
+      "coser": true,
+      "name": "Mion🌙.*"
+    },
+    "24028325": {
+      "x": "kc_2_cos"
+    },
+    "24027395": {
+      "x": "kockachm",
+      "coser": true,
+      "note": "社团资料匹配 · 本届待核实",
+      "name": "こしゅか 12/30C109"
+    },
+    "24011693": {
+      "x": "otaku_ruis"
+    },
+    "24020630": {
+      "x": "kururikururu",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "枢木くるり🫧C109 2日目 西1ふ-17b"
+    },
+    "24033024": {
+      "x": "minemeroxx"
+    },
+    "24014122": {
+      "x": "kupoooooooo"
+    },
+    "24015600": {
+      "x": "meidomusumemoe"
+    },
+    "24015120": {
+      "x": "nano_cats0923",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "雛なの🍣C109 2日目西1ふ20ab"
+    },
+    "24028438": {
+      "x": "pon7_star",
+      "coser": true,
+      "name": "神田舞華🐢⭐️"
+    },
+    "24007949": {
+      "x": "ohshicham"
+    },
+    "24013391": {
+      "x": "hiro_y_75"
+    },
+    "24017057": {
+      "x": "sara_cospure"
+    },
+    "24018022": {
+      "x": "_lilyur1"
+    },
+    "24031279": {
+      "x": "nightmea_cos"
+    },
+    "24022538": {
+      "x": "yurano_kimino"
+    },
+    "24015708": {
+      "x": "masuihono"
+    },
+    "24024311": {
+      "x": "ss_yuetsu"
+    },
+    "24024162": {
+      "x": "itoshiki_s"
+    },
+    "24029111": {
+      "x": "miiya_factory"
+    },
+    "24014112": {
+      "x": "oguazu_"
+    },
+    "24022070": {
+      "x": "vega_mao"
+    },
+    "24008405": {
+      "x": "srkrs_"
+    },
+    "24011548": {
+      "x": "missing_1313"
+    },
+    "24034683": {
+      "x": "natsukimisuzu"
+    },
+    "24010575": {
+      "x": "ice_ice_pink"
+    },
+    "24016833": {
+      "x": "koronsui"
+    },
+    "24019672": {
+      "x": "aiga_mizuki"
+    },
+    "24025822": {
+      "x": "hanakiminato",
+      "coser": true,
+      "name": "花木みなと"
+    },
+    "24030915": {
+      "x": "bokuno_purin",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "僕のプリン🍮 C109 1日目▶︎東V36a、2日目▶︎西ふ34ab、3日目▶︎コスプレ参加"
+    },
+    "24034684": {
+      "x": "_yurika_violin"
+    },
+    "24033719": {
+      "x": "m_sprin"
+    },
+    "24035159": {
+      "x": "miuuuuten"
+    },
+    "24030631": {
+      "x": "inuiyuinui"
+    },
+    "24025667": {
+      "x": "run_hasegawa_"
+    },
+    "24022253": {
+      "x": "kuzyo_miz91yuri"
+    },
+    "24011047": {
+      "x": "souaono",
+      "coser": true,
+      "name": "蒼乃爽"
+    },
+    "24006197": {
+      "x": "asuka20240102"
+    },
+    "24027376": {
+      "x": "icecream0813"
+    },
+    "24023838": {
+      "x": "ymnnkn_okura"
+    },
+    "24001745": {
+      "x": "lem_mel_"
+    },
+    "24022904": {
+      "x": "ainasi_usagi"
+    },
+    "24033014": {
+      "x": "aki_kyonyu",
+      "contributorChecked": true,
+      "coser": true,
+      "note": "已核对 C109 摊位",
+      "name": "華丸アキ 冬コミ水曜日 西 “ふ”42ab"
+    },
+    "24010010": {
+      "x": "chef_mitani"
+    },
+    "24027596": {
+      "x": "rinakusu0"
+    },
+    "24013665": {
+      "x": "_hy188"
+    },
+    "24001550": {
+      "x": "hiroki_shiozaki"
+    },
+    "24026470": {
+      "x": "g_ale_2000"
+    },
+    "24027192": {
+      "x": "ri_ma03"
+    },
+    "24020086": {
+      "x": "mura_teya",
+      "contributorChecked": true,
+      "coser": true,
+      "note": "已核对 C109 摊位",
+      "name": "かみてゃん。🍜🍥"
+    },
+    "24020050": {
+      "x": "nakaharachie"
+    },
+    "24004248": {
+      "x": "kujiracamera"
+    },
+    "24008440": {
+      "x": "ritsudayooon21",
+      "coser": true,
+      "name": "瀬戸りつコミケ写真集"
+    },
+    "24018518": {
+      "x": "maikagari_life"
+    },
+    "24031461": {
+      "x": "himawarip"
+    },
+    "24031206": {
+      "x": "arisa_otld"
+    },
+    "24001557": {
+      "x": "kagaku_m"
+    },
+    "24001704": {
+      "x": "mmm_mano_"
+    },
+    "24012030": {
+      "x": "mirin_ohanashi_",
+      "contributorChecked": true
+    },
+    "24019883": {
+      "x": "_muuu_ko_"
+    },
+    "24002055": {
+      "x": "photoanzu329"
+    },
+    "24002721": {
+      "x": "yukimurayy2",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "雪村ユノ"
+    },
+    "24015032": {
+      "x": "unrealiastudio",
+      "contributorChecked": true,
+      "coser": true,
+      "note": "已核对 C109 摊位",
+      "name": "UNREALIAアンリアリア"
+    },
+    "24024007": {
+      "x": "akilucky0617"
+    },
+    "24028646": {
+      "x": "wanwanchzzz"
+    },
+    "24003761": {
+      "x": "kirikirimai1120"
+    },
+    "24032531": {
+      "x": "shougun_nforce"
+    },
+    "24002462": {
+      "x": "kurotaituk_n",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "(直)"
+    },
+    "24009530": {
+      "x": "okasurf20"
+    },
+    "24005051": {
+      "x": "violette_eden"
+    },
+    "24001669": {
+      "x": "hplus_photo"
+    },
+    "24007650": {
+      "x": "yumiura0815"
+    },
+    "24016311": {
+      "x": "taro_kobayashi"
+    },
+    "24015068": {
+      "x": "tkm_smwr"
+    },
+    "24008950": {
+      "x": "orikasareiko",
+      "coser": true,
+      "name": "折笠麗子🐾 21日三軒茶屋ﾍﾌﾞﾝｽﾄﾞｱ/C107水曜西へ08b"
+    },
+    "24020122": {
+      "x": "maguros_camera"
+    },
+    "24009068": {
+      "x": "kwanon_jizho"
+    },
+    "24030257": {
+      "x": "poncha1230"
+    },
+    "24012136": {
+      "x": "navelfilm"
+    },
+    "24029515": {
+      "x": "uri_nashi"
+    },
+    "24001549": {
+      "x": "yo_da_ki_su_mi"
+    },
+    "24011943": {
+      "x": "lainjing0"
+    },
+    "24001946": {
+      "x": "ion_murakami"
+    },
+    "24009608": {
+      "x": "exchancos"
+    },
+    "24020060": {
+      "x": "zzz_nyan23"
+    },
+    "24005859": {
+      "x": "saku3239"
+    },
+    "24029821": {
+      "x": "arakawa9608"
+    },
+    "24007744": {
+      "x": "oligo_ride"
+    },
+    "24010475": {
+      "x": "tomitake_photo",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "㍿トミタケ㌠ 水曜日 西１ホール へ17b"
+    },
+    "24001988": {
+      "x": "wholeturkeyshot"
+    },
+    "24024428": {
+      "x": "yyy_hipogurifu",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "赤いよっしーくん🔴🦖C109２日目西地区へー19b(1ホール)"
+    },
+    "24013189": {
+      "x": "tochiken0223"
+    },
+    "24028107": {
+      "x": "mixmix_01"
+    },
+    "24020098": {
+      "x": "mani_pry"
+    },
+    "24030194": {
+      "x": "davinci_cre8"
+    },
+    "24012820": {
+      "x": "sheryl_noooome"
+    },
+    "24034639": {
+      "x": "chrono_nayuta"
+    },
+    "24016269": {
+      "x": "biore_7u17"
+    },
+    "24005132": {
+      "x": "nisyanka"
+    },
+    "24008905": {
+      "x": "miyabi_solo"
+    },
+    "24018117": {
+      "x": "twyuukitw"
+    },
+    "24022276": {
+      "x": "eyecujp"
+    },
+    "24032313": {
+      "x": "antinottoriman"
+    },
+    "24006062": {
+      "x": "kounogata_photo"
+    },
+    "24015875": {
+      "x": "ra1ch4"
+    },
+    "24024255": {
+      "x": "lzhkig"
+    },
+    "24002602": {
+      "x": "mono_024"
+    },
+    "24029833": {
+      "x": "picmiri"
+    },
+    "24010817": {
+      "x": "hitsuji58"
+    },
+    "24007601": {
+      "x": "ponkichi52u"
+    },
+    "24014176": {
+      "x": "yuugensya_cos"
+    },
+    "24023665": {
+      "x": "kyane_pg"
+    },
+    "24013655": {
+      "x": "shiroephoto1"
+    },
+    "24013729": {
+      "x": "akasora0208"
+    },
+    "24030332": {
+      "x": "sin_photo_jp",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "sin★冬コミ30日 西1ホール へ34b★闇の王2027★アコスタ・コセット公式カメラマン"
+    },
+    "24015760": {
+      "x": "203mmh"
+    },
+    "24013827": {
+      "x": "iru_photo"
+    },
+    "24026043": {
+      "x": "sugasugamomiage"
+    },
+    "24032929": {
+      "x": "nase915xx"
+    },
+    "24021387": {
+      "x": "tikaya1909",
+      "coser": true,
+      "note": "社团资料匹配 · 本届待核实",
+      "name": "ちか屋@コスホリック４５　9/27B04"
+    },
+    "24019250": {
+      "x": "a9t123",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "A9T@C109 2日目 西1 へ 38a"
+    },
+    "24032692": {
+      "x": "ryanjohn_jp_ph"
+    },
+    "24014832": {
+      "x": "8after7korobi"
+    },
+    "24004106": {
+      "x": "tep_apo"
+    },
+    "24006474": {
+      "x": "mf_camera"
+    },
+    "24011902": {
+      "x": "guruzixo_camera"
+    },
+    "24026786": {
+      "x": "izumootonasi"
+    },
+    "24016032": {
+      "x": "oniasari01",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "鬼あさり@C109 西へ42a"
+    },
+    "24006011": {
+      "x": "98tml"
+    },
+    "24024237": {
+      "x": "sigurs713"
+    },
+    "24020384": {
+      "x": "bondori296"
+    },
+    "24011463": {
+      "x": "sumihiraeos"
+    },
+    "24013697": {
+      "x": "buaisu_twit"
+    },
+    "24015016": {
+      "x": "ketaro_ovn"
+    },
+    "24017722": {
+      "x": "pictlabo"
+    },
+    "24000183": {
+      "x": "kachasan_camera"
+    },
+    "24021791": {
+      "x": "re_lenz_studio"
+    },
+    "24017878": {
+      "x": "photooru"
+    },
+    "24007676": {
+      "x": "nari_pic"
+    },
+    "24025643": {
+      "x": "miomayocom"
+    },
+    "24025128": {
+      "x": "misa_otomedayo"
+    },
+    "24014423": {
+      "x": "hanaken_jp"
+    },
+    "24034497": {
+      "x": "lynx_15"
+    },
+    "24026017": {
+      "x": "nyu_ma_69"
+    },
+    "24015746": {
+      "x": "barbossa_828"
+    },
+    "24034129": {
+      "x": "adomin123456"
+    },
+    "24007868": {
+      "x": "donnholy"
+    },
+    "24010175": {
+      "x": "lafratelier"
+    },
+    "24020013": {
+      "x": "kansai5663kun"
+    },
+    "24025554": {
+      "x": "10chi0t0me"
+    },
+    "24009054": {
+      "x": "wintercosone"
+    },
+    "24000401": {
+      "x": "saitaniyaume00",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "武器工房うめ・２日目・西ほ05b"
+    },
+    "24009603": {
+      "x": "yu_konoe"
+    },
+    "24014823": {
+      "x": "brafuma"
+    },
+    "24015664": {
+      "x": "alice_cage"
+    },
+    "24022473": {
+      "x": "aoyama_shoukan"
+    },
+    "24013336": {
+      "x": "kuroda_3939"
+    },
+    "24018353": {
+      "x": "_s154"
+    },
+    "24009509": {
+      "x": "aosaba_kg"
+    },
+    "24007445": {
+      "x": "syumup"
+    },
+    "24003796": {
+      "x": "saino_kig"
+    },
+    "24010832": {
+      "x": "tokoko"
+    },
+    "24014218": {
+      "x": "tomoya_yue"
+    },
+    "24029594": {
+      "x": "risa_kig"
+    },
+    "24013772": {
+      "x": "acns_kig"
+    },
+    "24029946": {
+      "x": "kirimura_key"
+    },
+    "24006628": {
+      "x": "chin10okp_photo"
+    },
+    "24010524": {
+      "x": "catyray8113"
+    },
+    "24028532": {
+      "x": "orange_yoghurt_"
+    },
+    "24013842": {
+      "x": "matsu_kig",
+      "coser": true,
+      "note": "社团资料匹配 · 本届待核实",
+      "name": "matsu(まっつー)"
+    },
+    "24029802": {
+      "x": "sizuku_kig"
+    },
+    "24032850": {
+      "x": "momochi373"
+    },
+    "24033883": {
+      "x": "rdh27785"
+    },
+    "24008908": {
+      "x": "goroubee1"
+    },
+    "24017604": {
+      "x": "kitagariman"
+    },
+    "24012211": {
+      "x": "tesuri_pandemic"
+    },
+    "24009643": {
+      "x": "funyo"
+    },
+    "24014475": {
+      "x": "nrfke"
+    },
+    "24018925": {
+      "x": "pokenagi_san"
+    },
+    "24001070": {
+      "x": "alice_cos_group",
+      "coser": true,
+      "note": "社团资料匹配 · 本届待核实",
+      "name": "爱丽丝伪娘团"
+    },
+    "24035975": {
+      "x": "manchanh_h"
+    },
+    "24024495": {
+      "x": "hoshinotakayuki"
+    },
+    "24018388": {
+      "x": "h4isu1"
+    },
+    "24004672": {
+      "x": "amagi_cos"
+    },
+    "24007104": {
+      "x": "kanaxpon"
+    },
+    "24026715": {
+      "x": "yum_1312"
+    },
+    "24010081": {
+      "x": "bunnyburrow"
+    },
+    "24022079": {
+      "x": "__kkr____",
+      "contributorChecked": true,
+      "coser": true,
+      "note": "合摊成员 拍羽想 · 已核对 C109 摊位",
+      "name": "拍羽想🌟NORÉVE"
+    },
+    "24025373": {
+      "x": "omoti_220"
+    },
+    "24022449": {
+      "x": "uta_photos33",
+      "coser": true,
+      "name": "佐々木詩🌱"
+    },
+    "24030858": {
+      "x": "azurefox13"
+    },
+    "24003977": {
+      "x": "hata_beats999"
+    },
+    "24008236": {
+      "x": "matsuf888"
+    },
+    "24013289": {
+      "x": "yasuojipis"
+    },
+    "24002913": {
+      "x": "rei_shimizu_"
+    },
+    "24003861": {
+      "x": "wanko_clothes"
+    },
+    "24021709": {
+      "x": "bob_dou_megane"
+    },
+    "24015108": {
+      "x": "kuraphoto1"
+    },
+    "24016534": {
+      "x": "ken_oshigoto"
+    },
+    "24017615": {
+      "x": "hagudayo"
+    },
+    "24010612": {
+      "x": "kkr_s_k"
+    },
+    "24006630": {
+      "x": "ranajapo"
+    },
+    "24019685": {
+      "x": "meglip813"
+    },
+    "24012629": {
+      "x": "uniharu0626"
+    },
+    "24013957": {
+      "x": "riotarou12"
+    },
+    "24002992": {
+      "x": "miku___sakura"
+    },
+    "24020169": {
+      "x": "7873rd"
+    },
+    "24011914": {
+      "x": "monamonamonami",
+      "coser": true,
+      "name": "藤嶋もなみ🐰🍅ミス週刊実話WJガールズ💖5代目グランプリ✨🥇🏆✨"
+    },
+    "24026389": {
+      "x": "takahiro_ch"
+    },
+    "24001700": {
+      "x": "tori_mnbdesign"
+    },
+    "24000420": {
+      "x": "inuwakaitai"
+    },
+    "24016093": {
+      "x": "eriza_freya",
+      "coser": true,
+      "name": "Ella Freya エラ・フレイヤ"
+    },
+    "24028084": {
+      "x": "konyagyamada"
+    },
+    "24021142": {
+      "x": "nekoze__tt",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "ねこぜ"
+    },
+    "24028356": {
+      "x": "moka_chan46",
+      "contributorChecked": true,
+      "coser": true,
+      "note": "已核对 C109 摊位",
+      "name": "モカ@c109 2日目 西1ほ42a"
+    },
+    "24005457": {
+      "x": "inu_cats0123"
+    },
+    "24024978": {
+      "x": "nagai_mayo"
+    },
+    "24018765": {
+      "x": "akbopticslab"
+    },
+    "24027141": {
+      "x": "ryu_madeinjapan"
+    },
+    "24030540": {
+      "x": "ruchikolle"
+    },
+    "24012612": {
+      "x": "aromanaox",
+      "coser": true,
+      "name": "あおみやなお（蒼宮菜緒）🌿"
+    },
+    "24019809": {
+      "x": "dekoponp"
+    },
+    "24021176": {
+      "x": "osakana_sinsen"
+    },
+    "24018981": {
+      "x": "risa_mitsui",
+      "contributorChecked": true,
+      "coser": true,
+      "note": "合摊成员 三井里彩 · 已核对 C109 摊位",
+      "name": "三井里彩🧚‍♀️🤍C109(水)西1ほ47a.b"
+    },
+    "24004522": {
+      "x": "mii_ice_love",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "おおえだ みい🐼🐾"
+    },
+    "24006607": {
+      "x": "amane1001_"
+    },
+    "24031949": {
+      "x": "lucaxxx666",
+      "coser": true,
+      "note": "社团资料匹配 · 本届待核实",
+      "name": "LUU（るっさん）11/20 CPEキャットファイト新木場1stリング"
+    },
+    "24017320": {
+      "x": "sasakura_an_"
+    },
+    "24013259": {
+      "x": "nnn_ttt44"
+    },
+    "24010959": {
+      "x": "kusomushi"
+    },
+    "24018774": {
+      "x": "cos__yu_"
+    },
+    "24018273": {
+      "x": "taishi__nw"
+    },
+    "24011051": {
+      "x": "tugu_kanden"
+    },
+    "24002652": {
+      "x": "328chiharun",
+      "coser": true,
+      "name": "三葉ちはる"
+    },
+    "24012196": {
+      "x": "ksmttn"
+    },
+    "24010652": {
+      "x": "killerclown525"
+    },
+    "24019065": {
+      "x": "444lll777",
+      "coser": true,
+      "note": "创作者资料匹配 · 本届待核实",
+      "name": "四一七　Shiina"
+    },
+    "24008786": {
+      "x": "cos_utan"
+    },
+    "24002500": {
+      "x": "earl_of_pumpkin"
+    },
+    "24020727": {
+      "x": "fleia0124"
+    },
+    "24012091": {
+      "x": "ko_no_e"
+    },
+    "24012189": {
+      "x": "nakan01998"
+    },
+    "24003184": {
+      "x": "kannagi_kazuna"
+    },
+    "24023946": {
+      "x": "tomotakaaiz",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "トモタカ@C109 12/30(水)西ま-08b"
+    },
+    "24020846": {
+      "x": "kompo4989"
+    },
+    "24026459": {
+      "x": "kariganei"
+    },
+    "24003156": {
+      "x": "meli65536",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "melilot/萩野メル@東7T18a東3ユ52b西1ま10a"
+    },
+    "24014074": {
+      "x": "yumeruuu"
+    },
+    "24008097": {
+      "x": "booksmayple"
+    },
+    "24011640": {
+      "x": "aidanoheya_info"
+    },
+    "24015554": {
+      "x": "cosplayerchika"
+    },
+    "24018084": {
+      "x": "nawo019"
+    },
+    "24013881": {
+      "x": "minagi_o0",
+      "coser": true,
+      "name": "心凪せあ"
+    },
+    "24008224": {
+      "x": "chirin_sakura"
+    },
+    "24019103": {
+      "x": "shiraitsubasa"
+    },
+    "24001931": {
+      "x": "shiroyume_10102"
+    },
+    "24007021": {
+      "x": "shiratama_mari"
+    },
+    "24030317": {
+      "x": "yam_tatsumiya"
+    },
+    "24018649": {
+      "x": "mymai_2525"
+    },
+    "24010625": {
+      "x": "kikka_san"
+    },
+    "24016040": {
+      "x": "26u12a"
+    },
+    "24023743": {
+      "x": "_ppp_rm_"
+    },
+    "24011453": {
+      "x": "maru_rinna",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "丸 凜凪🎀12/19 個撮"
+    },
+    "24035977": {
+      "x": "miu_hatsuyu"
+    },
+    "24025037": {
+      "x": "kanai_pgf"
+    },
+    "24023582": {
+      "x": "photoyaeko"
+    },
+    "24030712": {
+      "x": "nuko_mopu"
+    },
+    "24031950": {
+      "x": "getsumensha"
+    },
+    "24030087": {
+      "x": "senatenshi"
+    },
+    "24007239": {
+      "x": "photo94ra"
+    },
+    "24013075": {
+      "x": "kai300kg"
+    },
+    "24015125": {
+      "x": "mmkmm1005",
+      "coser": true,
+      "note": "社团资料匹配 · 本届待核实",
+      "name": "まきまき"
+    },
+    "24036092": {
+      "x": "zerogra6"
+    },
+    "24003061": {
+      "x": "coscamserra_r"
+    },
+    "24003079": {
+      "x": "sumire04dance"
+    },
+    "24020173": {
+      "x": "nana_kyogoku",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "京極なな🩵コミケ2日目 西1ま29a"
+    },
+    "24001250": {
+      "x": "nyarome_cos"
+    },
+    "24015182": {
+      "x": "aguri_nashi"
+    },
+    "24029457": {
+      "x": "raindrops0902"
+    },
+    "24002204": {
+      "x": "shigane"
+    },
+    "24028632": {
+      "x": "bloomers_tan"
+    },
+    "24031958": {
+      "x": "reki9185"
+    },
+    "24001075": {
+      "x": "thx_miyu"
+    },
+    "24002841": {
+      "x": "maruisakurako"
+    },
+    "24028065": {
+      "x": "coach_ya9259"
+    },
+    "24002189": {
+      "x": "hirophotolife"
+    },
+    "24003901": {
+      "x": "hoshino_ume_"
+    },
+    "24006763": {
+      "x": "shiroka_shiro__"
+    },
+    "24025595": {
+      "x": "ryotyler"
+    },
+    "24010825": {
+      "x": "ichichiha"
+    },
+    "24007333": {
+      "x": "mntknr"
+    },
+    "24006016": {
+      "x": "tkdn_828"
+    },
+    "24011859": {
+      "x": "913vag"
+    },
+    "24007303": {
+      "x": "komatukaren"
+    },
+    "24008140": {
+      "x": "shiori00624"
+    },
+    "24025933": {
+      "x": "ohshiri2ki"
+    },
+    "24019895": {
+      "x": "dokimarugoto"
+    },
+    "24028038": {
+      "x": "ruka_h"
+    },
+    "24018966": {
+      "x": "miinyan73",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "りお🤍🖤12/30*C109２日目 西ま-45a🐅"
+    },
+    "24014211": {
+      "x": "hdk124"
+    },
+    "24012106": {
+      "x": "totorogatonda"
+    },
+    "24009222": {
+      "x": "futidori_came"
+    },
+    "24034616": {
+      "x": "chiruchiruyuki2"
+    },
+    "24028766": {
+      "x": "ruinogami"
+    },
+    "24019404": {
+      "x": "kuroyuki0419",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "黒雪先輩@水曜　西1　ま50a"
+    },
+    "24030499": {
+      "x": "lemi_lil"
+    },
+    "24031686": {
+      "x": "amanesakurai11"
+    },
+    "24025503": {
+      "x": "yumeka_izumi"
+    },
+    "24004611": {
+      "x": "iseki_ami"
+    },
+    "24002136": {
+      "x": "aokun_cos"
+    },
+    "24024041": {
+      "x": "tomooaty"
+    },
+    "24023407": {
+      "x": "anniecos0323",
+      "contributorChecked": true,
+      "coser": true,
+      "note": "已核对 C109 摊位",
+      "name": "Annie Meow💞C109(水)西1み-01b"
+    },
+    "24025178": {
+      "x": "sori_tatsu_kabe"
+    },
+    "24008541": {
+      "x": "leoagogo"
+    },
+    "24036062": {
+      "x": "massig"
+    },
+    "24005782": {
+      "x": "faf_jou"
+    },
+    "24003220": {
+      "x": "kirarachandesu_",
+      "coser": true,
+      "note": "创作者资料匹配 · 本届待核实",
+      "name": "緑川 希星（みどりかわ きらら）⭐️"
+    },
+    "24026272": {
+      "x": "scariest_staff"
+    },
+    "24033639": {
+      "x": "nakapara888"
+    },
+    "24015979": {
+      "x": "toritori_miyabi"
+    },
+    "24003590": {
+      "x": "goodmakermoco"
+    },
+    "24023688": {
+      "x": "osa_gekka"
+    },
+    "24025755": {
+      "x": "guy_ferd"
+    },
+    "24028138": {
+      "x": "yukinozomi3"
+    },
+    "24023377": {
+      "x": "6tkcos"
+    },
+    "24020942": {
+      "x": "y01_xo7"
+    },
+    "24011954": {
+      "x": "ayanon_usami"
+    },
+    "24005250": {
+      "x": "amakura_suisui"
+    },
+    "24027487": {
+      "x": "kyoya_915"
+    },
+    "24029121": {
+      "x": "kanameai",
+      "coser": true,
+      "name": "要あい🐱🍈"
+    },
+    "24030996": {
+      "x": "ku0n_pu"
+    },
+    "24013955": {
+      "x": "yu_know_what",
+      "coser": true,
+      "note": "社团资料匹配 · 本届待核实",
+      "name": "ゆう🫧🪼"
+    },
+    "24017577": {
+      "x": "91422ssa",
+      "contributorChecked": true,
+      "coser": true,
+      "note": "合摊成员 てり · 已核对 C109 摊位",
+      "name": "てり@c109 ①南1I-42b,②西1み14ab"
+    },
+    "24022913": {
+      "x": "_isumin_",
+      "coser": true,
+      "note": "社团资料匹配 · 本届待核实",
+      "name": "佐倉いすみ🌸🍚"
+    },
+    "24014827": {
+      "x": "mimihiyo33",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "つきひのひよこ🌙🐣C109(水)西1み16a"
+    },
+    "24026462": {
+      "x": "ffascos"
+    },
+    "24004293": {
+      "x": "karana0711"
+    },
+    "24010539": {
+      "x": "inagoya333"
+    },
+    "24012312": {
+      "x": "nisizuku_hiyo"
+    },
+    "24014550": {
+      "x": "kitsui_xo"
+    },
+    "24027170": {
+      "x": "manatmnt",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "真奈"
+    },
+    "24032806": {
+      "x": "hattie_cos"
+    },
+    "24002683": {
+      "x": "_yuzuking_919"
+    },
+    "24022180": {
+      "x": "krar007"
+    },
+    "24015748": {
+      "x": "toitooi_12"
+    },
+    "24006556": {
+      "x": "miroooo_on"
+    },
+    "24009606": {
+      "x": "kyymonsterfc"
+    },
+    "24004308": {
+      "x": "hogechan7"
+    },
+    "24008888": {
+      "x": "fu_cosplay31"
+    },
+    "24007512": {
+      "x": "tinmomiyan"
+    },
+    "24034860": {
+      "x": "foxkirakira23"
+    },
+    "24012789": {
+      "x": "uniywp"
+    },
+    "24033576": {
+      "x": "hapinachan_cos"
+    },
+    "24035798": {
+      "x": "t_cos_214"
+    },
+    "24015563": {
+      "x": "nagisha___cos",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "なぎしゃ"
+    },
+    "24033387": {
+      "x": "kametarou__sann"
+    },
+    "24035055": {
+      "x": "tk_tamatsu"
+    },
+    "24002196": {
+      "x": "ca4i_phoenix"
+    },
+    "24007493": {
+      "x": "peko_ekubo"
+    },
+    "24021539": {
+      "x": "nyan01w",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "sumi🪼コミケ2日目西み29a"
+    },
+    "24031749": {
+      "x": "hazukki_cos"
+    },
+    "24011270": {
+      "x": "rukateya_cos"
+    },
+    "24009942": {
+      "x": "shachidu777"
+    },
+    "24001144": {
+      "x": "komame_lol"
+    },
+    "24010594": {
+      "x": "jelly_game00"
+    },
+    "24030221": {
+      "x": "inarichaan_"
+    },
+    "24030433": {
+      "x": "meruru_aoi",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "蒼井めるだ🫧C109 2日目西1み32b"
+    },
+    "24022572": {
+      "x": "yurikotiger",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "YURIKO TIGER🐯C109｜2日目西み33ab"
+    },
+    "24014063": {
+      "x": "e_h_true"
+    },
+    "24017711": {
+      "x": "jewelchange"
+    },
+    "24011383": {
+      "x": "aoyanagi_cos"
+    },
+    "24016903": {
+      "x": "hananosumika_",
+      "coser": true,
+      "name": "ハナノスミカ🎠カフェスタジオ"
+    },
+    "24030445": {
+      "x": "_hamutar_"
+    },
+    "24005683": {
+      "x": "suzu_____0003"
+    },
+    "24022224": {
+      "x": "muniura1121"
+    },
+    "24014553": {
+      "x": "sasha_chu_"
+    },
+    "24023282": {
+      "x": "miann___"
+    },
+    "24019195": {
+      "x": "haikarabitch"
+    },
+    "24028567": {
+      "x": "cococo_neko"
+    },
+    "24008891": {
+      "x": "minaseairi_cos"
+    },
+    "24018474": {
+      "x": "seppaku_gal"
+    },
+    "24011948": {
+      "x": "koa_kokoro"
+    },
+    "24007318": {
+      "x": "raraaaaa_pm"
+    },
+    "24013771": {
+      "x": "datenroa",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "堕天ろあ 冬コミ12/30 西1み42b"
+    },
+    "24014737": {
+      "x": "huyu_bomb",
+      "coser": true,
+      "name": "冬尻ぼむ@19日コスホリ撮影会"
+    },
+    "24015296": {
+      "x": "secretuoxou"
+    },
+    "24025792": {
+      "x": "1120mananan",
+      "contributorChecked": true,
+      "coser": true,
+      "note": "已核对 C109 摊位",
+      "name": "MANA:||12/30 C109西1み44a"
+    },
+    "24000436": {
+      "x": "rimachaaan"
+    },
+    "24002288": {
+      "x": "_vouyu_"
+    },
+    "24026893": {
+      "x": "taniegg"
+    },
+    "24006128": {
+      "x": "mina_pochico"
+    },
+    "24006328": {
+      "x": "hanon_inws"
+    },
+    "24022202": {
+      "x": "chika_minase"
+    },
+    "24008448": {
+      "x": "ia_inori"
+    },
+    "24017058": {
+      "x": "okadasaya1"
+    },
+    "24035066": {
+      "x": "kaorune"
+    },
+    "24013723": {
+      "x": "jill_mw"
+    },
+    "24000354": {
+      "x": "ely_eee"
+    },
+    "24036273": {
+      "x": "hinaki335",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "姫綺みみこ💫コミケ2日目/西1ホール/む01a"
+    },
+    "24006064": {
+      "x": "ygodm2"
+    },
+    "24003297": {
+      "x": "nimo_mizuumi"
+    },
+    "24007696": {
+      "x": "rinyanpassan",
+      "coser": true,
+      "name": "りなしぃ"
+    },
+    "24018105": {
+      "x": "natsumi0913"
+    },
+    "24019026": {
+      "x": "ptns_xxx",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "ぺてんし"
+    },
+    "24023093": {
+      "x": "yuadarake"
+    },
+    "24026995": {
+      "x": "tenma_kira",
+      "coser": true,
+      "name": "天魔きら໒꒱"
+    },
+    "24027684": {
+      "x": "amu_ueda"
+    },
+    "24027104": {
+      "x": "meleah_cos01",
+      "coser": true,
+      "name": "🍈メロン_レア🍈"
+    },
+    "24002950": {
+      "x": "kri_cos"
+    },
+    "24025352": {
+      "x": "ltl_ph_86"
+    },
+    "24029816": {
+      "x": "aoyamaroa"
+    },
+    "24004347": {
+      "x": "aka_purin_"
+    },
+    "24023136": {
+      "x": "momiji3_3"
+    },
+    "24031609": {
+      "x": "yukkuri0762"
+    },
+    "24003048": {
+      "x": "ruia7ig",
+      "contributorChecked": true,
+      "coser": true,
+      "note": "已核对 C109 摊位",
+      "name": "Rui@C109.12/30西む10abサークル。31日東コ12a売り子参加"
+    },
+    "24017751": {
+      "x": "shizuice"
+    },
+    "24007450": {
+      "x": "ena_2b"
+    },
+    "24030942": {
+      "x": "kuma_latex00"
+    },
+    "24017148": {
+      "x": "crossblack1027"
+    },
+    "24011797": {
+      "x": "poyodaifukuya"
+    },
+    "24033214": {
+      "x": "guilty_dolls"
+    },
+    "24017227": {
+      "x": "hikiniku0"
+    },
+    "24003199": {
+      "x": "aockyfromjapan"
+    },
+    "24018792": {
+      "x": "icenekopie8",
+      "contributorChecked": true,
+      "coser": true,
+      "note": "已核对 C109 摊位",
+      "name": "ねこやま様/ねこぱいちゃん/17チェキ会29撮影会30ｺﾐｹ西1む15b"
+    },
+    "24001836": {
+      "x": "yukisahara2"
+    },
+    "24026434": {
+      "x": "sae_keeeee"
+    },
+    "24028053": {
+      "x": "mayunekobaby"
+    },
+    "24019451": {
+      "x": "mcmc210107"
+    },
+    "24010767": {
+      "x": "serumin"
+    },
+    "24030139": {
+      "x": "xl03mu",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "卯兎‎‎‎"
+    },
+    "24030152": {
+      "x": "idol__1005"
+    },
+    "24028479": {
+      "x": "ketolu016",
+      "coser": true,
+      "note": "社团资料匹配 · 本届待核实",
+      "name": "けとる"
+    },
+    "24003031": {
+      "x": "mishirudo"
+    },
+    "24017847": {
+      "x": "yukiruna_hotaru"
+    },
+    "24023625": {
+      "x": "mmm_appleland",
+      "contributorChecked": true,
+      "coser": true,
+      "note": "已核对 C109 摊位",
+      "name": "ゆう∞ 2日目 西1む21a"
+    },
+    "24000267": {
+      "x": "86bam86",
+      "contributorChecked": true,
+      "coser": true,
+      "note": "已核对 C109 摊位",
+      "name": "ばむ🐹"
+    },
+    "24012578": {
+      "x": "kirakiradashi_"
+    },
+    "24010095": {
+      "x": "momoca_origin"
+    },
+    "24012418": {
+      "x": "lunaticmasq"
+    },
+    "24035990": {
+      "x": "mizuki0370"
+    },
+    "24018408": {
+      "x": "_mao_a"
+    },
+    "24001381": {
+      "x": "kujoamani"
+    },
+    "24004231": {
+      "x": "kururu_45",
+      "coser": true,
+      "name": "倉坂くるる🐥🌸"
+    },
+    "24034650": {
+      "x": "makiko_camera"
+    },
+    "24018125": {
+      "x": "yukaaaaa0"
+    },
+    "24006621": {
+      "x": "marie_0627"
+    },
+    "24018223": {
+      "x": "ichi_7cos"
+    },
+    "24033824": {
+      "x": "funwari_reina"
+    },
+    "24020613": {
+      "x": "mqh0re",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "まほれ🐰🎀2日目/西む29b"
+    },
+    "24016303": {
+      "x": "yuyuxcos"
+    },
+    "24010061": {
+      "x": "miriachan0_0"
+    },
+    "24022717": {
+      "x": "haruki_390"
+    },
+    "24023681": {
+      "x": "riariaria_cos"
+    },
+    "24018581": {
+      "x": "momo_hitomosi",
+      "contributorChecked": true,
+      "coser": true,
+      "note": "已核对 C109 摊位",
+      "name": "もしもしひともし C109(水) 西1 \"む\" 32b"
+    },
+    "24017548": {
+      "x": "kurahasi1"
+    },
+    "24007114": {
+      "x": "milkis_drop",
+      "contributorChecked": true,
+      "coser": true,
+      "note": "已核对 C109 摊位",
+      "name": "yutori🐹12/30(水)西1む33b"
+    },
+    "24033389": {
+      "x": "yellowgirl_ruon"
+    },
+    "24031719": {
+      "x": "araragi_sinobu_",
+      "coser": true,
+      "name": "やまらぎ @12/19 BARイベント"
+    },
+    "24019598": {
+      "x": "oosuyaaaoo"
+    },
+    "24016795": {
+      "x": "lv_moe"
+    },
+    "24016943": {
+      "x": "imada_hikari"
+    },
+    "24033473": {
+      "x": "iux_xuo"
+    },
+    "24034451": {
+      "x": "riikaringo"
+    },
+    "24003908": {
+      "x": "_104channn",
+      "coser": true,
+      "name": "天上てんこ໒꒱ ‧₊˚"
+    },
+    "24007822": {
+      "x": "_saezurukoneko_"
+    },
+    "24027286": {
+      "x": "pipipiyo_cos"
+    },
+    "24032879": {
+      "x": "aya_sagepink"
+    },
+    "24032999": {
+      "x": "ayaseako_cos"
+    },
+    "24002858": {
+      "x": "nikuyukina2"
+    },
+    "24031107": {
+      "x": "_mikufujisaki_"
+    },
+    "24030420": {
+      "x": "nomiya_an",
+      "coser": true,
+      "name": "野宮あん（のみやあん）"
+    },
+    "24023290": {
+      "x": "hnhn222r"
+    },
+    "24031942": {
+      "x": "green_eyes0330"
+    },
+    "24032391": {
+      "x": "_goigoi"
+    },
+    "24009095": {
+      "x": "osefly"
+    },
+    "24014589": {
+      "x": "mokumoku_free"
+    },
+    "24014746": {
+      "x": "nekonatsumaki"
+    },
+    "24015699": {
+      "x": "shikiii_vvv",
+      "coser": true,
+      "name": "し季"
+    },
+    "24009586": {
+      "x": "__htny__",
+      "coser": true,
+      "name": "はたのゆう(亜種)🎠"
+    },
+    "24013233": {
+      "x": "amnmiya4646"
+    },
+    "24024772": {
+      "x": "ame021010"
+    },
+    "24019216": {
+      "x": "nagumo_rui_"
+    },
+    "24018104": {
+      "x": "sui0925"
+    },
+    "24005202": {
+      "x": "kaori_gaia"
+    },
+    "24012284": {
+      "x": "mero_akibadh",
+      "contributorChecked": true,
+      "coser": true,
+      "note": "已核对 C109 摊位",
+      "name": "めろ໒꒱2日目西1む51a"
+    },
+    "24024779": {
+      "x": "rerochan_ura"
+    },
+    "24014340": {
+      "x": "tkk220"
+    },
+    "24003328": {
+      "x": "haseo0409",
+      "coser": true,
+      "note": "社团资料匹配 · 本届待核实",
+      "name": "HASEO HASEGAWA"
+    },
+    "24016405": {
+      "x": "idobataer"
+    },
+    "24035332": {
+      "x": "cosplay_rabbit2"
+    },
+    "24011380": {
+      "x": "hayasemiru",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "早瀬みる"
+    },
+    "24008602": {
+      "x": "nairuru"
+    },
+    "24003195": {
+      "x": "snhr_minami"
+    },
+    "24011748": {
+      "x": "seika_ruru"
+    },
+    "24008931": {
+      "x": "amemiyaluna"
+    },
+    "24013142": {
+      "x": "angelia_lapin"
+    },
+    "24024729": {
+      "x": "sirotama0907"
+    },
+    "24009820": {
+      "x": "tsunko_p",
+      "coser": true,
+      "note": "社团资料匹配 · 本届待核实",
+      "name": "つんこ🙏"
+    },
+    "24017914": {
+      "x": "narug0d",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "鳴上なごね💚冬コミ2日目西1\"め10b\""
+    },
+    "24012960": {
+      "x": "mizuyuno_"
+    },
+    "24036426": {
+      "x": "amichan_0907",
+      "coser": true,
+      "name": "南あみ"
+    },
+    "24036647": {
+      "x": "amichan_0907",
+      "coser": true,
+      "name": "南あみ"
+    },
+    "24002283": {
+      "x": "_taka_nene21"
+    },
+    "24019379": {
+      "x": "mitsuhashi_sab",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "三橋くん🍯c109西1め14ab"
+    },
+    "24012677": {
+      "x": "r_ap8_",
+      "coser": true,
+      "name": "あまつまりな▽Marina Amatsu"
+    },
+    "24036749": {
+      "x": "kokoro777pp",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "篠崎こころ"
+    },
+    "24036656": {
+      "x": "kokoro777pp",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "篠崎こころ"
+    },
+    "24036620": {
+      "x": "nao_takami1128",
+      "coser": true,
+      "name": "高見奈央"
+    },
+    "24036438": {
+      "x": "nao_takami1128",
+      "coser": true,
+      "name": "高見奈央"
+    },
+    "24030261": {
+      "x": "193ikkyu3",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "いくみ ▶︎ 12/30冬コミ西め18ab"
+    },
+    "24036383": {
+      "x": "sinonome_umi",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "東雲うみ"
+    },
+    "24036274": {
+      "x": "sinonome_umi",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "東雲うみ"
+    },
+    "24036731": {
+      "x": "enako_cos",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "えなこ"
+    },
+    "24036366": {
+      "x": "enako_cos",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "えなこ"
+    },
+    "24013226": {
+      "x": "chanbaekkailu1",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "yami"
+    },
+    "24002120": {
+      "x": "nekota_ashu"
+    },
+    "24009780": {
+      "x": "kasyou3roshieru",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "火将ロシエル"
+    },
+    "24015099": {
+      "x": "kuroha142",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "くろは"
+    },
+    "24016901": {
+      "x": "kaorokuri"
+    },
+    "24016446": {
+      "x": "saki_miyamoto",
+      "coser": true,
+      "name": "宮本彩希"
+    },
+    "24018144": {
+      "x": "rikomike"
+    },
+    "24001677": {
+      "x": "milkcrownkain"
+    },
+    "24002803": {
+      "x": "ico_999"
+    },
+    "24010860": {
+      "x": "ringo_mitsuki",
+      "contributorChecked": true
+    },
+    "24028212": {
+      "x": "ayari_oxo",
+      "contributorChecked": true
+    },
+    "24019588": {
+      "x": "toyosama0"
+    },
+    "24026853": {
+      "x": "aqua_cosplay"
+    },
+    "24006789": {
+      "x": "iorimoe_five",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "伊織もえ"
+    },
+    "24015617": {
+      "x": "sithle011"
+    },
+    "24008398": {
+      "x": "suzuran_ro"
+    },
+    "24030901": {
+      "x": "alice12190216"
+    },
+    "24010180": {
+      "x": "nagomitei_chu3"
+    },
+    "24008333": {
+      "x": "kikka_cos"
+    },
+    "24034805": {
+      "x": "shizuku_chun"
+    },
+    "24027283": {
+      "x": "miyu_lis"
+    },
+    "24000885": {
+      "x": "tennensui_cos"
+    },
+    "24035652": {
+      "x": "ayunochan_"
+    },
+    "24024663": {
+      "x": "xaiabp",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "月海つくね"
+    },
+    "24024754": {
+      "x": "shino_nome22"
+    },
+    "24015744": {
+      "x": "takomayuyi",
+      "coser": true,
+      "name": "菌烨tako"
+    },
+    "24007794": {
+      "x": "akagisou"
+    },
+    "24011413": {
+      "x": "himononeko"
+    },
+    "24022258": {
+      "x": "lovemomosweet",
+      "contributorChecked": true,
+      "coser": true,
+      "note": "已核对 C109 摊位",
+      "name": "モモMomo🪼C109水曜 西1 め-48ab"
+    },
+    "24030011": {
+      "x": "sayapeco38"
+    },
+    "24016984": {
+      "x": "kinoko_shion"
+    },
+    "24010970": {
+      "x": "etocha_cos"
+    },
+    "24001820": {
+      "x": "haneame_cos"
+    },
+    "24016156": {
+      "x": "sutanmijpn",
+      "coser": true,
+      "name": "スタンミじゃぱん"
+    },
+    "24012458": {
+      "x": "wiru_son"
+    },
+    "24010168": {
+      "x": "usagicos"
+    },
+    "24025255": {
+      "x": "sy1105pm"
+    },
+    "24010966": {
+      "x": "tsunapoe"
+    },
+    "24033582": {
+      "x": "manatsukin"
+    },
+    "24015640": {
+      "x": "sumire9144"
+    },
+    "24013627": {
+      "x": "megunozi"
+    },
+    "24006107": {
+      "x": "nmc008es"
+    },
+    "24016318": {
+      "x": "chamomile_chami",
+      "coser": true,
+      "name": "カモミール 🌼 Chamomile"
+    },
+    "24008444": {
+      "x": "emoco_asmr"
+    },
+    "24015008": {
+      "x": "neojapo_miruka"
+    },
+    "24012275": {
+      "x": "monhannoero"
+    },
+    "24031757": {
+      "x": "akase_official"
+    },
+    "24018131": {
+      "x": "__zzz___oo0"
+    },
+    "24014187": {
+      "x": "yamo8cos"
+    },
+    "24017364": {
+      "x": "nekoneko_003",
+      "contributorChecked": true,
+      "coser": true,
+      "note": "已核对 C109 摊位",
+      "name": "名前はまだない。🐾🛏️"
+    },
+    "24022984": {
+      "x": "alt_hagimiya",
+      "contributorChecked": true
+    },
+    "24010875": {
+      "x": "minase_fki",
+      "contributorChecked": true
+    },
+    "24020430": {
+      "x": "dxwmasa",
+      "contributorChecked": true
+    },
+    "24021862": {
+      "x": "gunsou33twi",
+      "contributorChecked": true
+    },
+    "24019827": {
+      "x": "1859ysmssstsp",
+      "contributorChecked": true
+    },
+    "24023947": {
+      "x": "yasohatikame",
+      "contributorChecked": true
+    },
+    "24000717": {
+      "x": "yukikawajuri"
+    },
+    "24007824": {
+      "x": "kujouitiso"
+    },
+    "24018298": {
+      "x": "_tsukishiros"
+    },
+    "24018626": {
+      "x": "ugurax"
+    },
+    "24008217": {
+      "x": "000marin"
+    },
+    "24007968": {
+      "x": "junorx125732"
+    },
+    "24020175": {
+      "x": "rockmarimarimo"
+    },
+    "24004506": {
+      "x": "natanakane"
+    },
+    "24012631": {
+      "x": "itokurosuke2"
+    },
+    "24000751": {
+      "x": "allitell"
+    },
+    "24018591": {
+      "x": "dagappa1625"
+    },
+    "24023773": {
+      "x": "sugarwhite1046"
+    },
+    "24014924": {
+      "x": "murariss"
+    },
+    "24019670": {
+      "x": "biri_ex"
+    },
+    "24017519": {
+      "x": "genjimaruuko"
+    },
+    "24030798": {
+      "x": "sohuzi"
+    },
+    "24027488": {
+      "x": "kibihimi"
+    },
+    "24021185": {
+      "x": "okitugu1101"
+    },
+    "24007638": {
+      "x": "tsukudasub"
+    },
+    "24007761": {
+      "x": "t_okada0430"
+    },
+    "24024298": {
+      "x": "yama_zakii"
+    },
+    "24034517": {
+      "x": "sudatimark2"
+    },
+    "24001140": {
+      "x": "taratine_831"
+    },
+    "24015605": {
+      "x": "ko_ru_ri"
+    },
+    "24016464": {
+      "x": "hidorimk2"
+    },
+    "24034571": {
+      "x": "astraiatypef"
+    },
+    "24024598": {
+      "x": "wankiiii_10"
+    },
+    "24009632": {
+      "x": "omizu1156811"
+    },
+    "24018165": {
+      "x": "zaltusou_uma"
+    },
+    "24019933": {
+      "x": "nidoto_milna9"
+    },
+    "24005412": {
+      "x": "yuuzutu"
+    },
+    "24028451": {
+      "x": "ak8531848"
+    },
+    "24011208": {
+      "x": "lilhachankaxaii"
+    },
+    "24007025": {
+      "x": "fujiya_ponisuke"
+    },
+    "24031768": {
+      "x": "punter_2110"
+    },
+    "24021551": {
+      "x": "cr_7fffd4"
+    },
+    "24031077": {
+      "x": "fructose_315"
+    },
+    "24005055": {
+      "x": "gasatsu5"
+    },
+    "24023636": {
+      "x": "miyasumika"
+    },
+    "24000870": {
+      "x": "rrr_ttm"
+    },
+    "24033006": {
+      "x": "chaco_pome"
+    },
+    "24000347": {
+      "x": "kacchan_dk_srtk"
+    },
+    "24006738": {
+      "x": "kitsuneme31"
+    },
+    "24000738": {
+      "x": "sky_wing12"
+    },
+    "24020936": {
+      "x": "sakuccccchi"
+    },
+    "24004145": {
+      "x": "momitai7"
+    },
+    "24009673": {
+      "x": "takapachi_com"
+    },
+    "24006041": {
+      "x": "judg_gyza_"
+    },
+    "24020054": {
+      "x": "yukinokitsune00"
+    },
+    "24002212": {
+      "x": "maru_0253"
+    },
+    "24007145": {
+      "x": "kfk_transform14"
+    },
+    "24012272": {
+      "x": "0325azusa"
+    },
+    "24011224": {
+      "x": "bkt4b"
+    },
+    "24033522": {
+      "x": "ri_cochet"
+    },
+    "24001360": {
+      "x": "sakenikomi"
+    },
+    "24030192": {
+      "x": "demai101914"
+    },
+    "24027484": {
+      "x": "misuta_kun"
+    },
+    "24029884": {
+      "x": "gamuteee_p"
+    },
+    "24018360": {
+      "x": "ka_ga_chi_"
+    },
+    "24031836": {
+      "x": "fuyukayui"
+    },
+    "24007410": {
+      "x": "bonziri_fk7"
+    },
+    "24000614": {
+      "x": "mmntmr_x"
+    },
+    "24021757": {
+      "x": "sui_sui0510"
+    },
+    "24000611": {
+      "x": "youmou_usagi"
+    },
+    "24029839": {
+      "x": "sui2komachi"
+    },
+    "24029596": {
+      "x": "hiroto_redstar"
+    },
+    "24029520": {
+      "x": "giisunggg"
+    },
+    "24020237": {
+      "x": "n5wwlyeocmzgvma"
+    },
+    "24031285": {
+      "x": "_otentosan"
+    },
+    "24020575": {
+      "x": "kodai2015"
+    },
+    "24012897": {
+      "x": "oekaki_main"
+    },
+    "24032535": {
+      "x": "r1kiminus"
+    },
+    "24004955": {
+      "x": "torittle"
+    },
+    "24024493": {
+      "x": "kid_yuuki_sato"
+    },
+    "24007488": {
+      "x": "mugi_grainp"
+    },
+    "24001584": {
+      "x": "koublue015"
+    },
+    "24025353": {
+      "x": "k_chan_suki0316"
+    },
+    "24010582": {
+      "x": "guwarezetsubou"
+    },
+    "24015701": {
+      "x": "hi_jyo_guchi"
+    },
+    "24002715": {
+      "x": "saimaji_ratpier"
+    },
+    "24008287": {
+      "x": "_spoiled_boy_2"
+    },
+    "24023924": {
+      "x": "star_kzer"
+    },
+    "24022332": {
+      "x": "kogasadayo"
+    },
+    "24005520": {
+      "x": "asahinata202307"
+    },
+    "24026137": {
+      "x": "shirokihana_da"
+    },
+    "24024501": {
+      "x": "kuwa0611"
+    },
+    "24009745": {
+      "x": "akamulti"
+    },
+    "24015869": {
+      "x": "tks_tcg"
+    },
+    "24001268": {
+      "x": "tobikoeteikouze"
+    },
+    "24020726": {
+      "x": "tsuzuranuki1117"
+    },
+    "24002105": {
+      "x": "mizuho_kuni"
+    },
+    "24006807": {
+      "x": "3hue"
+    },
+    "24027148": {
+      "x": "ksng_azurite"
+    },
+    "24029479": {
+      "x": "dein_1441"
+    },
+    "24015026": {
+      "x": "akasatadabi"
+    },
+    "24035439": {
+      "x": "alpacainthenk"
+    },
+    "24013688": {
+      "x": "nawo7070"
+    },
+    "24030269": {
+      "x": "hassi5101"
+    },
+    "24026008": {
+      "x": "fumitsuki_rinto"
+    },
+    "24017290": {
+      "x": "sakosako01"
+    },
+    "24034589": {
+      "x": "kijitoti_nv"
+    },
+    "24027122": {
+      "x": "raymay_kuroichi"
+    },
+    "24020340": {
+      "x": "setuboku"
+    },
+    "24001391": {
+      "x": "__ti22"
+    },
+    "24030178": {
+      "x": "kunugirih"
+    },
+    "24011314": {
+      "x": "serio_hmx13"
+    },
+    "24028636": {
+      "x": "nyan_nyee_uma"
+    },
+    "24000498": {
+      "x": "seizudekimu"
+    },
+    "24034904": {
+      "x": "zhuravlik_kc"
+    },
+    "24013675": {
+      "x": "sinonome_cafe"
+    },
+    "24021306": {
+      "x": "akadashicarp"
+    },
+    "24032026": {
+      "x": "te_2_0"
+    },
+    "24025878": {
+      "x": "paripari_salad"
+    },
+    "24002205": {
+      "x": "immortal_masu"
+    },
+    "24006347": {
+      "x": "cocothi_white"
+    },
+    "24033603": {
+      "x": "uid52496hm"
+    },
+    "24032622": {
+      "x": "shadowofhasami"
+    },
+    "24027791": {
+      "x": "calamity_sword"
+    },
+    "24009514": {
+      "x": "kazaharam"
+    },
+    "24004174": {
+      "x": "heating_shrinem"
+    },
+    "24004480": {
+      "x": "ne_huro"
+    },
+    "24020616": {
+      "x": "burinkui555"
+    },
+    "24001648": {
+      "x": "hermitcanie"
+    },
+    "24000826": {
+      "x": "akatsuki_umauma"
+    },
+    "24028302": {
+      "x": "north_penguinp"
+    },
+    "24004233": {
+      "x": "satake_hayato"
+    },
+    "24007691": {
+      "x": "engage08"
+    },
+    "24002241": {
+      "x": "ishiguronaoki"
+    },
+    "24030342": {
+      "x": "xchika62"
+    },
+    "24027130": {
+      "x": "seki_saima"
+    },
+    "24010534": {
+      "x": "higashinohoshi2"
+    },
+    "24005381": {
+      "x": "hoo441613952451"
+    },
+    "24026429": {
+      "x": "tmc_wug"
+    },
+    "24015375": {
+      "x": "whojammer"
+    },
+    "24030636": {
+      "x": "jiracchi"
+    },
+    "24033828": {
+      "x": "yanfei9831"
+    },
+    "24017909": {
+      "x": "ina_nsc40"
+    },
+    "24029673": {
+      "x": "prat_0096"
+    },
+    "24021556": {
+      "x": "ikaokura_umaaji"
+    },
+    "24029827": {
+      "x": "nejitomo_giro"
+    },
+    "24010600": {
+      "x": "watanabeayumi"
+    },
+    "24008067": {
+      "x": "toto433_gt"
+    },
+    "24018632": {
+      "x": "ahorn131"
+    },
+    "24036579": {
+      "x": "sirobontom"
+    },
+    "24005975": {
+      "x": "ygodm2"
+    },
+    "24027394": {
+      "x": "koko_benird"
+    },
+    "24029737": {
+      "x": "aj_hjkt"
+    },
+    "24030745": {
+      "x": "cosgome_san"
+    },
+    "24033566": {
+      "x": "sugar_aki_"
+    },
+    "24021219": {
+      "x": "reikun_voice"
+    },
+    "24007424": {
+      "x": "mizutade_neru"
+    },
+    "24025922": {
+      "x": "pumpkin_hkr"
+    },
+    "24027779": {
+      "x": "chirano_cosplay"
+    },
+    "24017334": {
+      "x": "aoao_hukin_cos"
+    },
+    "24010780": {
+      "x": "uoxou_166"
+    },
+    "24023687": {
+      "x": "hagico8492"
+    },
+    "24022957": {
+      "x": "shimamayu_2"
+    },
+    "24026916": {
+      "x": "otaku_life27"
+    },
+    "24013788": {
+      "x": "mh_nurumayu_yk"
+    },
+    "24016964": {
+      "x": "csk_35"
+    },
+    "24033193": {
+      "x": "pompomojisan"
+    },
+    "24031472": {
+      "x": "chan29_nyan"
+    },
+    "24032511": {
+      "x": "hakka_0820"
+    },
+    "24004477": {
+      "x": "chankoro_34"
+    },
+    "24031630": {
+      "x": "mikancos"
+    },
+    "24029862": {
+      "x": "remeixxx714"
+    },
+    "24008321": {
+      "x": "re2pi_cos"
+    },
+    "24027776": {
+      "x": "melo1224melo"
+    },
+    "24028715": {
+      "x": "mmmlll00n"
+    },
+    "24034200": {
+      "x": "hasewo8492"
+    },
+    "24000137": {
+      "x": "ichiha1104"
+    },
+    "24019171": {
+      "x": "s_osakeabitai"
+    },
+    "24015830": {
+      "x": "remika_t"
+    },
+    "24011303": {
+      "x": "irohautkt_cos"
+    },
+    "24017482": {
+      "x": "anmearz"
+    },
+    "24009108": {
+      "x": "nanamochichi"
+    },
+    "24017164": {
+      "x": "yomi_0831"
+    },
+    "24021252": {
+      "x": "chitamazon"
+    },
+    "24023065": {
+      "x": "umm_mlizzm"
+    },
+    "24000100": {
+      "x": "air_cos"
+    },
+    "24000916": {
+      "x": "mayo7900"
+    },
+    "24020514": {
+      "x": "karuta_iroha1"
+    },
+    "24022916": {
+      "x": "yukikaki_cos"
+    },
+    "24006277": {
+      "x": "mnt_cos"
+    },
+    "24009652": {
+      "x": "ice_0416"
+    },
+    "24029204": {
+      "x": "leeloonya"
+    },
+    "24004562": {
+      "x": "bluntcos"
+    },
+    "24000352": {
+      "x": "myk_3a",
+      "contributorChecked": true
+    }
+  }
+}
