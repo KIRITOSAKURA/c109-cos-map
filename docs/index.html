@@ -107,6 +107,13 @@ button,select,input{font:inherit;color:inherit;background:#252943;border:1px sol
 .role-ratio output{font-variant-numeric:tabular-nums;color:var(--ink)}
 @media(max-width:420px){#booth-sheet .quick-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 #cos-areas{margin:18px 0;scroll-margin-top:18px}
+.area-layout{display:grid;grid-template-columns:minmax(0,2fr) minmax(230px,1fr);align-items:start;gap:14px}
+.area-detail-stack{min-width:0;padding:12px;border:1px solid #b8c8db;border-radius:12px;background:#f7fafc}
+.area-detail-stack h3:first-child{margin-top:0}
+.area-marker{cursor:pointer;outline:none;pointer-events:all}
+.area-marker circle{fill:#edf5ff;fill-opacity:.30;stroke:#285f9a;stroke-width:4;vector-effect:non-scaling-stroke}
+.area-marker:is(:hover,:focus-visible) circle{fill:#c5e3ff;fill-opacity:.45;stroke:#123b70}
+@media(max-width:800px){.area-layout{grid-template-columns:minmax(0,1fr);gap:10px}}
 .area-picks,.area-toolbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .area-picks{margin:12px 0}.area-picks button[aria-pressed=true]{border-color:var(--mint);background:#234741;color:#eafff8}
 .area-picks button,.area-toolbar button{min-height:42px;font-size:.9rem}
@@ -1018,15 +1025,14 @@ body:not([data-field-view="lookup"]) #lookup,body[data-field-view="lookup"] main
 <h2 id="cos-areas-title">COS 摄影区地图</h2>
 <p class="muted">4 个会场内指定摄影区，另附场外防灾公园。时间为 JST，开放时间不代表 Coser 出场时间。</p>
 <div id="area-picks" class="area-picks" aria-label="选择摄影区"></div>
-<div class="area-frame">
+<div class="area-layout"><div><div class="area-frame">
 <div id="area-view" class="area-view" tabindex="0" role="region" aria-label="摄影区地图" aria-describedby="area-help"><div id="area-art"></div></div>
 <div class="area-toolbar" aria-label="地图缩放">
 <button id="area-minus" type="button" aria-label="缩小地图">−</button><output id="area-zoom">100%</output><button id="area-plus" type="button" aria-label="放大地图">+</button><button id="area-reset" type="button">复位</button>
 </div>
 </div>
-<p class="muted area-small" id="area-help">手机双指缩放，放大后单指拖动。电脑可用 +／− 或 Ctrl＋滚轮缩放，放大后拖动。</p>
-<div id="area-info" aria-live="polite"></div>
-<div id="area-cast"></div>
+<p class="muted area-small" id="area-help">点击官方图上的星标看详情。手机双指缩放、放大后单指拖动。电脑可用 +／− 或 Ctrl＋滚轮缩放。</p></div>
+<div class="area-detail-stack"><div id="area-info" aria-live="polite"></div><div id="area-cast"></div></div></div>
 </section>
 <section class="panel" id="person-index" aria-labelledby="profile-section-title">
 <h2 id="profile-section-title">Coser 资料</h2>
@@ -1682,7 +1688,7 @@ boothDialog.addEventListener("close",()=>{if(boothDialog.open)return;delete docu
 const initAreas=(()=>{
  const guide="https://comiket.co.jp/info-p/C109/images/C109CosAreaMap.png",pdf="https://comiket.co.jp/info-p/C109/images/C109Sight4Web.pdf",park="https://www.c-agent.net/bousai/";
  const defs={
-  all:{name:"会场总览",box:[0,0,1414,1000],hint:"黑星是官方标出的拍摄区。通过上方按钮直接看局部。防灾公园不在这张会场图上。"},
+  all:{name:"会场总览",box:[0,0,1414,1000],hint:"圈内黑星是官方标出的拍摄区。点击星标或上方按钮看局部。防灾公园不在这张会场图上。"},
   east8:{name:"东8馆（内＋外）",box:[119,488,515,351],where:"东展示栋 1F，东8馆馆内及室外。",hours:["10:30–16:30","10:30–16:30","10:30–16:00"]},
   east7:{name:"东7馆外",box:[3,609,520,316],where:"东7馆外天线场（東7外アンテナサイト），不在东7馆内。",hours:["13:00–16:00","13:00–16:00","13:00–16:00"]},
   roof:{name:"天台",box:[990,165,416,424],where:"4F 屋顶展示场，位于西3／4馆旁；不是西4馆内。",hours:["12:00–16:30","12:00–16:30","12:00–16:00"]},
@@ -1691,7 +1697,7 @@ const initAreas=(()=>{
  };
  const v=get("area-view"),art=get("area-art"),display=get("area-zoom"),plus=get("area-plus"),minus=get("area-minus");
  let key="all",z=1,x=0,y=0,bw=0,bh=0,prevVW=0,prevVH=0;
- const pts=new Map();
+ const pts=new Map();let markerTap=null;
  function draw(){
   const w=v.clientWidth,h=v.clientHeight;
   function clamp(p,size,shown){return size<shown?(shown-size)/2:Math.min(0,Math.max(shown-size,p))}
@@ -1735,6 +1741,17 @@ const initAreas=(()=>{
   const svg=svgNode("svg",{viewBox:d.box.join(" "),role:"img","aria-label":d.name+"地图"});
   const info=get("area-info");info.replaceChildren(el("h3",d.name));
   if(k==="park")parkSketch(svg);else{const i=poster();i.addEventListener("error",()=>{if(key===k)info.append(el("p","地图图片暂未载入，可点下方官方原图。","muted"))},{once:true});svg.append(i);}
+  if(k==="all"){
+   svg.setAttribute("role","group");
+   // Star centers measured on the organizer’s 1414×1000 art; not geographic coordinates.
+   for(const [id,cx,cy] of [["east8",298,687],["east7",158,868],["roof",1209,481],["garden",665,801]]){
+    const b=svgNode("g",{class:"area-marker",role:"button",tabindex:"0","aria-label":defs[id].name,"data-area-marker":id});
+    const tip=svgNode("title",{});tip.textContent=defs[id].name;
+    b.append(tip,svgNode("circle",{cx,cy,r:24}));
+    b.addEventListener("keydown",e=>{if(!["Enter"," "].includes(e.key))return;e.preventDefault();e.stopPropagation();select(id);get("area-picks").querySelector('[data-area="'+id+'"]')?.focus({preventScroll:true});});
+    svg.append(b);
+   }
+  }
   art.replaceChildren(svg);
   if(d.where)info.append(el("p",d.where,"muted"));
   if(d.hint)info.append(el("p",d.hint,"muted"));
@@ -1747,14 +1764,16 @@ const initAreas=(()=>{
  function center(points){
   const [a,b]=points;if(!b)return {x:a[0],y:a[1],d:0};return {x:(a[0]+b[0])/2,y:(a[1]+b[1])/2,d:Math.hypot(a[0]-b[0],a[1]-b[1])};
  }
- v.addEventListener("pointerdown",e=>{if(e.pointerType==="mouse"&&e.button!==0||pts.size>=2)return;pts.set(e.pointerId,[e.clientX,e.clientY]);v.setPointerCapture(e.pointerId);v.dataset.dragging=String(z>1)});
+ v.addEventListener("pointerdown",e=>{if(e.pointerType==="mouse"&&e.button!==0||pts.size>=2)return;const marker=e.target.closest?.("[data-area-marker]");markerTap=!pts.size&&marker?{id:e.pointerId,key:marker.getAttribute("data-area-marker"),x:e.clientX,y:e.clientY}:null;pts.set(e.pointerId,[e.clientX,e.clientY]);v.setPointerCapture(e.pointerId);v.dataset.dragging=String(z>1)});
  v.addEventListener("pointermove",e=>{
-  if(!pts.has(e.pointerId))return;const a=center([...pts.values()]);
+  if(!pts.has(e.pointerId))return;if(markerTap&&Math.hypot(e.clientX-markerTap.x,e.clientY-markerTap.y)>8)markerTap=null;const a=center([...pts.values()]);
   pts.set(e.pointerId,[e.clientX,e.clientY]);const b=center([...pts.values()]);const r=v.getBoundingClientRect();
   if(a.d>1&&b.d>1)scale(z*b.d/a.d,a.x-r.left,a.y-r.top,b.x-r.left,b.y-r.top);
   else if(pts.size===1&&z>1){x+=b.x-a.x;y+=b.y-a.y;draw();}
  });
- for(const t of ["pointerup","pointercancel","lostpointercapture"])v.addEventListener(t,e=>{pts.delete(e.pointerId);if(!pts.size)delete v.dataset.dragging;});
+ for(const t of ["pointerup","pointercancel","lostpointercapture"])v.addEventListener(t,e=>{const tap=markerTap;markerTap=null;pts.delete(e.pointerId);if(!pts.size)delete v.dataset.dragging;
+  if(t==="pointerup"&&tap?.id===e.pointerId&&Math.hypot(e.clientX-tap.x,e.clientY-tap.y)<=8&&document.elementFromPoint(e.clientX,e.clientY)?.closest("[data-area-marker]")?.getAttribute("data-area-marker")===tap.key)select(tap.key);
+ });
  v.addEventListener("wheel",e=>{if(!e.ctrlKey)return;e.preventDefault();const r=v.getBoundingClientRect();scale(z*Math.exp(-e.deltaY*.004),e.clientX-r.left,e.clientY-r.top);},{passive:false});
  const bump=k=>scale(z*k);
  plus.addEventListener("click",()=>bump(1.35));minus.addEventListener("click",()=>bump(1/1.35));get("area-reset").addEventListener("click",()=>layout(true));
