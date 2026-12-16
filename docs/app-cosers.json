@@ -2030,7 +2030,8 @@
       "xAccounts": [
         "https://x.com/neko_kha"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "followersX": 6792
     },
     {
       "name": "夢乃音すず",
@@ -2366,7 +2367,11 @@
       "xAccounts": [
         "https://x.com/nm__gs"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-d123f70afc8957de.webp",
+      "photoSource": "https://x.com/nm__gs/status/2132837621546287613",
+      "photoLabel": "本人公开 COS 照",
+      "followersX": 1588
     },
     {
       "name": "napi",
