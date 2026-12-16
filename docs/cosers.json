@@ -5307,6 +5307,38 @@
       "photoSource": "https://x.com/arisa_otld",
       "photoLabel": "X 头像",
       "followersX": 16715
+    },
+    {
+      "name": "菜柚",
+      "xAccounts": [
+        "https://x.com/n_ay_u"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24006118",
+        "circle:24006162"
+      ]
+    },
+    {
+      "name": "serika",
+      "xAccounts": [
+        "https://x.com/seritanyu"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24001435",
+        "circle:24001460"
+      ]
+    },
+    {
+      "name": "荏崎ろあ",
+      "xAccounts": [
+        "https://x.com/roa_ezaki"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24008848"
+      ]
     }
   ]
 }

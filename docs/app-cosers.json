@@ -6206,6 +6206,38 @@
       "photoSource": "https://x.com/arisa_otld",
       "photoLabel": "X 头像",
       "followersX": 16715
+    },
+    {
+      "name": "菜柚",
+      "xAccounts": [
+        "https://x.com/n_ay_u"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24006118",
+        "circle:24006162"
+      ]
+    },
+    {
+      "name": "serika",
+      "xAccounts": [
+        "https://x.com/seritanyu"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24001435",
+        "circle:24001460"
+      ]
+    },
+    {
+      "name": "荏崎ろあ",
+      "xAccounts": [
+        "https://x.com/roa_ezaki"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24008848"
+      ]
     }
   ],
   "eventsUpdated": "2026-12-16T05:47:17.834Z",
@@ -12665,8 +12697,8 @@
       "circleName": "nyny。",
       "xHandle": "n_ay_u",
       "xUrl": "https://x.com/n_ay_u",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24006162/",
       "hall": "w1",
       "booth": "西1 て02a"
@@ -15260,8 +15292,8 @@
       "circleName": "hd",
       "xHandle": "seritanyu",
       "xUrl": "https://x.com/seritanyu",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24001435/",
       "hall": "w1",
       "booth": "西1 ぬ04a"
@@ -27971,6 +28003,45 @@
       "source": "https://comicmarket-labo.com/c109/circle/24017364/",
       "hall": "w1",
       "booth": "西1 め73ab"
+    },
+    {
+      "id": "circle:24006118",
+      "date": "2026-12-29",
+      "boothCode": "は14b",
+      "circleName": "nyny。",
+      "xHandle": "n_ay_u",
+      "xUrl": "https://x.com/n_ay_u",
+      "source": "https://comicmarket-labo.com/c109/circle/24006118/",
+      "hall": "w1",
+      "booth": "西1 は14b",
+      "coserCandidate": true,
+      "accountStatus": "contributor_reviewed"
+    },
+    {
+      "id": "circle:24001460",
+      "date": "2026-12-31",
+      "boothCode": "P15b",
+      "circleName": "一日24時間",
+      "xHandle": "seritanyu",
+      "xUrl": "https://x.com/seritanyu",
+      "source": "https://comicmarket-labo.com/c109/circle/24001460/",
+      "hall": "e7",
+      "booth": "東7 P15b",
+      "coserCandidate": true,
+      "accountStatus": "contributor_reviewed"
+    },
+    {
+      "id": "circle:24008848",
+      "date": "2026-12-31",
+      "boothCode": "あ08ab",
+      "circleName": "ろあちすと",
+      "xHandle": "roa_ezaki",
+      "xUrl": "https://x.com/roa_ezaki",
+      "source": "https://comicmarket-labo.com/c109/circle/24008848/",
+      "hall": "w2",
+      "booth": "西2 あ08ab",
+      "coserCandidate": true,
+      "accountStatus": "contributor_reviewed"
     }
   ],
   "enterpriseGoods": [
