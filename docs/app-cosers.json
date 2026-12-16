@@ -6016,7 +6016,7 @@
       ]
     }
   ],
-  "eventsUpdated": "2026-12-16T01:04:59.456Z",
+  "eventsUpdated": "2026-12-16T02:19:36.165Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -27779,6 +27779,40 @@
       "source": "https://comicmarket-labo.com/c109/circle/24017364/",
       "hall": "w1",
       "booth": "西1 め73ab"
+    }
+  ],
+  "enterpriseGoods": [
+    {
+      "id": "perks-gryphline-arknights-c109-merch",
+      "brand": "GRYPHLINE · 明日方舟：终末地",
+      "hall": "west34",
+      "booth": "1151",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "state": "confirmed",
+      "notes": "Yostar 官方品书明确：上述《明日方舟》现场商品在 GRYPHLINE #1151 销售，不在 Yostar #1111 销售。",
+      "source": "https://plus.yostar.co.jp/goods_c109/",
+      "title": "《明日方舟》B2 挂画与亚克力板",
+      "type": "merchandise"
+    },
+    {
+      "id": "perks-yostar-c109-merch",
+      "brand": "Yostar",
+      "hall": "west3",
+      "booth": "1111",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "state": "confirmed",
+      "notes": "官方品书含图。本展台现场限定：泳装周边套装（4 款）、俾斯麦抱枕套。数量有限，售完为止；不把现场限定计入预约通販。",
+      "source": "https://plus.yostar.co.jp/goods_c109/",
+      "title": "Yostar C109 官方品书与现场限定商品",
+      "type": "merchandise"
     }
   ]
 }

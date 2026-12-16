@@ -56,3 +56,7 @@ const people = data.people.map(person => ({
 - `items[].name` 为原商品名，`priceJpy` 为整数；`priceType` 是 `fixed` 或 `from`。0 代表免费，`from` 在价格后显示“起”。`variants`、`quantityLimit` 和 `menu.notes` 按原图有据才给。
 - 只有 `menuSources`、没有 `menu` 的摊位只显示资料来源，不推断价格或到场。
 - `people[].photo` 仍是人物头像；标记“协作者存档”的是按同一 X 账号从公开分支补录的缩略图，不等同于原片。
+
+## 企业商品和品书（可选）
+
+`enterpriseGoods` 是可选数组，与同人摊位和 Coser 出场独立；旧版客户端可以忽略。字段包括 `id`、`title`、`type`（`merchandise`）、`brand`、`hall`、`booth`、`dates`、`state`、`notes`、`source`（官方商品页或品书）。按馆别＋摊号显示，不加入人物出场记录。
