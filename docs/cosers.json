@@ -5265,6 +5265,36 @@
       "circleBoothIds": [
         "circle:24027376"
       ]
+    },
+    {
+      "name": "お前さん",
+      "xAccounts": [
+        "https://x.com/rinakusu0"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24027596"
+      ]
+    },
+    {
+      "name": "りま",
+      "xAccounts": [
+        "https://x.com/ri_ma03"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24027192"
+      ]
+    },
+    {
+      "name": "宇城ありさ",
+      "xAccounts": [
+        "https://x.com/arisa_otld"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24031206"
+      ]
     }
   ]
 }

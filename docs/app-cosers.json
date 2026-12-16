@@ -6164,6 +6164,36 @@
       "circleBoothIds": [
         "circle:24027376"
       ]
+    },
+    {
+      "name": "お前さん",
+      "xAccounts": [
+        "https://x.com/rinakusu0"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24027596"
+      ]
+    },
+    {
+      "name": "りま",
+      "xAccounts": [
+        "https://x.com/ri_ma03"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24027192"
+      ]
+    },
+    {
+      "name": "宇城ありさ",
+      "xAccounts": [
+        "https://x.com/arisa_otld"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24031206"
+      ]
     }
   ],
   "eventsUpdated": "2026-12-16T05:47:17.834Z",
@@ -21177,8 +21207,8 @@
       "circleName": "お前さん製作所",
       "xHandle": "rinakusu0",
       "xUrl": "https://x.com/rinakusu0",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24027596/",
       "hall": "w1",
       "booth": "西1 ふ43b"
@@ -21229,8 +21259,8 @@
       "circleName": "りまじっく！！",
       "xHandle": "ri_ma03",
       "xUrl": "https://x.com/ri_ma03",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24027192/",
       "hall": "w1",
       "booth": "西1 ふ45b"
@@ -21320,8 +21350,8 @@
       "circleName": "142cmの憂鬱",
       "xHandle": "arisa_otld",
       "xUrl": "https://x.com/arisa_otld",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24031206/",
       "hall": "w1",
       "booth": "西1 ふ49b"
