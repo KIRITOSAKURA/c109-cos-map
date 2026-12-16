@@ -5360,7 +5360,10 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24008786"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-15d0278a242b2f47.webp",
+      "photoSource": "https://x.com/cos_utan",
+      "photoLabel": "X 头像"
     },
     {
       "name": "ふれいあ",
@@ -5383,7 +5386,10 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24007021"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-cc41ac526e11130c.webp",
+      "photoSource": "https://x.com/shiratama_mari",
+      "photoLabel": "X 头像"
     },
     {
       "name": "チェリ",
@@ -5392,7 +5398,11 @@
       ],
       "appearanceEventIds": [
         "072-project-cheri"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-d522f68937c7a9db.webp",
+      "photoSource": "https://x.com/cheri_424",
+      "photoLabel": "X 头像",
+      "followersX": 35573
     }
   ]
 }
