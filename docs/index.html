@@ -877,7 +877,7 @@ body:not([data-field-view="lookup"]) #lookup,body[data-field-view="lookup"] main
   <p class="c109-guide-first"><strong>第一次用：</strong>先选你要去的日期，再搜艺名或摊号。看到想拍的场次，展开详情点爱心。</p>
   <div class="c109-guide-steps">
    <section><h3>01 · 企业地图</h3><p>手机双指缩放、单指拖动；电脑可用滚轮，点「全馆」回到总览。点击展位看展商、Coser 和活动，想先看阵容，回「展台」把「企业排序」切到「Coser 人数」，按所选日期把已公布人选较多的展台排前；红色标 COS，紫色标活动，双色表示都有。</p><a href="#expo-map">打开企业地图</a></section>
-   <section><h3>02 · 同人摊位与品书</h3><p>到「查询」选日期，搜摊号、社团或作者。12/30 可直接看 DAY2 摊位图。详情有「摊位品书」时点开看原帖；只有新刊预告，不代表完整价目表。</p><a href="#circle-map">打开 DAY2 摊位图</a></section>
+   <section><h3>02 · 同人摊位与品书</h3><p>到「查询」选日期，搜摊号、社团或作者。12/29–31 都可以在全馆地图里按日期查摊。详情有「摊位品书」时点开看原帖；只有新刊预告，不代表完整价目表。</p><a href="#circle-map">打开全馆摊位地图</a></section>
    <section><h3>03 · 找 Coser</h3><p>可用艺名、罗马字或 X 用户名搜索，也可按日期、国籍或类型筛选。展开卡片看角色、出展与来源；「出展待确认」的人只显示在总名录。</p><a href="#person-index">打开 Coser 名录</a></section>
    <section><h3>04 · 收藏与排程</h3><p>整位 Coser 或展台的收藏，与「只收藏这一场」是分开的。到「收藏」按天看行程，可改自己的时间、加备注、删除或恢复；时间重叠会提示；有明确时间的场次也可以导出到手机日历。展台用星标，Coser 和单场用爱心。</p><a href="#favorites">打开我的收藏</a></section>
    <section><h3>05 · App 下载与版本更新</h3><p>首页点「App 下载」，可看更新历史和 1.9.0 的变动。Android 可从发布页取正式版，iOS 用 TestFlight。App 的「当前位置」、雷达和计步导航不在网页版内。</p><a href="https://github.com/Desgard/comike109-map/releases/tag/APP1.9.0" target="_blank" rel="noopener noreferrer">查看 App 1.9.0 更新说明</a></section>
@@ -899,7 +899,7 @@ body:not([data-field-view="lookup"]) #lookup,body[data-field-view="lookup"] main
 </script>
 <main><nav id="field-nav" class="field-nav" aria-label="主导航"><a href="#expo-map" data-field-link="map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15m6-12v15"/></svg><span>地图</span></a><a href="#lookup" data-field-link="lookup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></svg><span>摊位查询</span></a><a href="#browse" data-field-link="booths"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h18M5 9v11h14V9M3 9l2-5h14l2 5M9 20v-6h6v6"/></svg><span>展台</span></a><a href="#person-index" data-field-link="coser"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M4 21a8 8 0 0 1 16 0z"/></svg><span>Coser</span></a><a href="#favorites" data-field-link="saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 8.4c0-2.3-1.7-4-3.8-4-2 0-3.2 1.1-5 3.1-1.8-2-3-3.1-5-3.1-2.1 0-3.8 1.7-3.8 4 0 4 5.3 8.2 8.8 11.5 3.5-3.3 8.8-7.5 8.8-11.5z"/></svg><span>收藏</span></a></nav>
 <section id="lookup" class="panel" aria-label="摊位查询">
- <div class="lk-head"><h2 id="lk-title">摊位查询</h2><a href="#circle-pdf" data-field-link="map">DAY2 官方 PDF 底图备用</a><a id="lk-source" target="_blank" rel="noopener">官方手册 ↗</a></div>
+ <div class="lk-head"><h2 id="lk-title">12/29–31 · 全馆摊位地图</h2><a href="#circle-pdf" data-field-link="map">12/30 官方 PDF 备用底图</a><a id="lk-source" target="_blank" rel="noopener">官方手册 ↗</a></div>
  <div class="lk-tools lk-date">
   <button id="lk-29">12/29</button><button id="lk-30">12/30</button><button id="lk-31">12/31</button>
   <button id="lk-route">生成路线</button>
@@ -1005,7 +1005,7 @@ body:not([data-field-view="lookup"]) #lookup,body[data-field-view="lookup"] main
 <span id="search-status" class="search-sr" aria-live="polite"></span></div>
 <p class="searchPolicy">收录全体已核实的官方 COS 展台和公开摄影活动，不按固定关注名单筛选。合照指观众可以入镜，拍立得是现场即拍即印。围拍、舞台拍摄和预印照片不计入。未公布的资料单独标出。</p>
 
-<nav class="field-map-jumps" aria-label="地图分类"><a href="#expo-map" data-field-link="map" data-map-tab="expo">企业展台</a><a href="#cos-areas" data-field-link="map" data-map-tab="cos">COS 摄影区</a><a href="#circle-map" data-field-link="lookup" data-map-tab="circle">DAY2 同人摊位</a></nav><section class="panel map-panel" id="expo-map" aria-labelledby="expo-map-title">
+<nav class="field-map-jumps" aria-label="地图分类"><a href="#expo-map" data-field-link="map" data-map-tab="expo">企业展台</a><a href="#cos-areas" data-field-link="map" data-map-tab="cos">COS 摄影区</a><a href="#circle-map" data-field-link="lookup" data-map-tab="circle">同人摊位</a></nav><section class="panel map-panel" id="expo-map" aria-labelledby="expo-map-title">
 <header class="expo-head"><div><span class="expo-kicker">C109 / 企业展台 · 4F</span><h2 id="expo-map-title">企业展台地图</h2><p class="muted" id="map-status">按已核实的馆别与展台号显示；通道仅作示意。</p></div><a class="expo-atlas-link" href="#lookup" data-field-link="lookup">打开全馆摊位查询</a></header>
 <div class="expo-layout"><div id="official-positions"></div><aside class="expo-rail" aria-label="展台快览"><div class="expo-rail-title"><strong>展台快览</strong><small>角色・Coser・活动</small></div><section class="map-cards" id="map-cards" aria-label="展台 COS 快览"></section></aside></div><div class="links" id="map-links"></div><details id="map-index" open><summary>按馆浏览展台及公开拍摄区</summary><div class="map" id="map"></div></details>
 </section>
@@ -4168,7 +4168,6 @@ function fieldView(mode,{close=true,destination=location.hash}={}){
  document.body.dataset.fieldView=mode;
  if(mode==="lookup"){
   const target=c109ParseCircleHash(destination);
-  get("lk-title").textContent=target?"12/"+target[0]+" · 同人摊位地图":destination==="#circle-map"?"DAY2 · 12/30 同人摊位地图":"摊位查询";
   if(target)lookup.openCircle(...target);else if(destination==="#circle-map")lookup.day2();else lookup(true);
  }
  const mapMode=destination==="#cos-areas"?"cos":["#circle-map","#circle-pdf"].includes(destination)?"circle":"expo";document.body.dataset.mapView=mapMode;
