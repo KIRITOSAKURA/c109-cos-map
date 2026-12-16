@@ -6015,6 +6015,42 @@
       "circleBoothIds": [
         "circle:24014684"
       ]
+    },
+    {
+      "name": "瀬戸なちか",
+      "xAccounts": [
+        "https://x.com/_nachika"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24013294"
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/booth-media/67c956a7960ec326cde4f84fa1e49968",
+      "photoSource": "https://x.com/_nachika",
+      "photoLabel": "X 头像"
+    },
+    {
+      "name": "美南ナミ",
+      "xAccounts": [
+        "https://x.com/373_cos"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24016051"
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/booth-media/6e1c75bdffad31b758e1860a4c4af2f5",
+      "photoSource": "https://x.com/373_cos",
+      "photoLabel": "X 头像"
+    },
+    {
+      "name": "美波あいり",
+      "xAccounts": [
+        "https://x.com/minamiairi_cos"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24012946"
+      ]
     }
   ],
   "eventsUpdated": "2026-12-16T03:59:36.331Z",
@@ -20118,8 +20154,8 @@
       "circleName": "水色飲酒委員会",
       "xHandle": "_nachika",
       "xUrl": "https://x.com/_nachika",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24013294/",
       "hall": "w1",
       "booth": "西1 ふ01a"
@@ -20301,7 +20337,7 @@
       "xHandle": "minamiairi_cos",
       "xUrl": "https://x.com/minamiairi_cos",
       "accountStatus": "contributor_reviewed",
-      "coserCandidate": false,
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24012946/",
       "hall": "w1",
       "booth": "西1 ふ08b"
@@ -20365,8 +20401,8 @@
       "circleName": "アトリエナミナミ",
       "xHandle": "373_cos",
       "xUrl": "https://x.com/373_cos",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24016051/",
       "hall": "w1",
       "booth": "西1 ふ11a"

@@ -5116,6 +5116,42 @@
         "https://x.com/zinnno_enn"
       ],
       "appearanceEventIds": []
+    },
+    {
+      "name": "瀬戸なちか",
+      "xAccounts": [
+        "https://x.com/_nachika"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24013294"
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/booth-media/67c956a7960ec326cde4f84fa1e49968",
+      "photoSource": "https://x.com/_nachika",
+      "photoLabel": "X 头像"
+    },
+    {
+      "name": "美南ナミ",
+      "xAccounts": [
+        "https://x.com/373_cos"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24016051"
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/booth-media/6e1c75bdffad31b758e1860a4c4af2f5",
+      "photoSource": "https://x.com/373_cos",
+      "photoLabel": "X 头像"
+    },
+    {
+      "name": "美波あいり",
+      "xAccounts": [
+        "https://x.com/minamiairi_cos"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24012946"
+      ]
     }
   ]
 }
