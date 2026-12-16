@@ -6247,6 +6247,36 @@
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-34d364943f5526b0.webp",
       "photoSource": "https://x.com/Roa_Ezaki",
       "photoLabel": "X 头像"
+    },
+    {
+      "name": "桃田うた",
+      "xAccounts": [
+        "https://x.com/cos_utan"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24008786"
+      ]
+    },
+    {
+      "name": "ふれいあ",
+      "xAccounts": [
+        "https://x.com/fleia0124"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24020727"
+      ]
+    },
+    {
+      "name": "白珠まり",
+      "xAccounts": [
+        "https://x.com/shiratama_mari"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24007021"
+      ]
     }
   ],
   "eventsUpdated": "2026-12-16T05:47:17.834Z",
@@ -23769,8 +23799,8 @@
       "circleName": "桃田うた",
       "xHandle": "cos_utan",
       "xUrl": "https://x.com/cos_utan",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24008786/",
       "hall": "w1",
       "booth": "西1 ま03ab"
@@ -23795,8 +23825,8 @@
       "circleName": "ふれまに",
       "xHandle": "fleia0124",
       "xUrl": "https://x.com/fleia0124",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24020727/",
       "hall": "w1",
       "booth": "西1 ま05ab"
@@ -24016,8 +24046,8 @@
       "circleName": "白珠あんみつ。",
       "xHandle": "shiratama_mari",
       "xUrl": "https://x.com/shiratama_mari",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24007021/",
       "hall": "w1",
       "booth": "西1 ま16b"

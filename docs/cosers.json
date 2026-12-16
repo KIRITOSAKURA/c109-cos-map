@@ -5348,6 +5348,36 @@
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-34d364943f5526b0.webp",
       "photoSource": "https://x.com/Roa_Ezaki",
       "photoLabel": "X 头像"
+    },
+    {
+      "name": "桃田うた",
+      "xAccounts": [
+        "https://x.com/cos_utan"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24008786"
+      ]
+    },
+    {
+      "name": "ふれいあ",
+      "xAccounts": [
+        "https://x.com/fleia0124"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24020727"
+      ]
+    },
+    {
+      "name": "白珠まり",
+      "xAccounts": [
+        "https://x.com/shiratama_mari"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24007021"
+      ]
     }
   ]
 }
