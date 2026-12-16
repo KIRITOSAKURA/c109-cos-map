@@ -460,12 +460,17 @@
     },
     {
       "name": "山中おくら",
-      "xAccounts": [],
+      "xAccounts": [
+        "https://x.com/ymnnkn_okura"
+      ],
       "appearanceEventIds": [
         "miresi-c109-12"
       ],
       "photo": "https://pbs.twimg.com/profile_images/2130602417096208384/a50AAj2p_200x200.jpg",
-      "photoLabel": "山中おくら · 公开头像"
+      "photoLabel": "山中おくら · 公开头像",
+      "circleBoothIds": [
+        "circle:24023838"
+      ]
     },
     {
       "name": "山本栞",
