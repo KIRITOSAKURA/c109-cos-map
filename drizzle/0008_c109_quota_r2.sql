@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS c109_quota_r2 (
+ key INTEGER PRIMARY KEY CHECK(key=1),
+ attempt_ms INTEGER NOT NULL,
+ checked_ms INTEGER NOT NULL DEFAULT 0,
+ total_bytes INTEGER,
+ object_count INTEGER,
+ partial INTEGER NOT NULL DEFAULT 0
+);

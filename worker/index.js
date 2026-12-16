@@ -208,6 +208,21 @@ async function quotaR2Storage(bucket){
   return {bound:true,bytes,objects,partial:true};
  }catch{return {bound:true};}
 }
+// Retain one shared R2 storage snapshot; the lease bounds list requests across isolates.
+let quotaR2LastBucket=-1;
+async function quotaRefreshR2(env,now){
+ const slice=Math.floor(now/1800000);
+ if(quotaR2LastBucket===slice||!env.BUCKET||!env.DB)return;
+ quotaR2LastBucket=slice;
+ const cutoff=slice*1800000;
+ try{
+  const lease=await env.DB.prepare("INSERT INTO c109_quota_r2(key,attempt_ms) VALUES(1,?) ON CONFLICT(key) DO UPDATE SET attempt_ms=excluded.attempt_ms WHERE attempt_ms<? RETURNING attempt_ms").bind(now,cutoff).all();
+  if(!lease.results?.length)return;
+  const snapshot=await quotaR2Storage(env.BUCKET);
+  if(!Number.isSafeInteger(snapshot.bytes))return;
+  await env.DB.prepare("UPDATE c109_quota_r2 SET checked_ms=?,total_bytes=?,object_count=?,partial=? WHERE key=1 AND attempt_ms=?").bind(Date.now(),snapshot.bytes,snapshot.objects,Number(Boolean(snapshot.partial)),now).run();
+ }catch{/* A monitoring error must not interrupt the map. */}
+}
 async function quotaSnapshot(db,bucket){
  const r2=await quotaR2Storage(bucket);
 
@@ -578,6 +593,7 @@ async function handleRequest(request,env){
 export default {
  async fetch(request,env,ctx){
   const started=Date.now();
+  if(ctx?.waitUntil&&(request.method==="GET"||new URL(request.url).pathname==="/mcp"))ctx.waitUntil(quotaRefreshR2(env,started));
   if(!env.DB||!ctx?.waitUntil||Math.random()>=1/quotaSample)return handleRequest(request,env);
   const counter={reads:0,writes:0,incomplete:0,bytes:-1,r2a:0,r2b:0};
   const measuredEnv=Object.create(env);Object.defineProperty(measuredEnv,"DB",{value:quotaDb(env.DB,counter)});
