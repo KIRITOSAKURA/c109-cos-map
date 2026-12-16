@@ -116,7 +116,7 @@ function dayJst(){return new Date(Date.now()+32400000).toISOString().slice(0,10)
 function days(today,period){return Array.from({length:period},(_,i)=>new Date(Date.parse(today+"T00:00:00Z")-86400000*(period-1-i)).toISOString().slice(0,10));}
 const dateLabel=d=>d.slice(5).replace("-","/");
 function readTraffic(d,period){
- const today=d&&/^\d{4}-\d{2}-\d{2}$/.test(d.today)?d.today:dayJst(),range=days(today,period);
+ const today=d&&/^\d{4}-\d{2}-\d{2}$/.test(d.today)?d.today:dayJst(),range=days(today,period).filter(day=>day>="2026-12-16");
  const pv={},uv={},sections={},hour=Array(24).fill(0);
  for(const a of d?.views||[]){
    if(!range.includes(a.day))continue;
@@ -129,11 +129,11 @@ function readTraffic(d,period){
  return {today,range,pv,uv,ranks,hour,pvSum:Object.values(pv).reduce((a,b)=>a+b,0),sectionSum:ranks.reduce((a,b)=>a+b[1],0)};
 }
 function trend(range,pv,uv){
- const width=616,x=i=>42+i*(width-54)/Math.max(1,range.length-1),peak=Math.max(1,...range.map(k=>Math.max(pv[k]||0,uv[k]||0))),max=Math.ceil(peak/4)*4,y=v=>170-142*(v||0)/max;
+ const width=616,x=i=>range.length<=1?323:42+i*(width-54)/(range.length-1),peak=Math.max(1,...range.map(k=>Math.max(pv[k]||0,uv[k]||0))),max=Math.ceil(peak/4)*4,y=v=>170-142*(v||0)/max;
  const trace=src=>range.map((day,i)=>x(i).toFixed(2)+","+y(src[day]).toFixed(2)).join(" ");
  const grid=[0,1,2,3,4].map(i=>{const yy=y(max*i/4);return `<path d="M42 ${yy}H604" class="gridline"/><text x="34" y="${yy+4}" text-anchor="end">${fmt(max*i/4)}</text>`;}).join("");
- const labels=range.map((k,i)=>range.length<10||i%5===0||i===range.length-1?`<text x="${x(i)}" y="192" text-anchor="middle">${dateLabel(k)}</text>`:"").join("");
- const points=range.map((day,i)=>`<circle cx="${x(i)}" cy="${y(pv[day])}" r="3.5" fill="#6345aa"><title>${dateLabel(day)} · ${fmt(pv[day])} 浏览 / ${fmt(uv[day])} 估算访客</title></circle>`).join("");
+ const labels=range.map((k,i)=>range.length<10||i%5===0||i===range.length-1?`<text x="${x(i)}" y="192" text-anchor="${range.length<=1?"middle":i===range.length-1?"end":i===0?"start":"middle"}">${dateLabel(k)}</text>`:"").join("");
+ const points=range.map((day,i)=>`<circle cx="${x(i)}" cy="${y(uv[day])}" r="5.4" fill="none" stroke="#c0387a" stroke-width="1.8"/><circle cx="${x(i)}" cy="${y(pv[day])}" r="3.5" fill="#6345aa"><title>${dateLabel(day)} · ${fmt(pv[day])} 浏览 / ${fmt(uv[day])} 估算访客</title></circle>`).join("");
  const area=`${x(0)},170 ${trace(pv)} ${x(range.length-1)},170`;
  return `<svg viewBox="0 0 616 207" role="img" aria-label="每日浏览量和估算访客折线图"><defs><linearGradient id="wash" x2="0" y2="1"><stop stop-color="#ede4ff"/><stop offset="1" stop-color="#faf7ff"/></linearGradient></defs>${grid}<polygon points="${area}" fill="url(#wash)"/><polyline points="${trace(pv)}" fill="none" stroke="#6345aa" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/><polyline points="${trace(uv)}" fill="none" stroke="#c0387a" stroke-width="3" stroke-dasharray="6 5" stroke-linecap="round"/>${points}${labels}</svg>`;
 }
