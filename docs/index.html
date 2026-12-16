@@ -3807,7 +3807,8 @@ const lookup=(()=>{
  update.openCircle=(d,code)=>{
   const m=c109CircleCode.exec(code);if(!m)return false;
   day=d;rebuild();filter="all";ui("query").value=code;ui("search-scope").value="day";
-  const item=catalog.find(p=>p.booth.toLowerCase()===(m[1]+m[2]).toLowerCase());
+  const codeStem=m[1]+m[2], alternatives=catalog.filter(p=>p.booth.toLowerCase()===codeStem.toLowerCase());
+  const item=alternatives.find(p=>p.booth===codeStem)||(alternatives.length===1?alternatives[0]:null);
   if(!item){update();return false}
   const exact=item.circles.find(r=>r[0]===m[3]||r[0]==="ab"&&(m[3]==="a"||m[3]==="b"));
   focusSuffix=exact?.[0]||m[3]||"";
