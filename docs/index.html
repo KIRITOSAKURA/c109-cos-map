@@ -540,6 +540,9 @@ body:not([data-field-view="lookup"]) #lookup,body[data-field-view="lookup"] main
 .lk-cell rect{fill:#d9edff;stroke:#6796c3;stroke-width:.7}
 .lk-cell text{fill:#153c62;font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC","Noto Sans SC","Hiragino Sans","Yu Gothic",system-ui,sans-serif;font-weight:750}
 .lk-cell.saved rect{fill:#ffe0e9;stroke:#c43660}
+#lk-map .lk-cell.has-booth-presence:not(.saved):not(.picked) rect,#lk-map.overview .lk-cell.has-booth-presence:not(.saved):not(.picked) rect{stroke:#9c5c00;fill:#ffd974;stroke-width:1.5}
+.booth-presence{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px;margin:7px 0;padding:6px 9px;border:1px solid #dcaf5d;background:#fff8e7;color:#4f3203;border-radius:6px;font-size:.88rem}
+.booth-presence a{color:#235387;font-weight:600}
 .lk-cell.saved text{fill:#922042}
 .lk-cell:is(.picked,:focus,:hover) rect{fill:#185b98;stroke:#052a49;stroke-width:1.2}
 .lk-cell:is(.picked,:focus,:hover) text{fill:white}
@@ -2122,6 +2125,30 @@ function fallbackWebPortrait(x){
 function publishedPortrait(x){
  const override=newDirectoryPortrait(x);const pics=x.events.map(r=>portraitInfo(r.e)).filter(Boolean);const top=[override,...pics].find(p=>p&&/头像|avatar/i.test(p.label))||pics[0]||override;const backup=[...pics,override].find(p=>p&&p.url!==top?.url);return (top&&backup?{...top,backup:backup.url}:top)||(x.name==="しょこらさぶ"?{url:"https://peta.co.jp/wp-content/uploads/2023/09/%E3%81%97%E3%82%87%E3%81%93%E3%82%89%E3%83%AC%E3%82%BF%E3%83%83%E3%83%81%E6%B8%88%E3%81%BF%EF%BC%93-scaled-e1695818190121.jpeg",label:"しょこらさぶ · ぺた株式会社公开肖像",credit:"https://peta.co.jp/talent/chocolat/"}:x.name==="KITARO 绮太郎"?{url:"https://ppe.jp/wp-content/uploads/2024/12/kitaro.jpg",label:"KITARO 绮太郎 · PP EnterPrise 公开肖像",credit:"https://ppe.jp/talent/kitaro/"}:null)||fallbackWebPortrait(x);
 }
+
+function verifiedBoothPresence(e,day=""){
+ if(e?.hall!=="circle"||e.state!=="confirmed"||!e.booth||/作品寄售|仅委托/.test(e.character||"")||
+ !/^https:\/\/(?:x\.com\/[a-z0-9_]{1,15}\/status\/[0-9]{15,22}|(?:www\.)?instagram\.com\/(?:p|reel)\/[a-z0-9_-]+)\/?(?:\?[^#]*)?$/i.test(e.source||""))return [];
+ const labels=new Set();
+ for(const s of e.slots||[]){
+  const m=/^(29|30|31) ((?:[01]\d|2[0-3]):[0-5]\d)(?:-((?:[01]\d|2[0-3]):[0-5]\d))?$/.exec(s);
+  if(m&&(!day||day===m[1])&&e.dates.includes(m[1]))labels.add("12/"+m[1]+" "+m[2]+(m[3]?"–"+m[3]:" 起"));
+ }
+ for(const line of (e.notes||"").split("\n")){
+  const m=/^本人公开在摊时段：12\/(29|30|31) (上午|中午|下午|傍晚)(?: · (签售|签名|頒布))?。?$/.exec(line.trim());
+  if(m&&(!day||day===m[1])&&e.dates.includes(m[1]))labels.add("12/"+m[1]+" "+m[2]+(m[3]?" · "+m[3]:""));
+ }
+ if(e.id==="circle-sakuragun-d2"&&(!day||day==="30")&&e.dates.includes("30")&&e.source==="https://x.com/sakura_gunn/status/2132383588540940467"&&(e.notes||"").includes("本人公告下午在该合作摊位签名"))labels.add("12/30 下午 · 签售");
+ return [...labels];
+}
+function boothPresenceBadge(e,day){
+ const labels=verifiedBoothPresence(e,day);
+ if(!labels.length)return null;
+ const row=el("div",undefined,"booth-presence");
+ row.append(el("strong","本人公告在摊 · "+labels.join("／")+"（JST）"),external("查看本人原帖 ↗",e.source));
+ return row;
+}
+
 function eventPanel(p,e,d,{embedded=false}={}){
  const card=el("article",undefined,"profile-event");
  const label=p.type==="个人出展"?(["作品寄售","摊位帮手"].includes(e.character)?e.character:"同人摊位"):p.type==="企业展台"?"企业出演":"公开摄影区";
@@ -2130,6 +2157,7 @@ function eventPanel(p,e,d,{embedded=false}={}){
  else if(p.hall==="circle")card.append(el("p",p.booth?"摊位 "+p.booth:"摊位待公布","muted"));
  if(e.character&&p.hall!=="circle")card.append(el("p","角色 · "+roleLabel(e),"profile-role"));
  card.append(el("p",e.state==="cancelled"?"已取消":timing(e,d),"status"));
+ const presence=boothPresenceBadge(e,d);if(presence)card.append(presence);
  const sessions=addSessionPicks(p,e,d);if(sessions)card.append(sessions);
  const notes=visibleEventNotes(e);if(notes)card.append(el("p",notes,"muted"));
  const join=el("div",undefined,"links");if(e.source)join.append(external("出展原公告",e.source));if(e.reference&&e.reference!==e.source)join.append(external(p.hall==="circle"?"同人目录／配置图":"活动／角色来源",e.reference));card.append(join);
@@ -3393,7 +3421,8 @@ const lookup=(()=>{
    for(const p of places){
     const [hall,u,v]=point(p);
     const [w,h]=p.pos?[9.5,9.5]:sizes[p.booth]||[11,10];
-    const g=svgNode("g",{"data-hall":hall,"data-key":p.booth,class:"lk-cell"+(p.pos?" lk-space":"")+(saved(p)?" saved":"")+(selected===p.booth?" picked":""),role:"button",tabindex:p.pos?-1:0,"aria-label":p.booth+" "+mapName(p)});
+    const hasPresence=Boolean(p.pos&&p.entries.some(e=>verifiedBoothPresence(e,day).length));
+    const g=svgNode("g",{"data-hall":hall,"data-key":p.booth,class:"lk-cell"+(p.pos?" lk-space":"")+(saved(p)?" saved":"")+(selected===p.booth?" picked":"")+(hasPresence?" has-booth-presence":""),role:"button",tabindex:p.pos?-1:0,"aria-label":p.booth+" "+mapName(p)+(hasPresence?" · 在摊时段已公布":"")});
     g.append(svgNode("title",{},p.booth+" "+mapName(p)),
      svgNode("rect",{x:u-w/2,y:v-h/2,width:w,height:h,rx:1.7}),
      svgNode("text",{x:u,y:v,"text-anchor":"middle","dominant-baseline":"central","font-size":p.pos?3.85:Math.min(15,h*.68,w/(p.booth.length*.72))},p.booth));
@@ -3545,6 +3574,7 @@ const lookup=(()=>{
    const name=[e.coser,!isPerk(e)&&e.character].filter(Boolean).join(" · ");
    article.append(el("span",caption,"lk-tag"),el("h4",name),
     el("small",e.state==="cancelled"?"已取消":timing(e,day)));
+   const presence=boothPresenceBadge(e,day);if(presence)article.append(presence);
    const notes=visibleEventNotes(e);if(notes)article.append(el("p",notes));
    const links=el("div",undefined,"lk-links");
    for(const [label,url] of [["公告",e.source],["主页",e.profile],["参考",e.reference],...officialCircleMenus(e),["照片",e.photo],["角色图",e.characterImage]]){
@@ -3876,6 +3906,7 @@ function paintCircle(){
  for(const [e,l] of all.sort((a,b)=>a[0].booth.localeCompare(b[0].booth,"ja",{numeric:true}))){
   const row=el("li");row.append(el("strong",e.booth+" · "+e.coser),el("span"," · "+(l[3]?"已定位桌号":"地图仅标区块")));
   if(/寄售|帮手|委託|委托|关联/.test(e.character||""))row.append(el("span"," · "+e.character));
+  const presence=boothPresenceBadge(e,"30");if(presence)row.append(presence);
   row.append(document.createTextNode(" · "),external("公开来源",e.source));list.append(row);
  }
 }
