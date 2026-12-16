@@ -5381,6 +5381,15 @@
       "circleBoothIds": [
         "circle:24007021"
       ]
+    },
+    {
+      "name": "チェリ",
+      "xAccounts": [
+        "https://x.com/cheri_424"
+      ],
+      "appearanceEventIds": [
+        "072-project-cheri"
+      ]
     }
   ]
 }

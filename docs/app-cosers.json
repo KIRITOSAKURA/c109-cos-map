@@ -6280,9 +6280,18 @@
       "circleBoothIds": [
         "circle:24007021"
       ]
+    },
+    {
+      "name": "チェリ",
+      "xAccounts": [
+        "https://x.com/cheri_424"
+      ],
+      "appearanceEventIds": [
+        "072-project-cheri"
+      ]
     }
   ],
-  "eventsUpdated": "2026-12-16T05:47:17.834Z",
+  "eventsUpdated": "2026-12-16T12:12:49.019Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -9570,6 +9579,22 @@
       "state": "confirmed",
       "source": "https://x.com/shiyuneko",
       "reference": "https://comicmarket-labo.com/c109/circle/24013914/"
+    },
+    {
+      "id": "072-project-cheri",
+      "coser": "チェリ",
+      "character": "",
+      "brand": "072 Project",
+      "hall": "west3",
+      "booth": "1911",
+      "dates": [
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://x.com/cheri_424/status/2131755149022662699",
+      "reference": "https://072project.com/r18/jp/news/NS26128075"
     }
   ],
   "circleBooths": [

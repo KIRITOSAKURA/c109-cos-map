@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T05:47:17.834Z",
+  "updated": "2026-12-16T12:12:49.019Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -9735,6 +9735,29 @@
       ],
       "slots": [],
       "updatedAt": "2026-12-14T09:43:52.912Z"
+    },
+    {
+      "id": "072-project-cheri",
+      "hall": "west3",
+      "booth": "1911",
+      "brand": "072 Project",
+      "coser": "チェリ",
+      "character": "",
+      "state": "confirmed",
+      "notes": "本人公布 12/30、12/31 在企业展台出演；具体时段未公布。",
+      "source": "https://x.com/cheri_424/status/2131755149022662699",
+      "profile": "https://x.com/cheri_424",
+      "reference": "https://072project.com/r18/jp/news/NS26128075",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-16T12:12:49.019Z"
     }
   ],
   "mapUrl": "https://www2.comiket.co.jp/info-a/C109/C109kigyou/C109_Kigyou_Booth_Pamphlet.pdf"
