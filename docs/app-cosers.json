@@ -6113,6 +6113,46 @@
       "photoSource": "https://x.com/kc_2_cos",
       "photoLabel": "X 头像",
       "followersX": 82257
+    },
+    {
+      "name": "やなぎばころん",
+      "xAccounts": [
+        "https://x.com/koronsui"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24016833"
+      ]
+    },
+    {
+      "name": "三夏（みっか）",
+      "xAccounts": [
+        "https://x.com/m_sprin"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24033719"
+      ]
+    },
+    {
+      "name": "ひなかみお",
+      "xAccounts": [
+        "https://x.com/miuuuuten"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24035159"
+      ]
+    },
+    {
+      "name": "わたすけ",
+      "xAccounts": [
+        "https://x.com/icecream0813"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24027376"
+      ]
     }
   ],
   "eventsUpdated": "2026-12-16T05:47:17.834Z",
@@ -20892,8 +20932,8 @@
       "circleName": "ころんすいクリニック",
       "xHandle": "koronsui",
       "xUrl": "https://x.com/koronsui",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24016833/",
       "hall": "w1",
       "booth": "西1 ふ32ab"
@@ -20957,8 +20997,8 @@
       "circleName": "miroma*Rezy",
       "xHandle": "m_sprin",
       "xUrl": "https://x.com/m_sprin",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24033719/",
       "hall": "w1",
       "booth": "西1 ふ35b"
@@ -20970,8 +21010,8 @@
       "circleName": "みお帝国",
       "xHandle": "miuuuuten",
       "xUrl": "https://x.com/miuuuuten",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24035159/",
       "hall": "w1",
       "booth": "西1 ふ36a"
@@ -21048,8 +21088,8 @@
       "circleName": "わたす家",
       "xHandle": "icecream0813",
       "xUrl": "https://x.com/icecream0813",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24027376/",
       "hall": "w1",
       "booth": "西1 ふ39b"

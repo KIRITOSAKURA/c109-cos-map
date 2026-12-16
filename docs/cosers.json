@@ -5214,6 +5214,46 @@
       "photoSource": "https://x.com/kc_2_cos",
       "photoLabel": "X 头像",
       "followersX": 82257
+    },
+    {
+      "name": "やなぎばころん",
+      "xAccounts": [
+        "https://x.com/koronsui"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24016833"
+      ]
+    },
+    {
+      "name": "三夏（みっか）",
+      "xAccounts": [
+        "https://x.com/m_sprin"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24033719"
+      ]
+    },
+    {
+      "name": "ひなかみお",
+      "xAccounts": [
+        "https://x.com/miuuuuten"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24035159"
+      ]
+    },
+    {
+      "name": "わたすけ",
+      "xAccounts": [
+        "https://x.com/icecream0813"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24027376"
+      ]
     }
   ]
 }
