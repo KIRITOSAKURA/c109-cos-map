@@ -3125,7 +3125,10 @@
       "followersX": 16343,
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-2705e1610313b8bc.webp",
       "photoSource": "https://x.com/amouhimari",
-      "photoLabel": "X 头像"
+      "photoLabel": "X 头像",
+      "circleBoothIds": [
+        "circle:24009134"
+      ]
     },
     {
       "name": "しゃと",

@@ -3490,7 +3490,10 @@
       "followersX": 16343,
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-2705e1610313b8bc.webp",
       "photoSource": "https://x.com/amouhimari",
-      "photoLabel": "X 头像"
+      "photoLabel": "X 头像",
+      "circleBoothIds": [
+        "circle:24009134"
+      ]
     },
     {
       "name": "しゃと",
@@ -28120,6 +28123,19 @@
       "source": "https://comicmarket-labo.com/c109/circle/24008848/",
       "hall": "w2",
       "booth": "西2 あ08ab",
+      "coserCandidate": true,
+      "accountStatus": "contributor_reviewed"
+    },
+    {
+      "id": "circle:24009134",
+      "date": "2026-12-29",
+      "boothCode": "o28b",
+      "circleName": "天羽ひまりは、こちらです。",
+      "xHandle": "amouhimari",
+      "xUrl": "https://x.com/amouhimari",
+      "source": "https://x.com/amouhimari/status/2121106006172479950",
+      "hall": "s1",
+      "booth": "南1 o28b",
       "coserCandidate": true,
       "accountStatus": "contributor_reviewed"
     }
