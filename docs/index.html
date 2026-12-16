@@ -1967,6 +1967,7 @@ get("booth-expand").addEventListener("click",ev=>{const full=boothDialog.classLi
 boothDialog.addEventListener("click",ev=>{if(ev.target!==boothDialog)return;const b=boothDialog.getBoundingClientRect();if(ev.clientX<b.left||ev.clientX>b.right||ev.clientY<b.top||ev.clientY>b.bottom)boothDialog.close()});
 boothDialog.addEventListener("close",()=>{if(boothDialog.open)return;delete document.body.dataset.sheetOpen;const fallback=[...document.querySelectorAll(".floor-pin")].find(x=>x.dataset.booth===modalBoothId);(modalTrigger?.isConnected?modalTrigger:fallback)?.focus({preventScroll:true});activeMapBooth=null});
 
+let favoriteBooths=new Set(),favoriteCosers=new Set(),favoriteSessions=new Set(),favoriteTemporary=false;
 const initAreas=(()=>{
  const guide="https://comiket.co.jp/info-p/C109/images/C109CosAreaMap.png",pdf="https://comiket.co.jp/info-p/C109/images/C109Sight4Web.pdf",park="https://www.c-agent.net/bousai/";
  const defs={
@@ -2811,7 +2812,6 @@ const fieldMobile=matchMedia("(max-width: 760px)");
 
 const localFavoriteKey="c109-local-favorites-v1";
 const legacyFavoriteKey="c109-saved-booths";
-let favoriteBooths=new Set(),favoriteCosers=new Set(),favoriteSessions=new Set(),favoriteTemporary=false;
 function validFavoriteKeys(value,max=160){
  return new Set(Array.isArray(value)?value.filter(x=>typeof x==="string"&&x.length>0&&x.length<=max).slice(0,500):[]);
 }
