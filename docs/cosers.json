@@ -4834,7 +4834,9 @@
       "xAccounts": [
         "https://x.com/shiyuneko"
       ],
-      "appearanceEventIds": [],
+      "appearanceEventIds": [
+        "circle-c109-shiyuneko"
+      ],
       "followersX": 22430
     },
     {

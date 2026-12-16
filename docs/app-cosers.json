@@ -5637,7 +5637,9 @@
       "xAccounts": [
         "https://x.com/shiyuneko"
       ],
-      "appearanceEventIds": [],
+      "appearanceEventIds": [
+        "circle-c109-shiyuneko"
+      ],
       "circleBoothIds": [
         "circle:24013914"
       ],
@@ -6009,7 +6011,7 @@
       ]
     }
   ],
-  "eventsUpdated": "2026-12-15T23:05:22.520Z",
+  "eventsUpdated": "2026-12-16T01:04:59.456Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -9282,6 +9284,21 @@
       "state": "confirmed",
       "source": "https://x.com/ririka_6015",
       "reference": "https://comicmarket-labo.com/c109/circle/24000770/"
+    },
+    {
+      "id": "circle-c109-shiyuneko",
+      "coser": "しゆ",
+      "character": "同人出展",
+      "brand": "ふらいtoポテト",
+      "hall": "circle",
+      "booth": "西1 ね14a",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://x.com/shiyuneko",
+      "reference": "https://comicmarket-labo.com/c109/circle/24013914/"
     }
   ],
   "circleBooths": [

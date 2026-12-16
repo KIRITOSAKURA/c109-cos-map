@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T23:05:22.520Z",
+  "updated": "2026-12-16T01:04:59.456Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -3211,6 +3211,28 @@
       ],
       "slots": [],
       "updatedAt": "2026-12-15T23:04:51.966Z"
+    },
+    {
+      "id": "circle-c109-shiyuneko",
+      "hall": "circle",
+      "booth": "西1 ね14a",
+      "brand": "ふらいtoポテト",
+      "coser": "しゆ",
+      "character": "同人出展",
+      "state": "confirmed",
+      "notes": "本人公开 X 显示 C109 第 2 天西1 ね14a，同人目录亦列该摊为「ふらいtoポテト」并署名しゆ。具体在摊时段、摄影规则及本届角色未公布。",
+      "source": "https://x.com/shiyuneko",
+      "profile": "https://x.com/shiyuneko",
+      "reference": "https://comicmarket-labo.com/c109/circle/24013914/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-16T01:04:59.456Z"
     },
     {
       "id": "circle-chimu",
