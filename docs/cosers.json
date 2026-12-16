@@ -5223,7 +5223,11 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24016833"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-3906505a6c40e3aa.webp",
+      "photoSource": "https://x.com/koronsui",
+      "photoLabel": "X 头像",
+      "followersX": 121870
     },
     {
       "name": "三夏（みっか）",
@@ -5233,7 +5237,11 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24033719"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-1d566490d4e5c951.webp",
+      "photoSource": "https://x.com/m_sprin",
+      "photoLabel": "X 头像",
+      "followersX": 26212
     },
     {
       "name": "ひなかみお",
@@ -5243,7 +5251,8 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24035159"
-      ]
+      ],
+      "followersX": 119741
     },
     {
       "name": "わたすけ",
