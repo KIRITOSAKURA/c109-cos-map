@@ -2313,7 +2313,10 @@
         "https://x.com/ozyou33"
       ],
       "appearanceEventIds": [],
-      "followersX": 6847
+      "followersX": 6847,
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-06c0fcf2b40830a9.webp",
+      "photoSource": "https://x.com/ozyou33",
+      "photoLabel": "X 头像"
     },
     {
       "name": "みな",
@@ -3610,7 +3613,8 @@
       "xAccounts": [
         "https://x.com/7fusi"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "followersX": 1131
     },
     {
       "name": "ばむ🐹",
@@ -3920,7 +3924,8 @@
       "xAccounts": [
         "https://x.com/hanakiminato"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "followersX": 2119
     },
     {
       "name": "ハナノスミカ🎠カフェスタジオ",

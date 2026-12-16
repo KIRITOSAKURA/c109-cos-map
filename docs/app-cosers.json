@@ -2591,7 +2591,10 @@
         "https://x.com/ozyou33"
       ],
       "appearanceEventIds": [],
-      "followersX": 6847
+      "followersX": 6847,
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-06c0fcf2b40830a9.webp",
+      "photoSource": "https://x.com/ozyou33",
+      "photoLabel": "X 头像"
     },
     {
       "name": "みな",
@@ -4032,7 +4035,8 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24026183"
-      ]
+      ],
+      "followersX": 1131
     },
     {
       "name": "ばむ🐹",
@@ -4438,7 +4442,8 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24025822"
-      ]
+      ],
+      "followersX": 2119
     },
     {
       "name": "ハナノスミカ🎠カフェスタジオ",
