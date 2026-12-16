@@ -92,10 +92,14 @@ async function trafficView(req,env){
  if(!input||!trafficSections.has(input.page)||typeof input.load!=="boolean"||
    (input.id!==null&&(typeof input.id!=="string"||!(/^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/).test(input.id))))return done(400);
  if(!env.DB)return done(503);
- const day=trafficDay(),db=env.DB;
+ const now=Date.now(),day=trafficDay(now),db=env.DB;
  const bump="INSERT INTO c109_traffic_views(day,section,views) VALUES(?,?,1) ON CONFLICT(day,section) DO UPDATE SET views=views+1";
  const jobs=[db.prepare(bump).bind(day,input.page)];
- if(input.load)jobs.push(db.prepare(bump).bind(day,"_loads"));
+ if(input.load){
+   jobs.push(db.prepare(bump).bind(day,"_loads"));
+   const h=new Date(now+32400000).toISOString().slice(11,13);
+   jobs.push(db.prepare(bump).bind(day,"_H"+h));
+ }
  if(input.id){
    const hash=Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(day+":"+input.id))),b=>b.toString(16).padStart(2,"0")).join("");
    jobs.push(db.prepare("INSERT OR IGNORE INTO c109_traffic_daily_visitors(day,visitor) VALUES(?,?)").bind(day,hash));
@@ -107,36 +111,75 @@ const PUBLIC="https://c109-cos-photo-watch.mellowcastle64.chatgpt.site";
 const sectionNames={browse:"展台总览","expo-map":"企业展台地图","circle-map":"同人摊位地图","circle-pdf":"摊位 PDF","cos-areas":"摄影区域",favorites:"收藏日程",lookup:"展台搜索","person-index":"Coser 名录",about:"关于作者"};
 const num=new Intl.NumberFormat("zh-CN");
 const n=v=>Math.max(0,Math.floor(Number(v)||0));
+const fmt=v=>num.format(n(v));
 function dayJst(){return new Date(Date.now()+32400000).toISOString().slice(0,10);}
 function days(today,period){return Array.from({length:period},(_,i)=>new Date(Date.parse(today+"T00:00:00Z")-86400000*(period-1-i)).toISOString().slice(0,10));}
-function render(d,period){
- const today=d&&/^\d{4}-\d{2}-\d{2}$/.test(d.today)?d.today:dayJst(), range=days(today,period), loads={}, uv={}, sections={};
- for(const row of d?.views||[]){
-   if(!range.includes(row.day))continue;
-   if(row.section==="_loads")loads[row.day]=n(row.views);
-   else if(Object.hasOwn(sectionNames,row.section))sections[row.section]=(sections[row.section]||0)+n(row.views);
+const dateLabel=d=>d.slice(5).replace("-","/");
+function readTraffic(d,period){
+ const today=d&&/^\d{4}-\d{2}-\d{2}$/.test(d.today)?d.today:dayJst(),range=days(today,period);
+ const pv={},uv={},sections={},hour=Array(24).fill(0);
+ for(const a of d?.views||[]){
+   if(!range.includes(a.day))continue;
+   if(a.section==="_loads")pv[a.day]=n(a.views);
+   else if(a.day===today&&/^_H(?:[01]\d|2[0-3])$/.test(a.section))hour[Number(a.section.slice(2))]=n(a.views);
+   else if(Object.hasOwn(sectionNames,a.section))sections[a.section]=(sections[a.section]||0)+n(a.views);
  }
- for(const row of d?.visitors||[])if(range.includes(row.day))uv[row.day]=n(row.visitors);
- const ranks=Object.entries(sections).sort((a,b)=>b[1]-a[1]), sum=Object.values(loads).reduce((a,b)=>a+b,0);
- const max=Math.max(1,...Object.values(loads));
- const chart=range.map((day,i)=>`<div class="tick" title="${day}：${num.format(loads[day]||0)} 次浏览"><div class="track"><div class="bar ${day===today?"today":""}" style="height:${Math.round((loads[day]||0)/max*100)}%"></div></div><span>${period===7||i%5===0||day===today?day.slice(5).replace("-","/"):""}</span></div>`).join("");
- return `<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>C109 访问统计</title><style>
- :root{color-scheme:light;--ink:#172a43;--sub:#516476;--line:#cfdeeb;--paper:#f2f7fc;--blue:#25669e;--a:#e5f3ff}*{box-sizing:border-box}
- body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}.wrap{width:min(1080px,100% - 36px);margin:auto;padding:34px 0 40px}
- header{display:flex;justify-content:space-between;align-items:flex-end;gap:1rem;margin-bottom:23px}.eyebrow{color:var(--blue);font-size:.9rem;font-weight:750;letter-spacing:.13em}h1{font-size:clamp(2rem,6vw,3rem);margin:1px 0 0;line-height:1.2}h2{font-size:1.23rem;margin:0 0 4px}.sub{color:var(--sub);margin:6px 0 0}.flag{color:#1e4e72;background:var(--a);border-radius:20px;padding:5px 12px;font-size:.88rem;white-space:nowrap}.controls{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:0 0 17px;flex-wrap:wrap}.tabs{display:flex;gap:7px}.tabs a,.map{font-size:.89rem;text-decoration:none;padding:6px 12px;border:1px solid #a8bcd0;border-radius:7px;color:var(--ink);background:#fff}.tabs [aria-current]{color:white;background:#235c8b;border-color:#235c8b}.foot a{color:#285a88}
- .metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.card,.panel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:17px 19px}.card>span{display:block;color:var(--sub);font-size:.94rem}.card>strong{display:block;margin:5px 0;font-size:2rem;line-height:1.2}.card small{color:var(--sub)}.grid{display:grid;grid-template-columns:1.65fr 1fr;gap:12px;margin-top:12px}.panel .sub{font-size:.89rem}.chart{display:flex;align-items:end;gap:4px;height:128px;margin-top:12px}.tick{min-width:0;flex:1;text-align:center;font-size:.75rem;color:var(--sub);white-space:nowrap}.track{height:99px;display:flex;align-items:flex-end;justify-content:center;border-bottom:1px solid var(--line)}.bar{width:min(28px,75%);background:#79aad9;border-radius:4px 4px 0 0}.bar.today{background:var(--blue)}.tick span{display:block;height:21px}.ranks{padding:0;margin:14px 0 0;list-style:none}.ranks li{display:flex;justify-content:space-between;gap:8px;border-bottom:1px solid var(--line);padding:7px 0;font-size:.92rem}.empty{margin:12px 0;color:var(--sub);font-size:.9rem}.notice{background:#fff5da;padding:10px 14px;border-radius:8px}.foot{font-size:.84rem;color:var(--sub);margin:15px 0}.map{white-space:nowrap}
- @media(max-width:640px){.wrap{width:calc(100% - 22px);padding-top:23px}.card,.panel{padding:12px}.metrics{gap:7px}.card>span{font-size:.83rem}.card>strong{font-size:1.55rem}.card small{font-size:.75rem}.grid{grid-template-columns:1fr}.chart{gap:2px}.tick{font-size:.66rem}}
- </style><div class="wrap"><header><div><div class="eyebrow">C109 摄影地图</div><h1>访问统计</h1><p class="sub">按日本时间（JST）统计 · ${today.replaceAll("-","/")}</p></div><span class="flag">仅站主可见</span></header><main>
- <nav class="controls" aria-label="统计范围"><div class="tabs"><a href="?days=7" ${period===7?'aria-current="page"':""}>近 7 天</a><a href="?days=30" ${period===30?'aria-current="page"':""}>近 30 天</a></div><a class="map" href="${PUBLIC}/?stats=off">查看公开地图</a></nav>
- ${d?"":'<p role="status" class="notice">暂时无法读取统计，请稍后刷新。下方横线不是零。</p>'}
- <div class="metrics"><div class="card"><span>今日浏览量</span><strong>${d?num.format(loads[today]||0):"—"}</strong><small>网页加载次数</small></div>
- <div class="card"><span>今日访客数（估算）</span><strong>${d?num.format(uv[today]||0):"—"}</strong><small>按浏览器去重</small></div>
- <div class="card"><span>近 ${period} 天浏览量</span><strong>${d?num.format(sum):"—"}</strong><small>截至今天</small></div></div>
- <div class="grid"><section class="panel"><h2>每日浏览量</h2><p class="sub">刷新网页会计入浏览量，切换栏目另计。</p><div class="chart" role="img" aria-label="每日浏览量趋势">${chart}</div>
- ${d&&!sum?'<p class="empty">暂无记录。只统计上线后的访问，不回填历史。</p>':""}</section>
- <section class="panel"><h2>栏目访问排行</h2><p class="sub">含直接打开栏目和站内切换。</p>${ranks.length?`<ol class="ranks">${ranks.map(([page,v])=>`<li><span>${sectionNames[page]}</span><strong>${num.format(v)}</strong></li>`).join("")}</ol>`:'<p class="empty">暂无栏目记录。</p>'}</section></div>
- <p class="foot">不记录原始 IP、搜索词或账号资料。同一浏览器当天只计一次访客；换设备或清除浏览器数据可能重复计算。</p>
- </main></div></html>`;
+ for(const a of d?.visitors||[])if(range.includes(a.day))uv[a.day]=n(a.visitors);
+ const ranks=Object.entries(sections).sort((a,b)=>b[1]-a[1]);
+ return {today,range,pv,uv,ranks,hour,pvSum:Object.values(pv).reduce((a,b)=>a+b,0),sectionSum:ranks.reduce((a,b)=>a+b[1],0)};
+}
+function trend(range,pv,uv){
+ const width=616,x=i=>42+i*(width-54)/Math.max(1,range.length-1),peak=Math.max(1,...range.map(k=>Math.max(pv[k]||0,uv[k]||0))),max=Math.ceil(peak/4)*4,y=v=>170-142*(v||0)/max;
+ const trace=src=>range.map((day,i)=>x(i).toFixed(2)+","+y(src[day]).toFixed(2)).join(" ");
+ const grid=[0,1,2,3,4].map(i=>{const yy=y(max*i/4);return `<path d="M42 ${yy}H604" class="gridline"/><text x="34" y="${yy+4}" text-anchor="end">${fmt(max*i/4)}</text>`;}).join("");
+ const labels=range.map((k,i)=>range.length<10||i%5===0||i===range.length-1?`<text x="${x(i)}" y="192" text-anchor="middle">${dateLabel(k)}</text>`:"").join("");
+ const points=range.map((day,i)=>`<circle cx="${x(i)}" cy="${y(pv[day])}" r="3.5" fill="#6345aa"><title>${dateLabel(day)} · ${fmt(pv[day])} 浏览 / ${fmt(uv[day])} 估算访客</title></circle>`).join("");
+ const area=`${x(0)},170 ${trace(pv)} ${x(range.length-1)},170`;
+ return `<svg viewBox="0 0 616 207" role="img" aria-label="每日浏览量和估算访客折线图"><defs><linearGradient id="wash" x2="0" y2="1"><stop stop-color="#ede4ff"/><stop offset="1" stop-color="#faf7ff"/></linearGradient></defs>${grid}<polygon points="${area}" fill="url(#wash)"/><polyline points="${trace(pv)}" fill="none" stroke="#6345aa" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/><polyline points="${trace(uv)}" fill="none" stroke="#c0387a" stroke-width="3" stroke-dasharray="6 5" stroke-linecap="round"/>${points}${labels}</svg>`;
+}
+const colors=["#6345aa","#bd3e78","#087b82","#4862a8","#92631f","#5d5781","#a45450","#74852e","#886eb4","#348790"];
+function mix(ranks,sum){
+ if(!sum)return '<div class="blank">有栏目访问后会显示占比。</div>';
+ let start=0;
+ const gradient=ranks.map(([,v],i)=>{const previous=start;start+=100*v/sum;return colors[i]+" "+previous.toFixed(3)+"% "+start.toFixed(3)+"%";}).join(",");
+ const rows=ranks.map(([key,v],i)=>`<li><i style="--dot:${colors[i]}"></i><span>${sectionNames[key]}</span><strong>${fmt(v)}</strong><small>${Math.round(v/sum*100)}%</small></li>`).join("");
+ return `<div class="mix"><div class="donut" role="img" aria-label="栏目访问占比" style="background:conic-gradient(${gradient})"><div><strong>${fmt(sum)}</strong><span>栏目访问</span></div></div><ol>${rows}</ol></div>`;
+}
+function hours(hour){
+ const max=Math.max(1,...hour);
+ const chart=hour.map((v,i)=>`<div class="h" title="${String(i).padStart(2,"0")}:00 · ${fmt(v)} 次"><div class="rail"><span class="${v>0&&v===max?"peak":""}" style="height:${v?Math.max(8,v/max*100):0}%"></span></div><small>${i%4===0?String(i).padStart(2,"0"):""}</small></div>`).join("");
+ return `<div class="hours" role="img" aria-label="今日 0 至 23 点浏览量">${chart}</div>`;
+}
+function render(d,period){
+ const {today,range,pv,uv,ranks,hour,pvSum,sectionSum}=readTraffic(d,period);
+ const show=v=>d?fmt(v):"—";
+ const table=range.slice().reverse().map(k=>`<tr><th scope="row">${dateLabel(k)}${k===today?' <span class="today">今天</span>':""}</th><td>${show(pv[k])}</td><td>${show(uv[k])}</td></tr>`).join("");
+ const peakHour=hour.some(Boolean)?hour.indexOf(Math.max(...hour)):null;
+ return `<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>C109 访问统计</title><style>
+ :root{color-scheme:light;--ink:#261b3b;--sub:#675878;--paper:#fffaf4;--surface:#fffefd;--line:#e8dcf0;--purple:#61439d;--pink:#b83976;--navy:#231838}*{box-sizing:border-box}
+ body{margin:0;background:linear-gradient(155deg,#fff3f6 0,#faf5ff 52%,#fff9ee 100%);color:var(--ink);font:1rem/1.55 system-ui,-apple-system,"Noto Sans SC",sans-serif}.wrap{width:min(1130px,100% - 40px);margin:0 auto;padding:24px 0 38px}
+ .hero{position:relative;display:flex;align-items:flex-end;justify-content:space-between;gap:12px;color:#fff;background:radial-gradient(circle at 75% 12%,#603d83,transparent 46%),var(--navy);border-radius:23px;padding:28px 30px;overflow:hidden;isolation:isolate}.hero:before{position:absolute;content:"";inset:0;pointer-events:none;z-index:-1;opacity:.45;background:radial-gradient(circle at center,#ddb5ff 1px,transparent 1.6px) 0 0/22px 22px;mask-image:linear-gradient(105deg,transparent 42%,black)}.brand{color:#f8c772;font-weight:800;font-size:.9rem;letter-spacing:.13em}.hero h1{font-size:clamp(2.05rem,6vw,3.3rem);line-height:1.14;margin:.24em 0 .1em;letter-spacing:.015em}.hero p{color:#eee1fa;margin:0}.chip{border:1px solid #ae92c5;background:#fff1;color:#fff;border-radius:999px;padding:5px 11px;font-size:.89rem;white-space:nowrap}.heroAside{display:grid;gap:13px;text-align:right;justify-items:end}.heroAside a{color:#ffe1a1;font-size:.91rem}
+ .tools{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin:17px 0 13px}.tabs{display:inline-flex;gap:4px;background:#ede4f5;padding:4px;border-radius:13px}.tabs a,.export{border-radius:9px;padding:5px 12px;font-size:.9rem;text-decoration:none;color:var(--ink);font-weight:650}.tabs [aria-current]{background:var(--purple);color:#fff}.export{border:1px solid #cdbedb;background:var(--surface)}a:focus-visible{outline:3px solid #d58331;outline-offset:3px}.notice{padding:9px 12px;border-radius:9px;background:#fff1cc}
+ .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.kpi,.panel{background:var(--surface);border:1px solid var(--line);border-radius:17px;box-shadow:0 8px 20px #44325b08;padding:17px 19px}.kpi{border-top:4px solid #7b56b7}.kpi:nth-child(2){border-top-color:#c74785}.kpi:nth-child(3){border-top-color:#a4772d}.kpi span{color:var(--sub);font-weight:620;font-size:.91rem}.kpi strong{display:block;font-size:clamp(1.7rem,4vw,2.55rem);line-height:1.16;margin:3px 0;letter-spacing:-.06em;font-variant-numeric:tabular-nums}.kpi small,.sub{color:var(--sub);font-size:.87rem}
+ .grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:12px;margin-top:12px}.panel h2{margin:0;font-size:1.2rem}.sub{margin:3px 0 0}.legend{display:flex;flex-wrap:wrap;gap:15px;font-size:.85rem;color:var(--sub);margin:9px 0 3px}.legend span:before{content:"";display:inline-block;width:18px;height:0;border-top:3px solid #6345aa;margin-right:5px;vertical-align:middle}.legend .uv:before{border-top:3px dashed #c0387a}
+ svg{display:block;width:100%;height:auto}svg text{font-size:13px;fill:#625470;dominant-baseline:middle}.gridline{stroke:#e7dff0;stroke-width:1}.mix{display:grid;grid-template-columns:105px minmax(0,1fr);gap:12px;align-items:center;margin-top:17px}.donut{width:105px;aspect-ratio:1;border-radius:50%;display:grid;place-items:center}.donut div{background:#fffefd;border-radius:50%;width:76%;height:76%;display:grid;place-content:center;text-align:center}.donut strong{line-height:1.15;font-size:1.4rem}.donut span{color:var(--sub);font-size:.69rem}.mix ol{list-style:none;margin:0;padding:0;min-width:0}.mix li{display:grid;grid-template-columns:8px minmax(0,1fr) auto minmax(32px,auto);gap:5px;align-items:baseline;padding:5px 0;border-bottom:1px solid #f1e9f4;font-size:.86rem}.mix i{background:var(--dot);border-radius:3px;width:7px;height:7px;align-self:center}.mix small{color:var(--sub);text-align:right}.blank{color:var(--sub);font-size:.87rem;border:1px dashed #d9cde6;border-radius:11px;margin:13px 0 0;padding:12px}
+ .hours{display:flex;align-items:end;gap:3px;margin-top:13px}.h{flex:1;min-width:0;text-align:center}.rail{height:66px;border-bottom:1px solid var(--line);display:flex;align-items:flex-end;justify-content:center}.rail span{display:block;width:88%;background:#aa8cda;border-radius:3px 3px 0 0}.rail .peak{background:#b83976}.h small{display:block;height:19px;color:var(--sub);font-size:.72rem}.details{margin-top:12px;padding:11px 18px}.details summary{cursor:pointer;font-weight:720}.tablewrap{max-height:290px;overflow:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:.92rem;margin-top:7px}th,td{padding:6px 10px;border-bottom:1px solid var(--line);text-align:right}th:first-child{text-align:left}.today{color:#9a2f64;font-size:.77rem}.foot{color:var(--sub);font-size:.83rem;margin:13px 2px 0}
+ @media(max-width:770px){.grid{grid-template-columns:minmax(0,1fr)}.mix{grid-template-columns:105px minmax(0,1fr)}}@media(max-width:480px){.wrap{width:calc(100% - 20px);padding-top:10px}.hero{padding:18px 15px;border-radius:16px;align-items:flex-start}.heroAside{gap:8px}.heroAside a,.chip,.brand{font-size:.77rem}.hero p{font-size:.84rem}.stats{gap:6px}.kpi,.panel{padding:11px 10px;border-radius:11px}.kpi span{font-size:.75rem}.kpi small{font-size:.68rem}.panel h2{font-size:1.08rem}.legend{gap:9px}.mix{grid-template-columns:83px minmax(0,1fr)}.donut{width:83px}}
+ </style></head><body><div class="wrap"><header class="hero"><div><div class="brand">C109 摄影地图</div><h1>访问看板</h1><p>统计日期 ${today.replaceAll("-","/")} · 日本时间 JST</p></div><div class="heroAside"><span class="chip">仅站主可见</span><a href="${PUBLIC}/?stats=off">返回摄影地图</a></div></header><main>
+ <nav class="tools" aria-label="统计范围"><div class="tabs"><a href="?days=7" ${period===7?'aria-current="page"':""}>近 7 天</a><a href="?days=30" ${period===30?'aria-current="page"':""}>近 30 天</a></div>${d?`<a class="export" href="?days=${period}&amp;format=csv">下载 CSV</a>`:""}</nav>
+ ${d?"":'<p role="status" class="notice">暂时无法读取数据，请稍后刷新。横线不是零。</p>'}
+ <div class="stats"><div class="kpi"><span>今日浏览</span><strong>${show(pv[today])}</strong><small>网页加载次数</small></div><div class="kpi"><span>今日访客（估算）</span><strong>${show(uv[today])}</strong><small>同一天按浏览器去重</small></div><div class="kpi"><span>近 ${period} 天浏览</span><strong>${show(pvSum)}</strong><small>含今天 · 不回填历史</small></div></div>
+ <div class="grid"><section class="panel"><h2>每日流量</h2><p class="sub">实线是浏览量，虚线是估算访客。</p>
+ ${d?`<div class="legend"><span>浏览量</span><span class="uv">估算访客</span></div>${trend(range,pv,uv)}`:'<p class="blank">暂时无法绘制趋势。</p>'}</section>
+ <section class="panel"><h2>大家在看什么</h2><p class="sub">直接打开和站内切换栏目，都会计入。</p>${d?mix(ranks,sectionSum):'<p class="blank">暂时无法读取栏目记录。</p>'}</section>
+ <section class="panel"><h2>今日访问时段</h2><p class="sub">日本时间 · 每小时网页加载次数${peakHour===null?"":` · 高峰 ${String(peakHour).padStart(2,"0")}:00`}</p>${d&&peakHour!==null?hours(hour):'<p class="blank">小时统计从本版上线起记。</p>'}</section>
+ <section class="panel"><h2>数字怎么读</h2><p class="sub">刷新网页会增加浏览量；只切换栏目不会。访客是按天估算，换设备或清浏览器数据后，可能被计为新访客。</p><p class="sub">不保存原始 IP、账号资料或搜索词。</p></section></div>
+ ${d?`<details class="panel details"><summary>查看每日原始数字</summary><div class="tablewrap"><table><thead><tr><th>日期</th><th>浏览量</th><th>估算访客</th></tr></thead><tbody>${table}</tbody></table></div></details>`:""}
+ <p class="foot">只统计网页的访问，不含独立 App；旧数据保持不变。</p></main></div></body></html>`;
+}
+function trafficCsv(data,period){
+ const {range,pv,uv}=readTraffic(data,period);
+ return "\ufeff日期(JST),浏览量,估算访客\r\n"+range.map(k=>`${k},${n(pv[k])},${n(uv[k])}`).join("\r\n")+"\r\n";
 }
 
 async function ownerTrafficPage(req,env){
@@ -161,7 +204,11 @@ async function ownerTrafficPage(req,env){
     ]);
     data={today,views:views.results,visitors:visitors.results};
   }catch{}
-  return new Response(render(data,period),{headers:lockedHeaders});
+  if(new URL(req.url).searchParams.get("format")==="csv"){
+      if(!data)return new Response(null,{status:503,headers:lockedHeaders});
+      return new Response(trafficCsv(data,period),{headers:{...lockedHeaders,"content-type":"text/csv; charset=utf-8","content-disposition":'attachment; filename="c109-traffic.csv"'}});
+    }
+    return new Response(render(data,period),{headers:lockedHeaders});
 }
 export default {async fetch(request,env){
   const {pathname}=new URL(request.url);
