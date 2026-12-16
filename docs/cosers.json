@@ -5274,7 +5274,11 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24027596"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-9d0d9527cb156e98.webp",
+      "photoSource": "https://x.com/rinakusu0",
+      "photoLabel": "X 头像",
+      "followersX": 705
     },
     {
       "name": "りま",
@@ -5284,7 +5288,11 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24027192"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-0ade75d9b1608ba0.webp",
+      "photoSource": "https://x.com/ri_ma03",
+      "photoLabel": "X 头像",
+      "followersX": 29937
     },
     {
       "name": "宇城ありさ",
@@ -5294,7 +5302,11 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24031206"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-d62e18a62e53ece0.webp",
+      "photoSource": "https://x.com/arisa_otld",
+      "photoLabel": "X 头像",
+      "followersX": 16715
     }
   ]
 }
