@@ -872,6 +872,33 @@ body:not([data-field-view="lookup"]) #lookup,body[data-field-view="lookup"] main
 .c109-guide-foot{margin:14px 0 0;color:#395773;font-size:.875rem;line-height:1.5}
 @media(max-width:570px){.c109-guide-head{padding:12px 14px}.c109-guide-body{padding:12px 14px 16px}.c109-guide-steps{grid-template-columns:1fr}.site-social #open-c109-guide{padding-inline:.62rem}}
 </style>
+<style id="c109-image-style">
+[data-c109-media]{cursor:zoom-in;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;-webkit-user-drag:none}
+[data-c109-media]:focus-visible{outline:3px solid #36a6d0;outline-offset:3px}
+#c109-image-viewer,#c109-image-source{color:#f2f6fb;border:0;padding:0;font:inherit}
+#c109-image-viewer:not([open]),#c109-image-source:not([open]){display:none}
+#c109-image-viewer[open]{display:grid;position:fixed;inset:0;box-sizing:border-box;width:100%;height:100%;height:100dvh;max-width:none;max-height:none;margin:0;grid-template-rows:auto minmax(0,1fr) auto;background:#090f19;overflow:hidden}
+#c109-image-viewer::backdrop,#c109-image-source::backdrop{background:rgba(5,10,19,.8)}
+.c109-image-bar,.c109-image-controls{display:flex;justify-content:space-between;align-items:center;gap:.5rem;padding:.55rem max(.75rem,env(safe-area-inset-right)) .55rem max(.75rem,env(safe-area-inset-left));background:#121d2c;color:#f2f6fb}
+.c109-image-bar{padding-top:max(.55rem,env(safe-area-inset-top));min-width:0}
+.c109-image-title{margin:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:1rem}
+.c109-image-controls{justify-content:center;padding-bottom:max(.55rem,env(safe-area-inset-bottom));flex-wrap:wrap}
+#c109-image-viewer button,#c109-image-source button,#c109-image-source a{min-height:44px;padding:.42rem .75rem;border:1px solid #4c6a85;border-radius:7px;background:#1c3047;color:#f7fbff;white-space:nowrap;font-size:.9rem}
+#c109-image-viewer button:focus-visible,#c109-image-source :is(a,button):focus-visible{outline:3px solid #74dcff;outline-offset:2px}
+.c109-image-stage{display:grid;place-items:center;min-height:0;min-width:0;overflow:hidden;touch-action:none;user-select:none}
+.c109-image-canvas{display:grid;place-items:center;transform-origin:center;will-change:transform;text-align:center}
+.c109-image-canvas :is(img,svg){display:block;width:100%;height:100%;max-width:none;max-height:none;object-fit:contain;border:none;pointer-events:none}
+.c109-image-percentage{min-width:3.5rem;text-align:center;font-variant-numeric:tabular-nums}
+.c109-image-hint{font-size:.82rem;color:#bdccdd}
+#c109-image-source{box-sizing:border-box;max-width:min(93vw,390px);background:#152235;border:1px solid #476786;border-radius:12px;padding:1rem}
+#c109-image-source h2{font-size:1.1rem;margin:.2rem 0 .5rem;overflow-wrap:anywhere}
+#c109-image-source p{color:#c2d0df;font-size:.9rem}
+#c109-image-source nav{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+#c109-image-source a{display:inline-flex;align-items:center;box-sizing:border-box;text-decoration:none;background:#215576}
+#c109-image-source a[hidden]{display:none}
+.c109-merch-gallery{margin-block:.55rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(155px,100%),1fr));gap:.5rem}
+.c109-merch-gallery .photo{display:block;width:100%;height:clamp(105px,25vw,200px);object-fit:contain}
+</style>
 </head><body>
 <header><div><div>COMIC MARKET 109 · 东京国际展示场</div><h1>C109 COS 摄影情报</h1><p>2026 年 12 月 29–31 日 · 日本时间 JST</p><p class="muted">企业区 10:30–17:00，31 日至 16:00 · <span id="checked" aria-live="polite">正在加载</span></p><nav class="site-social" aria-label="作者、应用下载与使用指南"><a href="#about">关于作者 <span aria-hidden="true">›</span></a><button type="button" id="open-c109-download" aria-haspopup="dialog" aria-controls="c109-downloads">App 下载 <span aria-hidden="true">↓</span></button><button type="button" id="open-c109-guide" aria-haspopup="dialog" aria-controls="c109-guide" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h5a2 2 0 0 1 2 2 2 2 0 0 1 2-2h5v15h-5a2 2 0 0 0-2 1 2 2 0 0 0-2-1H5zM12 6v14"/></svg>使用指南</button></nav><figure class="rei-header-art rei-portrait">
   <div class="rei-insignia"><b>00</b><span>UNIT-00</span><small>綾波レイ / REI AYANAMI</small></div>
@@ -885,7 +912,7 @@ body:not([data-field-view="lookup"]) #lookup,body[data-field-view="lookup"] main
   <p class="c109-guide-first"><strong>第一次用：</strong>先选你要去的日期，再搜艺名或摊号。看到想拍的场次，展开详情点爱心。</p>
   <div class="c109-guide-steps">
    <section><h3>01 · 企业地图</h3><p>手机双指缩放、单指拖动；电脑可用滚轮，点「全馆」回到总览。点击展位看展商、Coser 和活动，想先看阵容，回「展台」把「企业排序」切到「Coser 人数」，按所选日期把已公布人选较多的展台排前；红色标 COS，紫色标活动，双色表示都有。</p><a href="#expo-map">打开企业地图</a></section>
-   <section><h3>02 · 同人摊位与品书</h3><p>到「查询」选日期，搜摊号、社团或作者。12/29–31 都可以在全馆地图里按日期查摊。详情有「摊位品书」时点开看原帖；只有新刊预告，不代表完整价目表。</p><a href="#circle-map">打开全馆摊位地图</a></section>
+   <section><h3>02 · 同人摊位与品书</h3><p>到「查询」选日期，搜摊号、社团或作者。12/29–31 都可以在全馆地图里按日期查摊。详情内可看已公布的品书。品书图、缩略图和 Coser 头像：轻点全屏，双指缩放；长按会显示来源链接，点链接后才跳转。只发了新刊预告，不代表有完整价目表。</p><a href="#circle-map">打开全馆摊位地图</a></section>
    <section><h3>03 · 找 Coser</h3><p>可用艺名、罗马字或 X 用户名搜索，也可按日期、国籍或类型筛选。展开卡片看角色、出展与来源；「出展待确认」的人只显示在总名录。</p><a href="#person-index">打开 Coser 名录</a></section>
    <section><h3>04 · 收藏与排程</h3><p>整位 Coser 或展台的收藏，与「只收藏这一场」是分开的。到「收藏」按天看行程，可改自己的时间、加备注、删除或恢复；时间重叠会提示；有明确时间的场次也可以导出到手机日历。展台用星标，Coser 和单场用爱心。</p><a href="#favorites">打开我的收藏</a></section>
    <section><h3>05 · App 下载与版本更新</h3><p>首页点「App 下载」，可看更新历史和 1.9.0 的变动。Android 可从发布页取正式版，iOS 用 TestFlight。App 的「当前位置」、雷达和计步导航不在网页版内。</p><a href="https://github.com/Desgard/comike109-map/releases/tag/APP1.9.0" target="_blank" rel="noopener noreferrer">查看 App 1.9.0 更新说明</a></section>
@@ -894,6 +921,194 @@ body:not([data-field-view="lookup"]) #lookup,body[data-field-view="lookup"] main
   <p class="c109-guide-foot">网页时间为日本时间。公布了摊号不等于本人全天在摊；时间待公布的活动不补猜。收藏和备注仅存在当前浏览器，不会自动同步到其他设备或 App。</p>
  </div>
 </dialog>
+<dialog id="c109-image-viewer" aria-labelledby="c109-image-title">
+  <header class="c109-image-bar"><h2 id="c109-image-title" class="c109-image-title">查看图片</h2><button type="button" data-close-picture>关闭</button></header>
+  <div class="c109-image-stage"><div class="c109-image-canvas"></div></div>
+  <footer class="c109-image-controls"><button type="button" data-zoom-out aria-label="缩小">−</button><output class="c109-image-percentage" aria-label="当前缩放">100%</output><button type="button" data-zoom-in aria-label="放大">+</button><button type="button" data-zoom-reset>适合屏幕</button><span class="c109-image-hint">双指缩放 · 放大后拖动</span></footer>
+</dialog>
+<dialog id="c109-image-source" aria-labelledby="c109-image-source-title">
+  <h2 id="c109-image-source-title">图片来源</h2><p>点链接才会跳转。</p><p class="c109-image-no-link" hidden>这张图没有单独的来源链接。</p>
+  <nav><a target="_blank" rel="noopener noreferrer">打开来源</a><button type="button" data-close-source>取消</button></nav>
+</dialog>
+<script id="c109-image-script">
+(()=>{
+  'use strict';
+  const marked='[data-c109-media]';
+  const safe=(value,image=false)=>{
+    if(!value)return '';
+    try{
+      const url=new URL(value,location.href);
+      if(url.protocol==='https:'||(url.protocol==='http:'&&url.origin===location.origin))return url.href;
+      if(image&&/^data:image\/(?:png|jpeg|webp|gif);base64,/i.test(value))return value;
+    }catch{}
+    return '';
+  };
+  const interactive='button,a[href],summary,[role="button"]';
+  window.c109MediaMark=(node,title,link,full)=>{
+    node.dataset.c109Media='1';
+    node.dataset.mediaTitle=title||'图片';
+    node.dataset.mediaLink=safe(link);
+    node.dataset.mediaFull=safe(full,true);
+    node.setAttribute('draggable','false');
+    queueMicrotask(()=>{
+      if(node.isConnected&&!node.parentElement?.closest(interactive)){
+        node.tabIndex=0;
+        if(node.tagName==='IMG'&&!node.getAttribute('aria-label'))node.setAttribute('aria-label',title||'查看图片');
+      }
+    });
+    return node;
+  };
+  const dialog=document.getElementById('c109-image-viewer');
+  const sourceDialog=document.getElementById('c109-image-source');
+  const stage=dialog.querySelector('.c109-image-stage'),canvas=dialog.querySelector('.c109-image-canvas');
+  const title=dialog.querySelector('.c109-image-title'),sourceTitle=sourceDialog.querySelector('h2');
+  const go=sourceDialog.querySelector('a'),noLink=sourceDialog.querySelector('.c109-image-no-link');
+  const meter=dialog.querySelector('.c109-image-percentage');
+  let active,restore,graphic,generation=0,scale=1,tx=0,ty=0,width=0,height=0,naturalW=0,naturalH=0;
+  let grip=null,lastHold=null;
+  const pointers=new Map();
+  const clamp=(n,min,max)=>Math.max(min,Math.min(max,n));
+  const pt=e=>[e.clientX,e.clientY];
+  const distance=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);
+  const midpoint=(a,b)=>[(a[0]+b[0])/2,(a[1]+b[1])/2];
+  const stageCenter=()=>{const r=stage.getBoundingClientRect();return [r.left+r.width/2,r.top+r.height/2];};
+  const relative=p=>{const c=stageCenter();return [p[0]-c[0],p[1]-c[1]];};
+  function paint(){
+    const mx=Math.max(0,(width*scale-stage.clientWidth)/2),my=Math.max(0,(height*scale-stage.clientHeight)/2);
+    tx=clamp(tx,-mx,mx);ty=clamp(ty,-my,my);
+    canvas.style.transform='translate('+tx+'px,'+ty+'px) scale('+scale+')';
+    meter.textContent=Math.round(scale*100)+'%';
+  }
+  function fit(){
+    if(!naturalW||!naturalH)return;
+    const fitScale=Math.min(stage.clientWidth/naturalW,stage.clientHeight/naturalH);
+    width=naturalW*fitScale;height=naturalH*fitScale;
+    canvas.style.width=width+'px';canvas.style.height=height+'px';
+    paint();
+  }
+  function zoom(next,anchor=stageCenter()){
+    const n=clamp(next,1,8),p=relative(anchor),ratio=n/scale;
+    tx=p[0]-(p[0]-tx)*ratio;ty=p[1]-(p[1]-ty)*ratio;scale=n;paint();
+  }
+  function reset(){scale=1;tx=ty=0;fit();}
+  function source(node){
+    const anchor=node.closest('a[href]');
+    return safe(node.dataset.mediaLink)||safe(anchor?.href)||safe(node.currentSrc||node.getAttribute('src'))||'';
+  }
+  function remember(node){
+    active=node;restore=node.closest(interactive)||(node.tabIndex>=0?node:document.activeElement);
+  }
+  function closeFocus(){
+    if(dialog.open||sourceDialog.open)return;
+    if(restore?.isConnected&&typeof restore.focus==='function')restore.focus({preventScroll:true});
+    active=restore=null;
+  }
+  function openSource(node){
+    if(dialog.open||sourceDialog.open)return;
+    remember(node);
+    const link=source(node);
+    sourceTitle.textContent=(node.dataset.mediaTitle||'图片')+' · 来源';
+    if(link){go.href=link;go.hidden=false;noLink.hidden=true;}
+    else{go.removeAttribute('href');go.hidden=true;noLink.hidden=false;}
+    sourceDialog.showModal();
+    (link?go:sourceDialog.querySelector('button')).focus();
+  }
+  function openPicture(node){
+    if(dialog.open||sourceDialog.open)return;
+    remember(node);generation++;
+    const current=generation;
+    title.textContent=node.dataset.mediaTitle||'图片';
+    canvas.replaceChildren();naturalW=naturalH=0;
+    dialog.showModal();reset();
+    dialog.querySelector('[data-close-picture]').focus();
+    if(node.tagName.toLowerCase()==='svg'){
+      graphic=node.cloneNode(true);graphic.removeAttribute('class');graphic.removeAttribute('tabindex');graphic.removeAttribute('aria-hidden');
+      graphic.removeAttribute('data-c109-media');graphic.removeAttribute('title');
+      const parts=(graphic.getAttribute('viewBox')||'0 0 1 1').trim().split(/\s+/).map(Number);
+      naturalW=parts[2]||1;naturalH=parts[3]||1;
+      canvas.append(graphic);fit();
+      return;
+    }
+    graphic=document.createElement('img');graphic.alt=title.textContent;graphic.referrerPolicy='no-referrer';graphic.draggable=false;
+    const urls=[...new Set([safe(node.dataset.mediaFull,true),safe(node.currentSrc||node.getAttribute('src'),true)].filter(Boolean))];
+    graphic.onload=()=>{if(current!==generation)return;naturalW=graphic.naturalWidth;naturalH=graphic.naturalHeight;fit();};
+    const fail=()=>{if(current!==generation)return;const next=urls.shift();if(next)graphic.src=next;else{canvas.replaceChildren();canvas.append('图片加载失败。可关闭后长按图片，打开来源。');}};
+    graphic.onerror=fail;canvas.append(graphic);fail();
+  }
+  function pick(target){return target instanceof Element?target.closest(marked):null;}
+  function clearGrip(){if(grip)clearTimeout(grip.timer);grip=null;}
+  document.addEventListener('pointerdown',e=>{
+    if(dialog.open||sourceDialog.open)return;
+    if(grip){clearGrip();return;}
+    const node=pick(e.target);
+    if(!node||!e.isPrimary||e.button!==0)return;
+    if(lastHold?.released)lastHold=null;
+    grip={node,id:e.pointerId,p:pt(e),timer:setTimeout(()=>{
+      if(!grip)return;
+      const saved=grip;clearGrip();
+      if(!node.isConnected)return;
+      lastHold={node,id:saved.id,released:false,until:performance.now()+1700};openSource(node);
+    },480)};
+  },{capture:true,passive:true});
+  document.addEventListener('pointermove',e=>{if(grip&&e.pointerId===grip.id&&distance(pt(e),grip.p)>9)clearGrip();},{capture:true,passive:true});
+  function release(e){
+    if(grip?.id===e.pointerId)clearGrip();
+    if(lastHold?.id===e.pointerId&&!lastHold.released){lastHold.released=true;lastHold.until=performance.now()+550;}
+  }
+  document.addEventListener('pointerup',release,true);
+  document.addEventListener('pointercancel',release,true);
+  document.addEventListener('scroll',clearGrip,{capture:true,passive:true});
+  document.addEventListener('contextmenu',e=>{
+    const node=pick(e.target);if(!node)return;
+    e.preventDefault();e.stopPropagation();
+    if(grip){lastHold={node,id:grip.id,released:false,until:performance.now()+1700};clearGrip();}
+    if(!sourceDialog.open)openSource(node);
+  },true);
+  document.addEventListener('click',e=>{
+    const node=pick(e.target);
+    if(lastHold&&performance.now()<lastHold.until&&node===lastHold.node){e.preventDefault();e.stopImmediatePropagation();lastHold=null;return;}
+    if(!node||dialog.open||sourceDialog.open||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+    e.preventDefault();e.stopImmediatePropagation();clearGrip();openPicture(node);
+  },true);
+  document.addEventListener('keydown',e=>{
+    if(dialog.open||sourceDialog.open)return;
+    const node=pick(e.target)||((e.shiftKey||e.altKey)&&e.target instanceof Element?e.target.querySelector(marked):null);
+    if(!node||!(e.key==='Enter'||e.key===' '||e.key==='ContextMenu'||(e.shiftKey&&e.key==='F10')))return;
+    e.preventDefault();e.stopImmediatePropagation();
+    if(e.altKey||e.key==='ContextMenu'||e.key==='F10')openSource(node);else openPicture(node);
+  },true);
+  for(const d of [dialog,sourceDialog]){
+    const close=d.querySelector('[data-close-picture],[data-close-source]');
+    close.addEventListener('click',()=>d.close());
+    d.addEventListener('cancel',e=>{e.preventDefault();e.stopPropagation();d.close();});
+    d.addEventListener('keydown',e=>{
+      if(e.key==='Escape'){
+        e.preventDefault();e.stopImmediatePropagation();d.close();
+      }
+    });
+    d.addEventListener('close',()=>{pointers.clear();clearGrip();if(d===dialog){generation++;canvas.replaceChildren();}closeFocus();});
+  }
+  sourceDialog.addEventListener('click',e=>{if(e.target===sourceDialog)sourceDialog.close();});
+  go.addEventListener('click',()=>sourceDialog.close());
+  dialog.querySelector('[data-zoom-in]').addEventListener('click',()=>zoom(scale*1.35));
+  dialog.querySelector('[data-zoom-out]').addEventListener('click',()=>zoom(scale/1.35));
+  dialog.querySelector('[data-zoom-reset]').addEventListener('click',reset);
+  stage.addEventListener('wheel',e=>{e.preventDefault();zoom(scale*Math.exp(-e.deltaY*.003),pt(e));},{passive:false});
+  stage.addEventListener('pointerdown',e=>{if(e.button!==0||pointers.size>=2)return;e.preventDefault();stage.setPointerCapture(e.pointerId);pointers.set(e.pointerId,pt(e));});
+  stage.addEventListener('pointermove',e=>{
+    if(!pointers.has(e.pointerId))return;
+    const old=[...pointers.values()];pointers.set(e.pointerId,pt(e));const next=[...pointers.values()];
+    if(next.length===2){
+      const ratio=distance(next[0],next[1])/Math.max(1,distance(old[0],old[1]));
+      const s=clamp(scale*ratio,1,8),p=relative(midpoint(old[0],old[1])),q=relative(midpoint(next[0],next[1]));
+      tx=q[0]-(p[0]-tx)*(s/scale);ty=q[1]-(p[1]-ty)*(s/scale);scale=s;paint();
+    }else if(scale>1){tx+=next[0][0]-old[0][0];ty+=next[0][1]-old[0][1];paint();}
+  });
+  for(const name of ['pointerup','pointercancel','lostpointercapture'])stage.addEventListener(name,e=>pointers.delete(e.pointerId));
+  new ResizeObserver(()=>{if(dialog.open)fit();}).observe(stage);
+})();
+
+</script>
 <script id="c109-guide-script">
 (()=>{
  const entry=document.getElementById('open-c109-guide'),panel=document.getElementById('c109-guide'),exit=document.getElementById('close-c109-guide');
@@ -1098,7 +1313,7 @@ const isPin=e=>e.id.startsWith("mapxy-");
 const isPerk=e=>e.id.startsWith("perks-");
 const perkType=(e,k)=>k==="free"?["无料","条件无料"].includes(e.character):k==="photo"?["合照","拍立得"].includes(e.character):k==="instant"?e.character==="拍立得":k==="purchase"?e.character==="购买特典":e.character==="活动";
 const isCatalog=e=>e.id.startsWith("catalog-");
-const isProgram=e=>isCatalog(e)||e.coser==="官方拍摄区"||/名单待公布|官方 COS 舞台|官方 COS 出演|企业参展待核实/.test(e.coser);
+const isProgram=e=>isCatalog(e)||e.coser==="官方拍摄区"||e.coser==="展台物贩"||/名单待公布|官方 COS 舞台|官方 COS 出演|企业参展待核实/.test(e.coser);
 function byPlace(records){
  const m=new Map();
  for(const e of records){
@@ -1158,7 +1373,7 @@ function portraitInfo(e){
  const fallback=xAvatarFromAccount(e.profile,e.coser);
  const promo=!e.photo||nonPortraits.has(e.photo)||soloBlockedUrls.has(e.photo)||groupPhotoLabel.test(e.photoLabel||"")||promoPortraitLabel.test(e.photoLabel||"")||e.photo===e.characterImage||/^https:\/\/(?:sunbornjapan\.co\.jp|neilo\.co\.jp)\//i.test(e.photo);
  if(promo)return fallback;
- return {url:e.photo,label:(koreanName(e.coser)&&e.photoLabel?e.photoLabel.replaceAll(e.coser,displayPerson(e.coser)):e.photoLabel)||displayPerson(e.coser)+" · 公开照片",backup:fallback?.url!==e.photo?fallback?.url:null};
+ return {url:e.photo,label:(koreanName(e.coser)&&e.photoLabel?e.photoLabel.replaceAll(e.coser,displayPerson(e.coser)):e.photoLabel)||displayPerson(e.coser)+" · 公开照片",backup:fallback?.url!==e.photo?fallback?.url:null,credit:e.profile||e.source};
 }
 const webPortraitMirrors=Object.freeze({"https://static.wixstatic.com/media/756f69_951d78044fb14903aafd668ee815cc84~mv2.png":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-71460840cda99d1d.webp","https://static.wixstatic.com/media/756f69_951d78044fb14903aafd668ee815cc84~mv2.png"],"https://pbs.twimg.com/media/HZK_1C3aoAA1K72.jpg?name=small":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-a18b37744391cc06.webp","https://pbs.twimg.com/media/HZK_1C3aoAA1K72.jpg?name=small"],"https://pbs.twimg.com/profile_images/2083753211744452609/9MsFSD9n_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-fe71f2e9133636f2.webp","https://pbs.twimg.com/profile_images/2083753211744452609/9MsFSD9n_400x400.jpg"],"https://pbs.twimg.com/profile_images/2049826674431434752/He7XNTqI_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-f134e4a0e449c858.webp","https://pbs.twimg.com/profile_images/2049826674431434752/He7XNTqI_400x400.jpg"],"https://pbs.twimg.com/profile_images/1827605941082038273/_B32ZnxA_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-785030f106372fac.webp","https://pbs.twimg.com/profile_images/1827605941082038273/_B32ZnxA_400x400.jpg"],"https://pbs.twimg.com/profile_images/2054646365658198016/XV9uS9HJ_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-34e1cf4646579bbb.webp","https://pbs.twimg.com/profile_images/2054646365658198016/XV9uS9HJ_400x400.jpg"],"https://pbs.twimg.com/profile_images/1594682512856387584/0RZ0ls6W_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-813285337c4b83b2.webp","https://pbs.twimg.com/profile_images/1594682512856387584/0RZ0ls6W_400x400.jpg"],"https://pbs.twimg.com/profile_images/1808052183902179330/J35ivZC4_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-ecac904335d242f0.webp","https://pbs.twimg.com/profile_images/1808052183902179330/J35ivZC4_400x400.jpg"],"https://pbs.twimg.com/profile_images/2037138497354813440/aIgXvyhS_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-b532252d2495578f.webp","https://pbs.twimg.com/profile_images/2037138497354813440/aIgXvyhS_400x400.jpg"],"https://pbs.twimg.com/profile_images/1876499761723015168/CXFUJ49u_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-8a002cd6f5e9943a.webp","https://pbs.twimg.com/profile_images/1876499761723015168/CXFUJ49u_400x400.jpg"],"https://pbs.twimg.com/profile_images/1398962047497347078/b_gPKnn2_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-f6fc5fae017389c6.webp","https://pbs.twimg.com/profile_images/1398962047497347078/b_gPKnn2_400x400.jpg"],"https://pbs.twimg.com/profile_images/1955893061973893120/B3npNXuH_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-f8981505a4778950.webp","https://pbs.twimg.com/profile_images/1955893061973893120/B3npNXuH_400x400.jpg"],"https://pbs.twimg.com/profile_images/2018267464233353216/fpsArrCs_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-976c711c2458b8af.webp","https://pbs.twimg.com/profile_images/2018267464233353216/fpsArrCs_400x400.jpg"],"https://pbs.twimg.com/profile_images/2122689744308154369/6YZ3uOxj_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-fbc571b12b3e55fb.webp","https://pbs.twimg.com/profile_images/2122689744308154369/6YZ3uOxj_400x400.jpg"],"https://pbs.twimg.com/profile_images/1942086151046828032/bBlL2Grq_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-6507bb15560badac.webp","https://pbs.twimg.com/profile_images/1942086151046828032/bBlL2Grq_400x400.jpg"],"https://pbs.twimg.com/profile_images/2107210530641620992/izi5qjtm_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-5e9ac3668ab078ff.webp","https://pbs.twimg.com/profile_images/2107210530641620992/izi5qjtm_400x400.jpg"],"https://pbs.twimg.com/profile_images/1914342851993038848/1sbeNCLz_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-1f6f3f795a316f8c.webp","https://pbs.twimg.com/profile_images/1914342851993038848/1sbeNCLz_400x400.jpg"],"https://pbs.twimg.com/profile_images/1922145083383808000/7lA8wT7H_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-a807228d66587f1a.webp","https://pbs.twimg.com/profile_images/1922145083383808000/7lA8wT7H_400x400.jpg"],"https://pbs.twimg.com/profile_images/2095343405341794304/Jq2-suMs_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-da2a7c44aa9c8407.webp","https://pbs.twimg.com/profile_images/2095343405341794304/Jq2-suMs_400x400.jpg"],"https://pbs.twimg.com/profile_images/1637124657848684546/i7ubGJ2Q_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-01d094bb9e063a6b.webp","https://pbs.twimg.com/profile_images/1637124657848684546/i7ubGJ2Q_400x400.jpg"],"https://pbs.twimg.com/profile_images/2108146358024880128/zPAS4q00_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-49460633b1a0da76.webp","https://pbs.twimg.com/profile_images/2108146358024880128/zPAS4q00_400x400.jpg"],"https://pbs.twimg.com/profile_images/2130602417096208384/a50AAj2p_200x200.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-1091720164efadc6.webp","https://pbs.twimg.com/profile_images/2130602417096208384/a50AAj2p_400x400.jpg"],"https://pbs.twimg.com/profile_images/1871527055810314240/nlChM03l_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-7fdd1b54aa7f9900.webp","https://pbs.twimg.com/profile_images/1871527055810314240/nlChM03l_400x400.jpg"],"https://pbs.twimg.com/profile_images/1643923436014804992/xglD6Wgl_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-b895e6402081fed9.webp","https://pbs.twimg.com/profile_images/1643923436014804992/xglD6Wgl_400x400.jpg"],"https://pbs.twimg.com/profile_images/1839206342977814529/FSHLsjoI_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-1659234c672e0048.webp","https://pbs.twimg.com/profile_images/1839206342977814529/FSHLsjoI_400x400.jpg"],"https://abion-pro.jp/wp-content/uploads/2026/02/ando_emi.jpeg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-58fd2cc23808fac5.webp","https://abion-pro.jp/wp-content/uploads/2026/02/ando_emi.jpeg"],"https://pbs.twimg.com/profile_images/1942791041871966208/fns-rsfC_200x200.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-fa74d92446a2d065.webp","https://pbs.twimg.com/profile_images/1942791041871966208/fns-rsfC_400x400.jpg"],"https://pbs.twimg.com/profile_images/2088250992584462336/h5hQJRU7_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-4533ca36c3aa6e9b.webp","https://pbs.twimg.com/profile_images/2088250992584462336/h5hQJRU7_400x400.jpg"],"https://pbs.twimg.com/profile_images/2076640073504980992/h8ruHWDH_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-154dab160ab02b48.webp","https://pbs.twimg.com/profile_images/2076640073504980992/h8ruHWDH_400x400.jpg"],"https://pbs.twimg.com/profile_images/1897290001181704192/HDRfKwgz_200x200.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-0aefcbb8456ebe21.webp","https://pbs.twimg.com/profile_images/1897290001181704192/HDRfKwgz_400x400.jpg"],"https://pbs.twimg.com/profile_images/2128743059835981824/TkDDqT-J_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-4e7404e974c5f6c3.webp","https://pbs.twimg.com/profile_images/2128743059835981824/TkDDqT-J_400x400.jpg"],"https://pbs.twimg.com/profile_images/2106666201732849664/2jSFZAGp_200x200.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-c8b26b0363f55662.webp","https://pbs.twimg.com/profile_images/2106666201732849664/2jSFZAGp_400x400.jpg"],"https://pbs.twimg.com/profile_images/2110336381147123712/qj9SSNaT_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-30f58d86dd5390e5.webp","https://pbs.twimg.com/profile_images/2110336381147123712/qj9SSNaT_400x400.jpg"],"https://pbs.twimg.com/profile_images/2101000837179088896/6sgZ-HlQ_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-109ae1b81d67382c.webp","https://pbs.twimg.com/profile_images/2101000837179088896/6sgZ-HlQ_400x400.jpg"],"https://pbs.twimg.com/profile_images/2034920558757126145/yDoaYlut_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-b042129b28f6162b.webp","https://pbs.twimg.com/profile_images/2034920558757126145/yDoaYlut_400x400.jpg"],"https://pbs.twimg.com/profile_images/1972963271096606720/5l8ZpcZA_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-2327854be9220869.webp","https://pbs.twimg.com/profile_images/1972963271096606720/5l8ZpcZA_400x400.jpg"],"https://pbs.twimg.com/profile_images/1943929536447684608/GBm-DIqv_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-9a43705f43069c58.webp","https://pbs.twimg.com/profile_images/1943929536447684608/GBm-DIqv_400x400.jpg"],"https://pbs.twimg.com/profile_images/2092948548329549824/EhSPjW6U_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-9d6781dfe4cdc4c1.webp","https://pbs.twimg.com/profile_images/2092948548329549824/EhSPjW6U_400x400.jpg"],"https://mumeixxx.margaux-works.com/wp-content/uploads/2025/05/egwegesw-500x500.png":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-f8033631e45631bc.webp","https://mumeixxx.margaux-works.com/wp-content/uploads/2025/05/egwegesw-500x500.png"],"https://pbs.twimg.com/profile_images/2039176138279542784/Pnl2VPj1_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-932f99c983856148.webp","https://pbs.twimg.com/profile_images/2039176138279542784/Pnl2VPj1_400x400.jpg"],"https://pbs.twimg.com/profile_images/2130310556880195585/iRKLKgLu_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-d1925b429830f17d.webp","https://pbs.twimg.com/profile_images/2130310556880195585/iRKLKgLu_400x400.jpg"],"https://pbs.twimg.com/profile_images/1548914873785954304/ZIoKA4jK_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-19a26f38cb8c3a59.webp","https://pbs.twimg.com/profile_images/1548914873785954304/ZIoKA4jK_400x400.jpg"],"https://pbs.twimg.com/media/HY7eyqpbAAAbPGO.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-25316dbfae0db55e.webp","https://pbs.twimg.com/media/HY7eyqpbAAAbPGO.jpg"],"https://pbs.twimg.com/profile_images/2121586914528739329/ANtAGbOq_200x200.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-6573425d94a95ad4.webp","https://pbs.twimg.com/profile_images/2121586914528739329/ANtAGbOq_400x400.jpg"],"https://pbs.twimg.com/profile_images/2117818714888486912/O6HYcWUM_200x200.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-01c4c67b25e6f4f6.webp","https://pbs.twimg.com/profile_images/2117818714888486912/O6HYcWUM_400x400.jpg"],"https://pbs.twimg.com/profile_images/1800467743373975552/4HD5iZxR_200x200.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-81f93298def0dbef.webp","https://pbs.twimg.com/profile_images/1800467743373975552/4HD5iZxR_400x400.jpg"],"https://pbs.twimg.com/profile_images/1962474650459639808/wuPd-f3B_200x200.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-8c6da566b74c624c.webp","https://pbs.twimg.com/profile_images/1962474650459639808/wuPd-f3B_400x400.jpg"],"https://pbs.twimg.com/profile_images/2129254283040428032/Zj8B1o5u_200x200.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-2925b38117af2c68.webp","https://pbs.twimg.com/profile_images/2129254283040428032/Zj8B1o5u_400x400.jpg"],"https://pbs.twimg.com/profile_images/1741528107394486272/YuYEHHtX_200x200.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-1dd9696a993b17df.webp","https://pbs.twimg.com/profile_images/1741528107394486272/YuYEHHtX_400x400.jpg"],"https://pbs.twimg.com/profile_images/1029664262199758848/xDgEYWlr_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-edcd4f6cef387578.webp","https://pbs.twimg.com/profile_images/1029664262199758848/xDgEYWlr_400x400.jpg"],"https://pbs.twimg.com/profile_images/1447983528793100290/Eg69xr9l_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-eaf2d8e1bcef2fae.webp","https://pbs.twimg.com/profile_images/1447983528793100290/Eg69xr9l_400x400.jpg"],"https://pbs.twimg.com/profile_images/2083862752653918208/DaBoFxFM_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-ff49347753d11d22.webp","https://pbs.twimg.com/profile_images/2083862752653918208/DaBoFxFM_400x400.jpg"],"https://ugc.production.linktr.ee/02651ee5-3dd4-4a0a-aa2c-8d923ea9d456_Fo54FYkaIAEKrju.jpeg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-4f8b0b53c053ca2d.webp","https://ugc.production.linktr.ee/02651ee5-3dd4-4a0a-aa2c-8d923ea9d456_Fo54FYkaIAEKrju.jpeg"],"https://pbs.twimg.com/profile_images/2014219279919714304/sZ0DXN6F_200x200.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-912818e4981aef40.webp","https://pbs.twimg.com/profile_images/2014219279919714304/sZ0DXN6F_400x400.jpg"],"https://pbs.twimg.com/profile_images/1780617507281502208/o9EYzkY8_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-3cc30f04cb998292.webp","https://pbs.twimg.com/profile_images/1780617507281502208/o9EYzkY8_400x400.jpg"],"https://pbs.twimg.com/profile_images/2035179337432145920/u4Xe39Ft_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-9439b1edd108851d.webp","https://pbs.twimg.com/profile_images/2035179337432145920/u4Xe39Ft_400x400.jpg"],"https://pbs.twimg.com/media/GvymsyqWUAAJhLz.jpg?name=orig":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-2aa18814eb92dc38.webp","https://pbs.twimg.com/media/GvymsyqWUAAJhLz.jpg?name=orig"],"https://pbs.twimg.com/profile_images/1908413302272909313/FyogNjHi_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-4d4c836e602e2304.webp","https://pbs.twimg.com/profile_images/1908413302272909313/FyogNjHi_400x400.jpg"],"https://pbs.twimg.com/profile_images/2064904310279036928/q5nu_TR0_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-85719f07945bebcc.webp","https://pbs.twimg.com/profile_images/2064904310279036928/q5nu_TR0_400x400.jpg"],"https://pbs.twimg.com/media/HZaX1vIbMAAgk7C.jpg?name=orig":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-8712e3c00edce8e4.webp","https://pbs.twimg.com/media/HZaX1vIbMAAgk7C.jpg?name=orig"],"https://baseec-img-mng.akamaized.net/images/item/origin/1b80df98157c57257c9eaa3fa0e0e22d.jpg?im=Resize%2Cwidth%3D1280%2Ctype%3Dnormal&imformat=generic&q=90":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-ab13f319b9c471a8.webp","https://baseec-img-mng.akamaized.net/images/item/origin/1b80df98157c57257c9eaa3fa0e0e22d.jpg?im=Resize%2Cwidth%3D1280%2Ctype%3Dnormal&imformat=generic&q=90"],"https://ugc.production.linktr.ee/f3ce99f4-cd42-4f16-85ea-a765bf6be9b3_TIP-3662------.jpeg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-79a4a2eecb6ecd76.webp","https://ugc.production.linktr.ee/f3ce99f4-cd42-4f16-85ea-a765bf6be9b3_TIP-3662------.jpeg"],"https://pbs.twimg.com/profile_images/1925121141557088256/ListF4Ik_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-e8d9ab08ac0dbdee.webp","https://pbs.twimg.com/profile_images/1925121141557088256/ListF4Ik_400x400.jpg"],"https://pbs.twimg.com/profile_images/1725192280578138112/1-By6STy.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-7e81ad2006bbbce7.webp","https://pbs.twimg.com/profile_images/1725192280578138112/1-By6STy.jpg"],"https://pbs.twimg.com/profile_images/1809266437678415872/RfoVlwQ4_mini.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-8cb7ba7411bf42ea.webp","https://pbs.twimg.com/profile_images/1809266437678415872/RfoVlwQ4_400x400.jpg"],"https://pbs.twimg.com/media/Gqfk57FWMAAFNxf.jpg?name=orig":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-b9a21fbb5dfb0046.webp","https://pbs.twimg.com/media/Gqfk57FWMAAFNxf.jpg?name=orig"],"https://pbs.twimg.com/profile_images/1690353860798554114/i6_yXSZ2_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-5dde9f68db7eaf68.webp","https://pbs.twimg.com/profile_images/1690353860798554114/i6_yXSZ2_400x400.jpg"],"https://ugc.production.linktr.ee/edJiHUjWRKWHiCQeIapm_kTVx9OnJP55m9881?io=true&size=avatar-v3_0":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-025c7bbf6523aa0a.webp","https://ugc.production.linktr.ee/edJiHUjWRKWHiCQeIapm_kTVx9OnJP55m9881?io=true&size=avatar-v3_0"],"https://pbs.twimg.com/media/GvqArgYWcAAReeZ.jpg?name=orig":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-87b746e919ec249e.webp","https://pbs.twimg.com/media/GvqArgYWcAAReeZ.jpg?name=orig"],"https://pbs.twimg.com/media/HXsfvobakAA0kz6.jpg?name=orig":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-0c24830082377ec2.webp","https://pbs.twimg.com/media/HXsfvobakAA0kz6.jpg?name=orig"],"https://pbs.twimg.com/profile_images/1799125585870069762/2MDnPTSV_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-9a93d8cc56d8bc5a.webp","https://pbs.twimg.com/profile_images/1799125585870069762/2MDnPTSV_400x400.jpg"],"https://pbs.twimg.com/media/HWhN-DJa0AAj8rt.jpg?name=orig":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-9f3c864906912dca.webp","https://pbs.twimg.com/media/HWhN-DJa0AAj8rt.jpg?name=orig"],"https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:bbymuclkreu25odablbkeflc/bafkreihupjxpxsgvy2fbivwqnlwbgoint4y6u7vhjrrnyatrn6k4753k7u":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-69cd402065ae099f.webp","https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:bbymuclkreu25odablbkeflc/bafkreihupjxpxsgvy2fbivwqnlwbgoint4y6u7vhjrrnyatrn6k4753k7u"],"https://ugc.production.linktr.ee/886dc33d-77d7-41a9-92ac-2c3ddd057763_YJ5hvP1I-400x400.jpeg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-1bd6c570d0f6a0ea.webp","https://ugc.production.linktr.ee/886dc33d-77d7-41a9-92ac-2c3ddd057763_YJ5hvP1I-400x400.jpeg"],"https://booth.pximg.net/users/20040356/icon_image/45c3ab46-fbc4-4aa9-ab28-59454cb8a328_base_resized.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-259100b2e084920a.webp","https://booth.pximg.net/users/20040356/icon_image/45c3ab46-fbc4-4aa9-ab28-59454cb8a328_base_resized.jpg"],"https://pbs.twimg.com/media/HRYnS4saAAAyVbH.jpg?name=orig":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-2af03915a0f53f26.webp","https://pbs.twimg.com/media/HRYnS4saAAAyVbH.jpg?name=orig"],"https://pbs.twimg.com/media/GYePsIsbwAAcN8l.jpg?name=orig":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-867bdbd19687e307.webp","https://pbs.twimg.com/media/GYePsIsbwAAcN8l.jpg?name=orig"],"https://pbs.twimg.com/profile_images/2052327216743362560/bhMoji7i_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-023590483dbe1600.webp","https://pbs.twimg.com/profile_images/2052327216743362560/bhMoji7i_400x400.jpg"],"https://pbs.twimg.com/profile_images/2087466291116605440/sTPLX4XG_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-ab4e0171e550e779.webp","https://pbs.twimg.com/profile_images/2087466291116605440/sTPLX4XG_400x400.jpg"],"https://ppe.jp/wp-content/uploads/2024/12/kitaro.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-9149f24d204cf2d0.webp","https://ppe.jp/wp-content/uploads/2024/12/kitaro.jpg"],"https://peta.co.jp/wp-content/uploads/2023/09/%E3%81%97%E3%82%87%E3%81%93%E3%82%89%E3%83%AC%E3%82%BF%E3%83%83%E3%83%81%E6%B8%88%E3%81%BF%EF%BC%93-scaled-e1695818190121.jpeg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-f40c4cf63c09c46a.webp","https://peta.co.jp/wp-content/uploads/2023/09/%E3%81%97%E3%82%87%E3%81%93%E3%82%89%E3%83%AC%E3%82%BF%E3%83%83%E3%83%81%E6%B8%88%E3%81%BF%EF%BC%93-scaled-e1695818190121.jpeg"],"https://pbs.twimg.com/profile_images/1688812421887229952/O0BxXlR5_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-4eaa48d9f675434a.webp","https://pbs.twimg.com/profile_images/1688812421887229952/O0BxXlR5_400x400.jpg"],"https://ugc.production.linktr.ee/7e95d303-3c5b-4a08-89cf-4436604572a3_DLZ06047------3.jpeg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-d0e23ad6cd9a0ebd.webp","https://ugc.production.linktr.ee/7e95d303-3c5b-4a08-89cf-4436604572a3_DLZ06047------3.jpeg"],"https://pbs.twimg.com/profile_images/1739421160763494400/-VqIj3al_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-8d071d15982c853f.webp","https://pbs.twimg.com/profile_images/1739421160763494400/-VqIj3al_400x400.jpg"],"https://pbs.twimg.com/profile_images/1962472984117161984/ycz94354_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-4548058e8a36a486.webp","https://pbs.twimg.com/profile_images/1962472984117161984/ycz94354_400x400.jpg"],"https://pbs.twimg.com/profile_images/2073683293565005824/pAHlVJmr_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-47ada729cb347a6b.webp","https://pbs.twimg.com/profile_images/2073683293565005824/pAHlVJmr_400x400.jpg"],"https://pbs.twimg.com/profile_images/2042519265660788736/9Pz5x1g3_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-ae7390f735820a16.webp","https://pbs.twimg.com/profile_images/2042519265660788736/9Pz5x1g3_400x400.jpg"],"https://pbs.twimg.com/profile_images/2097528244593725440/hFrKHngf_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-4c44834fb20987fa.webp","https://pbs.twimg.com/profile_images/2097528244593725440/hFrKHngf_400x400.jpg"],"https://pbs.twimg.com/profile_images/1936746704927432704/98e0QCq4_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-777fabd584dfacfd.webp","https://pbs.twimg.com/profile_images/1936746704927432704/98e0QCq4_400x400.jpg"],"https://pbs.twimg.com/profile_images/2097958579877847040/_GDMc3L6_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-0507385a653b9730.webp","https://pbs.twimg.com/profile_images/2097958579877847040/_GDMc3L6_400x400.jpg"],"https://pbs.twimg.com/profile_images/2103204057074880512/DrllXqvy_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-f1a081d5e4ef3c89.webp","https://pbs.twimg.com/profile_images/2103204057074880512/DrllXqvy_400x400.jpg"],"https://pbs.twimg.com/profile_images/1948384829562908672/Cr4SgDQ2_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-862ccb61b19da34c.webp","https://pbs.twimg.com/profile_images/1948384829562908672/Cr4SgDQ2_400x400.jpg"],"https://pbs.twimg.com/profile_images/2105243718752362496/arQqwYzj_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-e839ee54d1dde187.webp","https://pbs.twimg.com/profile_images/2105243718752362496/arQqwYzj_400x400.jpg"],"https://pbs.twimg.com/profile_images/2079217839349919745/-Qct20Ml_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-8ac2590321ef5b1d.webp","https://pbs.twimg.com/profile_images/2079217839349919745/-Qct20Ml_400x400.jpg"],"https://pbs.twimg.com/profile_images/2090743723483357184/j1hU_Y8n_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-89dbe3e4b127704b.webp","https://pbs.twimg.com/profile_images/2090743723483357184/j1hU_Y8n_400x400.jpg"],"https://pbs.twimg.com/profile_images/2124741102192467968/mFIAL_QK_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-e3dd910238e4ea5d.webp","https://pbs.twimg.com/profile_images/2124741102192467968/mFIAL_QK_400x400.jpg"],"https://pbs.twimg.com/profile_images/2028706397148631040/dH00Ne79_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-39e92aa6b429a3f4.webp","https://pbs.twimg.com/profile_images/2028706397148631040/dH00Ne79_400x400.jpg"],"https://pbs.twimg.com/profile_images/2090045535608836097/5hAry-Xe_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-5c9e1cca01698501.webp","https://pbs.twimg.com/profile_images/2090045535608836097/5hAry-Xe_400x400.jpg"],"https://pbs.twimg.com/profile_images/2106354077814960128/EVvApufU_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-a3df3967fbb574b3.webp","https://pbs.twimg.com/profile_images/2106354077814960128/EVvApufU_400x400.jpg"],"https://pbs.twimg.com/profile_images/2086116255833128960/W0YAcRIq_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-ec7944e2d3831a77.webp","https://pbs.twimg.com/profile_images/2086116255833128960/W0YAcRIq_400x400.jpg"],"https://pbs.twimg.com/profile_images/2054897761364090880/_e0UlWi__400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-f51e04c8e42c9a5c.webp","https://pbs.twimg.com/profile_images/2054897761364090880/_e0UlWi__400x400.jpg"],"https://pbs.twimg.com/profile_images/2112128776176119808/QYWVjRkA_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-38f2cf8f661a43a2.webp","https://pbs.twimg.com/profile_images/2112128776176119808/QYWVjRkA_400x400.jpg"],"https://pbs.twimg.com/profile_images/2076595465907507201/S0PmAUmK_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-3c7e0e0696299b85.webp","https://pbs.twimg.com/profile_images/2076595465907507201/S0PmAUmK_400x400.jpg"],"https://pbs.twimg.com/profile_images/2002887761972670464/rpDmmtqv_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-710fb464b8b478a5.webp","https://pbs.twimg.com/profile_images/2002887761972670464/rpDmmtqv_400x400.jpg"],"https://pbs.twimg.com/profile_images/2131071385523163137/d_n6k-rR_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-b818b4f86c99b54f.webp","https://pbs.twimg.com/profile_images/2131071385523163137/d_n6k-rR_400x400.jpg"],"https://pbs.twimg.com/profile_images/2131024566101364738/s8BBA7cf_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-a2cd0d0ae5ce649b.webp","https://pbs.twimg.com/profile_images/2131024566101364738/s8BBA7cf_400x400.jpg"],"https://pbs.twimg.com/profile_images/2085267217927827456/MgYEguPX_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-5f7aa7f2ecc489a1.webp","https://pbs.twimg.com/profile_images/2085267217927827456/MgYEguPX_400x400.jpg"],"https://pbs.twimg.com/profile_images/2099716274809184256/cFgH06QT_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-ccb2d74551023358.webp","https://pbs.twimg.com/profile_images/2099716274809184256/cFgH06QT_400x400.jpg"],"https://pbs.twimg.com/profile_images/2039765007534305280/-xCKQyBk_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-ec1561faf732c419.webp","https://pbs.twimg.com/profile_images/2039765007534305280/-xCKQyBk_400x400.jpg"],"https://pbs.twimg.com/profile_images/2041860565874962436/RULkB0hx_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-7eabae39ce0a6f10.webp","https://pbs.twimg.com/profile_images/2041860565874962436/RULkB0hx_400x400.jpg"],"https://pbs.twimg.com/profile_images/1778645864141180928/xsCgV8vC_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-c66baffdbbbbcab6.webp","https://pbs.twimg.com/profile_images/1778645864141180928/xsCgV8vC_400x400.jpg"],"https://pbs.twimg.com/profile_images/1915793408742002688/grkxPlDV_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-4212d88a79a5e949.webp","https://pbs.twimg.com/profile_images/1915793408742002688/grkxPlDV_400x400.jpg"],"https://pbs.twimg.com/profile_images/2084917245567021056/ivU1o8WV_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-5c37c02f603074f8.webp","https://pbs.twimg.com/profile_images/2084917245567021056/ivU1o8WV_400x400.jpg"],"https://pbs.twimg.com/profile_images/2077057444208152576/vDtb8iWM_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-84c6cbbcf842a427.webp","https://pbs.twimg.com/profile_images/2077057444208152576/vDtb8iWM_400x400.jpg"],"https://pbs.twimg.com/profile_images/2129941533122351105/cKU13i02_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-1b15c201fe5c94f5.webp","https://pbs.twimg.com/profile_images/2129941533122351105/cKU13i02_400x400.jpg"],"https://pbs.twimg.com/profile_images/2028800803050545152/FjIDLHZE_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-b047d2a4b55863e0.webp","https://pbs.twimg.com/profile_images/2028800803050545152/FjIDLHZE_400x400.jpg"],"https://pbs.twimg.com/profile_images/1932722085090172928/5IVUdQXb_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-8477e9e8a80915a4.webp","https://pbs.twimg.com/profile_images/1932722085090172928/5IVUdQXb_400x400.jpg"],"https://pbs.twimg.com/profile_images/1882107463320981505/AAYuVJy-_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-dae1c5390a7fd125.webp","https://pbs.twimg.com/profile_images/1882107463320981505/AAYuVJy-_400x400.jpg"],"https://pbs.twimg.com/profile_images/1979963499523477504/NMUID99Q_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-9b64f991a55838fd.webp","https://pbs.twimg.com/profile_images/1979963499523477504/NMUID99Q_400x400.jpg"],"https://pbs.twimg.com/profile_images/2118509049155403776/KnLarqgH_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-a47ca419a3956ea8.webp","https://pbs.twimg.com/profile_images/2118509049155403776/KnLarqgH_400x400.jpg"],"https://pbs.twimg.com/profile_images/2111182582843097088/guUKSQGj_400x400.jpg":["https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-cd46b6dd15a2ea6c.webp","https://pbs.twimg.com/profile_images/2111182582843097088/guUKSQGj_400x400.jpg"]});
 const sitePortraitUrl=url=>Object.hasOwn(webPortraitMirrors,url)?webPortraitMirrors[url][0]:url;
@@ -1168,11 +1383,11 @@ function portraitNode(p,cls){
   const first=sitePortraitUrl(p.url),options=[...new Set([sitePortraitUrl(p.backup),p.backup,originalPortraitUrl(p.url)].filter(u=>u&&u!==first))];
   const img=quickPhoto(first,p.label,cls);
   img.addEventListener("error",()=>{const next=options.shift();if(next){img.hidden=false;img.src=next;}});
-  return img;
+  return c109MediaMark(img,p.label,p.credit||originalPortraitUrl(p.url),originalPortraitUrl(p.url));
  }
  const frame=svgNode("svg",{viewBox:p.box.join(" "),role:"img","aria-label":p.label,class:cls+" crop-portrait",preserveAspectRatio:"xMidYMid meet"});
  frame.append(svgNode("image",{href:p.url,x:0,y:0,width:p.size[0],height:p.size[1],referrerpolicy:"no-referrer"}));
- return frame;
+ return c109MediaMark(frame,p.label,p.credit||p.url);
 }
 function portraitMedia(p){
  if(!p.box){
@@ -1184,11 +1399,25 @@ function portraitMedia(p){
  a.replaceChildren(portraitNode(p,"photo"));f.append(a,el("figcaption",p.label,"muted"));return f;
 }
 
-function media(url,title){const f=el("figure",undefined,"media"),a=external(title,url),img=el("img",undefined,"photo");img.alt=title;img.loading="lazy";img.referrerPolicy="no-referrer";img.addEventListener("error",()=>a.replaceChildren(document.createTextNode("打开原图："+title)));img.src=url;a.replaceChildren(img);f.append(a,el("figcaption",title,"muted"));return f}
+function media(url,title,sourceUrl=url){const f=el("figure",undefined,"media"),a=external(title,sourceUrl),img=el("img",undefined,"photo");c109MediaMark(img,title,sourceUrl,url);img.alt=title;img.loading="lazy";img.referrerPolicy="no-referrer";img.addEventListener("error",()=>a.replaceChildren(document.createTextNode("打开原图："+title)));img.src=url;a.replaceChildren(img);f.append(a,el("figcaption",title,"muted"));return f}
 const tabNames={cos:"COS",free:"无料",event:"活动",photo:"合照"};
 const tabOrder=Object.keys(tabNames);
 const perkTabs={cos:"cos",free:"free",event:"event",purchase:"event",photo:"photo",instant:"photo"};
 const requestedTab=()=>perkTabs[get("perk").value]||"";
+const c109GoodsPictures=Object.freeze({
+ "perks-august-c109-merch":[["AUGUST 2027 挂历","https://august-soft.com/event/c109/zoom/zoom_01c.png"],["AUGUST A4 文件夹四件套","https://august-soft.com/event/c109/zoom/zoom_03.png"]],
+ "perks-aquaplus-c109-merch":[["《WHITE ALBUM2》15 周年黑胶","https://aquaplus.jp/c109/images/wa2_analog_record.jpg"],["《传颂之物》露露缇耶复制原画","https://aquaplus.jp/c109/images/fukusei_rulutieh2026.jpg"],["《ToHeart2》柚原木实立牌","https://aquaplus.jp/c109/images/th2_acs_bustup_konomi.jpg"]],
+ "perks-yostar-c109-merch":[["《星塔旅人》C109 周边套装","https://s-webjpstatic.yo-star.com/wp-content/uploads/2026/12/C109_set_nova.jpg"],["《碧蓝档案》周边套装","https://s-webjpstatic.yo-star.com/wp-content/uploads/2026/12/P1078828-1280x853.jpg"]],
+ "perks-gryphline-arknights-c109-merch":[["《明日方舟》B2 挂画","https://s-webjpstatic.yo-star.com/wp-content/uploads/2026/11/P1077927.jpg"],["《明日方舟》亚克力板","https://s-webjpstatic.yo-star.com/wp-content/uploads/2026/11/P1077959.jpg"]]
+});
+function c109ProductPictures(record){
+ const photos=[...(c109GoodsPictures[record.id]||[])];
+ if(record.photo&&(record.character==="商品"||/^perks-.*(?:goods|merch|oshinagaki)/i.test(record.id))&&/^https:\/\//i.test(record.photo)&&!photos.some(x=>x[1]===record.photo))photos.unshift([record.photoLabel||"官方品书图",record.photo]);
+ if(!photos.length||record.state==="cancelled")return null;
+ const box=el("div",undefined,"c109-merch-gallery");
+ for(const [label,url] of photos)box.append(media(url,label,record.source||url));
+ return box;
+}
 function renderPerks(detail,p,cards,day){
  const section=el("section",undefined,"perks");
  for(const e of cards){
@@ -1196,6 +1425,7 @@ function renderPerks(detail,p,cards,day){
   card.append(el("span",e.character,"badge"),el("h4",e.coser),el("p",e.state==="cancelled"?"已取消":timing(e,day),"status"));
   const sessions=addSessionPicks(p,e,day);if(sessions)card.append(sessions);
   const notes=visibleEventNotes(e);if(notes)card.append(el("p",notes,"muted"));
+  const product=c109ProductPictures(e);if(product)card.append(product);
   if(e.source)card.append(external("公告来源",e.source));
   section.append(card);
  }
@@ -1550,7 +1780,7 @@ function appearanceRows(p){return p.entries.filter(e=>isCoserRow(e)||isCoserNoti
 const shortNames={west3:"西3馆",west4:"西4馆",south3:"南3馆",south4:"南4馆",west34:"西馆",south34:"南馆"};
 function quickPhoto(url,alt,cls){
  const img=el("img",undefined,cls);img.src=url;img.alt=alt;img.title=alt;img.loading="lazy";img.referrerPolicy="no-referrer";
- img.addEventListener("error",()=>{img.hidden=true});return img;
+ img.addEventListener("error",()=>{img.hidden=true});return c109MediaMark(img,alt,url,url);
 }
 // Names checked against the Chinese game releases and their Japanese character listings.
 const localizedRoles={
@@ -1570,7 +1800,7 @@ const yostarCrops={
 function posterThumb(box,label,style){
  const frame=svgNode("svg",{viewBox:box.join(" "),role:"img","aria-label":label,class:style,preserveAspectRatio:"xMidYMid meet"});
  frame.append(svgNode("image",{href:yostarPhoto,x:0,y:0,width:1200,height:625}));
- return frame;
+ return c109MediaMark(frame,label,yostarPhoto);
 }
 function openQuickProfile(grid,card,x,trigger,day){
  const old=grid.querySelector(":scope>.quick-cos-profile");
@@ -3881,7 +4111,7 @@ const lookup=(()=>{
   if(urls.length){
    const image=el("img");image.alt="";image.referrerPolicy="no-referrer";
    image.onerror=()=>{if(urls.length)image.src=urls.shift();else image.remove()};
-   image.src=urls.shift();face.append(image);
+   image.src=urls.shift();face.removeAttribute("aria-hidden");face.append(c109MediaMark(image,(account?.name||person?.name||brand)+" · 头像",photo?.credit||(h?"https://x.com/"+h:null),photo?.url));
   }
   title.append(item.querySelector(".lk-tag"),item.querySelector("h4"));
   box.append(face,title);item.prepend(box);
@@ -3903,7 +4133,7 @@ const lookup=(()=>{
     const img=el("img");img.alt=title;img.referrerPolicy="no-referrer";
     img.onerror=()=>img.replaceWith(el("small","图片未能加载，可打开来源查看。"));
     img.src=circleMedia.samples[url]||url;
-    box.append(img,external("打开来源 ↗",url));
+    box.append(c109MediaMark(img,title,url,url),external("打开来源 ↗",url));
    };
    item.append(box);
   }
@@ -3945,13 +4175,15 @@ const lookup=(()=>{
        goods.append(el("li",g.name+" · "+amount+(g.variants?"（全"+g.variants+"种）":"")+(g.quantityLimit?"（限 "+g.quantityLimit+" 套）":"")));
       }
       details.append(goods);
-      const preview=circleMedia.menus[menu.sourceUrl];
+      const original=menu.imageUrl||(/\.(?:png|webp|jpe?g)(?:[?#]|$)/i.test(menu.sourceUrl||"")?menu.sourceUrl:"");
+      const preview=circleMedia.menus[menu.sourceUrl]||original;
       if(preview)details.ontoggle=()=>{
        if(!details.open||details.querySelector("img"))return;
-       const pic=el("img",null,"lk-menu-preview");pic.alt="品书原图";pic.src=preview;details.append(pic);
+       const pic=el("img",null,"lk-menu-preview");pic.alt="品书原图";pic.src=preview;
+       details.append(c109MediaMark(pic,"C109 品书",menu.sourceUrl,original||preview));
       };
       if(menu.notes)details.append(el("p",menu.notes,"muted"));
-      details.append(external("查看原图 ↗",menu.sourceUrl));item.append(details);
+      details.append(external("品书原公告 ↗",menu.sourceUrl));item.append(details);
      }else for(const source of supplied.menuSources||[]) item.append(el("br"),external("品书线索 ↗",source));
     }
     circlePictures(item,id,contributedMenus[id]);
@@ -3974,6 +4206,7 @@ const lookup=(()=>{
     el("small",e.state==="cancelled"?"已取消":timing(e,day)));
    const presence=boothPresenceBadge(e,day);if(presence)article.append(presence);
    const notes=visibleEventNotes(e);if(notes)article.append(el("p",notes));
+   const product=c109ProductPictures(e);if(product)article.append(product);
    const links=el("div",undefined,"lk-links");
    for(const [label,url] of [["公告",e.source],["主页",e.profile],["参考",e.reference],...officialCircleMenus(e),["照片",e.photo],["角色图",e.characterImage]]){
     if(url)links.append(external(label+" ↗",url));

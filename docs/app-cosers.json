@@ -6093,7 +6093,7 @@
       ]
     }
   ],
-  "eventsUpdated": "2026-12-16T03:59:36.331Z",
+  "eventsUpdated": "2026-12-16T05:47:17.834Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -27860,6 +27860,54 @@
   ],
   "enterpriseGoods": [
     {
+      "id": "perks-aniplex-c109-merch",
+      "brand": "Aniplex",
+      "hall": "south3",
+      "booth": "2221",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "state": "confirmed",
+      "notes": "官方会场价格（含税）：《魔法少女小圆》×《魔法使之夜》C109 联动套装 ¥4,800（限 3）；《魔法使之夜》三咲町年越し四件套 ¥7,000（限 2）。事后通販：12/31 18:00 至 2027/1/11 23:59（日本时间）。完整品书与原图见官网。",
+      "source": "https://www.aniplex.co.jp/comike/",
+      "title": "Aniplex C109 官方品书",
+      "type": "merchandise"
+    },
+    {
+      "id": "perks-aquaplus-c109-merch",
+      "brand": "AQUAPLUS",
+      "hall": "west4",
+      "booth": "1322",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "state": "confirmed",
+      "notes": "官方会场品书（含税）：《传颂之物》露露缇耶 2026 复制原画 ¥22,000、签名挂轴 ¥33,000；《ToHeart2》柚原木实亚克力立牌 ¥3,000；《WHITE ALBUM2》15 周年原声黑胶（附亚克力钥匙扣）¥8,800。完整清单见官方页面。",
+      "source": "https://aquaplus.jp/c109/",
+      "title": "AQUAPLUS C109 官方品书",
+      "type": "merchandise"
+    },
+    {
+      "id": "perks-august-c109-merch",
+      "brand": "AUGUST · あいりすミスティリア！",
+      "hall": "west4",
+      "booth": "1323",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "state": "confirmed",
+      "notes": "会场价：冬コミセット2026 ¥5,000，2027 挂历 ¥1,500，A4 文件夹四件套 ¥1,000，ARTWORKS 6 画册及 OST VOL.10 各 ¥3,000；每人每款限 2 件，三天分别备货。完整清单及样图见官网。",
+      "source": "https://august-soft.com/event/c109/",
+      "title": "AUGUST C109 官方品书",
+      "type": "merchandise"
+    },
+    {
       "id": "perks-gryphline-arknights-c109-merch",
       "brand": "GRYPHLINE · 明日方舟：终末地",
       "hall": "west34",
@@ -27889,22 +27937,6 @@
       "notes": "官方品书含图。本展台现场限定：泳装周边套装（4 款）、俾斯麦抱枕套。数量有限，售完为止；不把现场限定计入预约通販。",
       "source": "https://plus.yostar.co.jp/goods_c109/",
       "title": "Yostar C109 官方品书与现场限定商品",
-      "type": "merchandise"
-    },
-    {
-      "id": "perks-aquaplus-c109-merch",
-      "brand": "AQUAPLUS",
-      "hall": "west4",
-      "booth": "1322",
-      "dates": [
-        "29",
-        "30",
-        "31"
-      ],
-      "state": "confirmed",
-      "notes": "官方会场品书（含税）：《传颂之物》露露缇耶 2026 复制原画 ¥22,000、签名挂轴 ¥33,000；《ToHeart2》柚原木实亚克力立牌 ¥3,000；《WHITE ALBUM2》15 周年原声黑胶（附亚克力钥匙扣）¥8,800。完整清单见官方页面。",
-      "source": "https://aquaplus.jp/c109/",
-      "title": "AQUAPLUS C109 官方品书",
       "type": "merchandise"
     }
   ]
