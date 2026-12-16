@@ -47,6 +47,7 @@ async function setMap(db,url){
   return await readAll(db);
 }
 const defs=[
+  {name:"c109_quota_status",description:"Read site-only aggregate Cloudflare quota telemetry (owner only).",inputSchema:{type:"object",properties:{},additionalProperties:false}},
   {name:"c109_read_map",description:"Read the C109 map data currently shown on the site.",inputSchema:{type:"object",properties:{},additionalProperties:false}},
   {name:"c109_upsert_events",description:"Persist verified public event records. Reuse an existing id for changes or cancellations. Return the latest full map dataset.",inputSchema:{type:"object",properties:{events:{type:"array",minItems:1,maxItems:40,items:{type:"object",properties:Object.fromEntries(fields.map(k=>[k,["dates","slots"].includes(k)?{type:"array",items:{type:"string"}}:{type:"string"}])),required:["id","hall","brand","coser","dates","slots","state","source"],additionalProperties:false}}},required:["events"],additionalProperties:false}},
   {name:"c109_set_official_map",description:"Set the verified official Comiket or Circle.ms map link.",inputSchema:{type:"object",properties:{url:{type:"string"}},required:["url"],additionalProperties:false}}
@@ -62,6 +63,7 @@ async function rpc(request,env){
   if(q.method==="notifications/initialized")return new Response(null,{status:202});
   if(q.method==="tools/list")return ok({tools:defs});
   if(q.method==="tools/call")try{const args=q.params?.arguments??{};let result;switch(q.params?.name){
+    case "c109_quota_status":if(!canWrite)throw Error("Owner sign-in required to read quota telemetry");result=await quotaSnapshot(db,env.BUCKET);break;
     case "c109_read_map":result=await readAll(db);break;
     case "c109_upsert_events":if(!canWrite)throw Error("Owner sign-in required to update map data");result=await upsert(db,args.events);break;
     case "c109_set_official_map":if(!canWrite)throw Error("Owner sign-in required to update map data");result=await setMap(db,args.url);break;
@@ -150,7 +152,122 @@ function hours(hour){
  const chart=hour.map((v,i)=>`<div class="h" title="${String(i).padStart(2,"0")}:00 · ${fmt(v)} 次"><div class="rail"><span class="${v>0&&v===max?"peak":""}" style="height:${v?Math.max(8,v/max*100):0}%"></span></div><small>${i%4===0?String(i).padStart(2,"0"):""}</small></div>`).join("");
  return `<div class="hours" role="img" aria-label="今日 0 至 23 点浏览量">${chart}</div>`;
 }
-function render(d,period,nonce){
+const quotaSample=16;
+const quotaCaps=[
+ ["worker","Workers 请求",100000,"次","#61d7ff"],
+ ["reads","D1 读取",5000000,"行","#69dfbd"],
+ ["writes","D1 写入",100000,"行","#ff83b7"]
+];
+const quotaDay=ms=>new Date(ms).toISOString().slice(0,10);
+function quotaCollect(result,counter){
+ for(const x of Array.isArray(result)?result:[result]){
+  const r=x?.meta?.rows_read,w=x?.meta?.rows_written;
+  if(Number.isSafeInteger(r)&&r>=0&&Number.isSafeInteger(w)&&w>=0){counter.reads+=r;counter.writes+=w;}
+  else counter.incomplete++;
+  if(Number.isSafeInteger(x?.meta?.size_after)&&x.meta.size_after>=0)counter.bytes=x.meta.size_after;
+ }
+ return result;
+}
+function quotaDb(db,counter){
+ const raw=new WeakMap();
+ function wrap(s){
+  const p={
+   bind(...args){return wrap(s.bind(...args));},
+   async all(){return quotaCollect(await s.all(),counter);},
+   async run(){return quotaCollect(await s.run(),counter);}
+  };
+  raw.set(p,s);return p;
+ }
+ return {
+  prepare(sql){return wrap(db.prepare(sql));},
+  async batch(items){return quotaCollect(await db.batch(items.map(s=>raw.get(s)||s)),counter);}
+ };
+}
+function quotaBucket(bucket,counter){
+ return new Proxy(bucket,{get(target,key){
+  const fn=Reflect.get(target,key,target);
+  if(typeof fn!=="function")return fn;
+  return (...args)=>{
+   if(["put","list","createMultipartUpload"].includes(key))counter.r2a++;
+   if(["get","head"].includes(key))counter.r2b++;
+   return Reflect.apply(fn,target,args);
+  };
+ }});
+}
+async function quotaR2Storage(bucket){
+ if(!bucket)return {bound:false};
+ let bytes=0,objects=0,cursor;
+ try{
+  for(let round=0;round<4;round++){
+   const page=await bucket.list({limit:1000,...(cursor?{cursor}:{})});
+   for(const o of page.objects){if(!Number.isSafeInteger(o.size)||o.size<0)return {bound:true};bytes+=o.size;objects++;}
+   if(!page.truncated)return {bound:true,bytes,objects};
+   if(!page.cursor||page.cursor===cursor)break;
+   cursor=page.cursor;
+  }
+  return {bound:true,bytes,objects,partial:true};
+ }catch{return {bound:true};}
+}
+async function quotaSnapshot(db,bucket){
+ const r2=await quotaR2Storage(bucket);
+
+ if(!db)return {r2};
+ const now=Date.now(),day=quotaDay(now);
+ try{
+  const {results,meta}=await db.prepare("SELECT day,samples,reads,writes,incomplete,errors,d1_bytes,r2a,r2b FROM c109_quota_daily WHERE day>=? AND day<=? ORDER BY day").bind(day.slice(0,7)+"-01",day).all();
+  return {now,day,rows:results,r2,bytes:Number.isSafeInteger(meta?.size_after)?meta.size_after:null};
+ }catch{return {r2};}
+}
+function quotaStorageCard(bytes){
+ const known=Number.isSafeInteger(bytes)&&bytes>=0;
+ const max=500000000,used=known?bytes/max*100:null;
+ const display=known?num.format(Math.round(bytes/10000)/100)+" MB":"—";
+ return `<article class="quota-metric" style="--accent:#bcb1ff" data-warn="${known&&used>80}"><div><h3>D1 数据库大小</h3><span class="quota-pill">${known?(used>80?"超过 80%":"实际大小"):"待读取"}</span></div><strong>${display}</strong><small>免费档单库参考上限 500 MB</small><progress aria-label="D1 单库容量占比" value="${known?Math.min(bytes,max):0}" max="${max}" ${known?"":"hidden"}></progress><p>${known?num.format(Math.round(used*100)/100)+"% · 仅本站数据库":"不将缺失读数记作零"}</p></article>`;
+}
+function quotaR2Panel(q){
+ const r=q?.r2||{},rows=q?.rows||[];
+ const seen=rows.reduce((a,x)=>a+n(x.samples),0)>0;
+ const usage=(key)=>rows.reduce((a,x)=>a+n(x[key]),0)*quotaSample;
+ const metrics=[
+  ["当前桶容量","10 GB-month",typeof r.bytes==="number"?(r.partial?"≥ ":"")+num.format(Math.round(r.bytes/10000)/100)+" MB":"—",typeof r.bytes==="number"?r.bytes/1e10:null,"当前容量，不是 GB-month"],
+  ["A 类 · 写入与列举","100 万次",seen&&r.bound?"≈ "+fmt(usage("r2a")):"—",seen&&r.bound?usage("r2a")/1e6:null,"本站本月抽样"],
+  ["B 类 · 下载与查询","1,000 万次",seen&&r.bound?"≈ "+fmt(usage("r2b")):"—",seen&&r.bound?usage("r2b")/1e7:null,"本站本月抽样"]
+ ];
+ return `<section class="quota-r2"><div class="quota-head"><div><h3>R2 对象存储</h3><p class="sub">按月计算 · Standard 存储类</p></div><span class="quota-pill">${r.bound?(typeof r.bytes==="number"?"已接入 · "+(r.partial?"≥ ":"")+fmt(r.objects)+" 个对象":"已接入 · 暂无读数"):"未接入"}</span></div><div class="quota-grid">${metrics.map(([title,limit,reading,ratio,note])=>`<article class="quota-metric" data-warn="${ratio!==null&&ratio>.8}" style="--accent:#f5b970"><h3>${title}</h3><strong>${reading}</strong><small>每月免费参考额度 ${limit}</small>${ratio===null?"":`<progress aria-label="${title}参考占比" value="${Math.min(1,ratio)}" max="1"></progress>`}<p>${note}</p></article>`).join("")}</div><p class="ops-meta">${r.bound?"容量用当前存量作预警，不是官方月账单；A／B 只覆盖本站常规绑定调用，不含其他站点、直连 API、分段上传过程等。":"本站没有 R2 读数，不把未知记成零。"}</p></section>`;
+}
+function quotaPanel(q){
+ const current=q?.rows?.filter(r=>r.day===q.day)||[];
+ const sum=(rows,key)=>rows.reduce((total,r)=>total+n(r[key]),0);
+ const samples=sum(current,"samples"),incomplete=sum(current,"incomplete");
+ const errors=sum(current,"errors"),ready=samples>0;
+ const value=(rows,key)=>sum(rows,key==="worker"?"samples":key)*quotaSample+(key==="writes"?sum(rows,"samples"):0);
+ const percent=x=>Intl.NumberFormat("zh-CN",{maximumFractionDigits:2}).format(x)+"%";
+ const cards=quotaCaps.map(([key,label,cap,unit,color])=>{
+  const known=ready&&(key==="worker"||!incomplete),used=value(current,key),ratio=used/cap;
+  const state=!known?"等待读数":ratio>=1?"估计已达上限":ratio>=.8?"接近上限":ratio>=.5?"已过半":"低于一半";
+  return `<article class="quota-metric" style="--accent:${color}" data-warn="${known&&ratio>=.8}"><div><h3>${label}</h3><span class="quota-pill">${state}</span></div><strong>${known?"≈ "+fmt(used):"—"}</strong><small>免费参考上限 ${fmt(cap)} ${unit}／日</small><progress aria-label="${label}参考额度占比" value="${known?Math.min(used,cap):0}" max="${cap}" ${known?"":'hidden'}></progress><p>${known?percent(ratio*100)+" · 参考剩余约 "+fmt(Math.max(0,cap-used))+" "+unit:"暂无可用样本，不等于 0"}</p></article>`;
+ }).join("");
+ const series=days(q?.day||new Date().toISOString().slice(0,10),7);
+ const trend=series.map(day=>{
+  const rows=q?.rows?.filter(r=>r.day===day)||[];
+  const cells=quotaCaps.map(([k,l,c,u,col])=>{
+   if(!sum(rows,"samples")||(k!=="worker"&&sum(rows,"incomplete")))return "<td>—</td>";
+   const v=value(rows,k),p=v/c*100;
+   return `<td><span>${fmt(v)} ${u}</span><div class="quota-tiny" aria-hidden="true"><i style="width:${Math.min(100,p)}%;background:${col}"></i></div></td>`;
+  }).join("");
+  return `<tr><th scope="row">${dateLabel(day)}${day===q?.day?" 今日":""}</th>${cells}</tr>`;
+ }).join("");
+ const age=q?.now?new Intl.DateTimeFormat("zh-CN",{timeZone:"Asia/Tokyo",hour:"2-digit",minute:"2-digit",second:"2-digit",hourCycle:"h23"}).format(q.now)+" JST":"—";
+ return `<section class="panel quota-panel" id="quota"><header class="quota-head"><div><h2>Cloudflare 免费额度</h2><p class="sub">本站抽样估算 · 按日本时间每天 09:00 重置（00:00 UTC）</p></div><a class="export" href="?days=${q?.period===30?30:7}#quota">刷新用量</a></header>
+ <div class="quota-grid quota-grid-main">${cards}${quotaStorageCard(q?.bytes)}</div>
+ ${quotaR2Panel(q)}
+ <p class="quota-source">${q?.now?"查询时间 "+age+" · 今日样本 "+fmt(samples)+" 次"+(samples>0&&samples<30?" · 样本较少，波动可能较大":"")+(errors?" · 其中 "+fmt(errors)+" 次返回 5xx":""):"暂时读不到采样数据"}${incomplete?" · 部分查询缺少行数元数据":""}</p>
+ <details class="quota-history"><summary>近 7 个额度日</summary><div class="tablewrap"><table><thead><tr><th>额度日（09:00 JST 起）</th><th>Workers 请求</th><th>D1 读行</th><th>D1 写行</th></tr></thead><tbody>${trend}</tbody></table></div></details>
+ <p class="ops-meta">平均抽取 1／${quotaSample} 的 Worker 请求；行数取自数据库返回值，非浏览量换算。写入估算含本监控写入。只覆盖本站，不含账号其他站点、外部数据库操作或未到达应用的请求，不能当作官方账单。额度用尽时，此面板也可能读不到新数据。</p>
+ <p class="ops-meta"><a href="https://developers.cloudflare.com/workers/platform/pricing/">Workers 官方额度</a> · <a href="https://developers.cloudflare.com/d1/platform/pricing/">D1 官方额度</a> · <a href="https://developers.cloudflare.com/r2/pricing/">R2 官方额度</a></p></section>`;
+}
+
+function render(d,period,nonce,quota){
  const {today,range,pv,uv,ranks,hour,pvSum,sectionSum}=readTraffic(d,period);
  const show=v=>d?fmt(v):"—";
  const table=range.slice().reverse().map(k=>`<tr><th scope="row">${dateLabel(k)}${k===today?' <span class="today">今天</span>':""}</th><td>${show(pv[k])}</td><td>${show(uv[k])}</td></tr>`).join("");
@@ -189,7 +306,22 @@ svg text{fill:#acb8cb}.gridline{stroke:#2a3547}.rail span{background:#4a94b9}.ra
 .cover-panel{margin-top:13px;scroll-margin-top:16px}.cover-top{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:11px 0}.cover-card{background:#182334;border:1px solid #29364b;border-radius:10px;padding:9px 11px;color:#b9c5d8;font-size:.85rem}.cover-card strong{display:block;color:#f4f7fb;font-size:1.37rem;font-variant-numeric:tabular-nums}.cover-meters{display:grid;gap:8px}.cover-meter{display:grid;grid-template-columns:109px minmax(0,1fr) 103px;gap:10px;align-items:center;font-size:.87rem}.cover-meter output{text-align:right;color:#b9c5d8;white-space:nowrap;font-size:.8rem}.cover-meter progress{appearance:none;width:100%;height:8px;border:0;border-radius:99px;background:#263449;overflow:hidden;accent-color:#61d7ff}.cover-meter progress::-webkit-progress-bar{background:#263449}.cover-meter progress::-webkit-progress-value{background:#61d7ff}.cover-meter:nth-child(2) progress::-webkit-progress-value{background:#ff7bb1}.cover-meter:nth-child(3) progress::-webkit-progress-value{background:#57dcc0}
 @media(max-width:480px){.cover-card{padding:7px;font-size:.75rem}.cover-card strong{font-size:1.15rem}.cover-meter{grid-template-columns:77px minmax(0,1fr) 76px;gap:5px;font-size:.76rem}.cover-meter output{font-size:.7rem}}
 
-</style></head><body><div class="wrap"><header class="hero"><div><div class="brand">C109 数据中心</div><h1>访问看板</h1><p>统计日期 ${today.replaceAll("-","/")} · 日本时间 JST</p></div><div class="heroAside"><span class="chip">仅站主可见</span><a href="${PUBLIC}/?stats=off">返回摄影地图</a></div></header><div class="layout"><nav class="rail-nav" aria-label="看板导航"><strong>数据与运营</strong><a href="#overview">流量概览</a><a href="#coverage">展会资料覆盖</a><a href="#ops">接口与后端</a><a href="#detail">每日明细</a></nav><main id="overview">
+.quota-panel{scroll-margin-top:16px;margin-top:13px;background:radial-gradient(ellipse at top right,#16253a,#111824 56%)}
+.quota-head{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:12px}.quota-head h2{margin:0}
+.quota-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.quota-metric{min-width:0;background:#111c2d;border:1px solid #344259;border-top:2px solid var(--accent);border-radius:12px;padding:14px;color:#eaf1fb}
+.quota-metric>div{display:flex;gap:6px;flex-wrap:wrap;justify-content:space-between;align-items:center}.quota-metric h3{margin:0;font-size:1rem}
+.quota-pill{border:1px solid #445369;padding:2px 7px;border-radius:99px;font-size:.78rem;color:#d9e4f2;white-space:nowrap}.quota-metric[data-warn=true] .quota-pill{background:#563126;color:#ffcfaa}
+.quota-metric>strong{display:block;color:var(--accent);margin-top:7px;font-size:clamp(1.2rem,2.5vw,1.7rem);font-variant-numeric:tabular-nums}
+.quota-metric small,.quota-metric p,.quota-source{color:#b7c5d9;font-size:.88rem}.quota-metric p{margin:4px 0 0}
+.quota-metric progress{appearance:none;width:100%;height:8px;margin-top:12px;border:0;border-radius:99px;background:#29374c;color:var(--accent);overflow:hidden}.quota-metric progress::-webkit-progress-bar{background:#29374c}.quota-metric progress::-webkit-progress-value{background:var(--accent)}.quota-metric progress::-moz-progress-bar{background:var(--accent)}
+.quota-history{border-top:1px solid #334155;padding-top:10px}.quota-history summary{cursor:pointer;color:#bceaff;font-size:.95rem}.quota-history td span{white-space:nowrap}.quota-tiny{height:4px;background:#29374c;border-radius:4px;margin:5px 0;overflow:hidden}.quota-tiny i{display:block;height:100%}.quota-panel .ops-meta a{color:#a5e5ff}
+@media(max-width:760px){.quota-grid{grid-template-columns:1fr}.quota-metric{padding:12px}.quota-head{align-items:flex-start}.quota-head a{white-space:nowrap}}
+
+.quota-grid-main{grid-template-columns:repeat(2,minmax(0,1fr))}.quota-r2{border-top:1px solid #334155;margin-top:16px;padding-top:13px}.quota-r2 h3{margin-top:0}.quota-r2 .ops-meta{margin-bottom:12px}
+@media(max-width:650px){.quota-grid-main{grid-template-columns:1fr}}
+
+</style></head><body><div class="wrap"><header class="hero"><div><div class="brand">C109 数据中心</div><h1>访问看板</h1><p>统计日期 ${today.replaceAll("-","/")} · 日本时间 JST</p></div><div class="heroAside"><span class="chip">仅站主可见</span><a href="${PUBLIC}/?stats=off">返回摄影地图</a></div></header><div class="layout"><nav class="rail-nav" aria-label="看板导航"><strong>数据与运营</strong><a href="#overview">流量概览</a><a href="#coverage">展会资料覆盖</a><a href="#quota">免费额度</a><a href="#ops">接口与后端</a><a href="#detail">每日明细</a></nav><main id="overview">
  <nav class="tools" aria-label="统计范围"><div class="tabs"><a href="?days=7" ${period===7?'aria-current="page"':""}>近 7 天</a><a href="?days=30" ${period===30?'aria-current="page"':""}>近 30 天</a></div>${d?`<a class="export" href="?days=${period}&amp;format=csv">下载 CSV</a>`:""}</nav>
  ${d?"":'<p role="status" class="notice">暂时无法读取数据，请稍后刷新。横线不是零。</p>'}
  <div class="stats"><div class="kpi"><span>今日浏览</span><strong>${show(pv[today])}</strong><small>网页加载次数</small></div><div class="kpi"><span>今日访客（估算）</span><strong>${show(uv[today])}</strong><small>同一天按浏览器去重</small></div><div class="kpi"><span>近 ${period} 天浏览</span><strong>${show(pvSum)}</strong><small>含今天 · 不回填历史</small></div></div>
@@ -198,7 +330,8 @@ svg text{fill:#acb8cb}.gridline{stroke:#2a3547}.rail span{background:#4a94b9}.ra
  <section class="panel"><h2>大家在看什么</h2><p class="sub">直接打开和站内切换栏目，都会计入。</p>${d?mix(ranks,sectionSum):'<p class="blank">暂时无法读取栏目记录。</p>'}</section>
  <section class="panel"><h2>今日访问时段</h2><p class="sub">日本时间 · 每小时网页加载次数${peakHour===null?"":` · 高峰 ${String(peakHour).padStart(2,"0")}:00`}</p>${d&&peakHour!==null?hours(hour):'<p class="blank">小时统计从本版上线起记。</p>'}</section>
  <section class="panel"><h2>数字怎么读</h2><p class="sub">刷新网页会增加浏览量；只切换栏目不会。访客是按天估算，换设备或清浏览器数据后，可能被计为新访客。</p><p class="sub">不保存原始 IP、账号资料或搜索词。</p></section></div>
- <section class="panel cover-panel" id="coverage"><h2>展会资料覆盖</h2><p class="sub">直接读取名录接口的数据，和网站访问量分开计算。</p>
+ ${quotaPanel(quota?{...quota,period}:null)}
+<section class="panel cover-panel" id="coverage"><h2>展会资料覆盖</h2><p class="sub">直接读取名录接口的数据，和网站访问量分开计算。</p>
 <div class="cover-top"><div class="cover-card">Coser 名录<strong data-coverage="people">—</strong></div><div class="cover-card">同人摊位记录<strong data-coverage="booths">—</strong></div><div class="cover-card">结构化品书<strong data-coverage="menus">—</strong></div></div>
 <div class="cover-meters">
  <label class="cover-meter"><span>有照片记录</span><progress data-meter="photos" max="1" value="0"></progress><output data-coverage="photos">—</output></label>
@@ -290,7 +423,8 @@ async function ownerTrafficPage(req,env){
       if(!data)return new Response(null,{status:503,headers:lockedHeaders});
       return new Response(trafficCsv(data,period),{headers:{...lockedHeaders,"content-type":"text/csv; charset=utf-8","content-disposition":'attachment; filename="c109-traffic.csv"'}});
     }
-    return new Response(render(data,period,nonce),{headers:lockedHeaders});
+    const quota=await quotaSnapshot(env.DB,env.BUCKET);
+    return new Response(render(data,period,nonce,quota),{headers:lockedHeaders});
 }
 
 const OWNER_PLANS_START=Date.parse("2026-12-26T00:00:00+09:00");
@@ -368,7 +502,7 @@ async function ownerFavoritesRoute(req,env){
 }
 
 const BOOTH_MEDIA={};
-export default {async fetch(request,env){
+async function handleRequest(request,env){
   const {pathname}=new URL(request.url);
   if((request.method==="GET"||request.method==="HEAD")&&pathname.startsWith("/booth-media/")){
    const entry=BOOTH_MEDIA[pathname];
@@ -440,5 +574,20 @@ export default {async fetch(request,env){
     }catch(e){return json({error:e.message||"Update failed"},400)}
   }
   return json({error:"Not found"},404);
-}};
-
+}
+export default {
+ async fetch(request,env,ctx){
+  const started=Date.now();
+  if(!env.DB||!ctx?.waitUntil||Math.random()>=1/quotaSample)return handleRequest(request,env);
+  const counter={reads:0,writes:0,incomplete:0,bytes:-1,r2a:0,r2b:0};
+  const measuredEnv=Object.create(env);Object.defineProperty(measuredEnv,"DB",{value:quotaDb(env.DB,counter)});
+  if(env.BUCKET)Object.defineProperty(measuredEnv,"BUCKET",{value:quotaBucket(env.BUCKET,counter)});
+  let failed=1;
+  try{
+   const result=await handleRequest(request,measuredEnv);failed=Number(result.status>=500);return result;
+  }finally{
+   // Monitoring must never change the application response or prevent a deployment from serving.
+   ctx.waitUntil(Promise.resolve().then(()=>env.DB.prepare("INSERT INTO c109_quota_daily(slot,day,samples,reads,writes,incomplete,errors,d1_bytes,r2a,r2b) VALUES(?,?,1,?,?,?,?,?,?,?) ON CONFLICT(slot) DO UPDATE SET day=excluded.day,samples=CASE WHEN day=excluded.day THEN samples+1 ELSE 1 END,reads=CASE WHEN day=excluded.day THEN reads+excluded.reads ELSE excluded.reads END,writes=CASE WHEN day=excluded.day THEN writes+excluded.writes ELSE excluded.writes END,incomplete=CASE WHEN day=excluded.day THEN incomplete+excluded.incomplete ELSE excluded.incomplete END,errors=CASE WHEN day=excluded.day THEN errors+excluded.errors ELSE excluded.errors END,d1_bytes=CASE WHEN day=excluded.day AND excluded.d1_bytes<0 THEN d1_bytes ELSE excluded.d1_bytes END,r2a=CASE WHEN day=excluded.day THEN r2a+excluded.r2a ELSE excluded.r2a END,r2b=CASE WHEN day=excluded.day THEN r2b+excluded.r2b ELSE excluded.r2b END WHERE day<=excluded.day").bind(Math.floor(started/86400000)%31,quotaDay(started),counter.reads,counter.writes,counter.incomplete,failed,counter.bytes,counter.r2a,counter.r2b).run()).catch(()=>{}));
+  }
+ }
+};
