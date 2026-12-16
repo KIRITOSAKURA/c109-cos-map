@@ -6051,6 +6051,46 @@
       "circleBoothIds": [
         "circle:24012946"
       ]
+    },
+    {
+      "name": "最上ゆに",
+      "xAccounts": [
+        "https://x.com/mogamiyuni"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24016095"
+      ]
+    },
+    {
+      "name": "美羽恵里",
+      "xAccounts": [
+        "https://x.com/erimihane"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24017675"
+      ]
+    },
+    {
+      "name": "照井るゐ",
+      "xAccounts": [
+        "https://x.com/rui_cos_l"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24011446"
+      ]
+    },
+    {
+      "name": "きちぴよ",
+      "xAccounts": [
+        "https://x.com/kc_2_cos"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24028325"
+      ]
     }
   ],
   "eventsUpdated": "2026-12-16T03:59:36.331Z",
@@ -20167,8 +20207,8 @@
       "circleName": "ゆにちゃんを崇め奉る会",
       "xHandle": "mogamiyuni",
       "xUrl": "https://x.com/mogamiyuni",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24016095/",
       "hall": "w1",
       "booth": "西1 ふ01b"
@@ -20180,8 +20220,8 @@
       "circleName": "美羽ランド",
       "xHandle": "erimihane",
       "xUrl": "https://x.com/erimihane",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24017675/",
       "hall": "w1",
       "booth": "西1 ふ02a"
@@ -20297,8 +20337,8 @@
       "circleName": "日々照々。",
       "xHandle": "rui_cos_l",
       "xUrl": "https://x.com/rui_cos_l",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24011446/",
       "hall": "w1",
       "booth": "西1 ふ07a"
@@ -20505,8 +20545,8 @@
       "circleName": "きちぴよのひみつきち",
       "xHandle": "kc_2_cos",
       "xUrl": "https://x.com/kc_2_cos",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24028325/",
       "hall": "w1",
       "booth": "西1 ふ16a"

@@ -5152,6 +5152,46 @@
       "circleBoothIds": [
         "circle:24012946"
       ]
+    },
+    {
+      "name": "最上ゆに",
+      "xAccounts": [
+        "https://x.com/mogamiyuni"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24016095"
+      ]
+    },
+    {
+      "name": "美羽恵里",
+      "xAccounts": [
+        "https://x.com/erimihane"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24017675"
+      ]
+    },
+    {
+      "name": "照井るゐ",
+      "xAccounts": [
+        "https://x.com/rui_cos_l"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24011446"
+      ]
+    },
+    {
+      "name": "きちぴよ",
+      "xAccounts": [
+        "https://x.com/kc_2_cos"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24028325"
+      ]
     }
   ]
 }
