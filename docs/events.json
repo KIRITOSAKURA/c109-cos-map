@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T07:08:08.469Z",
+  "updated": "2026-12-17T08:23:54.591Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -9802,6 +9802,32 @@
       ],
       "slots": [],
       "updatedAt": "2026-12-17T07:08:08.469Z"
+    },
+    {
+      "id": "bd2-park-stamps",
+      "hall": "park",
+      "booth": "",
+      "brand": "棕色尘埃 2 × トロンプルイユ",
+      "coser": "拍照点与集章",
+      "character": "",
+      "state": "confirmed",
+      "notes": "集章点为防灾公园拍照点、《棕色尘埃 2》南4馆2541、トロンプルイユ112。集至少2枚后到2541出示，限量，每人一次。",
+      "source": "https://x.com/BROWNDUST2_JP/status/2133084052479738303",
+      "profile": "",
+      "reference": "https://akihabara-bc.jp/c109-corporate-booth-list/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30"
+      ],
+      "slots": [
+        "29 10:30-16:00",
+        "30 10:30-16:00"
+      ],
+      "updatedAt": "2026-12-17T08:23:54.591Z"
     }
   ],
   "mapUrl": "https://www2.comiket.co.jp/info-a/C109/C109kigyou/C109_Kigyou_Booth_Pamphlet.pdf"
