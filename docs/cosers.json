@@ -5418,6 +5418,26 @@
       "photoSource": "https://x.com/cheri_424",
       "photoLabel": "X 头像",
       "followersX": 35573
+    },
+    {
+      "name": "漆葉りつこ",
+      "xAccounts": [
+        "https://x.com/pkchu_man"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24025638"
+      ]
+    },
+    {
+      "name": "やきら",
+      "xAccounts": [
+        "https://x.com/y_k_r_yoru"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24008428"
+      ]
     }
   ]
 }

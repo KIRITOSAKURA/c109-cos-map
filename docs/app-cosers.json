@@ -6314,6 +6314,26 @@
       "photoSource": "https://x.com/cheri_424",
       "photoLabel": "X 头像",
       "followersX": 35573
+    },
+    {
+      "name": "漆葉りつこ",
+      "xAccounts": [
+        "https://x.com/pkchu_man"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24025638"
+      ]
+    },
+    {
+      "name": "やきら",
+      "xAccounts": [
+        "https://x.com/y_k_r_yoru"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24008428"
+      ]
     }
   ],
   "eventsUpdated": "2026-12-16T12:12:49.019Z",
@@ -20335,7 +20355,14 @@
       "hall": "w1",
       "booth": "西1 ひ47b",
       "coserX": "hanakiminato",
-      "coserSource": "https://x.com/hanakiminato/status/2129761864884392071"
+      "coserSource": "https://x.com/hanakiminato/status/2129761864884392071",
+      "additionalCosers": [
+        {
+          "name": "漆葉りつこ",
+          "x": "pkchu_man",
+          "source": "https://x.com/hanakiminato/status/2129761864884392071"
+        }
+      ]
     },
     {
       "id": "circle:24013946",
@@ -20409,8 +20436,8 @@
       "circleName": "よるのきらきら",
       "xHandle": "y_k_r_yoru",
       "xUrl": "https://x.com/y_k_r_yoru",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24008428/",
       "hall": "w1",
       "booth": "西1 ひ52a"
