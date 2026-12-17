@@ -6349,6 +6349,26 @@
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-316ca7315a045c10.webp",
       "photoLabel": "X 头像",
       "photoSource": "https://x.com/teyi0214"
+    },
+    {
+      "name": "たかみや まほる",
+      "xAccounts": [
+        "https://x.com/takamiyukarin"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24001757"
+      ]
+    },
+    {
+      "name": "鷹村アオイ",
+      "xAccounts": [
+        "https://x.com/aoi_takamura"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24029236"
+      ]
     }
   ],
   "eventsUpdated": "2026-12-17T01:27:18.415Z",
@@ -15669,8 +15689,8 @@
       "circleName": "38プロダクション",
       "xHandle": "takamiyukarin",
       "xUrl": "https://x.com/takamiyukarin",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24001757/",
       "hall": "w1",
       "booth": "西1 ぬ16a"
@@ -35990,6 +36010,19 @@
       "source": "https://x.com/seritanyu/status/2129152919606050977",
       "hall": "w1",
       "booth": "西1 ひ43ab",
+      "coserCandidate": true,
+      "accountStatus": "contributor_reviewed"
+    },
+    {
+      "id": "circle:24029236",
+      "date": "2026-12-30",
+      "boothCode": "ト07a",
+      "circleName": "ダマスクローズ",
+      "xHandle": "aoi_takamura",
+      "xUrl": "https://x.com/aoi_takamura",
+      "source": "https://x.com/aoi_takamura/status/2118637269544570939",
+      "hall": "e2",
+      "booth": "東2 ト07a",
       "coserCandidate": true,
       "accountStatus": "contributor_reviewed"
     }

@@ -31,6 +31,22 @@ if (page.split(portraits).length!==2)throw Error("Missing runtime portrait marke
 page=page.replace(portraits,()=>portraits+JSON.stringify(extra.links).slice(1,-1)+",");
 const ui=readFileSync("docs/locale.js","utf8");
 if (!page.endsWith(tail) || /<\/script/i.test(ui)) throw new Error("Invalid locale module");
+const additions=JSON.parse(readFileSync("worker/booth-roster-additions.json","utf8"));
+function replaceSnapshot(s,marker,closing,transform) {
+ const i=s.indexOf(marker); if(i<0)throw Error("Invalid booth roster marker: "+marker);
+ const start=i+marker.length,end=s.indexOf(closing,start);
+ if(end<0)throw Error("No booth roster terminator: "+marker);
+ return s.slice(0,start)+JSON.stringify(transform(JSON.parse(s.slice(start,end)))).replace(/</g,"\\u003c")+s.slice(end);
+}
+page=replaceSnapshot(page,"const rosterXCandidates=",";\n",list=>list.concat(additions.candidates));
+page=replaceSnapshot(page,"const c109CircleMapByX=Object.freeze(","\);\n",index=>{
+ for(const [h,rows] of Object.entries(additions.maps)){
+   const prev=index[h]??[], used=new Set(prev.map(x=>JSON.stringify(x)));
+   index[h]=prev.concat(rows.filter(x=>!used.has(JSON.stringify(x))));
+ }
+ return index;
+});
+page=replaceSnapshot(page,'<script type="application/json" id="lk-contributed-accounts">',"</script>",index=>({...index,...additions.accounts}));
 const localized="const PAGE="+JSON.stringify(page.slice(0,-tail.length)+"<script>"+ui+"</script>"+tail)+";"+p.slice(nl);
 writeFileSync("dist/server/index.js", localized.replace(marker, () => "const WEB_PORTRAIT_ASSETS=" + JSON.stringify(assets) + ";")
   .replace(place, () => JSON.stringify(meta).slice(1,-1))

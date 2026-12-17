@@ -1,0 +1,82 @@
+{
+  "candidates": [
+    [
+      "たかみや まほる",
+      "https://x.com/takamiyukarin"
+    ],
+    [
+      "鷹村アオイ",
+      "https://x.com/aoi_takamura"
+    ]
+  ],
+  "maps": {
+    "takamiyukarin": [
+      [
+        "30",
+        "ぬ16a",
+        "西1 ぬ16a",
+        "38プロダクション"
+      ]
+    ],
+    "aoi_takamura": [
+      [
+        "30",
+        "ト07a",
+        "東2 ト07a",
+        "ダマスクローズ"
+      ]
+    ],
+    "rnamigc": [
+      [
+        "30",
+        "ぬ03a",
+        "西1 ぬ03a",
+        "アカイカラス"
+      ]
+    ]
+  },
+  "accounts": {
+    "24001757": {
+      "x": "takamiyukarin",
+      "coser": true,
+      "contributorChecked": true,
+      "name": "たかみや まほる"
+    },
+    "24029236": {
+      "x": "aoi_takamura",
+      "fromCatalog": true,
+      "coser": true,
+      "contributorChecked": true,
+      "name": "鷹村アオイ"
+    },
+    "24021541": {
+      "x": "rnamigc",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "龍姫ナミ📚冬コミ2日目12/30西１ぬ03a"
+    }
+  },
+  "sources": [
+    {
+      "name": "たかみや まほる",
+      "handle": "takamiyukarin",
+      "id": "circle:24001757",
+      "source": "https://comicmarket-labo.com/c109/circle/24001757/",
+      "identitySource": "https://ww.twstalker.com/takamiyukarin"
+    },
+    {
+      "name": "鷹村アオイ",
+      "handle": "aoi_takamura",
+      "id": "circle:24029236",
+      "source": "https://x.com/aoi_takamura/status/2118637269544570939",
+      "identitySource": "https://damaskrose.jp/profile/"
+    },
+    {
+      "name": "龍姫ナミ",
+      "handle": "rnamigc",
+      "id": "circle:24021541",
+      "source": "https://x.com/rnamigc/status/2120128801418166312",
+      "identitySource": "https://comicmarket-labo.com/c109/circle/24021541/"
+    }
+  ]
+}

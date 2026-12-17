@@ -4787,7 +4787,10 @@
       "appearanceEventIds": [],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-9a51c5210e843934.webp",
       "photoSource": "https://x.com/rnamigc",
-      "photoLabel": "X 头像（协作者存档）"
+      "photoLabel": "X 头像（协作者存档）",
+      "circleBoothIds": [
+        "circle:24021541"
+      ]
     },
     {
       "name": "Rui@C109.12/30西む10abサークル。31日東コ12a売り子参加",
@@ -5453,6 +5456,26 @@
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-316ca7315a045c10.webp",
       "photoLabel": "X 头像",
       "photoSource": "https://x.com/teyi0214"
+    },
+    {
+      "name": "たかみや まほる",
+      "xAccounts": [
+        "https://x.com/takamiyukarin"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24001757"
+      ]
+    },
+    {
+      "name": "鷹村アオイ",
+      "xAccounts": [
+        "https://x.com/aoi_takamura"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24029236"
+      ]
     }
   ]
 }
