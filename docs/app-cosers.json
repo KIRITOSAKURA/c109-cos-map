@@ -2215,7 +2215,10 @@
       "appearanceEventIds": [],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/okichan_007-dee63b515d92.webp",
       "photoSource": "https://x.com/okichan_007",
-      "photoLabel": "本人 X 头像"
+      "photoLabel": "本人 X 头像",
+      "circleBoothIds": [
+        "circle:24023402"
+      ]
     },
     {
       "name": "こんにちは",
@@ -6690,6 +6693,46 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24025321"
+      ]
+    },
+    {
+      "name": "もちゃ",
+      "xAccounts": [
+        "https://x.com/mochacos0630"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24012574"
+      ]
+    },
+    {
+      "name": "すずそら",
+      "xAccounts": [
+        "https://x.com/suzusora_c7"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24010537"
+      ]
+    },
+    {
+      "name": "一ノ瀬みな",
+      "xAccounts": [
+        "https://x.com/ichinose_minacs"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24014075"
+      ]
+    },
+    {
+      "name": "ちゃんるか",
+      "xAccounts": [
+        "https://x.com/m_lucachan_cos"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24018507"
       ]
     }
   ],
@@ -36413,6 +36456,71 @@
       "source": "https://comicmarket-labo.com/en/c109/circle/24025321/",
       "hall": "e7",
       "booth": "東7 P20a",
+      "coserCandidate": true,
+      "accountStatus": "contributor_reviewed"
+    },
+    {
+      "id": "circle:24012574",
+      "date": "2026-12-29",
+      "boothCode": "V11a",
+      "circleName": "もちゃはコスプレイヤー",
+      "xHandle": "mochacos0630",
+      "xUrl": "https://x.com/mochacos0630",
+      "source": "https://comicmarket-labo.com/c109/circle/24012574/",
+      "hall": "e7",
+      "booth": "東7 V11a",
+      "coserCandidate": true,
+      "accountStatus": "contributor_reviewed"
+    },
+    {
+      "id": "circle:24023402",
+      "date": "2026-12-29",
+      "boothCode": "V14a",
+      "circleName": "まえおきはさておき",
+      "xHandle": "okichan_007",
+      "xUrl": "https://x.com/okichan_007",
+      "source": "https://comicmarket-labo.com/c109/circle/24023402/",
+      "hall": "e7",
+      "booth": "東7 V14a",
+      "coserCandidate": true,
+      "accountStatus": "contributor_reviewed"
+    },
+    {
+      "id": "circle:24010537",
+      "date": "2026-12-29",
+      "boothCode": "V16a",
+      "circleName": "おすずマーケット",
+      "xHandle": "suzusora_c7",
+      "xUrl": "https://x.com/suzusora_c7",
+      "source": "https://comicmarket-labo.com/c109/circle/24010537/",
+      "hall": "e7",
+      "booth": "東7 V16a",
+      "coserCandidate": true,
+      "accountStatus": "contributor_reviewed"
+    },
+    {
+      "id": "circle:24014075",
+      "date": "2026-12-29",
+      "boothCode": "V16b",
+      "circleName": "Mina no Atelier",
+      "xHandle": "ichinose_minacs",
+      "xUrl": "https://x.com/ichinose_minacs",
+      "source": "https://comicmarket-labo.com/c109/circle/24014075/",
+      "hall": "e7",
+      "booth": "東7 V16b",
+      "coserCandidate": true,
+      "accountStatus": "contributor_reviewed"
+    },
+    {
+      "id": "circle:24018507",
+      "date": "2026-12-29",
+      "boothCode": "V21a",
+      "circleName": "ぷかぷかるか",
+      "xHandle": "m_lucachan_cos",
+      "xUrl": "https://x.com/m_lucachan_cos",
+      "source": "https://comicmarket-labo.com/c109/circle/24018507/",
+      "hall": "e7",
+      "booth": "東7 V21a",
       "coserCandidate": true,
       "accountStatus": "contributor_reviewed"
     }

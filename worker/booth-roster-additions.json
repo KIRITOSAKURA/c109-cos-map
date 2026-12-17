@@ -115,6 +115,22 @@
     [
       "兎月みう",
       "https://x.com/abmayo_9"
+    ],
+    [
+      "もちゃ",
+      "https://x.com/mochacos0630"
+    ],
+    [
+      "すずそら",
+      "https://x.com/suzusora_c7"
+    ],
+    [
+      "一ノ瀬みな",
+      "https://x.com/ichinose_minacs"
+    ],
+    [
+      "ちゃんるか",
+      "https://x.com/m_lucachan_cos"
     ]
   ],
   "maps": {
@@ -377,6 +393,46 @@
         "東7 P20a",
         "水着のうさぎ"
       ]
+    ],
+    "mochacos0630": [
+      [
+        "29",
+        "V11a",
+        "東7 V11a",
+        "もちゃはコスプレイヤー"
+      ]
+    ],
+    "okichan_007": [
+      [
+        "29",
+        "V14a",
+        "東7 V14a",
+        "まえおきはさておき"
+      ]
+    ],
+    "suzusora_c7": [
+      [
+        "29",
+        "V16a",
+        "東7 V16a",
+        "おすずマーケット"
+      ]
+    ],
+    "ichinose_minacs": [
+      [
+        "29",
+        "V16b",
+        "東7 V16b",
+        "Mina no Atelier"
+      ]
+    ],
+    "m_lucachan_cos": [
+      [
+        "29",
+        "V21a",
+        "東7 V21a",
+        "ぷかぷかるか"
+      ]
     ]
   },
   "accounts": {
@@ -578,6 +634,36 @@
       "x": "abmayo_9",
       "coser": true,
       "contributorChecked": true
+    },
+    "24012574": {
+      "name": "もちゃ",
+      "x": "mochacos0630",
+      "coser": true,
+      "contributorChecked": true
+    },
+    "24023402": {
+      "name": "おきちぃ",
+      "x": "okichan_007",
+      "coser": true,
+      "contributorChecked": true
+    },
+    "24010537": {
+      "name": "すずそら",
+      "x": "suzusora_c7",
+      "coser": true,
+      "contributorChecked": true
+    },
+    "24014075": {
+      "name": "一ノ瀬みな",
+      "x": "ichinose_minacs",
+      "coser": true,
+      "contributorChecked": true
+    },
+    "24018507": {
+      "name": "ちゃんるか",
+      "x": "m_lucachan_cos",
+      "coser": true,
+      "contributorChecked": true
     }
   },
   "sources": [
@@ -724,6 +810,41 @@
       "id": "circle:24025321",
       "source": "https://comicmarket-labo.com/en/c109/circle/24025321/",
       "identitySource": "https://instalker.org/ABMAYO_9"
+    },
+    {
+      "name": "もちゃ",
+      "handle": "mochacos0630",
+      "id": "circle:24012574",
+      "source": "https://comicmarket-labo.com/c109/circle/24012574/",
+      "identitySource": "https://www.coty.tokyo/mochacos0630"
+    },
+    {
+      "name": "おきちぃ",
+      "handle": "okichan_007",
+      "id": "circle:24023402",
+      "source": "https://comicmarket-labo.com/c109/circle/24023402/",
+      "identitySource": "https://cos.guide/search/?keyword=アストラ・ヤオ"
+    },
+    {
+      "name": "すずそら",
+      "handle": "suzusora_c7",
+      "id": "circle:24010537",
+      "source": "https://comicmarket-labo.com/c109/circle/24010537/",
+      "identitySource": "https://cos.guide/i/Suzusora_c7"
+    },
+    {
+      "name": "一ノ瀬みな",
+      "handle": "ichinose_minacs",
+      "id": "circle:24014075",
+      "source": "https://comicmarket-labo.com/c109/circle/24014075/",
+      "identitySource": "https://www.nitter.gq/Ichinose_minacs"
+    },
+    {
+      "name": "ちゃんるか",
+      "handle": "m_lucachan_cos",
+      "id": "circle:24018507",
+      "source": "https://comicmarket-labo.com/c109/circle/24018507/",
+      "identitySource": "https://www.sotwe.com/M_Lucachan_Cos?lang=id"
     }
   ]
 }

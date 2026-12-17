@@ -1967,7 +1967,10 @@
       "appearanceEventIds": [],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/okichan_007-dee63b515d92.webp",
       "photoSource": "https://x.com/okichan_007",
-      "photoLabel": "本人 X 头像"
+      "photoLabel": "本人 X 头像",
+      "circleBoothIds": [
+        "circle:24023402"
+      ]
     },
     {
       "name": "こんにちは",
@@ -5799,6 +5802,46 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24025321"
+      ]
+    },
+    {
+      "name": "もちゃ",
+      "xAccounts": [
+        "https://x.com/mochacos0630"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24012574"
+      ]
+    },
+    {
+      "name": "すずそら",
+      "xAccounts": [
+        "https://x.com/suzusora_c7"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24010537"
+      ]
+    },
+    {
+      "name": "一ノ瀬みな",
+      "xAccounts": [
+        "https://x.com/ichinose_minacs"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24014075"
+      ]
+    },
+    {
+      "name": "ちゃんるか",
+      "xAccounts": [
+        "https://x.com/m_lucachan_cos"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24018507"
       ]
     }
   ]
