@@ -6334,9 +6334,21 @@
       "circleBoothIds": [
         "circle:24008428"
       ]
+    },
+    {
+      "name": "Yuki亭",
+      "xAccounts": [
+        "https://x.com/teyi0214"
+      ],
+      "appearanceEventIds": [
+        "circle-yukitei-d2-am"
+      ],
+      "circleBoothIds": [
+        "circle:24012999"
+      ]
     }
   ],
-  "eventsUpdated": "2026-12-16T12:12:49.019Z",
+  "eventsUpdated": "2026-12-17T01:27:18.415Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -9640,6 +9652,22 @@
       "state": "confirmed",
       "source": "https://x.com/cheri_424/status/2131755149022662699",
       "reference": "https://072project.com/r18/jp/news/NS26128075"
+    },
+    {
+      "id": "circle-yukitei-d2-am",
+      "coser": "Yuki亭",
+      "character": "",
+      "brand": "爆弾少女",
+      "hall": "circle",
+      "booth": "西1 ぬ21a",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://x.com/yukiyukiroom/status/2128437120058695791",
+      "reference": "https://comicmarket-labo.com/c109/circle/24012999/",
+      "notes": "本人公开在摊时段：12/30 上午\n本人在寄售摊位，非摊主；具体钟点未公布。"
     }
   ],
   "circleBooths": [
@@ -15759,7 +15787,18 @@
       "coserCandidate": false,
       "source": "https://comicmarket-labo.com/c109/circle/24012999/",
       "hall": "w1",
-      "booth": "西1 ぬ21ab"
+      "booth": "西1 ぬ21ab",
+      "additionalCosers": [
+        {
+          "name": "Yuki亭",
+          "x": "teyi0214",
+          "source": "https://x.com/yukiyukiroom/status/2128437120058695791",
+          "boothCode": "ぬ21a",
+          "presence": "12/30 上午",
+          "eventId": "circle-yukitei-d2-am",
+          "relation": "consignment"
+        }
+      ]
     },
     {
       "id": "circle:24013959",

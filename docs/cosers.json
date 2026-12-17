@@ -5438,6 +5438,18 @@
       "circleBoothIds": [
         "circle:24008428"
       ]
+    },
+    {
+      "name": "Yuki亭",
+      "xAccounts": [
+        "https://x.com/teyi0214"
+      ],
+      "appearanceEventIds": [
+        "circle-yukitei-d2-am"
+      ],
+      "circleBoothIds": [
+        "circle:24012999"
+      ]
     }
   ]
 }

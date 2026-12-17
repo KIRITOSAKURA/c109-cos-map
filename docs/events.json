@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T12:12:49.019Z",
+  "updated": "2026-12-17T01:27:18.415Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -9758,6 +9758,28 @@
       ],
       "slots": [],
       "updatedAt": "2026-12-16T12:12:49.019Z"
+    },
+    {
+      "id": "circle-yukitei-d2-am",
+      "hall": "circle",
+      "booth": "西1 ぬ21a",
+      "brand": "爆弾少女",
+      "coser": "Yuki亭",
+      "character": "",
+      "state": "confirmed",
+      "notes": "本人公开在摊时段：12/30 上午\n本人在寄售摊位，非摊主；具体钟点未公布。",
+      "source": "https://x.com/yukiyukiroom/status/2128437120058695791",
+      "profile": "https://x.com/teyi0214",
+      "reference": "https://comicmarket-labo.com/c109/circle/24012999/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-17T01:27:18.415Z"
     }
   ],
   "mapUrl": "https://www2.comiket.co.jp/info-a/C109/C109kigyou/C109_Kigyou_Booth_Pamphlet.pdf"
