@@ -14,6 +14,12 @@ const place = "__C109_BOOTH_META_JSON__";
 const mediaMarker = "const BOOTH_MEDIA={};";
 if (p.split(place).length !== 2 || p.split(mediaMarker).length !== 2 || Object.keys(media).length === 0) throw new Error("Invalid booth media build inputs");
 JSON.parse(meta);
-writeFileSync("dist/server/index.js", p.replace(marker, () => "const WEB_PORTRAIT_ASSETS=" + JSON.stringify(assets) + ";")
+const nl=p.indexOf("\n"), pageLine=p.slice(0,nl);
+if (!pageLine.startsWith("const PAGE=") || !pageLine.endsWith(";")) throw new Error("Invalid page source");
+const page=JSON.parse(pageLine.slice(11,-1)), tail="</body></html>";
+const ui=readFileSync("docs/locale.js","utf8");
+if (!page.endsWith(tail) || /<\/script/i.test(ui)) throw new Error("Invalid locale module");
+const localized="const PAGE="+JSON.stringify(page.slice(0,-tail.length)+"<script>"+ui+"</script>"+tail)+";"+p.slice(nl);
+writeFileSync("dist/server/index.js", localized.replace(marker, () => "const WEB_PORTRAIT_ASSETS=" + JSON.stringify(assets) + ";")
   .replace(place, () => JSON.stringify(meta).slice(1,-1))
   .replace(mediaMarker, () => "const BOOTH_MEDIA=" + JSON.stringify(media) + ";"));
