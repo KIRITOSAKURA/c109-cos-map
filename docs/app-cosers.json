@@ -6602,6 +6602,56 @@
       "photoSource": "https://x.com/shiuk_03",
       "photoLabel": "X 头像",
       "followersX": 54446
+    },
+    {
+      "name": "双葉りせ",
+      "xAccounts": [
+        "https://x.com/rise_66"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24025951"
+      ]
+    },
+    {
+      "name": "さくらこ",
+      "xAccounts": [
+        "https://x.com/ooo0914ooo"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24002193"
+      ]
+    },
+    {
+      "name": "米倉みゆ",
+      "xAccounts": [
+        "https://x.com/0630_miyu_"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24001893"
+      ]
+    },
+    {
+      "name": "仲西ゆう",
+      "xAccounts": [
+        "https://x.com/ly_yj6"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24006320"
+      ]
+    },
+    {
+      "name": "慈雨",
+      "xAccounts": [
+        "https://x.com/zi_09"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24033294"
+      ]
     }
   ],
   "eventsUpdated": "2026-12-17T07:08:08.469Z",
@@ -20530,8 +20580,8 @@
       "circleName": "りせちのお庭",
       "xHandle": "rise_66",
       "xUrl": "https://x.com/rise_66",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24025951/",
       "hall": "w1",
       "booth": "西1 ひ41a"
@@ -20543,8 +20593,8 @@
       "circleName": "小さい体に頼もしいおしり",
       "xHandle": "ooo0914ooo",
       "xUrl": "https://x.com/ooo0914ooo",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24002193/",
       "hall": "w1",
       "booth": "西1 ひ41b"
@@ -20556,8 +20606,8 @@
       "circleName": "よねちゃんち。",
       "xHandle": "0630_miyu_",
       "xUrl": "https://x.com/0630_miyu_",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24001893/",
       "hall": "w1",
       "booth": "西1 ひ42ab"
@@ -20582,8 +20632,8 @@
       "circleName": "ゆうちゃんのお部屋",
       "xHandle": "ly_yj6",
       "xUrl": "https://x.com/ly_yj6",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24006320/",
       "hall": "w1",
       "booth": "西1 ひ44a"
@@ -20595,8 +20645,8 @@
       "circleName": "ua",
       "xHandle": "zi_09",
       "xUrl": "https://x.com/zi_09",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24033294/",
       "hall": "w1",
       "booth": "西1 ひ44b"

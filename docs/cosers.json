@@ -5709,6 +5709,56 @@
       "photoSource": "https://x.com/shiuk_03",
       "photoLabel": "X 头像",
       "followersX": 54446
+    },
+    {
+      "name": "双葉りせ",
+      "xAccounts": [
+        "https://x.com/rise_66"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24025951"
+      ]
+    },
+    {
+      "name": "さくらこ",
+      "xAccounts": [
+        "https://x.com/ooo0914ooo"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24002193"
+      ]
+    },
+    {
+      "name": "米倉みゆ",
+      "xAccounts": [
+        "https://x.com/0630_miyu_"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24001893"
+      ]
+    },
+    {
+      "name": "仲西ゆう",
+      "xAccounts": [
+        "https://x.com/ly_yj6"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24006320"
+      ]
+    },
+    {
+      "name": "慈雨",
+      "xAccounts": [
+        "https://x.com/zi_09"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24033294"
+      ]
     }
   ]
 }

@@ -87,6 +87,26 @@
     [
       "しぅく",
       "https://x.com/shiuk_03"
+    ],
+    [
+      "双葉りせ",
+      "https://x.com/rise_66"
+    ],
+    [
+      "さくらこ",
+      "https://x.com/ooo0914ooo"
+    ],
+    [
+      "米倉みゆ",
+      "https://x.com/0630_miyu_"
+    ],
+    [
+      "仲西ゆう",
+      "https://x.com/ly_yj6"
+    ],
+    [
+      "慈雨",
+      "https://x.com/zi_09"
     ]
   ],
   "maps": {
@@ -285,6 +305,46 @@
         "西1 ひ38b",
         "しぅくのサークル"
       ]
+    ],
+    "rise_66": [
+      [
+        "30",
+        "ひ41a",
+        "西1 ひ41a",
+        "りせちのお庭"
+      ]
+    ],
+    "ooo0914ooo": [
+      [
+        "30",
+        "ひ41b",
+        "西1 ひ41b",
+        "小さい体に頼もしいおしり"
+      ]
+    ],
+    "0630_miyu_": [
+      [
+        "30",
+        "ひ42ab",
+        "西1 ひ42ab",
+        "よねちゃんち。"
+      ]
+    ],
+    "ly_yj6": [
+      [
+        "30",
+        "ひ44a",
+        "西1 ひ44a",
+        "ゆうちゃんのお部屋"
+      ]
+    ],
+    "zi_09": [
+      [
+        "30",
+        "ひ44b",
+        "西1 ひ44b",
+        "ua"
+      ]
     ]
   },
   "accounts": {
@@ -438,6 +498,36 @@
       "x": "shiuk_03",
       "coser": true,
       "contributorChecked": true
+    },
+    "24025951": {
+      "name": "双葉りせ",
+      "x": "rise_66",
+      "coser": true,
+      "contributorChecked": true
+    },
+    "24002193": {
+      "name": "さくらこ",
+      "x": "ooo0914ooo",
+      "coser": true,
+      "contributorChecked": true
+    },
+    "24001893": {
+      "name": "米倉みゆ",
+      "x": "0630_miyu_",
+      "coser": true,
+      "contributorChecked": true
+    },
+    "24006320": {
+      "name": "仲西ゆう",
+      "x": "ly_yj6",
+      "coser": true,
+      "contributorChecked": true
+    },
+    "24033294": {
+      "name": "慈雨",
+      "x": "zi_09",
+      "coser": true,
+      "contributorChecked": true
     }
   },
   "sources": [
@@ -528,6 +618,41 @@
       "id": "circle:24022884",
       "source": "https://comicmarket-labo.com/c109/day2/west12-hi/",
       "identitySource": "https://shiuk.net/"
+    },
+    {
+      "name": "双葉りせ",
+      "handle": "rise_66",
+      "id": "circle:24025951",
+      "source": "https://comicmarket-labo.com/c109/circle/24025951/",
+      "identitySource": "https://x.com/rise_66"
+    },
+    {
+      "name": "さくらこ",
+      "handle": "ooo0914ooo",
+      "id": "circle:24002193",
+      "source": "https://comicmarket-labo.com/c109/circle/24002193/",
+      "identitySource": "https://www.yuruket.com/circle_026/"
+    },
+    {
+      "name": "米倉みゆ",
+      "handle": "0630_miyu_",
+      "id": "circle:24001893",
+      "source": "https://comicmarket-labo.com/c109/circle/24001893/",
+      "identitySource": "https://x.com/0630_miyu_"
+    },
+    {
+      "name": "仲西ゆう",
+      "handle": "ly_yj6",
+      "id": "circle:24006320",
+      "source": "https://comicmarket-labo.com/c109/circle/24006320/",
+      "identitySource": "https://x.com/ly_yj6"
+    },
+    {
+      "name": "慈雨",
+      "handle": "zi_09",
+      "id": "circle:24033294",
+      "source": "https://comicmarket-labo.com/c109/circle/24033294/",
+      "identitySource": "https://x.com/zi_09"
     }
   ]
 }
