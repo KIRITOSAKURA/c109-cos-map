@@ -6473,6 +6473,46 @@
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-23e4e32928db4b78.webp",
       "photoLabel": "天津いちは · X 头像",
       "photoSource": "https://x.com/ichichiha"
+    },
+    {
+      "name": "白夢ちよ",
+      "xAccounts": [
+        "https://x.com/shiroyume_10102"
+      ],
+      "circleBoothIds": [
+        "circle:24001931"
+      ],
+      "appearanceEventIds": []
+    },
+    {
+      "name": "ニャロメニア",
+      "xAccounts": [
+        "https://x.com/nyarome_cos"
+      ],
+      "circleBoothIds": [
+        "circle:24001250"
+      ],
+      "appearanceEventIds": []
+    },
+    {
+      "name": "白烏しろ",
+      "xAccounts": [
+        "https://x.com/shiroka_shiro__"
+      ],
+      "circleBoothIds": [
+        "circle:24006763"
+      ],
+      "appearanceEventIds": []
+    },
+    {
+      "name": "皆月なる",
+      "xAccounts": [
+        "https://x.com/mntknr"
+      ],
+      "circleBoothIds": [
+        "circle:24007333"
+      ],
+      "appearanceEventIds": []
     }
   ],
   "eventsUpdated": "2026-12-17T04:04:56.713Z",
@@ -24281,8 +24321,8 @@
       "circleName": "サークルしろちゅうむ",
       "xHandle": "shiroyume_10102",
       "xUrl": "https://x.com/shiroyume_10102",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24001931/",
       "hall": "w1",
       "booth": "西1 ま16a"
@@ -24554,8 +24594,8 @@
       "circleName": "こんにゃろめ！",
       "xHandle": "nyarome_cos",
       "xUrl": "https://x.com/nyarome_cos",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24001250/",
       "hall": "w1",
       "booth": "西1 ま29b"
@@ -24697,8 +24737,8 @@
       "circleName": "しろちゃんくらぶ",
       "xHandle": "shiroka_shiro__",
       "xUrl": "https://x.com/shiroka_shiro__",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24006763/",
       "hall": "w1",
       "booth": "西1 ま37b"
@@ -24736,8 +24776,8 @@
       "circleName": "皆月なるの休日",
       "xHandle": "mntknr",
       "xUrl": "https://x.com/mntknr",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24007333/",
       "hall": "w1",
       "booth": "西1 ま40ab"

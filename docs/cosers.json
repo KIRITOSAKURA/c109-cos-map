@@ -5580,6 +5580,46 @@
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-23e4e32928db4b78.webp",
       "photoLabel": "天津いちは · X 头像",
       "photoSource": "https://x.com/ichichiha"
+    },
+    {
+      "name": "白夢ちよ",
+      "xAccounts": [
+        "https://x.com/shiroyume_10102"
+      ],
+      "circleBoothIds": [
+        "circle:24001931"
+      ],
+      "appearanceEventIds": []
+    },
+    {
+      "name": "ニャロメニア",
+      "xAccounts": [
+        "https://x.com/nyarome_cos"
+      ],
+      "circleBoothIds": [
+        "circle:24001250"
+      ],
+      "appearanceEventIds": []
+    },
+    {
+      "name": "白烏しろ",
+      "xAccounts": [
+        "https://x.com/shiroka_shiro__"
+      ],
+      "circleBoothIds": [
+        "circle:24006763"
+      ],
+      "appearanceEventIds": []
+    },
+    {
+      "name": "皆月なる",
+      "xAccounts": [
+        "https://x.com/mntknr"
+      ],
+      "circleBoothIds": [
+        "circle:24007333"
+      ],
+      "appearanceEventIds": []
     }
   ]
 }

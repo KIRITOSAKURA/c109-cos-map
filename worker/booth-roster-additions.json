@@ -43,6 +43,22 @@
     [
       "天津いちは",
       "https://x.com/ichichiha"
+    ],
+    [
+      "白夢ちよ",
+      "https://x.com/shiroyume_10102"
+    ],
+    [
+      "ニャロメニア",
+      "https://x.com/nyarome_cos"
+    ],
+    [
+      "白烏しろ",
+      "https://x.com/shiroka_shiro__"
+    ],
+    [
+      "皆月なる",
+      "https://x.com/mntknr"
     ]
   ],
   "maps": {
@@ -147,6 +163,38 @@
         "西1 ま39b",
         "いちはす！"
       ]
+    ],
+    "shiroyume_10102": [
+      [
+        "30",
+        "ま16a",
+        "西1 ま16a",
+        "サークルしろちゅうむ"
+      ]
+    ],
+    "nyarome_cos": [
+      [
+        "30",
+        "ま29b",
+        "西1 ま29b",
+        "こんにゃろめ！"
+      ]
+    ],
+    "shiroka_shiro__": [
+      [
+        "30",
+        "ま37b",
+        "西1 ま37b",
+        "しろちゃんくらぶ"
+      ]
+    ],
+    "mntknr": [
+      [
+        "30",
+        "ま40ab",
+        "西1 ま40ab",
+        "皆月なるの休日"
+      ]
     ]
   },
   "accounts": {
@@ -226,6 +274,30 @@
     "24010825": {
       "x": "ichichiha",
       "name": "天津いちは",
+      "coser": true,
+      "contributorChecked": true
+    },
+    "24001931": {
+      "name": "白夢ちよ",
+      "x": "shiroyume_10102",
+      "coser": true,
+      "contributorChecked": true
+    },
+    "24001250": {
+      "name": "ニャロメニア",
+      "x": "nyarome_cos",
+      "coser": true,
+      "contributorChecked": true
+    },
+    "24006763": {
+      "name": "白烏しろ",
+      "x": "shiroka_shiro__",
+      "coser": true,
+      "contributorChecked": true
+    },
+    "24007333": {
+      "name": "皆月なる",
+      "x": "mntknr",
       "coser": true,
       "contributorChecked": true
     }
