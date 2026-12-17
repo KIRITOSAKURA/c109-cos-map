@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T04:03:15.765Z",
+  "updated": "2026-12-17T04:04:56.713Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -9177,7 +9177,7 @@
       "booth": "112",
       "brand": "GrandPrix · トロンプルイユ",
       "coser": "あしやみさき",
-      "character": "",
+      "character": "トリッキー・ラヴァー キュウビ",
       "state": "confirmed",
       "notes": "购买指定隐形眼镜可参加双人合影，13:00–16:00 不属于该合影时段；另有摄影师拍摄服务，不要混同。 移动前可对照主办方配置图。",
       "source": "https://prtimes.jp/main/html/rd/p/000000012.000148331.html",
@@ -9191,7 +9191,7 @@
         "29"
       ],
       "slots": [],
-      "updatedAt": "2026-12-14T05:33:45.061Z"
+      "updatedAt": "2026-12-17T04:04:56.713Z"
     },
     {
       "id": "trompe-iroha",
@@ -9199,7 +9199,7 @@
       "booth": "112",
       "brand": "GrandPrix · トロンプルイユ",
       "coser": "泡沫いろは",
-      "character": "",
+      "character": "かぼちゃ売りの少女 ソーニャ",
       "state": "confirmed",
       "notes": "购买指定隐形眼镜可参加双人合影，13:00–16:00 不属于该合影时段；另有摄影师拍摄服务，不要混同。 移动前可对照主办方配置图。",
       "source": "https://prtimes.jp/main/html/rd/p/000000012.000148331.html",
@@ -9213,7 +9213,7 @@
         "30"
       ],
       "slots": [],
-      "updatedAt": "2026-12-14T05:33:45.061Z"
+      "updatedAt": "2026-12-17T04:04:56.713Z"
     },
     {
       "id": "trompe-kaeru",
@@ -9221,7 +9221,7 @@
       "booth": "112",
       "brand": "GrandPrix · トロンプルイユ",
       "coser": "かえるちゃん",
-      "character": "",
+      "character": "ゆるゆるミイラ ネケンダリア",
       "state": "confirmed",
       "notes": "购买指定隐形眼镜可参加双人合影，13:00–16:00 不属于该合影时段；另有摄影师拍摄服务，不要混同。 移动前可对照主办方配置图。",
       "source": "https://prtimes.jp/main/html/rd/p/000000012.000148331.html",
@@ -9235,7 +9235,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-14T05:33:45.061Z"
+      "updatedAt": "2026-12-17T04:04:56.713Z"
     },
     {
       "id": "trompe-saya",
@@ -9243,7 +9243,7 @@
       "booth": "112",
       "brand": "GrandPrix · トロンプルイユ",
       "coser": "さや",
-      "character": "",
+      "character": "ラッキー・ビキニ ネブリス",
       "state": "confirmed",
       "notes": "购买指定隐形眼镜可参加双人合影，13:00–16:00 不属于该合影时段；另有摄影师拍摄服务，不要混同。 移动前可对照主办方配置图。",
       "source": "https://prtimes.jp/main/html/rd/p/000000012.000148331.html",
@@ -9257,7 +9257,7 @@
         "29"
       ],
       "slots": [],
-      "updatedAt": "2026-12-14T05:33:45.061Z"
+      "updatedAt": "2026-12-17T04:04:56.713Z"
     },
     {
       "id": "trompe-uchino",
@@ -9265,7 +9265,7 @@
       "booth": "112",
       "brand": "GrandPrix · トロンプルイユ",
       "coser": "うちの",
-      "character": "",
+      "character": "メイドネームR リアトリス",
       "state": "confirmed",
       "notes": "购买指定隐形眼镜可参加双人合影，13:00–16:00 不属于该合影时段；另有摄影师拍摄服务，不要混同。 移动前可对照主办方配置图。",
       "source": "https://prtimes.jp/main/html/rd/p/000000012.000148331.html",
@@ -9279,7 +9279,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-14T05:33:45.061Z"
+      "updatedAt": "2026-12-17T04:04:56.713Z"
     },
     {
       "id": "trompe-yoake",
@@ -9287,7 +9287,7 @@
       "booth": "112",
       "brand": "GrandPrix · トロンプルイユ",
       "coser": "よあけ",
-      "character": "",
+      "character": "ヴェイラ",
       "state": "confirmed",
       "notes": "购买指定隐形眼镜可参加双人合影，13:00–16:00 不属于该合影时段；另有摄影师拍摄服务，不要混同。 移动前可对照主办方配置图。",
       "source": "https://prtimes.jp/main/html/rd/p/000000012.000148331.html",
@@ -9301,7 +9301,7 @@
         "30"
       ],
       "slots": [],
-      "updatedAt": "2026-12-14T05:33:45.061Z"
+      "updatedAt": "2026-12-17T04:04:56.713Z"
     },
     {
       "id": "yostar-kikka",
