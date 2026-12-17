@@ -6352,6 +6352,17 @@
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-c7a81b712e3ccd4e.webp",
       "photoLabel": "X 头像",
       "photoSource": "https://x.com/aoi_takamura"
+    },
+    {
+      "name": "サトウアキ",
+      "xAccounts": [
+        "https://x.com/sugar_aki_"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24033566",
+        "circle:24032377"
+      ]
     }
   ],
   "eventsUpdated": "2026-12-17T01:27:18.415Z",
@@ -11322,8 +11333,8 @@
       "circleName": "M.K.N. plus",
       "xHandle": "sugar_aki_",
       "xUrl": "https://x.com/sugar_aki_",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24033566/",
       "hall": "s1",
       "booth": "南1 l39b"
@@ -15904,8 +15915,8 @@
       "circleName": "M.K.N.",
       "xHandle": "sugar_aki_",
       "xUrl": "https://x.com/sugar_aki_",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24032377/",
       "hall": "w1",
       "booth": "西1 ぬ26a"

@@ -7,6 +7,10 @@
     [
       "鷹村アオイ",
       "https://x.com/aoi_takamura"
+    ],
+    [
+      "サトウアキ",
+      "https://x.com/sugar_aki_"
     ]
   ],
   "maps": {
@@ -33,6 +37,20 @@
         "西1 ぬ03a",
         "アカイカラス"
       ]
+    ],
+    "sugar_aki_": [
+      [
+        "29",
+        "l39b",
+        "南1 l39b",
+        "M.K.N. plus"
+      ],
+      [
+        "30",
+        "ぬ26a",
+        "西1 ぬ26a",
+        "M.K.N."
+      ]
     ]
   },
   "accounts": {
@@ -54,6 +72,18 @@
       "contributorChecked": true,
       "coser": true,
       "name": "龍姫ナミ📚冬コミ2日目12/30西１ぬ03a"
+    },
+    "24033566": {
+      "x": "sugar_aki_",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "サトウアキ"
+    },
+    "24032377": {
+      "x": "sugar_aki_",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "サトウアキ"
     }
   },
   "sources": [
@@ -77,6 +107,22 @@
       "id": "circle:24021541",
       "source": "https://x.com/rnamigc/status/2120128801418166312",
       "identitySource": "https://comicmarket-labo.com/c109/circle/24021541/"
+    },
+    {
+      "name": "サトウアキ",
+      "handle": "sugar_aki_",
+      "id": "circle:24033566",
+      "source": "https://comicmarket-labo.com/c109/circle/24033566/",
+      "identitySource": "https://aki-sugar.booth.pm/",
+      "publicProfile": "https://teapawt.net/sugar_aki_"
+    },
+    {
+      "name": "サトウアキ",
+      "handle": "sugar_aki_",
+      "id": "circle:24032377",
+      "source": "https://comicmarket-labo.com/c109/circle/24032377/",
+      "identitySource": "https://aki-sugar.booth.pm/",
+      "publicProfile": "https://teapawt.net/sugar_aki_"
     }
   ]
 }
