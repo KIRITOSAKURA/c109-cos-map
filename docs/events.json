@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T12:04:28.658Z",
+  "updated": "2026-12-17T23:00:03.330Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -7341,16 +7341,16 @@
       "hall": "west3",
       "booth": "1242",
       "brand": "少女前线：蓝色契约",
-      "coser": "来场特典与展台展示",
+      "coser": "关注送极光袋／三项任务集章抽奖",
       "character": "活动",
       "state": "confirmed",
-      "notes": "官方预告来场特典；内容、是否无条件免费、领取方法待公布。",
-      "source": "https://x.com/GFLLC_JP/status/2127598577988038892",
+      "notes": "现场出示关注官方 X 的页面，可领极光手提袋。另有三项集章任务：拍摄展台并带 #ブルコブC109 发到 X，领角色贴纸 1 张；完成射击小游戏，领随机迷你徽章 1 个；填写问卷，领随机角色卡 1 张。完成三项集齐印章可抽奖，每人限 1 次，奖品送完即止。S 奖鼠标垫，A 奖键帽钥匙扣，参与奖随机明信片 1 张。活动未公布单独时段，不是 Coser 出演或合照。",
+      "source": "https://x.com/GFLLC_JP/status/2133396775394299974",
       "profile": "",
       "reference": "",
-      "photo": "",
+      "photo": "https://pbs.twimg.com/media/HZtRot-agAAJtuS.jpg?name=orig",
       "characterImage": "",
-      "photoLabel": "",
+      "photoLabel": "蓝色契约 C109 官方任务与抽奖说明",
       "characterImageLabel": "",
       "dates": [
         "29",
@@ -7358,7 +7358,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-10T03:42:41.854Z"
+      "updatedAt": "2026-12-17T23:00:03.330Z"
     },
     {
       "id": "perks-gryphline-arknights-c109-merch",
