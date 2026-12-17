@@ -5508,7 +5508,11 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24014017"
-      ]
+      ],
+      "followersX": 20369,
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-5a5ac97296838ef0.webp",
+      "photoLabel": "ヒカベベ · X 头像",
+      "photoSource": "https://x.com/hkbb_gurabia"
     },
     {
       "name": "冬一",
@@ -5518,7 +5522,11 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24009054"
-      ]
+      ],
+      "followersX": 2649,
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-15619e8fbd4f3866.webp",
+      "photoLabel": "冬一 · X 头像",
+      "photoSource": "https://x.com/wintercosone"
     },
     {
       "name": "雪瀬はる",
@@ -5528,7 +5536,11 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24012629"
-      ]
+      ],
+      "followersX": 75875,
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-39c6029aebe7b792.webp",
+      "photoLabel": "雪瀬はる · X 头像",
+      "photoSource": "https://x.com/uniharu0626"
     },
     {
       "name": "真中つぐ",
@@ -5538,7 +5550,11 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24011051"
-      ]
+      ],
+      "followersX": 266581,
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-91b980fa4e236cc9.webp",
+      "photoLabel": "真中つぐ · X 头像",
+      "photoSource": "https://x.com/tugu_kanden"
     },
     {
       "name": "荊城チカ",
@@ -5548,7 +5564,8 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24015554"
-      ]
+      ],
+      "followersX": 12180
     },
     {
       "name": "天津いちは",
@@ -5558,7 +5575,11 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24010825"
-      ]
+      ],
+      "followersX": 86243,
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-23e4e32928db4b78.webp",
+      "photoLabel": "天津いちは · X 头像",
+      "photoSource": "https://x.com/ichichiha"
     }
   ]
 }
