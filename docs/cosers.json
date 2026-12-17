@@ -5830,7 +5830,9 @@
       "xAccounts": [
         "https://x.com/ichinose_minacs"
       ],
-      "appearanceEventIds": [],
+      "appearanceEventIds": [
+        "nikke-ichinose-minacs-day2-morning"
+      ],
       "circleBoothIds": [
         "circle:24014075"
       ],

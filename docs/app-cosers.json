@@ -6721,7 +6721,9 @@
       "xAccounts": [
         "https://x.com/ichinose_minacs"
       ],
-      "appearanceEventIds": [],
+      "appearanceEventIds": [
+        "nikke-ichinose-minacs-day2-morning"
+      ],
       "circleBoothIds": [
         "circle:24014075"
       ],
@@ -6741,7 +6743,7 @@
       ]
     }
   ],
-  "eventsUpdated": "2026-12-17T07:08:08.469Z",
+  "eventsUpdated": "2026-12-17T12:04:28.658Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -10077,6 +10079,22 @@
       "notes": "12/31 前半场（前半の部）。本人公开确认抽选登台；具体钟点未公布。",
       "source": "https://x.com/kaineee170/status/2133150921538592825",
       "profile": "https://x.com/kaineee170"
+    },
+    {
+      "id": "nikke-ichinose-minacs-day2-morning",
+      "hall": "south4",
+      "booth": "2641",
+      "brand": "胜利女神：NIKKE",
+      "coser": "一ノ瀬みな",
+      "character": "",
+      "state": "confirmed",
+      "notes": "12/30 上午场（午前の部）。本人公开确认登坛；具体钟点未公布。",
+      "source": "https://x.com/Ichinose_minacs/status/2133171681967641049",
+      "profile": "https://x.com/ichinose_minacs",
+      "dates": [
+        "30"
+      ],
+      "slots": []
     }
   ],
   "circleBooths": [

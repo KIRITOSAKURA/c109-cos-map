@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T08:23:54.591Z",
+  "updated": "2026-12-17T12:04:28.658Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -9828,6 +9828,28 @@
         "30 10:30-16:00"
       ],
       "updatedAt": "2026-12-17T08:23:54.591Z"
+    },
+    {
+      "id": "nikke-ichinose-minacs-day2-morning",
+      "hall": "south4",
+      "booth": "2641",
+      "brand": "胜利女神：NIKKE",
+      "coser": "一ノ瀬みな",
+      "character": "",
+      "state": "confirmed",
+      "notes": "12/30 上午场（午前の部）。本人公开确认登坛；具体钟点未公布。",
+      "source": "https://x.com/Ichinose_minacs/status/2133171681967641049",
+      "profile": "https://x.com/ichinose_minacs",
+      "reference": "",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-17T12:04:28.658Z"
     }
   ],
   "mapUrl": "https://www2.comiket.co.jp/info-a/C109/C109kigyou/C109_Kigyou_Booth_Pamphlet.pdf"
