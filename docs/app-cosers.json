@@ -6536,6 +6536,56 @@
       "circleBoothIds": [
         "circle:24013617"
       ]
+    },
+    {
+      "name": "金苗希実",
+      "xAccounts": [
+        "https://x.com/_non_nozomin_"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24015734"
+      ]
+    },
+    {
+      "name": "純米あやの",
+      "xAccounts": [
+        "https://x.com/ayanopi_"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24018676"
+      ]
+    },
+    {
+      "name": "ジェマ・ルイーズ",
+      "xAccounts": [
+        "https://x.com/gemmalouisejpn"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24006709"
+      ]
+    },
+    {
+      "name": "柑橘もこ",
+      "xAccounts": [
+        "https://x.com/moco__orange"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24007803"
+      ]
+    },
+    {
+      "name": "しぅく",
+      "xAccounts": [
+        "https://x.com/shiuk_03"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24022884"
+      ]
     }
   ],
   "eventsUpdated": "2026-12-17T07:08:08.469Z",
@@ -20321,9 +20371,9 @@
       "circleName": "Team nozomin's",
       "xHandle": "_non_nozomin_",
       "xUrl": "https://x.com/_non_nozomin_",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
-      "source": "https://comicmarket-labo.com/c109/circle/24015734/",
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
+      "source": "https://comicmarket-labo.com/c109/day2/west12-hi/",
       "hall": "w1",
       "booth": "西1 ひ33a"
     },
@@ -20360,9 +20410,9 @@
       "circleName": "純米酒造",
       "xHandle": "ayanopi_",
       "xUrl": "https://x.com/ayanopi_",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
-      "source": "https://comicmarket-labo.com/c109/circle/24018676/",
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
+      "source": "https://comicmarket-labo.com/c109/day2/west12-hi/",
       "hall": "w1",
       "booth": "西1 ひ35ab"
     },
@@ -20373,9 +20423,9 @@
       "circleName": "ジェマ・ルイーズ",
       "xHandle": "gemmalouisejpn",
       "xUrl": "https://x.com/gemmalouisejpn",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
-      "source": "https://comicmarket-labo.com/c109/circle/24006709/",
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
+      "source": "https://comicmarket-labo.com/c109/day2/west12-hi/",
       "hall": "w1",
       "booth": "西1 ひ36ab"
     },
@@ -20386,9 +20436,9 @@
       "circleName": "もこ缶",
       "xHandle": "moco__orange",
       "xUrl": "https://x.com/moco__orange",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
-      "source": "https://comicmarket-labo.com/c109/circle/24007803/",
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
+      "source": "https://comicmarket-labo.com/c109/day2/west12-hi/",
       "hall": "w1",
       "booth": "西1 ひ37a"
     },
@@ -20425,9 +20475,9 @@
       "circleName": "しぅくのサークル",
       "xHandle": "shiuk_03",
       "xUrl": "https://x.com/shiuk_03",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
-      "source": "https://comicmarket-labo.com/c109/circle/24022884/",
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
+      "source": "https://comicmarket-labo.com/c109/day2/west12-hi/",
       "hall": "w1",
       "booth": "西1 ひ38b"
     },

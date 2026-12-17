@@ -67,6 +67,26 @@
     [
       "月宮まどか",
       "https://x.com/madokameron"
+    ],
+    [
+      "金苗希実",
+      "https://x.com/_non_nozomin_"
+    ],
+    [
+      "純米あやの",
+      "https://x.com/ayanopi_"
+    ],
+    [
+      "ジェマ・ルイーズ",
+      "https://x.com/gemmalouisejpn"
+    ],
+    [
+      "柑橘もこ",
+      "https://x.com/moco__orange"
+    ],
+    [
+      "しぅく",
+      "https://x.com/shiuk_03"
     ]
   ],
   "maps": {
@@ -225,6 +245,46 @@
         "西1 ね43ab",
         "みらくるろまんす"
       ]
+    ],
+    "_non_nozomin_": [
+      [
+        "30",
+        "ひ33a",
+        "西1 ひ33a",
+        "Team nozomin's"
+      ]
+    ],
+    "ayanopi_": [
+      [
+        "30",
+        "ひ35ab",
+        "西1 ひ35ab",
+        "純米酒造"
+      ]
+    ],
+    "gemmalouisejpn": [
+      [
+        "30",
+        "ひ36ab",
+        "西1 ひ36ab",
+        "ジェマ・ルイーズ"
+      ]
+    ],
+    "moco__orange": [
+      [
+        "30",
+        "ひ37a",
+        "西1 ひ37a",
+        "もこ缶"
+      ]
+    ],
+    "shiuk_03": [
+      [
+        "30",
+        "ひ38b",
+        "西1 ひ38b",
+        "しぅくのサークル"
+      ]
     ]
   },
   "accounts": {
@@ -348,6 +408,36 @@
       "name": "月宮まどか",
       "coser": true,
       "contributorChecked": true
+    },
+    "24015734": {
+      "name": "金苗希実",
+      "x": "_non_nozomin_",
+      "coser": true,
+      "contributorChecked": true
+    },
+    "24018676": {
+      "name": "純米あやの",
+      "x": "ayanopi_",
+      "coser": true,
+      "contributorChecked": true
+    },
+    "24006709": {
+      "name": "ジェマ・ルイーズ",
+      "x": "gemmalouisejpn",
+      "coser": true,
+      "contributorChecked": true
+    },
+    "24007803": {
+      "name": "柑橘もこ",
+      "x": "moco__orange",
+      "coser": true,
+      "contributorChecked": true
+    },
+    "24022884": {
+      "name": "しぅく",
+      "x": "shiuk_03",
+      "coser": true,
+      "contributorChecked": true
     }
   },
   "sources": [
@@ -403,6 +493,41 @@
       "source": "https://comicmarket-labo.com/c109/circle/24005051/",
       "identitySource": "https://www13.twstalker.com/violette_eden",
       "publicProfile": "https://x.com/violette_eden"
+    },
+    {
+      "name": "金苗希実",
+      "handle": "_non_nozomin_",
+      "id": "circle:24015734",
+      "source": "https://comicmarket-labo.com/c109/day2/west12-hi/",
+      "identitySource": "https://www.coty.tokyo/_non_nozomin_"
+    },
+    {
+      "name": "純米あやの",
+      "handle": "ayanopi_",
+      "id": "circle:24018676",
+      "source": "https://comicmarket-labo.com/c109/day2/west12-hi/",
+      "identitySource": "https://prtimes.jp/main/html/rd/p/000000502.000012206.html"
+    },
+    {
+      "name": "ジェマ・ルイーズ",
+      "handle": "gemmalouisejpn",
+      "id": "circle:24006709",
+      "source": "https://comicmarket-labo.com/c109/day2/west12-hi/",
+      "identitySource": "https://gemmalouise.bitfan.id/schedules/130561"
+    },
+    {
+      "name": "柑橘もこ",
+      "handle": "moco__orange",
+      "id": "circle:24007803",
+      "source": "https://comicmarket-labo.com/c109/day2/west12-hi/",
+      "identitySource": "https://www.suruga-ya.jp/events/detail/479"
+    },
+    {
+      "name": "しぅく",
+      "handle": "shiuk_03",
+      "id": "circle:24022884",
+      "source": "https://comicmarket-labo.com/c109/day2/west12-hi/",
+      "identitySource": "https://shiuk.net/"
     }
   ]
 }
