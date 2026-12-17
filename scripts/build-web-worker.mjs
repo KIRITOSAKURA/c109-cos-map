@@ -59,3 +59,4 @@ writeFileSync("dist/server/index.js", localized.replace(marker, () => "const WEB
   .replace(place, () => JSON.stringify(meta).slice(1,-1))
   .replace(mediaMarker, () => "const BOOTH_MEDIA=" + JSON.stringify(media) + ";"));
 await import("../booth-update/build.mjs");
+await import("./coser-pagination.mjs");
