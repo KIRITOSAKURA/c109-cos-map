@@ -5479,6 +5479,26 @@
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-329c67e87f224133.webp",
       "photoLabel": "サトウアキ · X 头像",
       "photoSource": "https://x.com/sugar_aki_"
+    },
+    {
+      "name": "いもこ",
+      "xAccounts": [
+        "https://x.com/zzz_nyan23"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24020060"
+      ]
+    },
+    {
+      "name": "菫子",
+      "xAccounts": [
+        "https://x.com/violette_eden"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24005051"
+      ]
     }
   ]
 }

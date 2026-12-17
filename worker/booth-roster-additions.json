@@ -11,6 +11,14 @@
     [
       "サトウアキ",
       "https://x.com/sugar_aki_"
+    ],
+    [
+      "いもこ",
+      "https://x.com/zzz_nyan23"
+    ],
+    [
+      "菫子",
+      "https://x.com/violette_eden"
     ]
   ],
   "maps": {
@@ -51,6 +59,22 @@
         "西1 ぬ26a",
         "M.K.N."
       ]
+    ],
+    "zzz_nyan23": [
+      [
+        "30",
+        "へ15a",
+        "西1 へ15a",
+        "いもぐみすぺしゃる。"
+      ]
+    ],
+    "violette_eden": [
+      [
+        "30",
+        "へ05a",
+        "西1 へ05a",
+        "すみれの砂糖漬け"
+      ]
     ]
   },
   "accounts": {
@@ -84,6 +108,18 @@
       "contributorChecked": true,
       "coser": true,
       "name": "サトウアキ"
+    },
+    "24020060": {
+      "x": "zzz_nyan23",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "いもこ"
+    },
+    "24005051": {
+      "x": "violette_eden",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "菫子"
     }
   },
   "sources": [
@@ -123,6 +159,22 @@
       "source": "https://comicmarket-labo.com/c109/circle/24032377/",
       "identitySource": "https://aki-sugar.booth.pm/",
       "publicProfile": "https://teapawt.net/sugar_aki_"
+    },
+    {
+      "name": "いもこ",
+      "handle": "zzz_nyan23",
+      "id": "circle:24020060",
+      "source": "https://comicmarket-labo.com/c109/circle/24020060/",
+      "identitySource": "https://www.teapawt.org/mochimochipoch/followers",
+      "publicProfile": "https://x.com/zzz_nyan23"
+    },
+    {
+      "name": "菫子",
+      "handle": "violette_eden",
+      "id": "circle:24005051",
+      "source": "https://comicmarket-labo.com/c109/circle/24005051/",
+      "identitySource": "https://www13.twstalker.com/violette_eden",
+      "publicProfile": "https://x.com/violette_eden"
     }
   ]
 }

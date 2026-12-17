@@ -6372,6 +6372,26 @@
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-329c67e87f224133.webp",
       "photoLabel": "サトウアキ · X 头像",
       "photoSource": "https://x.com/sugar_aki_"
+    },
+    {
+      "name": "いもこ",
+      "xAccounts": [
+        "https://x.com/zzz_nyan23"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24020060"
+      ]
+    },
+    {
+      "name": "菫子",
+      "xAccounts": [
+        "https://x.com/violette_eden"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24005051"
+      ]
     }
   ],
   "eventsUpdated": "2026-12-17T04:04:56.713Z",
@@ -21762,8 +21782,8 @@
       "circleName": "すみれの砂糖漬け",
       "xHandle": "violette_eden",
       "xUrl": "https://x.com/violette_eden",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24005051/",
       "hall": "w1",
       "booth": "西1 へ05a"
@@ -21957,8 +21977,8 @@
       "circleName": "いもぐみすぺしゃる。",
       "xHandle": "zzz_nyan23",
       "xUrl": "https://x.com/zzz_nyan23",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24020060/",
       "hall": "w1",
       "booth": "西1 へ15a"
