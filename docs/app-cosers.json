@@ -4122,7 +4122,8 @@
       ],
       "appearanceEventIds": [],
       "circleBoothIds": [
-        "circle:24034132"
+        "circle:24034132",
+        "circle:24017243"
       ],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-85bc46e88772d8df.webp",
       "photoSource": "https://x.com/_yume_zzz",
@@ -6666,6 +6667,26 @@
         "circle:24033294"
       ],
       "followersX": 11052
+    },
+    {
+      "name": "カイモンスター",
+      "xAccounts": [
+        "https://x.com/kyymonster"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24010383"
+      ]
+    },
+    {
+      "name": "兎月みう",
+      "xAccounts": [
+        "https://x.com/abmayo_9"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24025321"
+      ]
     }
   ],
   "eventsUpdated": "2026-12-17T07:08:08.469Z",
@@ -36351,6 +36372,45 @@
       "booth": "南2 j25a",
       "accountStatus": "contributor_reviewed",
       "coserCandidate": true
+    },
+    {
+      "id": "circle:24010383",
+      "date": "2026-12-31",
+      "boothCode": "P15a",
+      "circleName": "KYYMONSTER",
+      "xHandle": "kyymonster",
+      "xUrl": "https://x.com/kyymonster",
+      "source": "https://comicmarket-labo.com/en/c109/circle/24010383/",
+      "hall": "e7",
+      "booth": "東7 P15a",
+      "coserCandidate": true,
+      "accountStatus": "contributor_reviewed"
+    },
+    {
+      "id": "circle:24017243",
+      "date": "2026-12-31",
+      "boothCode": "P16b",
+      "circleName": "夢見ごこち病棟",
+      "xHandle": "_yume_zzz",
+      "xUrl": "https://x.com/_yume_zzz",
+      "source": "https://comicmarket-labo.com/en/c109/circle/24017243/",
+      "hall": "e7",
+      "booth": "東7 P16b",
+      "coserCandidate": true,
+      "accountStatus": "contributor_reviewed"
+    },
+    {
+      "id": "circle:24025321",
+      "date": "2026-12-31",
+      "boothCode": "P20a",
+      "circleName": "水着のうさぎ",
+      "xHandle": "abmayo_9",
+      "xUrl": "https://x.com/abmayo_9",
+      "source": "https://comicmarket-labo.com/en/c109/circle/24025321/",
+      "hall": "e7",
+      "booth": "東7 P20a",
+      "coserCandidate": true,
+      "accountStatus": "contributor_reviewed"
     }
   ],
   "enterpriseGoods": [

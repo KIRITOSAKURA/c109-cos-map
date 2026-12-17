@@ -107,6 +107,14 @@
     [
       "慈雨",
       "https://x.com/zi_09"
+    ],
+    [
+      "カイモンスター",
+      "https://x.com/kyymonster"
+    ],
+    [
+      "兎月みう",
+      "https://x.com/abmayo_9"
     ]
   ],
   "maps": {
@@ -345,6 +353,30 @@
         "西1 ひ44b",
         "ua"
       ]
+    ],
+    "kyymonster": [
+      [
+        "31",
+        "P15a",
+        "東7 P15a",
+        "KYYMONSTER"
+      ]
+    ],
+    "_yume_zzz": [
+      [
+        "31",
+        "P16b",
+        "東7 P16b",
+        "夢見ごこち病棟"
+      ]
+    ],
+    "abmayo_9": [
+      [
+        "31",
+        "P20a",
+        "東7 P20a",
+        "水着のうさぎ"
+      ]
     ]
   },
   "accounts": {
@@ -528,6 +560,24 @@
       "x": "zi_09",
       "coser": true,
       "contributorChecked": true
+    },
+    "24010383": {
+      "name": "カイモンスター",
+      "x": "kyymonster",
+      "coser": true,
+      "contributorChecked": true
+    },
+    "24017243": {
+      "name": "夢見ゆめ🐑🌙",
+      "x": "_yume_zzz",
+      "coser": true,
+      "contributorChecked": true
+    },
+    "24025321": {
+      "name": "兎月みう",
+      "x": "abmayo_9",
+      "coser": true,
+      "contributorChecked": true
     }
   },
   "sources": [
@@ -653,6 +703,27 @@
       "id": "circle:24033294",
       "source": "https://comicmarket-labo.com/c109/circle/24033294/",
       "identitySource": "https://x.com/zi_09"
+    },
+    {
+      "name": "カイモンスター",
+      "handle": "kyymonster",
+      "id": "circle:24010383",
+      "source": "https://comicmarket-labo.com/en/c109/circle/24010383/",
+      "identitySource": "https://cos-express.net/clist"
+    },
+    {
+      "name": "夢見ゆめ🐑🌙",
+      "handle": "_yume_zzz",
+      "id": "circle:24017243",
+      "source": "https://comicmarket-labo.com/en/c109/circle/24017243/",
+      "identitySource": "https://cos-express.net/clist"
+    },
+    {
+      "name": "兎月みう",
+      "handle": "abmayo_9",
+      "id": "circle:24025321",
+      "source": "https://comicmarket-labo.com/en/c109/circle/24025321/",
+      "identitySource": "https://instalker.org/ABMAYO_9"
     }
   ]
 }

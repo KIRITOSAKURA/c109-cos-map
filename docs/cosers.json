@@ -3683,7 +3683,10 @@
       "appearanceEventIds": [],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-85bc46e88772d8df.webp",
       "photoSource": "https://x.com/_yume_zzz",
-      "photoLabel": "X 头像（协作者存档）"
+      "photoLabel": "X 头像（协作者存档）",
+      "circleBoothIds": [
+        "circle:24017243"
+      ]
     },
     {
       "name": "A9T@C109 2日目 西1 へ 38a",
@@ -5773,6 +5776,26 @@
         "circle:24033294"
       ],
       "followersX": 11052
+    },
+    {
+      "name": "カイモンスター",
+      "xAccounts": [
+        "https://x.com/kyymonster"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24010383"
+      ]
+    },
+    {
+      "name": "兎月みう",
+      "xAccounts": [
+        "https://x.com/abmayo_9"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24025321"
+      ]
     }
   ]
 }
