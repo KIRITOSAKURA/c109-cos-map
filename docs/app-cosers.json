@@ -6820,6 +6820,66 @@
       "photoSource": "https://x.com/cos_Hinaa",
       "photoLabel": "X 头像",
       "followersX": 26382
+    },
+    {
+      "name": "兎宮あんな",
+      "xAccounts": [
+        "https://x.com/monucos"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24025050"
+      ]
+    },
+    {
+      "name": "猫白まりん",
+      "xAccounts": [
+        "https://x.com/neshiro_marin"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24005549"
+      ]
+    },
+    {
+      "name": "餅月",
+      "xAccounts": [
+        "https://x.com/mochimochimoon3"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24028450"
+      ]
+    },
+    {
+      "name": "みらい",
+      "xAccounts": [
+        "https://x.com/mirai_cos_"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24010032"
+      ]
+    },
+    {
+      "name": "鬼瞳",
+      "xAccounts": [
+        "https://x.com/abc12692"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24002438"
+      ]
+    },
+    {
+      "name": "渫瀬よみ",
+      "xAccounts": [
+        "https://x.com/yomi_cosplay"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24005395"
+      ]
     }
   ],
   "eventsUpdated": "2026-12-17T12:04:28.658Z",
@@ -13967,8 +14027,8 @@
       "circleName": "兎宮観測所",
       "xHandle": "monucos",
       "xUrl": "https://x.com/monucos",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24025050/",
       "hall": "w1",
       "booth": "西1 と01b"
@@ -14175,8 +14235,8 @@
       "circleName": "まりにゃんど",
       "xHandle": "neshiro_marin",
       "xUrl": "https://x.com/neshiro_marin",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24005549/",
       "hall": "w1",
       "booth": "西1 と11b"
@@ -14292,8 +14352,8 @@
       "circleName": "餅月",
       "xHandle": "mochimochimoon3",
       "xUrl": "https://x.com/mochimochimoon3",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24028450/",
       "hall": "w1",
       "booth": "西1 と16b"
@@ -14344,8 +14404,8 @@
       "circleName": "MIRAI",
       "xHandle": "mirai_cos_",
       "xUrl": "https://x.com/mirai_cos_",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24010032/",
       "hall": "w1",
       "booth": "西1 と19a"
@@ -14474,8 +14534,8 @@
       "circleName": "鬼瞳｜台湾コスプレイヤー",
       "xHandle": "abc12692",
       "xUrl": "https://x.com/abc12692",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24002438/",
       "hall": "w1",
       "booth": "西1 と24b"
@@ -14565,8 +14625,8 @@
       "circleName": "よみのくに",
       "xHandle": "yomi_cosplay",
       "xUrl": "https://x.com/yomi_cosplay",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24005395/",
       "hall": "w1",
       "booth": "西1 と28a"

@@ -5929,6 +5929,66 @@
       "photoSource": "https://x.com/cos_Hinaa",
       "photoLabel": "X 头像",
       "followersX": 26382
+    },
+    {
+      "name": "兎宮あんな",
+      "xAccounts": [
+        "https://x.com/monucos"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24025050"
+      ]
+    },
+    {
+      "name": "猫白まりん",
+      "xAccounts": [
+        "https://x.com/neshiro_marin"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24005549"
+      ]
+    },
+    {
+      "name": "餅月",
+      "xAccounts": [
+        "https://x.com/mochimochimoon3"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24028450"
+      ]
+    },
+    {
+      "name": "みらい",
+      "xAccounts": [
+        "https://x.com/mirai_cos_"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24010032"
+      ]
+    },
+    {
+      "name": "鬼瞳",
+      "xAccounts": [
+        "https://x.com/abc12692"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24002438"
+      ]
+    },
+    {
+      "name": "渫瀬よみ",
+      "xAccounts": [
+        "https://x.com/yomi_cosplay"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24005395"
+      ]
     }
   ]
 }

@@ -151,6 +151,30 @@
     [
       "ひな히나",
       "https://x.com/cos_hinaa"
+    ],
+    [
+      "兎宮あんな",
+      "https://x.com/monucos"
+    ],
+    [
+      "猫白まりん",
+      "https://x.com/neshiro_marin"
+    ],
+    [
+      "餅月",
+      "https://x.com/mochimochimoon3"
+    ],
+    [
+      "みらい",
+      "https://x.com/mirai_cos_"
+    ],
+    [
+      "鬼瞳",
+      "https://x.com/abc12692"
+    ],
+    [
+      "渫瀬よみ",
+      "https://x.com/yomi_cosplay"
     ]
   ],
   "maps": {
@@ -505,6 +529,54 @@
         "東7 V30a",
         "ひなとぴあ"
       ]
+    ],
+    "monucos": [
+      [
+        "30",
+        "と01b",
+        "西1 と01b",
+        "兎宮観測所"
+      ]
+    ],
+    "neshiro_marin": [
+      [
+        "30",
+        "と11b",
+        "西1 と11b",
+        "まりにゃんど"
+      ]
+    ],
+    "mochimochimoon3": [
+      [
+        "30",
+        "と16b",
+        "西1 と16b",
+        "餅月"
+      ]
+    ],
+    "mirai_cos_": [
+      [
+        "30",
+        "と19a",
+        "西1 と19a",
+        "MIRAI"
+      ]
+    ],
+    "abc12692": [
+      [
+        "30",
+        "と24b",
+        "西1 と24b",
+        "鬼瞳｜台湾コスプレイヤー"
+      ]
+    ],
+    "yomi_cosplay": [
+      [
+        "30",
+        "と28a",
+        "西1 と28a",
+        "よみのくに"
+      ]
     ]
   },
   "accounts": {
@@ -778,6 +850,42 @@
       "coser": true,
       "name": "ひな히나",
       "contributorChecked": true
+    },
+    "24025050": {
+      "x": "monucos",
+      "name": "兎宮あんな",
+      "coser": true,
+      "contributorChecked": true
+    },
+    "24005549": {
+      "x": "neshiro_marin",
+      "name": "猫白まりん",
+      "coser": true,
+      "contributorChecked": true
+    },
+    "24028450": {
+      "x": "mochimochimoon3",
+      "name": "餅月",
+      "coser": true,
+      "contributorChecked": true
+    },
+    "24010032": {
+      "x": "mirai_cos_",
+      "name": "みらい",
+      "coser": true,
+      "contributorChecked": true
+    },
+    "24002438": {
+      "x": "abc12692",
+      "name": "鬼瞳",
+      "coser": true,
+      "contributorChecked": true
+    },
+    "24005395": {
+      "x": "yomi_cosplay",
+      "name": "渫瀬よみ",
+      "coser": true,
+      "contributorChecked": true
     }
   },
   "sources": [
@@ -1008,6 +1116,48 @@
       "id": "circle:24012964",
       "source": "https://comicmarket-labo.com/c109/circle/24012964/",
       "identitySource": "https://www.xitter.cf/cos_Hinaa"
+    },
+    {
+      "name": "兎宮あんな",
+      "handle": "monucos",
+      "id": "circle:24025050",
+      "source": "https://comicmarket-labo.com/c109/circle/24025050/",
+      "identitySource": "https://booth.pm/ja/items/8719656"
+    },
+    {
+      "name": "猫白まりん",
+      "handle": "neshiro_marin",
+      "id": "circle:24005549",
+      "source": "https://comicmarket-labo.com/c109/circle/24005549/",
+      "identitySource": "https://www.xitter.gq/neshiro_marin"
+    },
+    {
+      "name": "餅月",
+      "handle": "mochimochimoon3",
+      "id": "circle:24028450",
+      "source": "https://comicmarket-labo.com/c109/circle/24028450/",
+      "identitySource": "https://lit.link/undertaker1366"
+    },
+    {
+      "name": "みらい",
+      "handle": "mirai_cos_",
+      "id": "circle:24010032",
+      "source": "https://comicmarket-labo.com/c109/circle/24010032/",
+      "identitySource": "https://teapawt.org/mirai_cos_"
+    },
+    {
+      "name": "鬼瞳",
+      "handle": "abc12692",
+      "id": "circle:24002438",
+      "source": "https://comicmarket-labo.com/c109/circle/24002438/",
+      "identitySource": "https://oni-hitomi.weebly.com/"
+    },
+    {
+      "name": "渫瀬よみ",
+      "handle": "yomi_cosplay",
+      "id": "circle:24005395",
+      "source": "https://comicmarket-labo.com/c109/circle/24005395/",
+      "identitySource": "https://cos.guide/search/?keyword=SAO"
     }
   ]
 }
