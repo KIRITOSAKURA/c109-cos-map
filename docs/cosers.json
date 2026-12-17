@@ -5885,7 +5885,11 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24007089"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-901160e960a3a357.webp",
+      "photoSource": "https://x.com/Mihieinori",
+      "photoLabel": "X 头像",
+      "followersX": 16828
     },
     {
       "name": "mana",
@@ -5895,7 +5899,11 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24011928"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-df458fcd2e871dec.webp",
+      "photoSource": "https://x.com/kh_mana_kh",
+      "photoLabel": "X 头像",
+      "followersX": 2378
     },
     {
       "name": "やんやん",
@@ -5916,7 +5924,11 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24012964"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-a49d65a07e2a29c7.webp",
+      "photoSource": "https://x.com/cos_Hinaa",
+      "photoLabel": "X 头像",
+      "followersX": 26382
     }
   ]
 }
