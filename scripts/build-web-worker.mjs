@@ -38,6 +38,13 @@ function replaceSnapshot(s,marker,closing,transform) {
  if(end<0)throw Error("No booth roster terminator: "+marker);
  return s.slice(0,start)+JSON.stringify(transform(JSON.parse(s.slice(start,end)))).replace(/</g,"\\u003c")+s.slice(end);
 }
+const rosterFollowers=Object.fromEntries(fallback.people.flatMap(person => {
+ if(!Number.isSafeInteger(person.followersX) || person.followersX<0) return [];
+ const profile=person.xAccounts?.[0];
+ const handle=typeof profile==="string" ? profile.match(/^https:\/\/x\.com\/([a-z0-9_]{1,15})\/?$/i)?.[1]?.toLowerCase() : null;
+ return handle ? [[handle,person.followersX]] : [];
+}));
+page=replaceSnapshot(page,"const xFollowers=Object.freeze(",");\n",existing=>({...rosterFollowers,...existing}));
 page=replaceSnapshot(page,"const rosterXCandidates=",";\n",list=>list.concat(additions.candidates));
 page=replaceSnapshot(page,"const c109CircleMapByX=Object.freeze(","\);\n",index=>{
  for(const [h,rows] of Object.entries(additions.maps)){
