@@ -5865,6 +5865,58 @@
       "circleBoothIds": [
         "circle:24018507"
       ]
+    },
+    {
+      "name": "ゆうゆ",
+      "xAccounts": [
+        "https://x.com/yuyuyuyu_cos"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24014521",
+        "circle:24014694"
+      ]
+    },
+    {
+      "name": "美冷祈",
+      "xAccounts": [
+        "https://x.com/mihieinori"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24007089"
+      ]
+    },
+    {
+      "name": "mana",
+      "xAccounts": [
+        "https://x.com/kh_mana_kh"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24011928"
+      ]
+    },
+    {
+      "name": "やんやん",
+      "xAccounts": [
+        "https://x.com/yanyan_cos"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24029389",
+        "circle:24034191"
+      ]
+    },
+    {
+      "name": "ひな히나",
+      "xAccounts": [
+        "https://x.com/cos_hinaa"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24012964"
+      ]
     }
   ]
 }

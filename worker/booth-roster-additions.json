@@ -131,6 +131,26 @@
     [
       "ちゃんるか",
       "https://x.com/m_lucachan_cos"
+    ],
+    [
+      "ゆうゆ",
+      "https://x.com/yuyuyuyu_cos"
+    ],
+    [
+      "美冷祈",
+      "https://x.com/mihieinori"
+    ],
+    [
+      "mana",
+      "https://x.com/kh_mana_kh"
+    ],
+    [
+      "やんやん",
+      "https://x.com/yanyan_cos"
+    ],
+    [
+      "ひな히나",
+      "https://x.com/cos_hinaa"
     ]
   ],
   "maps": {
@@ -433,6 +453,58 @@
         "東7 V21a",
         "ぷかぷかるか"
       ]
+    ],
+    "yuyuyuyu_cos": [
+      [
+        "29",
+        "V17b",
+        "東7 V17b",
+        "大人のゆうえんち"
+      ],
+      [
+        "30",
+        "は25a",
+        "西1 は25a",
+        "大人のゆうえんち２nd"
+      ]
+    ],
+    "mihieinori": [
+      [
+        "29",
+        "V20a",
+        "東7 V20a",
+        "銀色の水琴鈴"
+      ]
+    ],
+    "kh_mana_kh": [
+      [
+        "29",
+        "V22b",
+        "東7 V22b",
+        "Lonely Girl"
+      ]
+    ],
+    "yanyan_cos": [
+      [
+        "29",
+        "V23b",
+        "東7 V23b",
+        "やんやんのつけぼー"
+      ],
+      [
+        "30",
+        "は47a",
+        "西1 は47a",
+        "やんやんのつけぼー"
+      ]
+    ],
+    "cos_hinaa": [
+      [
+        "29",
+        "V30a",
+        "東7 V30a",
+        "ひなとぴあ"
+      ]
     ]
   },
   "accounts": {
@@ -664,6 +736,48 @@
       "x": "m_lucachan_cos",
       "coser": true,
       "contributorChecked": true
+    },
+    "24014521": {
+      "x": "yuyuyuyu_cos",
+      "coser": true,
+      "name": "ゆうゆ",
+      "contributorChecked": true
+    },
+    "24014694": {
+      "x": "yuyuyuyu_cos",
+      "coser": true,
+      "name": "ゆうゆ",
+      "contributorChecked": true
+    },
+    "24007089": {
+      "x": "mihieinori",
+      "coser": true,
+      "name": "美冷祈",
+      "contributorChecked": true
+    },
+    "24011928": {
+      "x": "kh_mana_kh",
+      "coser": true,
+      "name": "mana",
+      "contributorChecked": true
+    },
+    "24029389": {
+      "x": "yanyan_cos",
+      "coser": true,
+      "name": "やんやん",
+      "contributorChecked": true
+    },
+    "24034191": {
+      "x": "yanyan_cos",
+      "coser": true,
+      "name": "やんやん",
+      "contributorChecked": true
+    },
+    "24012964": {
+      "x": "cos_hinaa",
+      "coser": true,
+      "name": "ひな히나",
+      "contributorChecked": true
     }
   },
   "sources": [
@@ -845,6 +959,55 @@
       "id": "circle:24018507",
       "source": "https://comicmarket-labo.com/c109/circle/24018507/",
       "identitySource": "https://www.sotwe.com/M_Lucachan_Cos?lang=id"
+    },
+    {
+      "name": "ゆうゆ",
+      "handle": "yuyuyuyu_cos",
+      "id": "circle:24014521",
+      "source": "https://comicmarket-labo.com/c109/circle/24014521/",
+      "identitySource": "https://taimen.jp/club"
+    },
+    {
+      "name": "ゆうゆ",
+      "handle": "yuyuyuyu_cos",
+      "id": "circle:24014694",
+      "source": "https://comicmarket-labo.com/c109/circle/24014694/",
+      "identitySource": "https://taimen.jp/club"
+    },
+    {
+      "name": "美冷祈",
+      "handle": "mihieinori",
+      "id": "circle:24007089",
+      "source": "https://comicmarket-labo.com/c109/circle/24007089/",
+      "identitySource": "https://mobile.twstalker.com/Mihieinori"
+    },
+    {
+      "name": "mana",
+      "handle": "kh_mana_kh",
+      "id": "circle:24011928",
+      "source": "https://comicmarket-labo.com/c109/circle/24011928/",
+      "identitySource": "https://www.teapaw.org/kh_mana_kh"
+    },
+    {
+      "name": "やんやん",
+      "handle": "yanyan_cos",
+      "id": "circle:24029389",
+      "source": "https://comicmarket-labo.com/c109/circle/24029389/",
+      "identitySource": "https://www.sotwe.com/yanyan_cos?lang=en"
+    },
+    {
+      "name": "やんやん",
+      "handle": "yanyan_cos",
+      "id": "circle:24034191",
+      "source": "https://comicmarket-labo.com/c109/circle/24034191/",
+      "identitySource": "https://www.sotwe.com/yanyan_cos?lang=en"
+    },
+    {
+      "name": "ひな히나",
+      "handle": "cos_hinaa",
+      "id": "circle:24012964",
+      "source": "https://comicmarket-labo.com/c109/circle/24012964/",
+      "identitySource": "https://www.xitter.cf/cos_Hinaa"
     }
   ]
 }
