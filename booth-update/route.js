@@ -1,5 +1,5 @@
 const boothUpdate=(()=>{
- const root='/booth-update',key='c109/live-v1/',pointer=key+'current.json',safe=/^[a-z0-9_]{1,15}$/,uuid=/^[\da-f]{8}-(?:[\da-f]{4}-){3}[\da-f]{12}$/;
+ const center='/statistics',view='/statistics?view=booth-update',root='/booth-update',key='c109/live-v1/',pointer=key+'current.json',safe=/^[a-z0-9_]{1,15}$/,uuid=/^[\da-f]{8}-(?:[\da-f]{4}-){3}[\da-f]{12}$/;
  const headers={'cache-control':'private, no-store','x-content-type-options':'nosniff','referrer-policy':'no-referrer','content-security-policy':"default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; connect-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'; form-action 'none'"};
  const json=(o,status=200)=>new Response(JSON.stringify(o),{status,headers:{...headers,'content-type':'application/json; charset=utf-8'}});
  const fail=(msg,status=400)=>{throw Object.assign(new Error(msg),{status})};
@@ -27,7 +27,7 @@ const boothUpdate=(()=>{
    const data=protection?.paused?memo:await published(e.BUCKET);
    page=await overlay(page,data?.delta)
   }catch{console.warn('C109 booth overlay unavailable; serving bundled map')}
-  if(owner(r,e))page=page.replace('<a id="lk-source"', '<a href="/booth-update">数据更新</a><a id="lk-source"');
+  if(owner(r,e))page=page.replace('<a id="lk-source"', '<a href="'+view+'">数据更新</a><a id="lk-source"');
   return page;
  }
  function block(page,k){const tag='id="lk-'+k+'">',i=page.indexOf(tag),a=i+tag.length,b=page.indexOf('</script>',a);check(i>=0&&b>a,'页面结构不兼容');return [a,b,JSON.parse(page.slice(a,b))]}
@@ -77,10 +77,10 @@ const boothUpdate=(()=>{
     return new Response(Uint8Array.from(atob(str),c=>c.charCodeAt(0)),{headers:{'Content-Type':'image/webp','Cache-Control':'public, max-age=31536000, immutable','X-Content-Type-Options':'nosniff'}})
    }
    if(!owner(r,e)){
-    if(get&&[root,root+'/'].includes(p))return new Response('<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>C109 摊位数据更新</title><p>此页面仅站主可用。</p><a target="_top" href="/signin-with-chatgpt?return_to=%2Fbooth-update">用站主 ChatGPT 账号登录</a></html>',{status:403,headers:{...headers,'content-type':'text/html; charset=utf-8'}});
+    if(get&&[root,root+'/'].includes(p))return new Response('<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>C109 摊位数据更新</title><p>此页面仅站主可用。</p><a target="_top" href="/signin-with-chatgpt?return_to=%2Fstatistics%3Fview%3Dbooth-update">用站主 ChatGPT 账号登录</a></html>',{status:403,headers:{...headers,'content-type':'text/html; charset=utf-8'}});
     return json({error:'请使用站主账号登录原站。'},403);
    }
-   if(get&&[root,root+'/'].includes(p))return new Response(BUFILES.html,{headers:{...headers,'content-type':'text/html; charset=utf-8'}});
+   if(get&&[root,root+'/'].includes(p))return new Response(null,{status:302,headers:{...headers,location:view}});
    if(get&&['app.js','sql.js','zip.js'].some(n=>p===root+'/'+n))return new Response(BUFILES[p.slice(root.length+1)],{headers:{...headers,'content-type':'application/javascript; charset=utf-8'}});
    if(!b)return json({error:'未绑定 BUCKET，无法更新。'},503);
    if(get&&p===root+'/state'){
@@ -131,5 +131,20 @@ const boothUpdate=(()=>{
    return json({error:'无效操作或来源'},403)
   }catch(err){return json({error:err.status?err.message:'读取或保存失败，请重新检查版本和存储。'},err.status||500)}
  }
- return {route,mapPage}
+ const navStyle='<style>.c109-admin-tabs{display:flex;flex-wrap:wrap;gap:.55rem;margin:0 0 1rem;padding:.6rem;border:1px solid #353441;border-radius:14px;background:#161822}.c109-admin-tabs a{display:inline-flex;align-items:center;min-height:40px;padding:.35rem .8rem;border-radius:9px;color:#cfd2e0;text-decoration:none;font:600 14px/1.4 system-ui}.c109-admin-tabs a:hover{background:#252636;color:#fff}.c109-admin-tabs a:focus-visible{outline:2px solid #faa6bf;outline-offset:1px}.c109-admin-tabs a[aria-current="page"]{background:#f58eaf;color:#180c16}.c109-admin-role{margin-left:auto;align-self:center;padding:0 .5rem;color:#b9bbca;font-size:12px}</style>';
+ function adminNav(active,period=7){
+  const base=center+(period===30?'?days=30':'');
+  return '<nav class="c109-admin-tabs" aria-label="C109 数据中心功能"><a href="'+base+'"'+(active==='stats'?' aria-current="page"':'')+'>访问与运营</a><a href="'+base+'#quota">Cloudflare 额度</a><a href="'+view+'"'+(active==='update'?' aria-current="page"':'')+'>摊位数据更新</a><span class="c109-admin-role">仅站主可见</span></nav>';
+ }
+ function dashboard(html,r,e,period){
+  if(!owner(r,e))return html;
+  return html.replace('</head>',navStyle+'</head>').replace('</header><div class="layout">','</header>'+adminNav('stats',period)+'<div class="layout">');
+ }
+ function page(r,e){
+  const h={...headers,'content-type':'text/html; charset=utf-8','x-robots-tag':'noindex, nofollow, noarchive'};
+  if(!owner(r,e))return json({error:'请使用站主账号登录原站。'},403);
+  const html=BUFILES.html.replace('<!--C109_ADMIN_STYLE-->',navStyle).replace('<!--C109_ADMIN_NAV-->',adminNav('update'));
+  return new Response(html,{headers:h});
+ }
+ return {route,mapPage,dashboard,page}
 })();
