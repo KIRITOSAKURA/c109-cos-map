@@ -5198,7 +5198,8 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24017675"
-      ]
+      ],
+      "followersX": 7568
     },
     {
       "name": "照井るゐ",
@@ -5346,7 +5347,8 @@
         "circle:24001395",
         "circle:24001435",
         "circle:24001460"
-      ]
+      ],
+      "followersX": 4746
     },
     {
       "name": "荏崎ろあ",
@@ -5421,7 +5423,11 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24025638"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-5edd9fe41ddb3e55.webp",
+      "photoSource": "https://x.com/pkchu_man",
+      "photoLabel": "X 头像",
+      "followersX": 5953
     },
     {
       "name": "やきら",
@@ -5607,7 +5613,11 @@
       "circleBoothIds": [
         "circle:24001250"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-068cc105abca2623.webp",
+      "photoSource": "https://x.com/nyarome_cos",
+      "photoLabel": "X 头像",
+      "followersX": 127467
     },
     {
       "name": "白烏しろ",
@@ -5617,7 +5627,11 @@
       "circleBoothIds": [
         "circle:24006763"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-9915ee0623651eb1.webp",
+      "photoSource": "https://x.com/shiroka_shiro__",
+      "photoLabel": "X 头像",
+      "followersX": 165081
     },
     {
       "name": "皆月なる",
@@ -5642,7 +5656,8 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24029415"
-      ]
+      ],
+      "followersX": 45862
     },
     {
       "name": "月宮まどか",
