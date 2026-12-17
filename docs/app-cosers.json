@@ -6392,6 +6392,66 @@
       "circleBoothIds": [
         "circle:24005051"
       ]
+    },
+    {
+      "name": "ヒカベベ",
+      "xAccounts": [
+        "https://x.com/hkbb_gurabia"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24014017"
+      ]
+    },
+    {
+      "name": "冬一",
+      "xAccounts": [
+        "https://x.com/wintercosone"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24009054"
+      ]
+    },
+    {
+      "name": "雪瀬はる",
+      "xAccounts": [
+        "https://x.com/uniharu0626"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24012629"
+      ]
+    },
+    {
+      "name": "真中つぐ",
+      "xAccounts": [
+        "https://x.com/tugu_kanden"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24011051"
+      ]
+    },
+    {
+      "name": "荊城チカ",
+      "xAccounts": [
+        "https://x.com/cosplayerchika"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24015554"
+      ]
+    },
+    {
+      "name": "天津いちは",
+      "xAccounts": [
+        "https://x.com/ichichiha"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24010825"
+      ]
     }
   ],
   "eventsUpdated": "2026-12-17T04:04:56.713Z",
@@ -20651,8 +20711,8 @@
       "circleName": "ベベベース",
       "xHandle": "hkbb_gurabia",
       "xUrl": "https://x.com/hkbb_gurabia",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24014017/",
       "hall": "w1",
       "booth": "西1 ふ05ab"
@@ -22835,8 +22895,8 @@
       "circleName": "カタメコイメりぼん",
       "xHandle": "wintercosone",
       "xUrl": "https://x.com/wintercosone",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24009054/",
       "hall": "w1",
       "booth": "西1 ほ05a"
@@ -23524,8 +23584,8 @@
       "circleName": "所在地：てんごく",
       "xHandle": "uniharu0626",
       "xUrl": "https://x.com/uniharu0626",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24012629/",
       "hall": "w1",
       "booth": "西1 ほ34a"
@@ -23901,8 +23961,8 @@
       "circleName": "つぐつぐ",
       "xHandle": "tugu_kanden",
       "xUrl": "https://x.com/tugu_kanden",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24011051/",
       "hall": "w1",
       "booth": "西1 ほ52ab"
@@ -24135,8 +24195,8 @@
       "circleName": "REPLICANT MASTER",
       "xHandle": "cosplayerchika",
       "xUrl": "https://x.com/cosplayerchika",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24015554/",
       "hall": "w1",
       "booth": "西1 ま12b"
@@ -24642,8 +24702,8 @@
       "circleName": "いちはす！",
       "xHandle": "ichichiha",
       "xUrl": "https://x.com/ichichiha",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24010825/",
       "hall": "w1",
       "booth": "西1 ま39b"

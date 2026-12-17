@@ -5499,6 +5499,66 @@
       "circleBoothIds": [
         "circle:24005051"
       ]
+    },
+    {
+      "name": "ヒカベベ",
+      "xAccounts": [
+        "https://x.com/hkbb_gurabia"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24014017"
+      ]
+    },
+    {
+      "name": "冬一",
+      "xAccounts": [
+        "https://x.com/wintercosone"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24009054"
+      ]
+    },
+    {
+      "name": "雪瀬はる",
+      "xAccounts": [
+        "https://x.com/uniharu0626"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24012629"
+      ]
+    },
+    {
+      "name": "真中つぐ",
+      "xAccounts": [
+        "https://x.com/tugu_kanden"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24011051"
+      ]
+    },
+    {
+      "name": "荊城チカ",
+      "xAccounts": [
+        "https://x.com/cosplayerchika"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24015554"
+      ]
+    },
+    {
+      "name": "天津いちは",
+      "xAccounts": [
+        "https://x.com/ichichiha"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24010825"
+      ]
     }
   ]
 }

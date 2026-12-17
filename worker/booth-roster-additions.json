@@ -19,6 +19,30 @@
     [
       "菫子",
       "https://x.com/violette_eden"
+    ],
+    [
+      "ヒカベベ",
+      "https://x.com/hkbb_gurabia"
+    ],
+    [
+      "冬一",
+      "https://x.com/wintercosone"
+    ],
+    [
+      "雪瀬はる",
+      "https://x.com/uniharu0626"
+    ],
+    [
+      "真中つぐ",
+      "https://x.com/tugu_kanden"
+    ],
+    [
+      "荊城チカ",
+      "https://x.com/cosplayerchika"
+    ],
+    [
+      "天津いちは",
+      "https://x.com/ichichiha"
     ]
   ],
   "maps": {
@@ -75,6 +99,54 @@
         "西1 へ05a",
         "すみれの砂糖漬け"
       ]
+    ],
+    "hkbb_gurabia": [
+      [
+        "30",
+        "ふ05ab",
+        "西1 ふ05ab",
+        "ベベベース"
+      ]
+    ],
+    "wintercosone": [
+      [
+        "30",
+        "ほ05a",
+        "西1 ほ05a",
+        "カタメコイメりぼん"
+      ]
+    ],
+    "uniharu0626": [
+      [
+        "30",
+        "ほ34a",
+        "西1 ほ34a",
+        "所在地：てんごく"
+      ]
+    ],
+    "tugu_kanden": [
+      [
+        "30",
+        "ほ52ab",
+        "西1 ほ52ab",
+        "つぐつぐ"
+      ]
+    ],
+    "cosplayerchika": [
+      [
+        "30",
+        "ま12b",
+        "西1 ま12b",
+        "REPLICANT MASTER"
+      ]
+    ],
+    "ichichiha": [
+      [
+        "30",
+        "ま39b",
+        "西1 ま39b",
+        "いちはす！"
+      ]
     ]
   },
   "accounts": {
@@ -120,6 +192,42 @@
       "contributorChecked": true,
       "coser": true,
       "name": "菫子"
+    },
+    "24014017": {
+      "x": "hkbb_gurabia",
+      "name": "ヒカベベ",
+      "coser": true,
+      "contributorChecked": true
+    },
+    "24009054": {
+      "x": "wintercosone",
+      "name": "冬一",
+      "coser": true,
+      "contributorChecked": true
+    },
+    "24012629": {
+      "x": "uniharu0626",
+      "name": "雪瀬はる",
+      "coser": true,
+      "contributorChecked": true
+    },
+    "24011051": {
+      "x": "tugu_kanden",
+      "name": "真中つぐ",
+      "coser": true,
+      "contributorChecked": true
+    },
+    "24015554": {
+      "x": "cosplayerchika",
+      "name": "荊城チカ",
+      "coser": true,
+      "contributorChecked": true
+    },
+    "24010825": {
+      "x": "ichichiha",
+      "name": "天津いちは",
+      "coser": true,
+      "contributorChecked": true
     }
   },
   "sources": [
