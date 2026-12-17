@@ -1831,7 +1831,9 @@
       "xAccounts": [
         "https://x.com/kaineee170"
       ],
-      "appearanceEventIds": [],
+      "appearanceEventIds": [
+        "nikke-kaineee170-day3-first"
+      ],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/kaineee170-cff0f1d0f53c.webp",
       "photoLabel": "カイネ（海音） · X 头像",
       "photoSource": "https://x.com/kaineee170"
@@ -6515,7 +6517,7 @@
       "appearanceEventIds": []
     }
   ],
-  "eventsUpdated": "2026-12-17T04:04:56.713Z",
+  "eventsUpdated": "2026-12-17T07:08:08.469Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -9835,6 +9837,22 @@
       "source": "https://x.com/yukiyukiroom/status/2128437120058695791",
       "reference": "https://comicmarket-labo.com/c109/circle/24012999/",
       "notes": "本人公开在摊时段：12/30 上午\n本人在寄售摊位，非摊主；具体钟点未公布。"
+    },
+    {
+      "id": "nikke-kaineee170-day3-first",
+      "coser": "カイネ（海音）",
+      "character": "",
+      "brand": "胜利女神：NIKKE",
+      "hall": "south4",
+      "booth": "2641",
+      "dates": [
+        "31"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "notes": "12/31 前半场（前半の部）。本人公开确认抽选登台；具体钟点未公布。",
+      "source": "https://x.com/kaineee170/status/2133150921538592825",
+      "profile": "https://x.com/kaineee170"
     }
   ],
   "circleBooths": [

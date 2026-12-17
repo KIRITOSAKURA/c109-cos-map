@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T04:04:56.713Z",
+  "updated": "2026-12-17T07:08:08.469Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -9780,6 +9780,28 @@
       ],
       "slots": [],
       "updatedAt": "2026-12-17T01:27:18.415Z"
+    },
+    {
+      "id": "nikke-kaineee170-day3-first",
+      "hall": "south4",
+      "booth": "2641",
+      "brand": "胜利女神：NIKKE",
+      "coser": "カイネ（海音）",
+      "character": "",
+      "state": "confirmed",
+      "notes": "12/31 前半场（前半の部）。本人公开确认抽选登台；具体钟点未公布。",
+      "source": "https://x.com/kaineee170/status/2133150921538592825",
+      "profile": "https://x.com/kaineee170",
+      "reference": "",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-17T07:08:08.469Z"
     }
   ],
   "mapUrl": "https://www2.comiket.co.jp/info-a/C109/C109kigyou/C109_Kigyou_Booth_Pamphlet.pdf"
