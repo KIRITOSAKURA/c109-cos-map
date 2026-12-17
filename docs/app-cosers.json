@@ -6505,7 +6505,8 @@
       "circleBoothIds": [
         "circle:24001931"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "followersX": 2066
     },
     {
       "name": "ニャロメニア",
@@ -6711,7 +6712,8 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24010383"
-      ]
+      ],
+      "followersX": 3088
     },
     {
       "name": "兎月みう",
