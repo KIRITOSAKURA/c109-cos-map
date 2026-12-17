@@ -6611,7 +6611,11 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24025951"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-f4135f6b0ec74a02.webp",
+      "photoSource": "https://x.com/rise_66",
+      "photoLabel": "X 头像",
+      "followersX": 60439
     },
     {
       "name": "さくらこ",
@@ -6621,7 +6625,8 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24002193"
-      ]
+      ],
+      "followersX": 63679
     },
     {
       "name": "米倉みゆ",
@@ -6631,7 +6636,11 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24001893"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-f4f8549274a745ce.webp",
+      "photoSource": "https://x.com/0630_miyu_",
+      "photoLabel": "X 头像",
+      "followersX": 176798
     },
     {
       "name": "仲西ゆう",
@@ -6641,7 +6650,11 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24006320"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-043bac171ec5ccb4.webp",
+      "photoSource": "https://x.com/ly_yj6",
+      "photoLabel": "X 头像",
+      "followersX": 3932
     },
     {
       "name": "慈雨",
@@ -6651,7 +6664,8 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24033294"
-      ]
+      ],
+      "followersX": 11052
     }
   ],
   "eventsUpdated": "2026-12-17T07:08:08.469Z",
