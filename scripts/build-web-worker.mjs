@@ -58,3 +58,4 @@ const localized="const PAGE="+JSON.stringify(page.slice(0,-tail.length)+"<script
 writeFileSync("dist/server/index.js", localized.replace(marker, () => "const WEB_PORTRAIT_ASSETS=" + JSON.stringify(assets) + ";")
   .replace(place, () => JSON.stringify(meta).slice(1,-1))
   .replace(mediaMarker, () => "const BOOTH_MEDIA=" + JSON.stringify(media) + ";"));
+await import("../booth-update/build.mjs");
