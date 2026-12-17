@@ -5812,7 +5812,8 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24012574"
-      ]
+      ],
+      "followersX": 28747
     },
     {
       "name": "すずそら",
@@ -5832,7 +5833,11 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24014075"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-985144b3b20dce6b.webp",
+      "photoSource": "https://x.com/ichinose_minacs",
+      "photoLabel": "X 头像",
+      "followersX": 1229
     },
     {
       "name": "ちゃんるか",
