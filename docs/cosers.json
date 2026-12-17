@@ -5619,9 +5619,30 @@
         "https://x.com/mntknr"
       ],
       "circleBoothIds": [
-        "circle:24007333"
+        "circle:24007333",
+        "circle:24007778"
       ],
       "appearanceEventIds": []
+    },
+    {
+      "name": "あいあむあいむ",
+      "xAccounts": [
+        "https://x.com/imdsan"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24029415"
+      ]
+    },
+    {
+      "name": "月宮まどか",
+      "xAccounts": [
+        "https://x.com/madokameron"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24013617"
+      ]
     }
   ]
 }

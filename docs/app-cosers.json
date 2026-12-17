@@ -6512,9 +6512,30 @@
         "https://x.com/mntknr"
       ],
       "circleBoothIds": [
-        "circle:24007333"
+        "circle:24007333",
+        "circle:24007778"
       ],
       "appearanceEventIds": []
+    },
+    {
+      "name": "あいあむあいむ",
+      "xAccounts": [
+        "https://x.com/imdsan"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24029415"
+      ]
+    },
+    {
+      "name": "月宮まどか",
+      "xAccounts": [
+        "https://x.com/madokameron"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24013617"
+      ]
     }
   ],
   "eventsUpdated": "2026-12-17T07:08:08.469Z",
@@ -17123,8 +17144,8 @@
       "circleName": "みらくるろまんす",
       "xHandle": "madokameron",
       "xUrl": "https://x.com/madokameron",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24013617/",
       "hall": "w1",
       "booth": "西1 ね43ab"
@@ -20287,8 +20308,8 @@
       "circleName": "IAMI",
       "xHandle": "imdsan",
       "xUrl": "https://x.com/imdsan",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24029415/",
       "hall": "w1",
       "booth": "西1 ひ32b"
@@ -36187,6 +36208,19 @@
       "booth": "東2 ト07a",
       "coserCandidate": true,
       "accountStatus": "contributor_reviewed"
+    },
+    {
+      "id": "circle:24007778",
+      "date": "2026-12-31",
+      "boothCode": "j25a",
+      "circleName": "スポコスジンセイ",
+      "xHandle": "mntknr",
+      "xUrl": "https://x.com/mntknr",
+      "source": "https://comicmarket-labo.com/c109/circle/24007778/",
+      "hall": "s2",
+      "booth": "南2 j25a",
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true
     }
   ],
   "enterpriseGoods": [

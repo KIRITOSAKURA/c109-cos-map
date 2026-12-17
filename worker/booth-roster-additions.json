@@ -59,6 +59,14 @@
     [
       "皆月なる",
       "https://x.com/mntknr"
+    ],
+    [
+      "あいあむあいむ",
+      "https://x.com/imdsan"
+    ],
+    [
+      "月宮まどか",
+      "https://x.com/madokameron"
     ]
   ],
   "maps": {
@@ -194,6 +202,28 @@
         "ま40ab",
         "西1 ま40ab",
         "皆月なるの休日"
+      ],
+      [
+        "31",
+        "j25a",
+        "南2 j25a",
+        "スポコスジンセイ"
+      ]
+    ],
+    "imdsan": [
+      [
+        "30",
+        "ひ32b",
+        "西1 ひ32b",
+        "IAMI"
+      ]
+    ],
+    "madokameron": [
+      [
+        "30",
+        "ね43ab",
+        "西1 ね43ab",
+        "みらくるろまんす"
       ]
     ]
   },
@@ -298,6 +328,24 @@
     "24007333": {
       "name": "皆月なる",
       "x": "mntknr",
+      "coser": true,
+      "contributorChecked": true
+    },
+    "24007778": {
+      "x": "mntknr",
+      "name": "皆月なる",
+      "coser": true,
+      "contributorChecked": true
+    },
+    "24029415": {
+      "x": "imdsan",
+      "name": "あいあむあいむ",
+      "coser": true,
+      "contributorChecked": true
+    },
+    "24013617": {
+      "x": "madokameron",
+      "name": "月宮まどか",
       "coser": true,
       "contributorChecked": true
     }
