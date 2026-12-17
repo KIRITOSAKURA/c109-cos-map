@@ -4461,7 +4461,8 @@
       ],
       "appearanceEventIds": [],
       "circleBoothIds": [
-        "circle:24025822"
+        "circle:24025822",
+        "circle:24025638"
       ],
       "followersX": 2119
     },
@@ -20332,7 +20333,9 @@
       "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24025638/",
       "hall": "w1",
-      "booth": "西1 ひ47b"
+      "booth": "西1 ひ47b",
+      "coserX": "hanakiminato",
+      "coserSource": "https://x.com/hanakiminato/status/2129761864884392071"
     },
     {
       "id": "circle:24013946",

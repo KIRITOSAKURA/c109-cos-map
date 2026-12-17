@@ -3945,7 +3945,11 @@
         "https://x.com/hanakiminato"
       ],
       "appearanceEventIds": [],
-      "followersX": 2119
+      "followersX": 2119,
+      "circleBoothIds": [
+        "circle:24025822",
+        "circle:24025638"
+      ]
     },
     {
       "name": "ハナノスミカ🎠カフェスタジオ",
