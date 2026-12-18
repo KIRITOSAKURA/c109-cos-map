@@ -6033,6 +6033,73 @@
         "entergram-aria-blue-mochirisu"
       ],
       "circleBoothIds": []
+    },
+    {
+      "name": "さら",
+      "xAccounts": [
+        "https://x.com/sara_cospure",
+        "https://x.com/saranocamera"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24017057"
+      ],
+      "followersX": 23830
+    },
+    {
+      "name": "みねめろ",
+      "xAccounts": [
+        "https://x.com/minemeroxx"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24035832",
+        "circle:24033024"
+      ],
+      "followersX": 42271,
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-692a3840c9b6e2ac.webp",
+      "photoLabel": "みねめろ · 本人 X 头像",
+      "photoSource": "https://x.com/minemeroxx"
+    },
+    {
+      "name": "さやこ",
+      "xAccounts": [
+        "https://x.com/sayako_cos"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24002469"
+      ],
+      "followersX": 2624,
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-87599920f5429472.webp",
+      "photoLabel": "さやこ · 本人 X 头像",
+      "photoSource": "https://x.com/sayako_cos"
+    },
+    {
+      "name": "アニャ",
+      "xAccounts": [
+        "https://x.com/neti_jp"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24000056"
+      ],
+      "followersX": 345316,
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-e263e6481e33bac9.webp",
+      "photoLabel": "アニャ · 本人 X 头像",
+      "photoSource": "https://x.com/neti_jp"
+    },
+    {
+      "name": "こも",
+      "xAccounts": [
+        "https://x.com/comonun"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24015313",
+        "circle:24014965"
+      ],
+      "followersX": 204527
     }
   ]
 }

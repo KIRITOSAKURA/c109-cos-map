@@ -6924,6 +6924,73 @@
         "entergram-aria-blue-mochirisu"
       ],
       "circleBoothIds": []
+    },
+    {
+      "name": "さら",
+      "xAccounts": [
+        "https://x.com/sara_cospure",
+        "https://x.com/saranocamera"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24017057"
+      ],
+      "followersX": 23830
+    },
+    {
+      "name": "みねめろ",
+      "xAccounts": [
+        "https://x.com/minemeroxx"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24035832",
+        "circle:24033024"
+      ],
+      "followersX": 42271,
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-692a3840c9b6e2ac.webp",
+      "photoLabel": "みねめろ · 本人 X 头像",
+      "photoSource": "https://x.com/minemeroxx"
+    },
+    {
+      "name": "さやこ",
+      "xAccounts": [
+        "https://x.com/sayako_cos"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24002469"
+      ],
+      "followersX": 2624,
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-87599920f5429472.webp",
+      "photoLabel": "さやこ · 本人 X 头像",
+      "photoSource": "https://x.com/sayako_cos"
+    },
+    {
+      "name": "アニャ",
+      "xAccounts": [
+        "https://x.com/neti_jp"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24000056"
+      ],
+      "followersX": 345316,
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-e263e6481e33bac9.webp",
+      "photoLabel": "アニャ · 本人 X 头像",
+      "photoSource": "https://x.com/neti_jp"
+    },
+    {
+      "name": "こも",
+      "xAccounts": [
+        "https://x.com/comonun"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24015313",
+        "circle:24014965"
+      ],
+      "followersX": 204527
     }
   ],
   "eventsUpdated": "2026-12-18T01:00:28.578Z",
@@ -14133,8 +14200,8 @@
       "circleName": "ネトーチカ",
       "xHandle": "neti_jp",
       "xUrl": "https://x.com/neti_jp",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24000056/",
       "hall": "w1",
       "booth": "西1 て28ab"
@@ -18806,8 +18873,8 @@
       "circleName": "こもどっとえくぜ",
       "xHandle": "comonun",
       "xUrl": "https://x.com/comonun",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24015313/",
       "hall": "w1",
       "booth": "西1 の46ab"
@@ -21602,8 +21669,8 @@
       "circleName": "みねめるてぃ",
       "xHandle": "minemeroxx",
       "xUrl": "https://x.com/minemeroxx",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24033024/",
       "hall": "w1",
       "booth": "西1 ふ18a"
@@ -21693,8 +21760,8 @@
       "circleName": "studio.SARA",
       "xHandle": "sara_cospure",
       "xUrl": "https://x.com/sara_cospure",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24017057/",
       "hall": "w1",
       "booth": "西1 ふ23a"
@@ -36882,6 +36949,45 @@
       "booth": "東7 V30a",
       "coserCandidate": true,
       "accountStatus": "contributor_reviewed"
+    },
+    {
+      "id": "circle:24035832",
+      "date": "2026-12-29",
+      "boothCode": "a52ab",
+      "circleName": "みねめるてぃ",
+      "xHandle": "minemeroxx",
+      "xUrl": "https://x.com/minemeroxx",
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
+      "source": "https://comicmarket-labo.com/c109/circle/24035832/",
+      "hall": "s1",
+      "booth": "南1 a52ab"
+    },
+    {
+      "id": "circle:24002469",
+      "date": "2026-12-29",
+      "boothCode": "う39b",
+      "circleName": "たぬきやま",
+      "xHandle": "sayako_cos",
+      "xUrl": "https://x.com/sayako_cos",
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
+      "source": "https://comicmarket-labo.com/c109/circle/24002469/",
+      "hall": "w2",
+      "booth": "西2 う39b"
+    },
+    {
+      "id": "circle:24014965",
+      "date": "2026-12-31",
+      "boothCode": "P09b",
+      "circleName": "COMO.EXE",
+      "xHandle": "comonun",
+      "xUrl": "https://x.com/comonun",
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
+      "source": "https://comicmarket-labo.com/c109/circle/24014965/",
+      "hall": "e7",
+      "booth": "东7 P09b"
     }
   ],
   "enterpriseGoods": [
