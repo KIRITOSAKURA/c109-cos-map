@@ -2378,7 +2378,10 @@
         "https://x.com/ruri_12_075"
       ],
       "appearanceEventIds": [],
-      "followersX": 500
+      "followersX": 500,
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-92a126651be4f6b2.webp",
+      "photoSource": "https://x.com/ruri_12_075",
+      "photoLabel": "X 头像"
     },
     {
       "name": "(直)",
@@ -6044,7 +6047,10 @@
       "circleBoothIds": [
         "circle:24017057"
       ],
-      "followersX": 23830
+      "followersX": 23830,
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-5c9fc8a78a122717.webp",
+      "photoSource": "https://x.com/sara_cospure",
+      "photoLabel": "X 头像"
     },
     {
       "name": "みねめろ",
