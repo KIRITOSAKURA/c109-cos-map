@@ -3560,7 +3560,9 @@
       "xAccounts": [
         "https://x.com/184ram"
       ],
-      "appearanceEventIds": [],
+      "appearanceEventIds": [
+        "entergram-aria-blue-ichihashi"
+      ],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-6cbffb034b9dbf72.webp",
       "photoSource": "https://x.com/184ram",
       "photoLabel": "X 头像（协作者存档）"
@@ -6021,6 +6023,16 @@
         "circle:24005395"
       ],
       "followersX": 1756
+    },
+    {
+      "name": "もちりす",
+      "xAccounts": [
+        "https://x.com/mericos__play"
+      ],
+      "appearanceEventIds": [
+        "entergram-aria-blue-mochirisu"
+      ],
+      "circleBoothIds": []
     }
   ]
 }

@@ -3961,7 +3961,9 @@
       "xAccounts": [
         "https://x.com/184ram"
       ],
-      "appearanceEventIds": [],
+      "appearanceEventIds": [
+        "entergram-aria-blue-ichihashi"
+      ],
       "circleBoothIds": [
         "circle:24011801"
       ],
@@ -6912,9 +6914,19 @@
         "circle:24005395"
       ],
       "followersX": 1756
+    },
+    {
+      "name": "もちりす",
+      "xAccounts": [
+        "https://x.com/mericos__play"
+      ],
+      "appearanceEventIds": [
+        "entergram-aria-blue-mochirisu"
+      ],
+      "circleBoothIds": []
     }
   ],
-  "eventsUpdated": "2026-12-17T12:04:28.658Z",
+  "eventsUpdated": "2026-12-18T00:13:38.182Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -10266,6 +10278,54 @@
         "30"
       ],
       "slots": []
+    },
+    {
+      "id": "entergram-aria-blue-ichihashi",
+      "hall": "south4",
+      "booth": "2422",
+      "brand": "エンターグラム",
+      "coser": "市橋🥢🤍",
+      "character": "涼枝 来夏（ARIA BLUE）",
+      "state": "confirmed",
+      "notes": "本人公开确认 12/29–31 在《ARIA BLUE》展台出演，并注明可拍照。具体出场钟点未公布，未确认双人合照或拍立得。",
+      "source": "https://x.com/184ram/status/2133517404370297052",
+      "profile": "https://x.com/184ram",
+      "reference": "https://www.entergram.co.jp/event/c109/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-18T00:13:38.182Z"
+    },
+    {
+      "id": "entergram-aria-blue-mochirisu",
+      "hall": "south4",
+      "booth": "2422",
+      "brand": "エンターグラム",
+      "coser": "もちりす",
+      "character": "瑞ヶ原織音（ARIA BLUE）",
+      "state": "confirmed",
+      "notes": "本人公开确认 12/29–31 在《ARIA BLUE》展台出演，并注明可拍照。具体出场钟点未公布，未确认双人合照或拍立得。",
+      "source": "https://x.com/mericos__play/status/2133513536710336535",
+      "profile": "https://x.com/mericos__play",
+      "reference": "https://www.entergram.co.jp/event/c109/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-18T00:13:38.182Z"
     }
   ],
   "circleBooths": [
