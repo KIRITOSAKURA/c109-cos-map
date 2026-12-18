@@ -60,3 +60,5 @@ const people = data.people.map(person => ({
 ## 企业商品和品书（可选）
 
 `enterpriseGoods` 是可选数组，与同人摊位和 Coser 出场独立；旧版客户端可以忽略。字段包括 `id`、`title`、`type`（`merchandise`）、`brand`、`hall`、`booth`、`dates`、`state`、`notes`、`source`（官方商品页或品书）。按馆别＋摊号显示，不加入人物出场记录。
+
+只有开始时间、没有结束时间的场次可通过可选的 `events[].startTimes` 读取，如 `29 11:30`（日本时间）；对应 `slots` 不填猜测的结束时间，详情也见 `notes`。

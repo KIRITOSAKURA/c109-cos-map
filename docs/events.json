@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T00:13:38.182Z",
+  "updated": "2026-12-18T01:00:28.578Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -6062,17 +6062,35 @@
       "coser": "ひまわりありす",
       "character": "",
       "state": "confirmed",
-      "notes": "官方试玩嘉宾。展方预告来客可参与游戏并有拍照时段；出场时段及能不能和 Coser 同框尚未公开。",
-      "source": "https://neilo.co.jp/event/comiket109",
+      "notes": "官方实演开始时间（日本时间，结束未公布）\n12/29：11:30、12:30、14:00、15:00\n12/30：11:30、14:00、14:30、15:00\n12/31：11:00、12:00、13:00、14:30\n每天 11:00、14:00 仅实演；其他出演场有观众试玩和与 Coser 合照机会。每场先到 3 名，开始前 5 分钟发整理券。不是拍立得；器材规则未公布。",
+      "source": "https://x.com/future_ki_labs/status/2133521638289469446",
       "profile": "https://x.com/alice_mocoo",
-      "reference": "https://x.com/future_ki_labs/status/2130981160549527590",
+      "reference": "https://neilo.co.jp/event/comiket109",
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/alice_mocoo-fa4a92a42dc7.webp",
       "characterImage": "",
       "photoLabel": "ひまわりありす · 本人 X 头像",
       "characterImageLabel": "",
-      "dates": [],
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
       "slots": [],
-      "updatedAt": "2026-12-15T03:32:26.395Z"
+      "updatedAt": "2026-12-18T01:00:28.578Z",
+      "startTimes": [
+        "29 11:30",
+        "29 12:30",
+        "29 14:00",
+        "29 15:00",
+        "30 11:30",
+        "30 14:00",
+        "30 14:30",
+        "30 15:00",
+        "31 11:00",
+        "31 12:00",
+        "31 13:00",
+        "31 14:30"
+      ]
     },
     {
       "id": "locol-nyaa",
@@ -6082,17 +6100,37 @@
       "coser": "にゃあ＊",
       "character": "",
       "state": "confirmed",
-      "notes": "官方试玩嘉宾。展方预告来客可参与游戏并有拍照时段；出场时段及能不能和 Coser 同框尚未公开。",
-      "source": "https://neilo.co.jp/event/comiket109",
+      "notes": "官方实演开始时间（日本时间，结束未公布）\n12/29：11:00、12:00、13:00、14:30、15:30\n12/30：11:00、12:00、12:30、13:00、15:30\n12/31：11:30、12:30、14:00、15:00\n每天 11:00、14:00 仅实演；其他出演场有观众试玩和与 Coser 合照机会。每场先到 3 名，开始前 5 分钟发整理券。不是拍立得；器材规则未公布。",
+      "source": "https://x.com/future_ki_labs/status/2133521638289469446",
       "profile": "https://x.com/Nya_Cos",
-      "reference": "https://x.com/future_ki_labs/status/2130981160549527590",
+      "reference": "https://neilo.co.jp/event/comiket109",
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/nya_cos-ddbde89bc5c2.webp",
       "characterImage": "",
       "photoLabel": "にゃあ＊ · 本人 X 头像",
       "characterImageLabel": "",
-      "dates": [],
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
       "slots": [],
-      "updatedAt": "2026-12-15T03:32:26.395Z"
+      "updatedAt": "2026-12-18T01:00:28.578Z",
+      "startTimes": [
+        "29 11:00",
+        "29 12:00",
+        "29 13:00",
+        "29 14:30",
+        "29 15:30",
+        "30 11:00",
+        "30 12:00",
+        "30 12:30",
+        "30 13:00",
+        "30 15:30",
+        "31 11:30",
+        "31 12:30",
+        "31 14:00",
+        "31 15:00"
+      ]
     },
     {
       "id": "miresi-c109-10",
@@ -7752,32 +7790,8 @@
       "coser": "全身动作小游戏试玩",
       "character": "活动",
       "state": "confirmed",
-      "notes": "每场观众先到 3 人，开始前 5 分钟发整理券，每人限试玩 1 次；时刻表待公布。",
-      "source": "https://neilo.co.jp/event/comiket109",
-      "profile": "",
-      "reference": "",
-      "photo": "",
-      "characterImage": "",
-      "photoLabel": "",
-      "characterImageLabel": "",
-      "dates": [
-        "29",
-        "30",
-        "31"
-      ],
-      "slots": [],
-      "updatedAt": "2026-12-10T03:42:41.854Z"
-    },
-    {
-      "id": "perks-locol-photo",
-      "hall": "west4",
-      "booth": "1333",
-      "brand": "LOCOL",
-      "coser": "来场者参与试玩及拍摄时段（预告）",
-      "character": "活动",
-      "state": "confirmed",
-      "notes": "ki-labs 预告可拍照并有与两位 Coser 同场试玩的机会；尚未明确能否与 Coser 同框或单独合照、拍摄器材和时段。试玩每场先到 3 位，开始前 5 分钟发券；不确定拍摄是否也需要券。",
-      "source": "https://x.com/future_ki_labs/status/2130981160549527590",
+      "notes": "官方公布 12/29–31 的试玩日程。11:00、14:00 仅实演，13:30 是 Coser 休息、观众可试玩；其他实演场可报名试玩。各可参与场次先到 3 人，开始前 5 分钟发整理券，每人只能试玩一次。",
+      "source": "https://x.com/future_ki_labs/status/2133521638289469446",
       "profile": "",
       "reference": "https://neilo.co.jp/event/comiket109",
       "photo": "",
@@ -7790,7 +7804,31 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-12T10:04:17.240Z"
+      "updatedAt": "2026-12-18T01:00:28.578Z"
+    },
+    {
+      "id": "perks-locol-photo",
+      "hall": "west4",
+      "booth": "1333",
+      "brand": "LOCOL",
+      "coser": "与 Coser 同框合照（试玩参与场）",
+      "character": "合照",
+      "state": "confirmed",
+      "notes": "官方时间表确认试玩参与者有与 Coser 合照的场次。11:00、14:00 仅实演，13:30 无 Coser。其余有 Coser 的观众参与场，先到 3 名，开始前 5 分钟发整理券。未公布器材规则，不标为拍立得。",
+      "source": "https://x.com/future_ki_labs/status/2133521638289469446",
+      "profile": "",
+      "reference": "https://neilo.co.jp/event/comiket109",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-18T01:00:28.578Z"
     },
     {
       "id": "perks-locol-sticker",
