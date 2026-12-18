@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T01:00:28.578Z",
+  "updated": "2026-12-18T02:58:27.666Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -9984,6 +9984,94 @@
       ],
       "slots": [],
       "updatedAt": "2026-12-18T00:13:38.182Z"
+    },
+    {
+      "id": "nikke-kirarinrin1011-day3",
+      "hall": "south4",
+      "booth": "2641",
+      "brand": "胜利女神：NIKKE",
+      "coser": "星乃きらり",
+      "character": "ブレッディ",
+      "state": "confirmed",
+      "notes": "12/31 前半场（前半の部）。本人公开确认 NIKKE 登台；具体钟点未公布。",
+      "source": "https://x.com/kirarinrin1011/status/2133555845657190791",
+      "profile": "https://x.com/kirarinrin1011",
+      "reference": "",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-18T02:58:27.666Z"
+    },
+    {
+      "id": "nikke-lilia-merrilys-day2",
+      "hall": "south4",
+      "booth": "2641",
+      "brand": "胜利女神：NIKKE",
+      "coser": "りりあ",
+      "character": "",
+      "state": "confirmed",
+      "notes": "12/30 16:00 以后；这是本人公开的时间范围，具体开场和结束时间未公布。",
+      "source": "https://x.com/lilia_merrilys/status/2133151408719589524",
+      "profile": "https://x.com/lilia_merrilys",
+      "reference": "",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-18T02:58:27.666Z"
+    },
+    {
+      "id": "nikke-nanamochichi-day2",
+      "hall": "south4",
+      "booth": "2641",
+      "brand": "胜利女神：NIKKE",
+      "coser": "餅月なな",
+      "character": "",
+      "state": "confirmed",
+      "notes": "12/30 上午场（午前の部）。本人公开确认在 NIKKE 展台登台；具体钟点未公布。",
+      "source": "https://x.com/Nanamochichi/status/2133523480574644269",
+      "profile": "https://x.com/Nanamochichi",
+      "reference": "",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-18T02:58:27.666Z"
+    },
+    {
+      "id": "nikke-sakuraholic1119-day2",
+      "hall": "south4",
+      "booth": "2641",
+      "brand": "胜利女神：NIKKE",
+      "coser": "白雪 桜",
+      "character": "",
+      "state": "confirmed",
+      "notes": "12/30 上午场（午前の部）。本人公开确认 NIKKE 登台；具体钟点未公布。",
+      "source": "https://x.com/sakuraholic1119/status/2133136668807053602",
+      "profile": "https://x.com/sakuraholic1119",
+      "reference": "",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-18T02:58:27.666Z"
     }
   ],
   "mapUrl": "https://www2.comiket.co.jp/info-a/C109/C109kigyou/C109_Kigyou_Booth_Pamphlet.pdf"

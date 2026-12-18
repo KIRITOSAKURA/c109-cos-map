@@ -6991,9 +6991,45 @@
         "circle:24014965"
       ],
       "followersX": 204527
+    },
+    {
+      "name": "星乃きらり",
+      "xAccounts": [
+        "https://x.com/kirarinrin1011"
+      ],
+      "appearanceEventIds": [
+        "nikke-kirarinrin1011-day3"
+      ]
+    },
+    {
+      "name": "りりあ",
+      "xAccounts": [
+        "https://x.com/lilia_merrilys"
+      ],
+      "appearanceEventIds": [
+        "nikke-lilia-merrilys-day2"
+      ]
+    },
+    {
+      "name": "餅月なな",
+      "xAccounts": [
+        "https://x.com/Nanamochichi"
+      ],
+      "appearanceEventIds": [
+        "nikke-nanamochichi-day2"
+      ]
+    },
+    {
+      "name": "白雪 桜",
+      "xAccounts": [
+        "https://x.com/sakuraholic1119"
+      ],
+      "appearanceEventIds": [
+        "nikke-sakuraholic1119-day2"
+      ]
     }
   ],
-  "eventsUpdated": "2026-12-18T01:00:28.578Z",
+  "eventsUpdated": "2026-12-18T02:58:27.666Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -10433,6 +10469,70 @@
       ],
       "slots": [],
       "updatedAt": "2026-12-18T00:13:38.182Z"
+    },
+    {
+      "id": "nikke-kirarinrin1011-day3",
+      "coser": "星乃きらり",
+      "character": "ブレッディ",
+      "brand": "胜利女神：NIKKE",
+      "hall": "south4",
+      "booth": "2641",
+      "dates": [
+        "31"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "notes": "12/31 前半场（前半の部）。本人公开确认 NIKKE 登台；具体钟点未公布。",
+      "source": "https://x.com/kirarinrin1011/status/2133555845657190791",
+      "profile": "https://x.com/kirarinrin1011"
+    },
+    {
+      "id": "nikke-lilia-merrilys-day2",
+      "coser": "りりあ",
+      "character": "",
+      "brand": "胜利女神：NIKKE",
+      "hall": "south4",
+      "booth": "2641",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "notes": "12/30 16:00 以后；这是本人公开的时间范围，具体开场和结束时间未公布。",
+      "source": "https://x.com/lilia_merrilys/status/2133151408719589524",
+      "profile": "https://x.com/lilia_merrilys"
+    },
+    {
+      "id": "nikke-nanamochichi-day2",
+      "coser": "餅月なな",
+      "character": "",
+      "brand": "胜利女神：NIKKE",
+      "hall": "south4",
+      "booth": "2641",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "notes": "12/30 上午场（午前の部）。本人公开确认在 NIKKE 展台登台；具体钟点未公布。",
+      "source": "https://x.com/Nanamochichi/status/2133523480574644269",
+      "profile": "https://x.com/Nanamochichi"
+    },
+    {
+      "id": "nikke-sakuraholic1119-day2",
+      "coser": "白雪 桜",
+      "character": "",
+      "brand": "胜利女神：NIKKE",
+      "hall": "south4",
+      "booth": "2641",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "notes": "12/30 上午场（午前の部）。本人公开确认 NIKKE 登台；具体钟点未公布。",
+      "source": "https://x.com/sakuraholic1119/status/2133136668807053602",
+      "profile": "https://x.com/sakuraholic1119"
     }
   ],
   "circleBooths": [

@@ -6100,6 +6100,42 @@
         "circle:24014965"
       ],
       "followersX": 204527
+    },
+    {
+      "name": "星乃きらり",
+      "xAccounts": [
+        "https://x.com/kirarinrin1011"
+      ],
+      "appearanceEventIds": [
+        "nikke-kirarinrin1011-day3"
+      ]
+    },
+    {
+      "name": "りりあ",
+      "xAccounts": [
+        "https://x.com/lilia_merrilys"
+      ],
+      "appearanceEventIds": [
+        "nikke-lilia-merrilys-day2"
+      ]
+    },
+    {
+      "name": "餅月なな",
+      "xAccounts": [
+        "https://x.com/Nanamochichi"
+      ],
+      "appearanceEventIds": [
+        "nikke-nanamochichi-day2"
+      ]
+    },
+    {
+      "name": "白雪 桜",
+      "xAccounts": [
+        "https://x.com/sakuraholic1119"
+      ],
+      "appearanceEventIds": [
+        "nikke-sakuraholic1119-day2"
+      ]
     }
   ]
 }
