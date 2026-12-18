@@ -6121,7 +6121,10 @@
       ],
       "appearanceEventIds": [
         "nikke-lilia-merrilys-day2"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-d62a826c2ac025ef.webp",
+      "photoLabel": "X 头像",
+      "photoSource": "https://x.com/lilia_merrilys"
     },
     {
       "name": "餅月なな",
@@ -6143,7 +6146,10 @@
       ],
       "appearanceEventIds": [
         "nikke-sakuraholic1119-day2"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-f72e62f22fdaa67c.webp",
+      "photoLabel": "X 头像",
+      "photoSource": "https://x.com/sakuraholic1119"
     }
   ]
 }
