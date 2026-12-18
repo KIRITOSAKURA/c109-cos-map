@@ -7047,6 +7047,28 @@
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-f72e62f22fdaa67c.webp",
       "photoLabel": "X 头像",
       "photoSource": "https://x.com/sakuraholic1119"
+    },
+    {
+      "name": "むうこ",
+      "xAccounts": [
+        "https://x.com/_muuu_ko_"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24019883"
+      ]
+    },
+    {
+      "name": "夢瑠みんと",
+      "xAccounts": [
+        "https://x.com/yumeruuu"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24012667",
+        "circle:24014074",
+        "circle:24012863"
+      ]
     }
   ],
   "eventsUpdated": "2026-12-18T02:58:27.666Z",
@@ -22491,8 +22513,8 @@
       "circleName": "むう民",
       "xHandle": "_muuu_ko_",
       "xUrl": "https://x.com/_muuu_ko_",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24019883/",
       "hall": "w1",
       "booth": "西1 ふ51b"
@@ -24935,8 +24957,8 @@
       "circleName": "Prism Bullet",
       "xHandle": "yumeruuu",
       "xUrl": "https://x.com/yumeruuu",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24014074/",
       "hall": "w1",
       "booth": "西1 ま10b"
@@ -37108,6 +37130,32 @@
       "source": "https://comicmarket-labo.com/c109/circle/24014965/",
       "hall": "e7",
       "booth": "东7 P09b"
+    },
+    {
+      "id": "circle:24012667",
+      "date": "2026-12-29",
+      "boothCode": "T47a",
+      "circleName": "Prism Bullet",
+      "xHandle": "yumeruuu",
+      "xUrl": "https://x.com/yumeruuu",
+      "source": "https://comicmarket-labo.com/c109/circle/24012667/",
+      "hall": "e7",
+      "booth": "東7 T47a",
+      "coserCandidate": true,
+      "accountStatus": "contributor_reviewed"
+    },
+    {
+      "id": "circle:24012863",
+      "date": "2026-12-31",
+      "boothCode": "ユ52a",
+      "circleName": "Prism Bullet",
+      "xHandle": "yumeruuu",
+      "xUrl": "https://x.com/yumeruuu",
+      "source": "https://comicmarket-labo.com/c109/circle/24012863/",
+      "hall": "e3",
+      "booth": "東3 ユ52a",
+      "coserCandidate": true,
+      "accountStatus": "contributor_reviewed"
     }
   ],
   "enterpriseGoods": [

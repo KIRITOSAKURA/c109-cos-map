@@ -6156,6 +6156,28 @@
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-f72e62f22fdaa67c.webp",
       "photoLabel": "X 头像",
       "photoSource": "https://x.com/sakuraholic1119"
+    },
+    {
+      "name": "むうこ",
+      "xAccounts": [
+        "https://x.com/_muuu_ko_"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24019883"
+      ]
+    },
+    {
+      "name": "夢瑠みんと",
+      "xAccounts": [
+        "https://x.com/yumeruuu"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24012667",
+        "circle:24014074",
+        "circle:24012863"
+      ]
     }
   ]
 }

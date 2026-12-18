@@ -195,6 +195,14 @@
     [
       "こも",
       "https://x.com/comonun"
+    ],
+    [
+      "むうこ",
+      "https://x.com/_muuu_ko_"
+    ],
+    [
+      "夢瑠みんと",
+      "https://x.com/yumeruuu"
     ]
   ],
   "maps": {
@@ -648,6 +656,34 @@
         "P09b",
         "东7 P09b",
         "COMO.EXE"
+      ]
+    ],
+    "_muuu_ko_": [
+      [
+        "30",
+        "ふ51b",
+        "西1 ふ51b",
+        "むう民"
+      ]
+    ],
+    "yumeruuu": [
+      [
+        "29",
+        "T47a",
+        "東7 T47a",
+        "Prism Bullet"
+      ],
+      [
+        "30",
+        "ま10b",
+        "西1 ま10b",
+        "Prism Bullet"
+      ],
+      [
+        "31",
+        "ユ52a",
+        "東3 ユ52a",
+        "Prism Bullet"
       ]
     ]
   },
@@ -15725,7 +15761,9 @@
     },
     "24012863": {
       "x": "yumeruuu",
-      "fromCatalog": true
+      "coser": true,
+      "name": "夢瑠みんと",
+      "contributorChecked": true
     },
     "24003150": {
       "x": "meli65536",
@@ -29375,6 +29413,24 @@
       "name": "こも",
       "coser": true,
       "contributorChecked": true
+    },
+    "24019883": {
+      "x": "_muuu_ko_",
+      "coser": true,
+      "name": "むうこ",
+      "contributorChecked": true
+    },
+    "24012667": {
+      "x": "yumeruuu",
+      "coser": true,
+      "name": "夢瑠みんと",
+      "contributorChecked": true
+    },
+    "24014074": {
+      "x": "yumeruuu",
+      "coser": true,
+      "name": "夢瑠みんと",
+      "contributorChecked": true
     }
   },
   "sources": [
@@ -29696,6 +29752,34 @@
       "id": "circle:24014965",
       "source": "https://comicmarket-labo.com/c109/circle/24014965/",
       "identitySource": "https://x.com/comonun"
+    },
+    {
+      "name": "むうこ",
+      "handle": "_muuu_ko_",
+      "id": "circle:24019883",
+      "source": "https://comicmarket-labo.com/c109/circle/24019883/",
+      "identitySource": "https://cos.guide/i/Lumo_ombro"
+    },
+    {
+      "name": "夢瑠みんと",
+      "handle": "yumeruuu",
+      "id": "circle:24012667",
+      "source": "https://comicmarket-labo.com/c109/circle/24012667/",
+      "identitySource": "https://booth.pm/ja/items/8949905"
+    },
+    {
+      "name": "夢瑠みんと",
+      "handle": "yumeruuu",
+      "id": "circle:24014074",
+      "source": "https://comicmarket-labo.com/c109/circle/24014074/",
+      "identitySource": "https://booth.pm/ja/items/8949905"
+    },
+    {
+      "name": "夢瑠みんと",
+      "handle": "yumeruuu",
+      "id": "circle:24012863",
+      "source": "https://comicmarket-labo.com/c109/circle/24012863/",
+      "identitySource": "https://booth.pm/ja/items/8949905"
     }
   ]
 }
