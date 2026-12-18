@@ -1,3 +1,4 @@
+import {classifyBoothCast} from "./official-cos.mjs";
 import {createHash} from "node:crypto";
 import { mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 mkdirSync("dist/server",{recursive:true});
@@ -32,6 +33,7 @@ page=page.replace(portraits,()=>portraits+JSON.stringify(extra.links).slice(1,-1
 const legacyBoothPortrait="  const portrait=portraitInfo(e);if(portrait)pictures.append(portraitMedia(portrait));";
 if(page.split(legacyBoothPortrait).length!==2) throw Error("Missing unique booth portrait renderer");
 page=page.replace(legacyBoothPortrait,"  const linkedProfile=isNamedPerson(e)?indexProfiles().get(profileKeyFor(e)):null;\n  const portrait=(linkedProfile&&publishedPortrait(linkedProfile))||portraitInfo(e);\n  if(portrait)pictures.append(portraitMedia(portrait));");
+page=classifyBoothCast(page);
 const ui=readFileSync("docs/locale.js","utf8");
 if (!page.endsWith(tail) || /<\/script/i.test(ui)) throw new Error("Invalid locale module");
 const additions=JSON.parse(readFileSync("worker/booth-roster-additions.json","utf8"));
