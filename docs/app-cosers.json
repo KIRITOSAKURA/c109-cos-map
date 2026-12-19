@@ -6915,7 +6915,10 @@
       "circleBoothIds": [
         "circle:24002438"
       ],
-      "followersX": 21845
+      "followersX": 21846,
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-2e8ac2e05637ebff.webp",
+      "photoSource": "https://x.com/abc12692",
+      "photoLabel": "X 头像"
     },
     {
       "name": "渫瀬よみ",
@@ -7108,7 +7111,11 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24022093"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-d0845923700ce57f.webp",
+      "photoSource": "https://x.com/yomicos0909",
+      "photoLabel": "X 头像",
+      "followersX": 78485
     },
     {
       "name": "ひめこ",
