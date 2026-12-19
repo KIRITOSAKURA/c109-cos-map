@@ -203,6 +203,14 @@
     [
       "夢瑠みんと",
       "https://x.com/yumeruuu"
+    ],
+    [
+      "Hisui（ヒスイ）",
+      "https://x.com/hisuicosplay"
+    ],
+    [
+      "Kombinichan",
+      "https://x.com/kombinichan"
     ]
   ],
   "maps": {
@@ -684,6 +692,22 @@
         "ユ52a",
         "東3 ユ52a",
         "Prism Bullet"
+      ]
+    ],
+    "hisuicosplay": [
+      [
+        "30",
+        "は24a",
+        "西1 は24a",
+        "Hisui Cosplay"
+      ]
+    ],
+    "kombinichan": [
+      [
+        "30",
+        "は12a",
+        "西1 は12a",
+        "Kombinichan"
       ]
     ]
   },
@@ -29431,6 +29455,18 @@
       "coser": true,
       "name": "夢瑠みんと",
       "contributorChecked": true
+    },
+    "24018768": {
+      "x": "hisuicosplay",
+      "coser": true,
+      "contributorChecked": true,
+      "name": "Hisui（ヒスイ）"
+    },
+    "24026158": {
+      "x": "kombinichan",
+      "coser": true,
+      "contributorChecked": true,
+      "name": "Kombinichan"
     }
   },
   "sources": [
@@ -29780,6 +29816,20 @@
       "id": "circle:24012863",
       "source": "https://comicmarket-labo.com/c109/circle/24012863/",
       "identitySource": "https://booth.pm/ja/items/8949905"
+    },
+    {
+      "name": "Hisui（ヒスイ）",
+      "handle": "hisuicosplay",
+      "id": "circle:24018768",
+      "source": "https://comicmarket-labo.com/c109/circle/24018768/",
+      "identitySource": "https://x.com/hisuicosplay"
+    },
+    {
+      "name": "Kombinichan",
+      "handle": "kombinichan",
+      "id": "circle:24026158",
+      "source": "https://comicmarket-labo.com/c109/circle/24026158/",
+      "identitySource": "https://www.cosp.jp/prof.aspx?id=517111"
     }
   ]
 }

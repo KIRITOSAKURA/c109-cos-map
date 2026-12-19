@@ -7079,6 +7079,26 @@
         "circle:24014074",
         "circle:24012863"
       ]
+    },
+    {
+      "name": "Hisui（ヒスイ）",
+      "xAccounts": [
+        "https://x.com/hisuicosplay"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24018768"
+      ]
+    },
+    {
+      "name": "Kombinichan",
+      "xAccounts": [
+        "https://x.com/kombinichan"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24026158"
+      ]
     }
   ],
   "eventsUpdated": "2026-12-18T10:59:25.412Z",
@@ -19459,8 +19479,8 @@
       "circleName": "Kombinichan",
       "xHandle": "kombinichan",
       "xUrl": "https://x.com/kombinichan",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24026158/",
       "hall": "w1",
       "booth": "西1 は12a"
@@ -19719,8 +19739,8 @@
       "circleName": "Hisui Cosplay",
       "xHandle": "hisuicosplay",
       "xUrl": "https://x.com/hisuicosplay",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24018768/",
       "hall": "w1",
       "booth": "西1 は24a"

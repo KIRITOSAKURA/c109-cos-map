@@ -6188,6 +6188,26 @@
         "circle:24014074",
         "circle:24012863"
       ]
+    },
+    {
+      "name": "Hisui（ヒスイ）",
+      "xAccounts": [
+        "https://x.com/hisuicosplay"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24018768"
+      ]
+    },
+    {
+      "name": "Kombinichan",
+      "xAccounts": [
+        "https://x.com/kombinichan"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24026158"
+      ]
     }
   ]
 }
