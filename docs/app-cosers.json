@@ -7099,6 +7099,46 @@
       "circleBoothIds": [
         "circle:24026158"
       ]
+    },
+    {
+      "name": "夜霧よみ",
+      "xAccounts": [
+        "https://x.com/yomicos0909"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24022093"
+      ]
+    },
+    {
+      "name": "ひめこ",
+      "xAccounts": [
+        "https://x.com/himeko074"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24015522"
+      ]
+    },
+    {
+      "name": "黒跪カレン",
+      "xAccounts": [
+        "https://x.com/kuroki_karen"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24010128"
+      ]
+    },
+    {
+      "name": "神楽ユリア",
+      "xAccounts": [
+        "https://x.com/kagurayuriacos"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24029521"
+      ]
     }
   ],
   "eventsUpdated": "2026-12-18T10:59:25.412Z",
@@ -19817,8 +19857,8 @@
       "circleName": "夜魅工房",
       "xHandle": "yomicos0909",
       "xUrl": "https://x.com/yomicos0909",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24022093/",
       "hall": "w1",
       "booth": "西1 は28a"
@@ -19895,8 +19935,8 @@
       "circleName": "ひめこみっくす",
       "xHandle": "himeko074",
       "xUrl": "https://x.com/himeko074",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24015522/",
       "hall": "w1",
       "booth": "西1 は32ab"
@@ -19934,8 +19974,8 @@
       "circleName": "蜜乙女帝国",
       "xHandle": "kuroki_karen",
       "xUrl": "https://x.com/kuroki_karen",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24010128/",
       "hall": "w1",
       "booth": "西1 は35ab"
@@ -19947,8 +19987,8 @@
       "circleName": "アストレアの天秤",
       "xHandle": "kagurayuriacos",
       "xUrl": "https://x.com/kagurayuriacos",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24029521/",
       "hall": "w1",
       "booth": "西1 は36ab"

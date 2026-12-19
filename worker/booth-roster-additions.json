@@ -211,6 +211,22 @@
     [
       "Kombinichan",
       "https://x.com/kombinichan"
+    ],
+    [
+      "夜霧よみ",
+      "https://x.com/yomicos0909"
+    ],
+    [
+      "ひめこ",
+      "https://x.com/himeko074"
+    ],
+    [
+      "黒跪カレン",
+      "https://x.com/kuroki_karen"
+    ],
+    [
+      "神楽ユリア",
+      "https://x.com/kagurayuriacos"
     ]
   ],
   "maps": {
@@ -708,6 +724,38 @@
         "は12a",
         "西1 は12a",
         "Kombinichan"
+      ]
+    ],
+    "yomicos0909": [
+      [
+        "30",
+        "は28a",
+        "西1 は28a",
+        "夜魅工房"
+      ]
+    ],
+    "himeko074": [
+      [
+        "30",
+        "は32ab",
+        "西1 は32ab",
+        "ひめこみっくす"
+      ]
+    ],
+    "kuroki_karen": [
+      [
+        "30",
+        "は35ab",
+        "西1 は35ab",
+        "蜜乙女帝国"
+      ]
+    ],
+    "kagurayuriacos": [
+      [
+        "30",
+        "は36ab",
+        "西1 は36ab",
+        "アストレアの天秤"
       ]
     ]
   },
@@ -29467,6 +29515,30 @@
       "coser": true,
       "contributorChecked": true,
       "name": "Kombinichan"
+    },
+    "24022093": {
+      "x": "yomicos0909",
+      "name": "夜霧よみ",
+      "coser": true,
+      "contributorChecked": true
+    },
+    "24015522": {
+      "x": "himeko074",
+      "name": "ひめこ",
+      "coser": true,
+      "contributorChecked": true
+    },
+    "24010128": {
+      "x": "kuroki_karen",
+      "name": "黒跪カレン",
+      "coser": true,
+      "contributorChecked": true
+    },
+    "24029521": {
+      "x": "kagurayuriacos",
+      "name": "神楽ユリア",
+      "coser": true,
+      "contributorChecked": true
     }
   },
   "sources": [
@@ -29830,6 +29902,34 @@
       "id": "circle:24026158",
       "source": "https://comicmarket-labo.com/c109/circle/24026158/",
       "identitySource": "https://www.cosp.jp/prof.aspx?id=517111"
+    },
+    {
+      "name": "夜霧よみ",
+      "handle": "yomicos0909",
+      "id": "circle:24022093",
+      "source": "https://comicmarket-labo.com/c109/circle/24022093/",
+      "identitySource": "https://x.com/yomicos0909/status/1571067952971288577"
+    },
+    {
+      "name": "ひめこ",
+      "handle": "himeko074",
+      "id": "circle:24015522",
+      "source": "https://comicmarket-labo.com/c109/circle/24015522/",
+      "identitySource": "https://www.coty.tokyo/cosplayer.aspx"
+    },
+    {
+      "name": "黒跪カレン",
+      "handle": "kuroki_karen",
+      "id": "circle:24010128",
+      "source": "https://comicmarket-labo.com/c109/circle/24010128/",
+      "identitySource": "https://www.kawaiipark.jp/performers"
+    },
+    {
+      "name": "神楽ユリア",
+      "handle": "kagurayuriacos",
+      "id": "circle:24029521",
+      "source": "https://comicmarket-labo.com/c109/circle/24029521/",
+      "identitySource": "https://cos.guide/i/kagurayuriacos"
     }
   ]
 }
