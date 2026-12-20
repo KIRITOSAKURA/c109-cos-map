@@ -7149,6 +7149,26 @@
       "circleBoothIds": [
         "circle:24029521"
       ]
+    },
+    {
+      "name": "Ain Nguyen",
+      "xAccounts": [
+        "https://x.com/iaintnguyen"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24001747"
+      ]
+    },
+    {
+      "name": "ガブリエル",
+      "xAccounts": [
+        "https://x.com/gabrfemto"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24012339"
+      ]
     }
   ],
   "eventsUpdated": "2026-12-18T10:59:25.412Z",
@@ -20036,8 +20056,8 @@
       "circleName": "AIN",
       "xHandle": "iaintnguyen",
       "xUrl": "https://x.com/iaintnguyen",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24001747/",
       "hall": "w1",
       "booth": "西1 は39a"
@@ -20075,8 +20095,8 @@
       "circleName": "天国門",
       "xHandle": "gabrfemto",
       "xUrl": "https://x.com/gabrfemto",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24012339/",
       "hall": "w1",
       "booth": "西1 は40b"

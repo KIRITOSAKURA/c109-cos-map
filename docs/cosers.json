@@ -6258,6 +6258,26 @@
       "circleBoothIds": [
         "circle:24029521"
       ]
+    },
+    {
+      "name": "Ain Nguyen",
+      "xAccounts": [
+        "https://x.com/iaintnguyen"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24001747"
+      ]
+    },
+    {
+      "name": "ガブリエル",
+      "xAccounts": [
+        "https://x.com/gabrfemto"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24012339"
+      ]
     }
   ]
 }
