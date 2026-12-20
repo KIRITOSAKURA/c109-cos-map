@@ -7176,6 +7176,37 @@
       "circleBoothIds": [
         "circle:24012339"
       ]
+    },
+    {
+      "name": "たまひ代",
+      "xAccounts": [
+        "https://x.com/tamohideoo"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24007363"
+      ]
+    },
+    {
+      "name": "楓",
+      "xAccounts": [
+        "https://x.com/kaedeky"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24031760",
+        "circle:24031940"
+      ]
+    },
+    {
+      "name": "真宵けう",
+      "xAccounts": [
+        "https://x.com/wan_wan__k"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24018700"
+      ]
     }
   ],
   "eventsUpdated": "2026-12-18T10:59:25.412Z",
@@ -20115,8 +20146,8 @@
       "circleName": "TAMAHIYO+HORIFOTO",
       "xHandle": "tamohideoo",
       "xUrl": "https://x.com/tamohideoo",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24007363/",
       "hall": "w1",
       "booth": "西1 は41a"
@@ -20232,8 +20263,8 @@
       "circleName": "Mapleroom",
       "xHandle": "kaedeky",
       "xUrl": "https://x.com/kaedeky",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24031760/",
       "hall": "w1",
       "booth": "西1 は47b"
@@ -20245,8 +20276,8 @@
       "circleName": "真宵の真宵処",
       "xHandle": "wan_wan__k",
       "xUrl": "https://x.com/wan_wan__k",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24018700/",
       "hall": "w1",
       "booth": "西1 は48a"
@@ -37263,6 +37294,19 @@
       "booth": "東3 ユ52a",
       "coserCandidate": true,
       "accountStatus": "contributor_reviewed"
+    },
+    {
+      "id": "circle:24031940",
+      "date": "2026-12-31",
+      "boothCode": "ヒ59a",
+      "circleName": "ミドリのまどくち",
+      "xHandle": "kaedeky",
+      "xUrl": "https://x.com/kaedeky",
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
+      "source": "https://comicmarket-labo.com/c109/circle/24031940/",
+      "hall": "e3",
+      "booth": "東3 ヒ59a"
     }
   ],
   "enterpriseGoods": [

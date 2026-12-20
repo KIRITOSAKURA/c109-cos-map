@@ -55,7 +55,7 @@ const rosterFollowers=Object.fromEntries(fallback.people.flatMap(person => {
  return handle ? [[handle,person.followersX]] : [];
 }));
 page=replaceSnapshot(page,"const xFollowers=Object.freeze(",");\n",existing=>({...rosterFollowers,...existing}));
-page=replaceSnapshot(page,"const rosterXCandidates=",";\n",list=>list.concat(additions.candidates));
+page=replaceSnapshot(page,"const rosterXCandidates=",";\n",list=>{const seen=new Set(list.map(row=>String(row[1]).toLowerCase()));return list.concat(additions.candidates.filter(row=>{const handle=String(row[1]).toLowerCase();if(seen.has(handle))return false;seen.add(handle);return true;}));});
 page=replaceSnapshot(page,"const c109CircleMapByX=Object.freeze(","\);\n",index=>{
  for(const [h,rows] of Object.entries(additions.maps)){
    const prev=index[h]??[], used=new Set(prev.map(x=>JSON.stringify(x)));

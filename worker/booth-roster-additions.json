@@ -227,6 +227,18 @@
     [
       "神楽ユリア",
       "https://x.com/kagurayuriacos"
+    ],
+    [
+      "たまひ代",
+      "https://x.com/tamohideoo"
+    ],
+    [
+      "楓",
+      "https://x.com/kaedeky"
+    ],
+    [
+      "真宵けう",
+      "https://x.com/wan_wan__k"
     ]
   ],
   "maps": {
@@ -756,6 +768,36 @@
         "は36ab",
         "西1 は36ab",
         "アストレアの天秤"
+      ]
+    ],
+    "tamohideoo": [
+      [
+        "30",
+        "は41a",
+        "西1 は41a",
+        "TAMAHIYO+HORIFOTO"
+      ]
+    ],
+    "kaedeky": [
+      [
+        "30",
+        "は47b",
+        "西1 は47b",
+        "Mapleroom"
+      ],
+      [
+        "31",
+        "ヒ59a",
+        "東3 ヒ59a",
+        "ミドリのまどくち"
+      ]
+    ],
+    "wan_wan__k": [
+      [
+        "30",
+        "は48a",
+        "西1 は48a",
+        "真宵の真宵処"
       ]
     ]
   },
@@ -12601,7 +12643,10 @@
     },
     "24031940": {
       "x": "kaedeky",
-      "fromCatalog": true
+      "fromCatalog": true,
+      "name": "楓",
+      "coser": true,
+      "contributorChecked": true
     },
     "24031102": {
       "x": "litbi",
@@ -29539,6 +29584,24 @@
       "name": "神楽ユリア",
       "coser": true,
       "contributorChecked": true
+    },
+    "24007363": {
+      "x": "tamohideoo",
+      "name": "たまひ代",
+      "coser": true,
+      "contributorChecked": true
+    },
+    "24031760": {
+      "x": "kaedeky",
+      "name": "楓",
+      "coser": true,
+      "contributorChecked": true
+    },
+    "24018700": {
+      "x": "wan_wan__k",
+      "name": "真宵けう",
+      "coser": true,
+      "contributorChecked": true
     }
   },
   "sources": [
@@ -29930,6 +29993,34 @@
       "id": "circle:24029521",
       "source": "https://comicmarket-labo.com/c109/circle/24029521/",
       "identitySource": "https://cos.guide/i/kagurayuriacos"
+    },
+    {
+      "name": "たまひ代",
+      "handle": "tamohideoo",
+      "id": "circle:24007363",
+      "source": "https://comicmarket-labo.com/c109/circle/24007363/",
+      "identitySource": "https://x.com/tamohideoo/status/2118640061730390332"
+    },
+    {
+      "name": "楓",
+      "handle": "kaedeky",
+      "id": "circle:24031760",
+      "source": "https://comicmarket-labo.com/c109/circle/24031760/",
+      "identitySource": "https://x.com/kaedeky/status/2112310323617153483"
+    },
+    {
+      "name": "楓",
+      "handle": "kaedeky",
+      "id": "circle:24031940",
+      "source": "https://comicmarket-labo.com/c109/circle/24031940/",
+      "identitySource": "https://x.com/kaedeky/status/2112310323617153483"
+    },
+    {
+      "name": "真宵けう",
+      "handle": "wan_wan__k",
+      "id": "circle:24018700",
+      "source": "https://comicmarket-labo.com/c109/circle/24018700/",
+      "identitySource": "https://cosplaymode.net/feature/47225/"
     }
   ]
 }

@@ -6285,6 +6285,37 @@
       "circleBoothIds": [
         "circle:24012339"
       ]
+    },
+    {
+      "name": "たまひ代",
+      "xAccounts": [
+        "https://x.com/tamohideoo"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24007363"
+      ]
+    },
+    {
+      "name": "楓",
+      "xAccounts": [
+        "https://x.com/kaedeky"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24031760",
+        "circle:24031940"
+      ]
+    },
+    {
+      "name": "真宵けう",
+      "xAccounts": [
+        "https://x.com/wan_wan__k"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24018700"
+      ]
     }
   ]
 }
