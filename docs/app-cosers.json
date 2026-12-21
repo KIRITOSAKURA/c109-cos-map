@@ -7248,7 +7248,7 @@
       ]
     }
   ],
-  "eventsUpdated": "2026-12-18T10:59:25.412Z",
+  "eventsUpdated": "2026-12-21T08:42:37.364Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -7259,11 +7259,11 @@
       "booth": "2621",
       "dates": [
         "29",
-        "31"
+        "30"
       ],
       "slots": [],
       "state": "confirmed",
-      "source": "https://x.com/XaiabP/status/2129910487903338810",
+      "source": "https://x.com/ZZZ_JP/status/2134846318329597973",
       "reference": "https://zenless.hoyoverse.com/m/ja-jp/character/detail?id=113671"
     },
     {
@@ -9529,7 +9529,7 @@
       ],
       "slots": [],
       "state": "confirmed",
-      "source": "https://x.com/TDG_LastStageJP/status/2129788089564627180",
+      "source": "https://x.com/TDG_LastStageJP/status/2134846318577332342",
       "reference": ""
     },
     {
@@ -9545,7 +9545,7 @@
       ],
       "slots": [],
       "state": "confirmed",
-      "source": "https://x.com/TDG_LastStageJP/status/2129788089564627180",
+      "source": "https://x.com/TDG_LastStageJP/status/2134846318577332342",
       "reference": ""
     },
     {
@@ -9555,10 +9555,12 @@
       "brand": "LAST STAGE",
       "hall": "west4",
       "booth": "1332",
-      "dates": [],
+      "dates": [
+        "29"
+      ],
       "slots": [],
       "state": "confirmed",
-      "source": "https://x.com/TDG_LastStageJP/status/2129788089564627180",
+      "source": "https://x.com/TDG_LastStageJP/status/2134846318577332342",
       "reference": ""
     },
     {
@@ -9568,10 +9570,14 @@
       "brand": "LAST STAGE",
       "hall": "west4",
       "booth": "1332",
-      "dates": [],
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
       "slots": [],
       "state": "confirmed",
-      "source": "https://x.com/TDG_LastStageJP/status/2129788089564627180",
+      "source": "https://x.com/TDG_LastStageJP/status/2134846318577332342",
       "reference": ""
     },
     {
@@ -9587,7 +9593,7 @@
       ],
       "slots": [],
       "state": "confirmed",
-      "source": "https://x.com/TDG_LastStageJP/status/2129788089564627180",
+      "source": "https://x.com/TDG_LastStageJP/status/2134846318577332342",
       "reference": "https://x.com/seika_ruru/status/2132075060806684769"
     },
     {
@@ -9597,10 +9603,14 @@
       "brand": "LAST STAGE",
       "hall": "west4",
       "booth": "1332",
-      "dates": [],
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
       "slots": [],
       "state": "confirmed",
-      "source": "https://x.com/TDG_LastStageJP/status/2129788089564627180",
+      "source": "https://x.com/TDG_LastStageJP/status/2134846318577332342",
       "reference": ""
     },
     {
@@ -9610,10 +9620,13 @@
       "brand": "LAST STAGE",
       "hall": "west4",
       "booth": "1332",
-      "dates": [],
+      "dates": [
+        "29",
+        "30"
+      ],
       "slots": [],
       "state": "confirmed",
-      "source": "https://x.com/TDG_LastStageJP/status/2129788089564627180",
+      "source": "https://x.com/TDG_LastStageJP/status/2134846318577332342",
       "reference": ""
     },
     {
@@ -9767,11 +9780,13 @@
       "brand": "MIRESI",
       "hall": "west4",
       "booth": "1461",
-      "dates": [],
+      "dates": [
+        "30"
+      ],
       "slots": [],
       "state": "confirmed",
       "source": "https://miresi.onstove.com/ja/comiket109",
-      "reference": "https://prtimes.jp/main/html/rd/p/000000248.000137745.html"
+      "reference": "https://x.com/emichii087/status/2134849152500863106"
     },
     {
       "id": "miresi-c109-4",
