@@ -6376,6 +6376,26 @@
       "circleBoothIds": [
         "circle:24015032"
       ]
+    },
+    {
+      "name": "りんたん",
+      "xAccounts": [
+        "https://x.com/ly______cos"
+      ],
+      "appearanceEventIds": [
+        "trickcal-rintan"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "とろみ",
+      "xAccounts": [
+        "https://x.com/Toromi_cos"
+      ],
+      "appearanceEventIds": [
+        "trickcal-toromi"
+      ],
+      "circleBoothIds": []
     }
   ]
 }

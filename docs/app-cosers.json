@@ -7267,9 +7267,29 @@
       "circleBoothIds": [
         "circle:24015032"
       ]
+    },
+    {
+      "name": "りんたん",
+      "xAccounts": [
+        "https://x.com/ly______cos"
+      ],
+      "appearanceEventIds": [
+        "trickcal-rintan"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "とろみ",
+      "xAccounts": [
+        "https://x.com/Toromi_cos"
+      ],
+      "appearanceEventIds": [
+        "trickcal-toromi"
+      ],
+      "circleBoothIds": []
     }
   ],
-  "eventsUpdated": "2026-12-21T08:45:28.824Z",
+  "eventsUpdated": "2026-12-21T10:59:42.734Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -10788,6 +10808,34 @@
       "notes": "12/30 上午场（午前の部）。本人公开确认 NIKKE 登台；具体钟点未公布。",
       "source": "https://x.com/sakuraholic1119/status/2133136668807053602",
       "profile": "https://x.com/sakuraholic1119"
+    },
+    {
+      "id": "trickcal-rintan",
+      "coser": "りんたん",
+      "character": "",
+      "brand": "トリッカル・もちもちほっぺ大作戦",
+      "hall": "south4",
+      "booth": "2522",
+      "dates": [],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://x.com/trickcal_jp/status/2134574543272636875",
+      "notes": "品牌官方公布的 C109 展台 Coser。展台活动为 12/29–31；两位的个人出演日期和具体钟点不同，均待官方另行公布。角色、合照及拍摄规则尚未确认。",
+      "profile": "https://x.com/ly______cos"
+    },
+    {
+      "id": "trickcal-toromi",
+      "coser": "とろみ",
+      "character": "",
+      "brand": "トリッカル・もちもちほっぺ大作戦",
+      "hall": "south4",
+      "booth": "2522",
+      "dates": [],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://x.com/trickcal_jp/status/2134574543272636875",
+      "notes": "品牌官方公布的 C109 展台 Coser。展台活动为 12/29–31；两位的个人出演日期和具体钟点不同，均待官方另行公布。角色、合照及拍摄规则尚未确认。",
+      "profile": "https://x.com/Toromi_cos"
     }
   ],
   "circleBooths": [

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T10:59:25.412Z",
+  "updated": "2026-12-21T10:59:42.734Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -9,8 +9,8 @@
       "coser": "月海つくね",
       "character": "艾莲·乔 / エレン・ジョー",
       "state": "confirmed",
-      "notes": "南4馆是展示展台，不是物贩 #2511。时段待公布。照片来自本人 C109 公告；角色参考图为官方 PV 缩略图。",
-      "source": "https://x.com/XaiabP/status/2129910487903338810",
+      "notes": "按 12/21 官方更新，月海つくね仅 12/29、12/30 在南4 #2621 展示展台饰演エレン・ジョー；12/31 不在此展台阵容。官方表列的是展台环节，未公布个人登场钟点。物贩为 #2511。照片为本人 C109 公开照。",
+      "source": "https://x.com/ZZZ_JP/status/2134846318329597973",
       "profile": "https://x.com/XaiabP",
       "reference": "https://zenless.hoyoverse.com/m/ja-jp/character/detail?id=113671",
       "photo": "https://pbs.twimg.com/media/HY7eyqpbAAAbPGO.jpg",
@@ -19,10 +19,10 @@
       "characterImageLabel": "官方艾莲角色 PV 缩略图",
       "dates": [
         "29",
-        "31"
+        "30"
       ],
       "slots": [],
-      "updatedAt": "2026-12-10T02:31:45.692Z"
+      "updatedAt": "2026-12-21T08:42:37.364Z"
     },
     {
       "id": "yostar-iori",
@@ -94,6 +94,29 @@
         "31 14:00-14:30"
       ],
       "updatedAt": "2026-12-15T03:32:26.395Z"
+    },
+    {
+      "id": "072-project-cheri",
+      "hall": "west3",
+      "booth": "1911",
+      "brand": "072 Project",
+      "coser": "チェリ",
+      "character": "",
+      "state": "confirmed",
+      "notes": "本人公布 12/30、12/31 在企业展台出演；具体时段未公布。",
+      "source": "https://x.com/cheri_424/status/2131755149022662699",
+      "profile": "https://x.com/cheri_424",
+      "reference": "https://072project.com/r18/jp/news/NS26128075",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-16T12:12:49.019Z"
     },
     {
       "id": "bd2-ami",
@@ -533,6 +556,32 @@
       ],
       "slots": [],
       "updatedAt": "2026-12-15T03:32:26.395Z"
+    },
+    {
+      "id": "bd2-park-stamps",
+      "hall": "park",
+      "booth": "",
+      "brand": "棕色尘埃 2 × トロンプルイユ",
+      "coser": "拍照点与集章",
+      "character": "",
+      "state": "confirmed",
+      "notes": "集章点为防灾公园拍照点、《棕色尘埃 2》南4馆2541、トロンプルイユ112。集至少2枚后到2541出示，限量，每人一次。",
+      "source": "https://x.com/BROWNDUST2_JP/status/2133084052479738303",
+      "profile": "",
+      "reference": "https://akihabara-bc.jp/c109-corporate-booth-list/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30"
+      ],
+      "slots": [
+        "29 10:30-16:00",
+        "30 10:30-16:00"
+      ],
+      "updatedAt": "2026-12-17T08:23:54.591Z"
     },
     {
       "id": "bd2-rosiel",
@@ -5499,6 +5548,28 @@
       "updatedAt": "2026-12-14T15:19:33.916Z"
     },
     {
+      "id": "circle-yukitei-d2-am",
+      "hall": "circle",
+      "booth": "西1 ぬ21a",
+      "brand": "爆弾少女",
+      "coser": "Yuki亭",
+      "character": "",
+      "state": "confirmed",
+      "notes": "本人公开在摊时段：12/30 上午\n本人在寄售摊位，非摊主；具体钟点未公布。",
+      "source": "https://x.com/yukiyukiroom/status/2128437120058695791",
+      "profile": "https://x.com/teyi0214",
+      "reference": "https://comicmarket-labo.com/c109/circle/24012999/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-17T01:27:18.415Z"
+    },
+    {
       "id": "circle-yume",
       "hall": "circle",
       "booth": "西1 の02a",
@@ -5593,6 +5664,54 @@
       ],
       "slots": [],
       "updatedAt": "2026-12-14T09:51:24.464Z"
+    },
+    {
+      "id": "entergram-aria-blue-ichihashi",
+      "hall": "south4",
+      "booth": "2422",
+      "brand": "エンターグラム",
+      "coser": "市橋🥢🤍",
+      "character": "涼枝 来夏（ARIA BLUE）",
+      "state": "confirmed",
+      "notes": "本人公开确认 12/29–31 在《ARIA BLUE》展台出演，并注明可拍照。具体出场钟点未公布，未确认双人合照或拍立得。",
+      "source": "https://x.com/184ram/status/2133517404370297052",
+      "profile": "https://x.com/184ram",
+      "reference": "https://www.entergram.co.jp/event/c109/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-18T00:13:38.182Z"
+    },
+    {
+      "id": "entergram-aria-blue-mochirisu",
+      "hall": "south4",
+      "booth": "2422",
+      "brand": "エンターグラム",
+      "coser": "もちりす",
+      "character": "瑞ヶ原織音（ARIA BLUE）",
+      "state": "confirmed",
+      "notes": "本人公开确认 12/29–31 在《ARIA BLUE》展台出演，并注明可拍照。具体出场钟点未公布，未确认双人合照或拍立得。",
+      "source": "https://x.com/mericos__play/status/2133513536710336535",
+      "profile": "https://x.com/mericos__play",
+      "reference": "https://www.entergram.co.jp/event/c109/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-18T00:13:38.182Z"
     },
     {
       "id": "garden-area",
@@ -5914,8 +6033,8 @@
       "coser": "あーちょ",
       "character": "アッシュ",
       "state": "confirmed",
-      "notes": "以官方 C109 名单为准；具体时段待公布。",
-      "source": "https://x.com/TDG_LastStageJP/status/2129788089564627180",
+      "notes": "按官方分日阵容；海报所列为展台整体活动时段，不等于个人登场钟点。",
+      "source": "https://x.com/TDG_LastStageJP/status/2134846318577332342",
       "profile": "https://x.com/A_d185a",
       "reference": "",
       "photo": "https://pbs.twimg.com/profile_images/1942086151046828032/bBlL2Grq_400x400.jpg",
@@ -5926,7 +6045,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-14T05:33:32.663Z"
+      "updatedAt": "2026-12-21T08:42:37.364Z"
     },
     {
       "id": "laststage-aisu",
@@ -5936,8 +6055,8 @@
       "coser": "海ノ塩あいす",
       "character": "アッシュ",
       "state": "confirmed",
-      "notes": "以官方 C109 名单为准；具体时段待公布。",
-      "source": "https://x.com/TDG_LastStageJP/status/2129788089564627180",
+      "notes": "按官方分日阵容；海报所列为展台整体活动时段，不等于个人登场钟点。",
+      "source": "https://x.com/TDG_LastStageJP/status/2134846318577332342",
       "profile": "https://x.com/c_saltiiice",
       "reference": "",
       "photo": "https://pbs.twimg.com/profile_images/2107210530641620992/izi5qjtm_400x400.jpg",
@@ -5949,7 +6068,7 @@
         "30"
       ],
       "slots": [],
-      "updatedAt": "2026-12-14T05:33:32.663Z"
+      "updatedAt": "2026-12-21T08:42:37.364Z"
     },
     {
       "id": "laststage-azami",
@@ -5959,17 +6078,62 @@
       "coser": "あざみゆこ",
       "character": "リリー",
       "state": "confirmed",
-      "notes": "以官方 C109 名单为准；具体时段待公布。",
-      "source": "https://x.com/TDG_LastStageJP/status/2129788089564627180",
+      "notes": "按官方分日阵容；海报所列为展台整体活动时段，不等于个人登场钟点。",
+      "source": "https://x.com/TDG_LastStageJP/status/2134846318577332342",
       "profile": "https://x.com/azamiyuko_cos",
       "reference": "",
       "photo": "https://pbs.twimg.com/profile_images/1594682512856387584/0RZ0ls6W_400x400.jpg",
       "characterImage": "",
       "photoLabel": "あざみゆこ · X 头像",
       "characterImageLabel": "",
-      "dates": [],
+      "dates": [
+        "29"
+      ],
       "slots": [],
-      "updatedAt": "2026-12-14T05:33:32.663Z"
+      "updatedAt": "2026-12-21T08:42:37.364Z"
+    },
+    {
+      "id": "laststage-c109-booth-sessions",
+      "hall": "west4",
+      "booth": "1332",
+      "brand": "LAST STAGE",
+      "coser": "LAST STAGE 展台节目",
+      "character": "活动",
+      "state": "confirmed",
+      "notes": "官方展台整体节目时间，不是任何一位 Coser 的个人出场时段。",
+      "source": "https://x.com/TDG_LastStageJP/status/2134846318577332342",
+      "profile": "",
+      "reference": "",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [
+        "29 11:00-11:30",
+        "29 12:00-12:30",
+        "29 13:00-13:30",
+        "29 14:00-14:30",
+        "29 15:00-15:30",
+        "29 16:00-16:40",
+        "30 11:00-11:30",
+        "30 12:00-12:30",
+        "30 13:00-13:30",
+        "30 14:00-14:30",
+        "30 15:00-15:30",
+        "30 16:00-16:40",
+        "31 10:30-11:00",
+        "31 11:30-12:00",
+        "31 12:30-13:00",
+        "31 13:30-14:00",
+        "31 14:30-15:00",
+        "31 15:30-15:40"
+      ],
+      "updatedAt": "2026-12-21T08:45:28.824Z"
     },
     {
       "id": "laststage-kiju",
@@ -5979,17 +6143,21 @@
       "coser": "キジュ",
       "character": "ルーカス",
       "state": "confirmed",
-      "notes": "以官方 C109 名单为准；具体时段待公布。",
-      "source": "https://x.com/TDG_LastStageJP/status/2129788089564627180",
+      "notes": "按官方分日阵容；海报所列为展台整体活动时段，不等于个人登场钟点。",
+      "source": "https://x.com/TDG_LastStageJP/status/2134846318577332342",
       "profile": "https://x.com/Giju__v",
       "reference": "",
       "photo": "https://pbs.twimg.com/profile_images/1914342851993038848/1sbeNCLz_400x400.jpg",
       "characterImage": "",
       "photoLabel": "キジュ · X 头像",
       "characterImageLabel": "",
-      "dates": [],
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
       "slots": [],
-      "updatedAt": "2026-12-14T05:33:32.663Z"
+      "updatedAt": "2026-12-21T08:42:37.364Z"
     },
     {
       "id": "laststage-seika",
@@ -5999,8 +6167,8 @@
       "coser": "天川星夏",
       "character": "マルゲリータ",
       "state": "confirmed",
-      "notes": "本人确认 12/29、12/31 在西4 #1332 饰演マルゲリータ，具体登场时间未公布。12/30 为独立同人出展，不是该企业展台出演。",
-      "source": "https://x.com/TDG_LastStageJP/status/2129788089564627180",
+      "notes": "官方分日表确认 12/29、12/31 饰演マルゲリータ。12/30 独立同人出展不计入此展台；个人登场钟点未公布。",
+      "source": "https://x.com/TDG_LastStageJP/status/2134846318577332342",
       "profile": "https://x.com/seika_ruru",
       "reference": "https://x.com/seika_ruru/status/2132075060806684769",
       "photo": "https://pbs.twimg.com/profile_images/1922145083383808000/7lA8wT7H_400x400.jpg",
@@ -6012,7 +6180,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-14T05:46:18.332Z"
+      "updatedAt": "2026-12-21T08:42:37.364Z"
     },
     {
       "id": "laststage-wel",
@@ -6022,17 +6190,21 @@
       "coser": "ウェル",
       "character": "ジュピター",
       "state": "confirmed",
-      "notes": "以官方 C109 名单为准；具体时段待公布。",
-      "source": "https://x.com/TDG_LastStageJP/status/2129788089564627180",
+      "notes": "按官方分日阵容；海报所列为展台整体活动时段，不等于个人登场钟点。",
+      "source": "https://x.com/TDG_LastStageJP/status/2134846318577332342",
       "profile": "https://x.com/well__31",
       "reference": "",
       "photo": "https://pbs.twimg.com/profile_images/2095343405341794304/Jq2-suMs_400x400.jpg",
       "characterImage": "",
       "photoLabel": "ウェル · X 头像",
       "characterImageLabel": "",
-      "dates": [],
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
       "slots": [],
-      "updatedAt": "2026-12-14T05:33:32.663Z"
+      "updatedAt": "2026-12-21T08:42:37.364Z"
     },
     {
       "id": "laststage-yangi",
@@ -6042,17 +6214,20 @@
       "coser": "ヤンイ",
       "character": "エヴァンジェリーン",
       "state": "confirmed",
-      "notes": "以官方 C109 名单为准；具体时段待公布。",
-      "source": "https://x.com/TDG_LastStageJP/status/2129788089564627180",
+      "notes": "按官方分日阵容；海报所列为展台整体活动时段，不等于个人登场钟点。",
+      "source": "https://x.com/TDG_LastStageJP/status/2134846318577332342",
       "profile": "https://x.com/DyangYi",
       "reference": "",
       "photo": "https://pbs.twimg.com/profile_images/1637124657848684546/i7ubGJ2Q_400x400.jpg",
       "characterImage": "",
       "photoLabel": "ヤンイ · X 头像",
       "characterImageLabel": "",
-      "dates": [],
+      "dates": [
+        "29",
+        "30"
+      ],
       "slots": [],
-      "updatedAt": "2026-12-14T05:33:32.663Z"
+      "updatedAt": "2026-12-21T08:42:37.364Z"
     },
     {
       "id": "locol-alice",
@@ -6076,21 +6251,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-18T01:00:28.578Z",
-      "startTimes": [
-        "29 11:30",
-        "29 12:30",
-        "29 14:00",
-        "29 15:00",
-        "30 11:30",
-        "30 14:00",
-        "30 14:30",
-        "30 15:00",
-        "31 11:00",
-        "31 12:00",
-        "31 13:00",
-        "31 14:30"
-      ]
+      "updatedAt": "2026-12-18T01:01:11.611Z"
     },
     {
       "id": "locol-nyaa",
@@ -6114,23 +6275,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-18T01:00:28.578Z",
-      "startTimes": [
-        "29 11:00",
-        "29 12:00",
-        "29 13:00",
-        "29 14:30",
-        "29 15:30",
-        "30 11:00",
-        "30 12:00",
-        "30 12:30",
-        "30 13:00",
-        "30 15:30",
-        "31 11:30",
-        "31 12:30",
-        "31 14:00",
-        "31 15:00"
-      ]
+      "updatedAt": "2026-12-18T01:01:11.611Z"
     },
     {
       "id": "miresi-c109-10",
@@ -6140,7 +6285,7 @@
       "coser": "三田のえ",
       "character": "レモン",
       "state": "confirmed",
-      "notes": "官方已公布角色；个人出演日期和时段待公布。",
+      "notes": "Smilegate 与 PPE 官宣；个人出演日期和时段待公布。",
       "source": "https://miresi.onstove.com/ja/comiket109",
       "profile": "https://x.com/mitanoe_tan",
       "reference": "https://prtimes.jp/main/html/rd/p/000000248.000137745.html",
@@ -6160,7 +6305,7 @@
       "coser": "南あみ",
       "character": "エンデ",
       "state": "confirmed",
-      "notes": "官方已公布角色；个人出演日期和时段待公布。",
+      "notes": "Smilegate 与 PPE 官宣；个人出演日期和时段待公布。",
       "source": "https://miresi.onstove.com/ja/comiket109",
       "profile": "https://x.com/amichan_0907",
       "reference": "https://prtimes.jp/main/html/rd/p/000000248.000137745.html",
@@ -6180,7 +6325,7 @@
       "coser": "山中おくら",
       "character": "ティエリア",
       "state": "confirmed",
-      "notes": "官方已公布角色；个人出演日期和时段待公布。",
+      "notes": "Smilegate 与 PPE 官宣；个人出演日期和时段待公布。",
       "source": "https://miresi.onstove.com/ja/comiket109",
       "profile": "",
       "reference": "https://prtimes.jp/main/html/rd/p/000000248.000137745.html",
@@ -6200,7 +6345,7 @@
       "coser": "山本栞",
       "character": "レモン",
       "state": "confirmed",
-      "notes": "官方已公布角色；个人出演日期和时段待公布。",
+      "notes": "Smilegate 与 PPE 官宣；个人出演日期和时段待公布。",
       "source": "https://miresi.onstove.com/ja/comiket109",
       "profile": "https://x.com/yamamoto_shio",
       "reference": "https://prtimes.jp/main/html/rd/p/000000248.000137745.html",
@@ -6220,7 +6365,7 @@
       "coser": "吉田早希",
       "character": "エンブラ",
       "state": "confirmed",
-      "notes": "官方已公布角色；个人出演日期和时段待公布。",
+      "notes": "Smilegate 与 PPE 官宣；个人出演日期和时段待公布。",
       "source": "https://miresi.onstove.com/ja/comiket109",
       "profile": "https://x.com/yoshida_saki",
       "reference": "https://prtimes.jp/main/html/rd/p/000000248.000137745.html",
@@ -6260,17 +6405,19 @@
       "coser": "安藤笑",
       "character": "エンデ",
       "state": "confirmed",
-      "notes": "官方已公布角色；个人出演日期和时段待公布。",
+      "notes": "Smilegate 与 PPE 官方阵容确认饰演エンデ；安藤笑本人另确认 12/30 出演，个人钟点未公布。",
       "source": "https://miresi.onstove.com/ja/comiket109",
       "profile": "",
-      "reference": "https://prtimes.jp/main/html/rd/p/000000248.000137745.html",
+      "reference": "https://x.com/emichii087/status/2134849152500863106",
       "photo": "https://abion-pro.jp/wp-content/uploads/2026/02/ando_emi.jpeg",
       "characterImage": "",
       "photoLabel": "安藤笑 · 所属机构公开肖像",
       "characterImageLabel": "",
-      "dates": [],
+      "dates": [
+        "30"
+      ],
       "slots": [],
-      "updatedAt": "2026-12-18T10:59:25.412Z"
+      "updatedAt": "2026-12-21T08:42:37.364Z"
     },
     {
       "id": "miresi-c109-4",
@@ -6280,7 +6427,7 @@
       "coser": "うたたね翠",
       "character": "イツカ",
       "state": "confirmed",
-      "notes": "官方已公布角色；个人出演日期和时段待公布。",
+      "notes": "Smilegate 与 PPE 官宣；个人出演日期和时段待公布。",
       "source": "https://miresi.onstove.com/ja/comiket109",
       "profile": "",
       "reference": "https://prtimes.jp/main/html/rd/p/000000248.000137745.html",
@@ -6320,7 +6467,7 @@
       "coser": "篠原みなみ",
       "character": "ティエリア",
       "state": "confirmed",
-      "notes": "官方已公布角色；个人出演日期和时段待公布。",
+      "notes": "Smilegate 与 PPE 官宣；个人出演日期和时段待公布。",
       "source": "https://miresi.onstove.com/ja/comiket109",
       "profile": "https://x.com/snhr_minami",
       "reference": "https://prtimes.jp/main/html/rd/p/000000248.000137745.html",
@@ -6340,7 +6487,7 @@
       "coser": "JILL",
       "character": "レモン",
       "state": "confirmed",
-      "notes": "官方已公布角色；个人出演日期和时段待公布。",
+      "notes": "Smilegate 与 PPE 官宣；个人出演日期和时段待公布。",
       "source": "https://miresi.onstove.com/ja/comiket109",
       "profile": "",
       "reference": "https://prtimes.jp/main/html/rd/p/000000248.000137745.html",
@@ -6360,7 +6507,7 @@
       "coser": "高見奈央",
       "character": "ティエリア",
       "state": "confirmed",
-      "notes": "官方已公布角色；个人出演日期和时段待公布。",
+      "notes": "Smilegate 与 PPE 官宣；个人出演日期和时段待公布。",
       "source": "https://miresi.onstove.com/ja/comiket109",
       "profile": "https://x.com/nao_takami1128",
       "reference": "https://prtimes.jp/main/html/rd/p/000000248.000137745.html",
@@ -6380,7 +6527,7 @@
       "coser": "チロルちゃん",
       "character": "ティエリア",
       "state": "confirmed",
-      "notes": "官方已公布角色；个人出演日期和时段待公布。",
+      "notes": "Smilegate 与 PPE 官宣；个人出演日期和时段待公布。",
       "source": "https://miresi.onstove.com/ja/comiket109",
       "profile": "",
       "reference": "https://prtimes.jp/main/html/rd/p/000000248.000137745.html",
@@ -6415,6 +6562,138 @@
       ],
       "slots": [],
       "updatedAt": "2026-12-11T10:04:08.022Z"
+    },
+    {
+      "id": "nikke-ichinose-minacs-day2-morning",
+      "hall": "south4",
+      "booth": "2641",
+      "brand": "胜利女神：NIKKE",
+      "coser": "一ノ瀬みな",
+      "character": "",
+      "state": "confirmed",
+      "notes": "12/30 上午场（午前の部）。本人公开确认登坛；具体钟点未公布。",
+      "source": "https://x.com/Ichinose_minacs/status/2133171681967641049",
+      "profile": "https://x.com/ichinose_minacs",
+      "reference": "",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-17T12:04:28.658Z"
+    },
+    {
+      "id": "nikke-kaineee170-day3-first",
+      "hall": "south4",
+      "booth": "2641",
+      "brand": "胜利女神：NIKKE",
+      "coser": "カイネ（海音）",
+      "character": "",
+      "state": "confirmed",
+      "notes": "12/31 前半场（前半の部）。本人公开确认抽选登台；具体钟点未公布。",
+      "source": "https://x.com/kaineee170/status/2133150921538592825",
+      "profile": "https://x.com/kaineee170",
+      "reference": "",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-17T07:08:08.469Z"
+    },
+    {
+      "id": "nikke-kirarinrin1011-day3",
+      "hall": "south4",
+      "booth": "2641",
+      "brand": "胜利女神：NIKKE",
+      "coser": "星乃きらり",
+      "character": "ブレッディ",
+      "state": "confirmed",
+      "notes": "12/31 前半场（前半の部）。本人公开确认 NIKKE 登台；具体钟点未公布。",
+      "source": "https://x.com/kirarinrin1011/status/2133555845657190791",
+      "profile": "https://x.com/kirarinrin1011",
+      "reference": "",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-18T02:58:27.666Z"
+    },
+    {
+      "id": "nikke-lilia-merrilys-day2",
+      "hall": "south4",
+      "booth": "2641",
+      "brand": "胜利女神：NIKKE",
+      "coser": "りりあ",
+      "character": "",
+      "state": "confirmed",
+      "notes": "12/30 16:00 以后；这是本人公开的时间范围，具体开场和结束时间未公布。",
+      "source": "https://x.com/lilia_merrilys/status/2133151408719589524",
+      "profile": "https://x.com/lilia_merrilys",
+      "reference": "",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-18T02:58:27.666Z"
+    },
+    {
+      "id": "nikke-nanamochichi-day2",
+      "hall": "south4",
+      "booth": "2641",
+      "brand": "胜利女神：NIKKE",
+      "coser": "餅月なな",
+      "character": "",
+      "state": "confirmed",
+      "notes": "12/30 上午场（午前の部）。本人公开确认在 NIKKE 展台登台；具体钟点未公布。",
+      "source": "https://x.com/Nanamochichi/status/2133523480574644269",
+      "profile": "https://x.com/Nanamochichi",
+      "reference": "",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-18T02:58:27.666Z"
+    },
+    {
+      "id": "nikke-sakuraholic1119-day2",
+      "hall": "south4",
+      "booth": "2641",
+      "brand": "胜利女神：NIKKE",
+      "coser": "白雪 桜",
+      "character": "",
+      "state": "confirmed",
+      "notes": "12/30 上午场（午前の部）。本人公开确认 NIKKE 登台；具体钟点未公布。",
+      "source": "https://x.com/sakuraholic1119/status/2133136668807053602",
+      "profile": "https://x.com/sakuraholic1119",
+      "reference": "",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-18T02:58:27.666Z"
     },
     {
       "id": "nikke-stage",
@@ -7804,7 +8083,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-18T01:00:28.578Z"
+      "updatedAt": "2026-12-18T01:01:11.611Z"
     },
     {
       "id": "perks-locol-photo",
@@ -7828,7 +8107,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-18T01:00:28.578Z"
+      "updatedAt": "2026-12-18T01:01:11.611Z"
     },
     {
       "id": "perks-locol-sticker",
@@ -8400,6 +8679,30 @@
       "updatedAt": "2026-12-10T03:42:41.854Z"
     },
     {
+      "id": "perks-starrail-c109-merch",
+      "hall": "south4",
+      "booth": "2511",
+      "brand": "HoYoverse · 星穹铁道／绝区零 物贩",
+      "coser": "《崩坏：星穹铁道》官方品书与满额赠品",
+      "character": "商品",
+      "state": "confirmed",
+      "notes": "南4 #2511 是物贩，不是 #2621 展示。星铁官方品书含 16 项含税商品：收藏卡 ¥385、立牌 ¥2,860、鼠标垫 ¥3,000、砂金／パール礼盒 ¥4,650 等。单笔星铁周边满 ¥5,000 送随机票型透明卡，满 ¥10,000 加随机文件夹，满 ¥15,000 加随机亚克力钥匙扣；每档限一件、共最多三件，送完即止。C109 立牌和礼盒每款限 2 件，其他限 5 件。",
+      "source": "https://x.com/houkaistarrail/status/2134848833896996948",
+      "profile": "",
+      "reference": "https://pbs.twimg.com/media/HZ-qHQqWkAAeLL7.jpg?name=orig",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-21T08:45:28.824Z"
+    },
+    {
       "id": "perks-starrail-exhibition",
       "hall": "south4",
       "booth": "2621",
@@ -8470,6 +8773,54 @@
       ],
       "slots": [],
       "updatedAt": "2026-12-15T11:06:40.879Z"
+    },
+    {
+      "id": "perks-trickcal-c109-merch",
+      "hall": "south4",
+      "booth": "2522",
+      "brand": "トリッカル・もちもちほっぺ大作戦",
+      "coser": "トリッカル C109 官方品书",
+      "character": "物贩",
+      "state": "confirmed",
+      "notes": "会场含税：捏脸亚克力钥匙扣和黄瓜钥匙扣（4款随机）各 ¥605；兔兔咖啡亚克力立牌 ¥1,100；亚克力摆件 ¥1,210；腕托 ¥2,530；桌垫 ¥3,135；ジョアン马克杯 ¥3,410。单笔每满 ¥2,200 送随机角色卡 1 张，满 ¥5,500 另送明信片 1 张和纸袋 1 个，送完即止。毛绒夹 ¥4,400 是网上预订商品，不是会场发售；网售详情待公布。会场购物名额事前抽签。",
+      "source": "https://x.com/trickcal_jp/status/2133094783933427871",
+      "profile": "",
+      "reference": "",
+      "photo": "https://pbs.twimg.com/media/HZoQXCaa8AAstOj.jpg?name=orig",
+      "characterImage": "",
+      "photoLabel": "トリッカル C109 官方品书",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-18T00:01:07.242Z"
+    },
+    {
+      "id": "perks-trickcal-c109-merch-draw",
+      "hall": "south4",
+      "booth": "2522",
+      "brand": "トリッカル・もちもちほっぺ大作戦",
+      "coser": "トリッカル C109 物贩名额事前抽签",
+      "character": "活动",
+      "state": "confirmed",
+      "notes": "以日本时间计：mogily 12/18 12:00 至 12/25 23:59 报名，12/27 约 13:00 出结果。可报多日与多个时段，每人每天最多中 1 个时段；不是先到先得。到场须出示 mogily 电子整理券原画面，截图无效。整理券不是 C109 入场证，也不保证库存或留货；不包含 Coser 拍摄或合照。",
+      "source": "https://x.com/trickcal_jp/status/2133398557042585622",
+      "profile": "",
+      "reference": "https://miniapp.line.me/2006571323-Ve6JEwbq?eventID=5QoLC9KuGQBjYeuIz9xV",
+      "photo": "https://pbs.twimg.com/media/HZtVqk_b0AAMbsc.jpg?name=orig",
+      "characterImage": "",
+      "photoLabel": "トリッカル C109 官方物贩抽签说明",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-18T00:01:07.242Z"
     },
     {
       "id": "perks-trickcal-crown",
@@ -8862,7 +9213,7 @@
       "coser": "会场原创周边销售",
       "character": "活动",
       "state": "confirmed",
-      "notes": "官方配置图列为两作联合物贩；#2621 是联合展台展示区，绝区零 Coser 舞台和指定无料在 #2621。物贩的星铁会场特典条件待公布。",
+      "notes": "南4 #2511 为星穹铁道与绝区零联合物贩，#2621 为展示和舞台。星穹铁道品书与满额赠品已公布，见展台本页的独立商品条目。",
       "source": "https://www.hoyolab.com/article/47622410",
       "profile": "",
       "reference": "https://www2.comiket.co.jp/info-a/C109/C109kigyou/C109_Kigyou_Booth_Pamphlet.pdf#page=13",
@@ -8876,7 +9227,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-12T02:00:32.872Z"
+      "updatedAt": "2026-12-21T08:45:28.824Z"
     },
     {
       "id": "roof-area",
@@ -9208,6 +9559,46 @@
       "dates": [],
       "slots": [],
       "updatedAt": "2026-12-13T02:00:26.813Z"
+    },
+    {
+      "id": "trickcal-rintan",
+      "hall": "south4",
+      "booth": "2522",
+      "brand": "トリッカル・もちもちほっぺ大作戦",
+      "coser": "りんたん",
+      "character": "",
+      "state": "confirmed",
+      "notes": "品牌官方公布的 C109 展台 Coser。展台活动为 12/29–31；两位的个人出演日期和具体钟点不同，均待官方另行公布。角色、合照及拍摄规则尚未确认。",
+      "source": "https://x.com/trickcal_jp/status/2134574543272636875",
+      "profile": "https://x.com/ly______cos",
+      "reference": "",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [],
+      "slots": [],
+      "updatedAt": "2026-12-21T10:59:42.734Z"
+    },
+    {
+      "id": "trickcal-toromi",
+      "hall": "south4",
+      "booth": "2522",
+      "brand": "トリッカル・もちもちほっぺ大作戦",
+      "coser": "とろみ",
+      "character": "",
+      "state": "confirmed",
+      "notes": "品牌官方公布的 C109 展台 Coser。展台活动为 12/29–31；两位的个人出演日期和具体钟点不同，均待官方另行公布。角色、合照及拍摄规则尚未确认。",
+      "source": "https://x.com/trickcal_jp/status/2134574543272636875",
+      "profile": "https://x.com/Toromi_cos",
+      "reference": "",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [],
+      "slots": [],
+      "updatedAt": "2026-12-21T10:59:42.734Z"
     },
     {
       "id": "trompe-ashiya",
@@ -9773,305 +10164,6 @@
       ],
       "slots": [],
       "updatedAt": "2026-12-14T09:43:52.912Z"
-    },
-    {
-      "id": "072-project-cheri",
-      "hall": "west3",
-      "booth": "1911",
-      "brand": "072 Project",
-      "coser": "チェリ",
-      "character": "",
-      "state": "confirmed",
-      "notes": "本人公布 12/30、12/31 在企业展台出演；具体时段未公布。",
-      "source": "https://x.com/cheri_424/status/2131755149022662699",
-      "profile": "https://x.com/cheri_424",
-      "reference": "https://072project.com/r18/jp/news/NS26128075",
-      "photo": "",
-      "characterImage": "",
-      "photoLabel": "",
-      "characterImageLabel": "",
-      "dates": [
-        "30",
-        "31"
-      ],
-      "slots": [],
-      "updatedAt": "2026-12-16T12:12:49.019Z"
-    },
-    {
-      "id": "circle-yukitei-d2-am",
-      "hall": "circle",
-      "booth": "西1 ぬ21a",
-      "brand": "爆弾少女",
-      "coser": "Yuki亭",
-      "character": "",
-      "state": "confirmed",
-      "notes": "本人公开在摊时段：12/30 上午\n本人在寄售摊位，非摊主；具体钟点未公布。",
-      "source": "https://x.com/yukiyukiroom/status/2128437120058695791",
-      "profile": "https://x.com/teyi0214",
-      "reference": "https://comicmarket-labo.com/c109/circle/24012999/",
-      "photo": "",
-      "characterImage": "",
-      "photoLabel": "",
-      "characterImageLabel": "",
-      "dates": [
-        "30"
-      ],
-      "slots": [],
-      "updatedAt": "2026-12-17T01:27:18.415Z"
-    },
-    {
-      "id": "nikke-kaineee170-day3-first",
-      "hall": "south4",
-      "booth": "2641",
-      "brand": "胜利女神：NIKKE",
-      "coser": "カイネ（海音）",
-      "character": "",
-      "state": "confirmed",
-      "notes": "12/31 前半场（前半の部）。本人公开确认抽选登台；具体钟点未公布。",
-      "source": "https://x.com/kaineee170/status/2133150921538592825",
-      "profile": "https://x.com/kaineee170",
-      "reference": "",
-      "photo": "",
-      "characterImage": "",
-      "photoLabel": "",
-      "characterImageLabel": "",
-      "dates": [
-        "31"
-      ],
-      "slots": [],
-      "updatedAt": "2026-12-17T07:08:08.469Z"
-    },
-    {
-      "id": "bd2-park-stamps",
-      "hall": "park",
-      "booth": "",
-      "brand": "棕色尘埃 2 × トロンプルイユ",
-      "coser": "拍照点与集章",
-      "character": "",
-      "state": "confirmed",
-      "notes": "集章点为防灾公园拍照点、《棕色尘埃 2》南4馆2541、トロンプルイユ112。集至少2枚后到2541出示，限量，每人一次。",
-      "source": "https://x.com/BROWNDUST2_JP/status/2133084052479738303",
-      "profile": "",
-      "reference": "https://akihabara-bc.jp/c109-corporate-booth-list/",
-      "photo": "",
-      "characterImage": "",
-      "photoLabel": "",
-      "characterImageLabel": "",
-      "dates": [
-        "29",
-        "30"
-      ],
-      "slots": [
-        "29 10:30-16:00",
-        "30 10:30-16:00"
-      ],
-      "updatedAt": "2026-12-17T08:23:54.591Z"
-    },
-    {
-      "id": "nikke-ichinose-minacs-day2-morning",
-      "hall": "south4",
-      "booth": "2641",
-      "brand": "胜利女神：NIKKE",
-      "coser": "一ノ瀬みな",
-      "character": "",
-      "state": "confirmed",
-      "notes": "12/30 上午场（午前の部）。本人公开确认登坛；具体钟点未公布。",
-      "source": "https://x.com/Ichinose_minacs/status/2133171681967641049",
-      "profile": "https://x.com/ichinose_minacs",
-      "reference": "",
-      "photo": "",
-      "characterImage": "",
-      "photoLabel": "",
-      "characterImageLabel": "",
-      "dates": [
-        "30"
-      ],
-      "slots": [],
-      "updatedAt": "2026-12-17T12:04:28.658Z"
-    },
-    {
-      "id": "perks-trickcal-c109-merch",
-      "hall": "south4",
-      "booth": "2522",
-      "brand": "トリッカル・もちもちほっぺ大作戦",
-      "coser": "トリッカル C109 官方品书",
-      "character": "物贩",
-      "state": "confirmed",
-      "notes": "会场含税：捏脸亚克力钥匙扣和黄瓜钥匙扣（4款随机）各 ¥605；兔兔咖啡亚克力立牌 ¥1,100；亚克力摆件 ¥1,210；腕托 ¥2,530；桌垫 ¥3,135；ジョアン马克杯 ¥3,410。单笔每满 ¥2,200 送随机角色卡 1 张，满 ¥5,500 另送明信片 1 张和纸袋 1 个，送完即止。毛绒夹 ¥4,400 是网上预订商品，不是会场发售；网售详情待公布。会场购物名额事前抽签。",
-      "source": "https://x.com/trickcal_jp/status/2133094783933427871",
-      "profile": "",
-      "reference": "",
-      "photo": "https://pbs.twimg.com/media/HZoQXCaa8AAstOj.jpg?name=orig",
-      "characterImage": "",
-      "photoLabel": "トリッカル C109 官方品书",
-      "characterImageLabel": "",
-      "dates": [
-        "29",
-        "30",
-        "31"
-      ],
-      "slots": [],
-      "updatedAt": "2026-12-18T00:01:07.242Z"
-    },
-    {
-      "id": "perks-trickcal-c109-merch-draw",
-      "hall": "south4",
-      "booth": "2522",
-      "brand": "トリッカル・もちもちほっぺ大作戦",
-      "coser": "トリッカル C109 物贩名额事前抽签",
-      "character": "活动",
-      "state": "confirmed",
-      "notes": "以日本时间计：mogily 12/18 12:00 至 12/25 23:59 报名，12/27 约 13:00 出结果。可报多日与多个时段，每人每天最多中 1 个时段；不是先到先得。到场须出示 mogily 电子整理券原画面，截图无效。整理券不是 C109 入场证，也不保证库存或留货；不包含 Coser 拍摄或合照。",
-      "source": "https://x.com/trickcal_jp/status/2133398557042585622",
-      "profile": "",
-      "reference": "https://miniapp.line.me/2006571323-Ve6JEwbq?eventID=5QoLC9KuGQBjYeuIz9xV",
-      "photo": "https://pbs.twimg.com/media/HZtVqk_b0AAMbsc.jpg?name=orig",
-      "characterImage": "",
-      "photoLabel": "トリッカル C109 官方物贩抽签说明",
-      "characterImageLabel": "",
-      "dates": [
-        "29",
-        "30",
-        "31"
-      ],
-      "slots": [],
-      "updatedAt": "2026-12-18T00:01:07.242Z"
-    },
-    {
-      "id": "entergram-aria-blue-ichihashi",
-      "hall": "south4",
-      "booth": "2422",
-      "brand": "エンターグラム",
-      "coser": "市橋🥢🤍",
-      "character": "涼枝 来夏（ARIA BLUE）",
-      "state": "confirmed",
-      "notes": "本人公开确认 12/29–31 在《ARIA BLUE》展台出演，并注明可拍照。具体出场钟点未公布，未确认双人合照或拍立得。",
-      "source": "https://x.com/184ram/status/2133517404370297052",
-      "profile": "https://x.com/184ram",
-      "reference": "https://www.entergram.co.jp/event/c109/",
-      "photo": "",
-      "characterImage": "",
-      "photoLabel": "",
-      "characterImageLabel": "",
-      "dates": [
-        "29",
-        "30",
-        "31"
-      ],
-      "slots": [],
-      "updatedAt": "2026-12-18T00:13:38.182Z"
-    },
-    {
-      "id": "entergram-aria-blue-mochirisu",
-      "hall": "south4",
-      "booth": "2422",
-      "brand": "エンターグラム",
-      "coser": "もちりす",
-      "character": "瑞ヶ原織音（ARIA BLUE）",
-      "state": "confirmed",
-      "notes": "本人公开确认 12/29–31 在《ARIA BLUE》展台出演，并注明可拍照。具体出场钟点未公布，未确认双人合照或拍立得。",
-      "source": "https://x.com/mericos__play/status/2133513536710336535",
-      "profile": "https://x.com/mericos__play",
-      "reference": "https://www.entergram.co.jp/event/c109/",
-      "photo": "",
-      "characterImage": "",
-      "photoLabel": "",
-      "characterImageLabel": "",
-      "dates": [
-        "29",
-        "30",
-        "31"
-      ],
-      "slots": [],
-      "updatedAt": "2026-12-18T00:13:38.182Z"
-    },
-    {
-      "id": "nikke-kirarinrin1011-day3",
-      "hall": "south4",
-      "booth": "2641",
-      "brand": "胜利女神：NIKKE",
-      "coser": "星乃きらり",
-      "character": "ブレッディ",
-      "state": "confirmed",
-      "notes": "12/31 前半场（前半の部）。本人公开确认 NIKKE 登台；具体钟点未公布。",
-      "source": "https://x.com/kirarinrin1011/status/2133555845657190791",
-      "profile": "https://x.com/kirarinrin1011",
-      "reference": "",
-      "photo": "",
-      "characterImage": "",
-      "photoLabel": "",
-      "characterImageLabel": "",
-      "dates": [
-        "31"
-      ],
-      "slots": [],
-      "updatedAt": "2026-12-18T02:58:27.666Z"
-    },
-    {
-      "id": "nikke-lilia-merrilys-day2",
-      "hall": "south4",
-      "booth": "2641",
-      "brand": "胜利女神：NIKKE",
-      "coser": "りりあ",
-      "character": "",
-      "state": "confirmed",
-      "notes": "12/30 16:00 以后；这是本人公开的时间范围，具体开场和结束时间未公布。",
-      "source": "https://x.com/lilia_merrilys/status/2133151408719589524",
-      "profile": "https://x.com/lilia_merrilys",
-      "reference": "",
-      "photo": "",
-      "characterImage": "",
-      "photoLabel": "",
-      "characterImageLabel": "",
-      "dates": [
-        "30"
-      ],
-      "slots": [],
-      "updatedAt": "2026-12-18T02:58:27.666Z"
-    },
-    {
-      "id": "nikke-nanamochichi-day2",
-      "hall": "south4",
-      "booth": "2641",
-      "brand": "胜利女神：NIKKE",
-      "coser": "餅月なな",
-      "character": "",
-      "state": "confirmed",
-      "notes": "12/30 上午场（午前の部）。本人公开确认在 NIKKE 展台登台；具体钟点未公布。",
-      "source": "https://x.com/Nanamochichi/status/2133523480574644269",
-      "profile": "https://x.com/Nanamochichi",
-      "reference": "",
-      "photo": "",
-      "characterImage": "",
-      "photoLabel": "",
-      "characterImageLabel": "",
-      "dates": [
-        "30"
-      ],
-      "slots": [],
-      "updatedAt": "2026-12-18T02:58:27.666Z"
-    },
-    {
-      "id": "nikke-sakuraholic1119-day2",
-      "hall": "south4",
-      "booth": "2641",
-      "brand": "胜利女神：NIKKE",
-      "coser": "白雪 桜",
-      "character": "",
-      "state": "confirmed",
-      "notes": "12/30 上午场（午前の部）。本人公开确认 NIKKE 登台；具体钟点未公布。",
-      "source": "https://x.com/sakuraholic1119/status/2133136668807053602",
-      "profile": "https://x.com/sakuraholic1119",
-      "reference": "",
-      "photo": "",
-      "characterImage": "",
-      "photoLabel": "",
-      "characterImageLabel": "",
-      "dates": [
-        "30"
-      ],
-      "slots": [],
-      "updatedAt": "2026-12-18T02:58:27.666Z"
     }
   ],
   "mapUrl": "https://www2.comiket.co.jp/info-a/C109/C109kigyou/C109_Kigyou_Booth_Pamphlet.pdf"
