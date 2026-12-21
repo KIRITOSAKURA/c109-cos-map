@@ -6251,7 +6251,11 @@
       "circleBoothIds": [
         "circle:24010128",
         "circle:24010000"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-07ac95e92f0bd6a4.webp",
+      "photoSource": "https://x.com/kuroki_karen",
+      "photoLabel": "X 头像",
+      "followersX": 24803
     },
     {
       "name": "神楽ユリア",
@@ -6261,7 +6265,11 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24029521"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-6420dc852b87043b.webp",
+      "photoSource": "https://x.com/kagurayuriacos",
+      "photoLabel": "X 头像",
+      "followersX": 58927
     },
     {
       "name": "Ain Nguyen",
@@ -6285,7 +6293,11 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24012339"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-e32c77b7b5018103.webp",
+      "photoSource": "https://x.com/Gabrfemto",
+      "photoLabel": "X 头像",
+      "followersX": 35542
     },
     {
       "name": "たまひ代",
@@ -6354,7 +6366,11 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24024126"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-b319584d6b252364.webp",
+      "photoSource": "https://x.com/tns828",
+      "photoLabel": "X 头像",
+      "followersX": 65744
     },
     {
       "name": "ふくざわこゆきち",
@@ -6375,7 +6391,10 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24015032"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-ed8cdbebc6f77b97.webp",
+      "photoSource": "https://x.com/yuri02_cos",
+      "photoLabel": "X 头像"
     },
     {
       "name": "りんたん",
@@ -6385,7 +6404,11 @@
       "appearanceEventIds": [
         "trickcal-rintan"
       ],
-      "circleBoothIds": []
+      "circleBoothIds": [],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-7b18b80dbc7391dc.webp",
+      "photoSource": "https://x.com/ly______cos",
+      "photoLabel": "X 头像",
+      "followersX": 28301
     },
     {
       "name": "とろみ",
@@ -6395,7 +6418,11 @@
       "appearanceEventIds": [
         "trickcal-toromi"
       ],
-      "circleBoothIds": []
+      "circleBoothIds": [],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-e42498ef4bc238f9.webp",
+      "photoSource": "https://x.com/Toromi_cos",
+      "photoLabel": "X 头像",
+      "followersX": 74073
     }
   ]
 }
