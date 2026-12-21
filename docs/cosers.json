@@ -284,7 +284,9 @@
         "https://x.com/A_d185a"
       ],
       "appearanceEventIds": [
-        "laststage-acho"
+        "laststage-acho",
+        "hsr-self-acho29",
+        "hsr-self-acho30"
       ],
       "photo": "https://pbs.twimg.com/profile_images/1942086151046828032/bBlL2Grq_400x400.jpg",
       "photoLabel": "あーちょ · X 头像",
@@ -1194,7 +1196,8 @@
         "https://x.com/angelia_lapin"
       ],
       "appearanceEventIds": [
-        "circle-sakurai"
+        "circle-sakurai",
+        "hsr-self-sakurai"
       ],
       "photo": "https://pbs.twimg.com/profile_images/2064904310279036928/q5nu_TR0_400x400.jpg",
       "photoLabel": "尊みを感じて桜井 · X 头像",
@@ -1262,7 +1265,8 @@
         "https://x.com/chanbaekkailu1"
       ],
       "appearanceEventIds": [
-        "circle-yami-no-ou"
+        "circle-yami-no-ou",
+        "hsr-self-yami"
       ],
       "photo": "https://pbs.twimg.com/profile_images/1809266437678415872/RfoVlwQ4_mini.jpg",
       "photoLabel": "yami · X 头像",
@@ -1274,7 +1278,8 @@
         "https://x.com/yukimuraYY2"
       ],
       "appearanceEventIds": [
-        "circle-yukimura-shop"
+        "circle-yukimura-shop",
+        "hsr-self-yuno"
       ],
       "photo": "https://pbs.twimg.com/media/Gqfk57FWMAAFNxf.jpg?name=orig",
       "photoLabel": "雪村ユノ · 本人 X 公开 COS 照"
@@ -1503,7 +1508,9 @@
         "https://x.com/Nekota_Ashu"
       ],
       "appearanceEventIds": [
-        "circle-nekota-ashu"
+        "circle-nekota-ashu",
+        "hsr-self-ashu29",
+        "hsr-self-ashu31"
       ],
       "photo": "https://pbs.twimg.com/media/G7UeRp7aYAA6qOB.jpg?name=orig",
       "photoLabel": "猫田あしゅ · 本人 X 公开 COS 照"
@@ -1593,7 +1600,9 @@
         "https://x.com/Chocolat_cos0",
         "https://x.com/chocolatdayo00"
       ],
-      "appearanceEventIds": [],
+      "appearanceEventIds": [
+        "hsr-self-chocolat"
+      ],
       "photo": "https://peta.co.jp/wp-content/uploads/2023/09/%E3%81%97%E3%82%87%E3%81%93%E3%82%89%E3%83%AC%E3%82%BF%E3%83%83%E3%83%81%E6%B8%88%E3%81%BF%EF%BC%93-scaled-e1695818190121.jpeg",
       "photoLabel": "しょこらさぶ · ぺた株式会社公开肖像",
       "photoSource": "https://peta.co.jp/talent/chocolat/",
@@ -5756,7 +5765,9 @@
       "xAccounts": [
         "https://x.com/moco__orange"
       ],
-      "appearanceEventIds": [],
+      "appearanceEventIds": [
+        "kamihime-cos-moco"
+      ],
       "circleBoothIds": [
         "circle:24007803"
       ],
@@ -6484,6 +6495,186 @@
       ],
       "appearanceEventIds": [
         "muvluv-ziro"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "甘噛もち",
+      "xAccounts": [
+        "https://x.com/mcmc210107"
+      ],
+      "appearanceEventIds": [
+        "072-project-mochi"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "しおん共和国",
+      "xAccounts": [
+        "https://x.com/mami11191"
+      ],
+      "appearanceEventIds": [
+        "072-project-shion"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "すずは",
+      "xAccounts": [],
+      "appearanceEventIds": [
+        "072-project-suzuha"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "岡崎",
+      "xAccounts": [
+        "https://x.com/okazk21"
+      ],
+      "appearanceEventIds": [
+        "favorite-self-okazaki"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "ゆら",
+      "xAccounts": [
+        "https://x.com/e1ght_srnm"
+      ],
+      "appearanceEventIds": [
+        "favorite-self-yura29",
+        "favorite-self-yura31"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "結々花",
+      "xAccounts": [
+        "https://x.com/yuyucos_"
+      ],
+      "appearanceEventIds": [
+        "favorite-self-yuyuka"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "えりねこ",
+      "xAccounts": [
+        "https://x.com/EriMort_310"
+      ],
+      "appearanceEventIds": [
+        "hojumaru-erineko"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "0ＭＥＭＥ",
+      "xAccounts": [
+        "https://x.com/hisameyasan"
+      ],
+      "appearanceEventIds": [
+        "hsr-self-meme"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "柊ももせ",
+      "xAccounts": [
+        "https://x.com/momo0se_"
+      ],
+      "appearanceEventIds": [
+        "hsr-self-momose"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "桃戸もも",
+      "xAccounts": [
+        "https://x.com/tmmt_san"
+      ],
+      "appearanceEventIds": [
+        "hsr-self-momoto"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "すずら",
+      "xAccounts": [
+        "https://x.com/suzuran_ro"
+      ],
+      "appearanceEventIds": [
+        "hsr-self-suzura"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "ズミ / ZUMI",
+      "xAccounts": [
+        "https://x.com/ZIII_FROM_ZUMI"
+      ],
+      "appearanceEventIds": [
+        "hsr-self-zumi29",
+        "hsr-self-zumi30"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "ひだか",
+      "xAccounts": [
+        "https://x.com/dakapyondayo"
+      ],
+      "appearanceEventIds": [
+        "kamihime-cos-hidaka"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "奈琴",
+      "xAccounts": [
+        "https://x.com/nakoto24"
+      ],
+      "appearanceEventIds": [
+        "kamihime-cos-nakoto"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "藤原澪",
+      "xAccounts": [
+        "https://x.com/himewak0"
+      ],
+      "appearanceEventIds": [
+        "lastorigin-fujiwara"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "リズ",
+      "xAccounts": [
+        "https://x.com/Liju__picos"
+      ],
+      "appearanceEventIds": [
+        "trickcal-self-liju"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "らみゃ",
+      "xAccounts": [
+        "https://x.com/ay1129__"
+      ],
+      "appearanceEventIds": [
+        "trickcal-self-ramya"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "特盛うまる",
+      "xAccounts": [
+        "https://x.com/tokumori_umr"
+      ],
+      "appearanceEventIds": [
+        "trickcal-self-umaru"
       ],
       "circleBoothIds": []
     }
