@@ -6355,6 +6355,27 @@
       "circleBoothIds": [
         "circle:24024126"
       ]
+    },
+    {
+      "name": "ふくざわこゆきち",
+      "xAccounts": [
+        "https://x.com/wanwanchzzz"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24028646"
+      ]
+    },
+    {
+      "name": "ゆりゆり",
+      "xAccounts": [
+        "https://x.com/01215_yuri",
+        "https://x.com/yuri02_cos"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24015032"
+      ]
     }
   ]
 }

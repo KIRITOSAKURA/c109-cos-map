@@ -7246,6 +7246,27 @@
       "circleBoothIds": [
         "circle:24024126"
       ]
+    },
+    {
+      "name": "ふくざわこゆきち",
+      "xAccounts": [
+        "https://x.com/wanwanchzzz"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24028646"
+      ]
+    },
+    {
+      "name": "ゆりゆり",
+      "xAccounts": [
+        "https://x.com/01215_yuri",
+        "https://x.com/yuri02_cos"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24015032"
+      ]
     }
   ],
   "eventsUpdated": "2026-12-21T08:45:28.824Z",
@@ -22770,8 +22791,8 @@
       "circleName": "こゆきちばんくっ！",
       "xHandle": "wanwanchzzz",
       "xUrl": "https://x.com/wanwanchzzz",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24028646/",
       "hall": "w1",
       "booth": "西1 へ02b"
