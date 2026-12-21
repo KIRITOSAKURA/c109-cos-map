@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T10:59:42.734Z",
+  "updated": "2026-12-21T23:06:05.633Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -8659,11 +8659,11 @@
       "hall": "west4",
       "booth": "1441",
       "brand": "Star Savior",
-      "coser": "预告来场无料",
+      "coser": "免费发放微笑购物袋",
       "character": "无料",
       "state": "confirmed",
-      "notes": "已预告免费发放，款式与领取方法待公布；另有会场限定商品。",
-      "source": "https://x.com/StarSavior_JP/status/2129863486532395110",
+      "notes": "官方确认免费发放スマイルショッパー等到场赠品；发放钟点、数量及其他款式未公布。",
+      "source": "https://x.com/StarSavior_JP/status/2133864851877326948",
       "profile": "",
       "reference": "",
       "photo": "",
@@ -8676,7 +8676,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-10T03:42:41.854Z"
+      "updatedAt": "2026-12-21T23:06:05.633Z"
     },
     {
       "id": "perks-starrail-c109-merch",
@@ -10164,6 +10164,102 @@
       ],
       "slots": [],
       "updatedAt": "2026-12-14T09:43:52.912Z"
+    },
+    {
+      "id": "muvluv-rukia",
+      "hall": "west4",
+      "booth": "1431",
+      "brand": "マブラヴシリーズ",
+      "coser": "るきあ",
+      "character": "鑑純夏",
+      "state": "confirmed",
+      "notes": "企业官网确认角色，本人确认 12/29–31 三天；具体钟点未公布。",
+      "source": "https://muvluv.com/c109/",
+      "profile": "https://x.com/FutabaRukia_Eis",
+      "reference": "https://x.com/FutabaRukia_Eis/status/2133856265726276084",
+      "photo": "https://muvluv.com/c109/images/cos-01-b.jpg",
+      "characterImage": "",
+      "photoLabel": "展商官方 C109 单人宣传照",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-21T23:06:05.633Z"
+    },
+    {
+      "id": "muvluv-reiichi",
+      "hall": "west4",
+      "booth": "1431",
+      "brand": "マブラヴシリーズ",
+      "coser": "あきれいいち",
+      "character": "篁唯依",
+      "state": "confirmed",
+      "notes": "企业官网确认角色，本人确认 12/29–31 三天；具体钟点未公布。",
+      "source": "https://muvluv.com/c109/",
+      "profile": "https://x.com/re_chi0119",
+      "reference": "https://x.com/re_chi0119/status/2133856264971256048",
+      "photo": "https://muvluv.com/c109/images/cos-02.jpg",
+      "characterImage": "",
+      "photoLabel": "展商官方 C109 单人宣传照",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-21T23:06:05.633Z"
+    },
+    {
+      "id": "muvluv-ziro",
+      "hall": "west4",
+      "booth": "1431",
+      "brand": "マブラヴシリーズ",
+      "coser": "ZIRO",
+      "character": "桃園める",
+      "state": "confirmed",
+      "notes": "企业官网确认角色，本人确认 12/29–31 三天；具体钟点未公布。",
+      "source": "https://muvluv.com/c109/",
+      "profile": "https://x.com/ZIR0_cos",
+      "reference": "https://x.com/ZIR0_cos/status/2133853639345365266",
+      "photo": "https://muvluv.com/c109/images/cos-03.jpg",
+      "characterImage": "",
+      "photoLabel": "展商官方 C109 单人宣传照",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-21T23:06:05.633Z"
+    },
+    {
+      "id": "perks-star-savior-c109-merch",
+      "hall": "west4",
+      "booth": "1441",
+      "brand": "Star Savior",
+      "coser": "スターセイヴァー C109 官方品书",
+      "character": "商品/品书",
+      "state": "confirmed",
+      "notes": "展商公开了亚克力钥匙扣、ASMR 套装等会场周边；具体款式与价格见官方品书图。",
+      "source": "https://x.com/StarSavior_JP/status/2134921818943459624",
+      "profile": "",
+      "reference": "",
+      "photo": "https://pbs.twimg.com/media/HZy_1AJbIAEE6ms.jpg?name=orig",
+      "characterImage": "",
+      "photoLabel": "展商官方 C109 品书",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-21T23:06:05.633Z"
     }
   ],
   "mapUrl": "https://www2.comiket.co.jp/info-a/C109/C109kigyou/C109_Kigyou_Booth_Pamphlet.pdf"

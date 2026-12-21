@@ -6456,6 +6456,36 @@
       "photoSource": "https://x.com/Toromi_cos",
       "photoLabel": "X 头像",
       "followersX": 74073
+    },
+    {
+      "name": "るきあ",
+      "xAccounts": [
+        "https://x.com/FutabaRukia_Eis"
+      ],
+      "appearanceEventIds": [
+        "muvluv-rukia"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "あきれいいち",
+      "xAccounts": [
+        "https://x.com/re_chi0119"
+      ],
+      "appearanceEventIds": [
+        "muvluv-reiichi"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "ZIRO",
+      "xAccounts": [
+        "https://x.com/ZIR0_cos"
+      ],
+      "appearanceEventIds": [
+        "muvluv-ziro"
+      ],
+      "circleBoothIds": []
     }
   ]
 }
