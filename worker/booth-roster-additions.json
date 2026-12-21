@@ -239,6 +239,18 @@
     [
       "真宵けう",
       "https://x.com/wan_wan__k"
+    ],
+    [
+      "こばた",
+      "https://x.com/kobata_22"
+    ],
+    [
+      "若菜めあり",
+      "https://x.com/wakanameari"
+    ],
+    [
+      "佐藤てんしちゃん",
+      "https://x.com/tns828"
     ]
   ],
   "maps": {
@@ -760,6 +772,12 @@
         "は35ab",
         "西1 は35ab",
         "蜜乙女帝国"
+      ],
+      [
+        "29",
+        "V48ab",
+        "東7 V48ab",
+        "蜜乙女帝国"
       ]
     ],
     "kagurayuriacos": [
@@ -798,6 +816,30 @@
         "は48a",
         "西1 は48a",
         "真宵の真宵処"
+      ]
+    ],
+    "kobata_22": [
+      [
+        "30",
+        "は48b",
+        "西1 は48b",
+        "こばたにえん"
+      ]
+    ],
+    "wakanameari": [
+      [
+        "30",
+        "は49b",
+        "西1 は49b",
+        "めぁりくらぶ"
+      ]
+    ],
+    "tns828": [
+      [
+        "30",
+        "は50b",
+        "西1 は50b",
+        "秘密結社テチミナティ"
       ]
     ]
   },
@@ -29602,6 +29644,30 @@
       "name": "真宵けう",
       "coser": true,
       "contributorChecked": true
+    },
+    "24016927": {
+      "x": "kobata_22",
+      "name": "こばた",
+      "coser": true,
+      "contributorChecked": true
+    },
+    "24024492": {
+      "x": "wakanameari",
+      "name": "若菜めあり",
+      "coser": true,
+      "contributorChecked": true
+    },
+    "24024126": {
+      "x": "tns828",
+      "name": "佐藤てんしちゃん",
+      "coser": true,
+      "contributorChecked": true
+    },
+    "24010000": {
+      "x": "kuroki_karen",
+      "name": "黒跪カレン",
+      "coser": true,
+      "contributorChecked": true
     }
   },
   "sources": [
@@ -30021,6 +30087,34 @@
       "id": "circle:24018700",
       "source": "https://comicmarket-labo.com/c109/circle/24018700/",
       "identitySource": "https://cosplaymode.net/feature/47225/"
+    },
+    {
+      "name": "こばた",
+      "handle": "kobata_22",
+      "id": "circle:24016927",
+      "source": "https://comicmarket-labo.com/c109/circle/24016927/",
+      "identitySource": "https://claps.pro/Kobata_22&r=2"
+    },
+    {
+      "name": "若菜めあり",
+      "handle": "wakanameari",
+      "id": "circle:24024492",
+      "source": "https://comicmarket-labo.com/c109/circle/24024492/",
+      "identitySource": "https://twitcasting.tv/wakanameari"
+    },
+    {
+      "name": "佐藤てんしちゃん",
+      "handle": "tns828",
+      "id": "circle:24024126",
+      "source": "https://comicmarket-labo.com/c109/circle/24024126/",
+      "identitySource": "https://fantia.jp/fanclubs/24339"
+    },
+    {
+      "name": "黒跪カレン",
+      "handle": "kuroki_karen",
+      "id": "circle:24010000",
+      "source": "https://comicmarket-labo.com/c109/circle/24010000/",
+      "identitySource": "https://www.sotwe.com/kuroki_karen"
     }
   ]
 }

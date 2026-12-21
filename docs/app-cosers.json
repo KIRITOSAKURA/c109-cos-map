@@ -7140,7 +7140,8 @@
       ],
       "appearanceEventIds": [],
       "circleBoothIds": [
-        "circle:24010128"
+        "circle:24010128",
+        "circle:24010000"
       ]
     },
     {
@@ -7215,6 +7216,36 @@
       "photoSource": "https://x.com/wan_wan__k",
       "photoLabel": "X 头像",
       "followersX": 210387
+    },
+    {
+      "name": "こばた",
+      "xAccounts": [
+        "https://x.com/kobata_22"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24016927"
+      ]
+    },
+    {
+      "name": "若菜めあり",
+      "xAccounts": [
+        "https://x.com/wakanameari"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24024492"
+      ]
+    },
+    {
+      "name": "佐藤てんしちゃん",
+      "xAccounts": [
+        "https://x.com/tns828"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24024126"
+      ]
     }
   ],
   "eventsUpdated": "2026-12-18T10:59:25.412Z",
@@ -20297,8 +20328,8 @@
       "circleName": "こばたにえん",
       "xHandle": "kobata_22",
       "xUrl": "https://x.com/kobata_22",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24016927/",
       "hall": "w1",
       "booth": "西1 は48b"
@@ -20323,8 +20354,8 @@
       "circleName": "めぁりくらぶ",
       "xHandle": "wakanameari",
       "xUrl": "https://x.com/wakanameari",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24024492/",
       "hall": "w1",
       "booth": "西1 は49b"
@@ -20349,8 +20380,8 @@
       "circleName": "秘密結社テチミナティ",
       "xHandle": "tns828",
       "xUrl": "https://x.com/tns828",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24024126/",
       "hall": "w1",
       "booth": "西1 は50b"
@@ -37315,6 +37346,19 @@
       "source": "https://comicmarket-labo.com/c109/circle/24031940/",
       "hall": "e3",
       "booth": "東3 ヒ59a"
+    },
+    {
+      "id": "circle:24010000",
+      "date": "2026-12-29",
+      "boothCode": "V48ab",
+      "circleName": "蜜乙女帝国",
+      "xHandle": "kuroki_karen",
+      "xUrl": "https://x.com/kuroki_karen",
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
+      "source": "https://comicmarket-labo.com/c109/circle/24010000/",
+      "hall": "e7",
+      "booth": "東7 V48ab"
     }
   ],
   "enterpriseGoods": [
