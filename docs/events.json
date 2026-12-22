@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T22:58:22.108Z",
+  "updated": "2026-12-22T23:11:02.229Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -6769,6 +6769,28 @@
       "updatedAt": "2026-12-21T23:34:41.474Z"
     },
     {
+      "id": "hsr-self-aya-ache",
+      "hall": "south4",
+      "booth": "2621",
+      "brand": "崩坏：星穹铁道",
+      "coser": "あやあーちぇ",
+      "character": "爻光",
+      "state": "confirmed",
+      "notes": "【个人参加】据 Basecamp 引述12/22本人公开公告。品牌尚未公布具名阵容及个人钟点，不计官方 COS。",
+      "source": "https://x.com/aya_cos_ache/status/2135318369247334663",
+      "profile": "https://x.com/aya_cos_ache",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-22T23:11:02.229Z"
+    },
+    {
       "id": "hsr-self-chocolat",
       "hall": "south4",
       "booth": "2621",
@@ -10854,6 +10876,71 @@
       "updatedAt": "2026-12-10T03:42:41.854Z"
     },
     {
+      "id": "perks-zzz-cos-individual",
+      "hall": "south4",
+      "booth": "2621",
+      "brand": "绝区零",
+      "coser": "官方 COS 个人出演（展台时段）",
+      "character": "活动",
+      "state": "confirmed",
+      "notes": "【摄影整理券：待公布】展台总体个人出演时段，不能视作任何一位 Coser 全程在场。不是人物记录，不计官方阵容。",
+      "source": "https://x.com/ZZZ_JP/status/2134846318329597973",
+      "profile": "",
+      "reference": "https://akihabara-bc.jp/c109-corporate-booth-list/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [
+        "29 10:30-11:45",
+        "29 13:00-15:00",
+        "29 15:30-16:15",
+        "30 10:30-11:30",
+        "30 13:00-15:00",
+        "30 15:30-16:15",
+        "31 10:30-12:00",
+        "31 13:00-14:00",
+        "31 15:00-15:30"
+      ],
+      "updatedAt": "2026-12-22T23:11:02.229Z"
+    },
+    {
+      "id": "perks-zzz-cos-show",
+      "hall": "south4",
+      "booth": "2621",
+      "brand": "绝区零",
+      "coser": "官方 COSPLAY SHOW（集体表演）",
+      "character": "活动",
+      "state": "confirmed",
+      "notes": "【摄影整理券：待公布】集体表演时段，不等于指定 Coser 的单独摄影时间，不计人物人数。",
+      "source": "https://x.com/ZZZ_JP/status/2134846318329597973",
+      "profile": "",
+      "reference": "https://akihabara-bc.jp/c109-corporate-booth-list/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [
+        "29 12:00-12:30",
+        "29 15:00-15:30",
+        "30 12:00-12:30",
+        "30 15:00-15:30",
+        "31 12:00-12:30",
+        "31 14:00-14:30"
+      ],
+      "updatedAt": "2026-12-22T23:11:02.229Z"
+    },
+    {
       "id": "perks-zzz-sales",
       "hall": "south4",
       "booth": "2511",
@@ -11223,12 +11310,12 @@
       "booth": "1161",
       "brand": "战姬绝唱 Symphogear",
       "coser": "ゆきね",
-      "character": "",
+      "character": "雪音クリス",
       "state": "confirmed",
-      "notes": "三天有展台出演。ゆきね本人公开表示欢迎双人合照，到现场先询问；展方并未公布合照专场。官网允许不影响通行、不打扰他人的拍摄，禁止用三脚架等固定拍摄，也不得用梯凳。",
+      "notes": "三天有展台出演。ゆきね本人公开表示欢迎双人合照，到现场先询问；展方并未公布合照专场。官网允许不影响通行、不打扰他人的拍摄，禁止用三脚架等固定拍摄，也不得用梯凳。 本人公告确认角色为らぁめんシンフォギ家版雪音クリス。",
       "source": "https://x.com/SYMPHOGEAR/status/2130950666814194017",
       "profile": "https://x.com/yukinedaihuku",
-      "reference": "https://symphogear-next.com/event/c109",
+      "reference": "https://x.com/yukinedaihuku/status/2130951232324038853",
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/yukinedaihuku-290f700ff67a.webp",
       "characterImage": "",
       "photoLabel": "ゆきね · 本人 X 头像",
@@ -11249,7 +11336,7 @@
         "31 12:45-14:00",
         "31 14:45-16:00"
       ],
-      "updatedAt": "2026-12-15T03:32:26.395Z"
+      "updatedAt": "2026-12-22T23:11:02.229Z"
     },
     {
       "id": "terbis-aoyanagi",

@@ -7972,9 +7972,18 @@
       "appearanceEventIds": [
         "trickcal-self-lana"
       ]
+    },
+    {
+      "name": "あやあーちぇ",
+      "xAccounts": [
+        "https://x.com/aya_cos_ache"
+      ],
+      "appearanceEventIds": [
+        "hsr-self-aya-ache"
+      ]
     }
   ],
-  "eventsUpdated": "2026-12-22T22:58:22.108Z",
+  "eventsUpdated": "2026-12-22T23:11:02.229Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -10645,7 +10654,7 @@
     {
       "id": "symphogear-yukine",
       "coser": "ゆきね",
-      "character": "",
+      "character": "雪音クリス",
       "brand": "战姬绝唱 Symphogear",
       "hall": "west4",
       "booth": "1161",
@@ -10667,7 +10676,14 @@
       ],
       "state": "confirmed",
       "source": "https://x.com/SYMPHOGEAR/status/2130950666814194017",
-      "reference": "https://symphogear-next.com/event/c109"
+      "reference": "https://x.com/yukinedaihuku/status/2130951232324038853",
+      "notes": "三天有展台出演。ゆきね本人公开表示欢迎双人合照，到现场先询问；展方并未公布合照专场。官网允许不影响通行、不打扰他人的拍摄，禁止用三脚架等固定拍摄，也不得用梯凳。 本人公告确认角色为らぁめんシンフォギ家版雪音クリス。",
+      "profile": "https://x.com/yukinedaihuku",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/yukinedaihuku-290f700ff67a.webp",
+      "characterImage": "",
+      "photoLabel": "ゆきね · 本人 X 头像",
+      "characterImageLabel": "",
+      "updatedAt": "2026-12-22T23:11:02.229Z"
     },
     {
       "id": "terbis-aoyanagi",
@@ -13379,6 +13395,28 @@
       "dates": [],
       "slots": [],
       "updatedAt": "2026-12-22T22:58:22.108Z"
+    },
+    {
+      "id": "hsr-self-aya-ache",
+      "hall": "south4",
+      "booth": "2621",
+      "brand": "崩坏：星穹铁道",
+      "coser": "あやあーちぇ",
+      "character": "爻光",
+      "state": "confirmed",
+      "notes": "【个人参加】据 Basecamp 引述12/22本人公开公告。品牌尚未公布具名阵容及个人钟点，不计官方 COS。",
+      "source": "https://x.com/aya_cos_ache/status/2135318369247334663",
+      "profile": "https://x.com/aya_cos_ache",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-22T23:11:02.229Z"
     }
   ],
   "circleBooths": [

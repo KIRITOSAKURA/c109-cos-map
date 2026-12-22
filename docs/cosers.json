@@ -7059,6 +7059,15 @@
       "appearanceEventIds": [
         "trickcal-self-lana"
       ]
+    },
+    {
+      "name": "あやあーちぇ",
+      "xAccounts": [
+        "https://x.com/aya_cos_ache"
+      ],
+      "appearanceEventIds": [
+        "hsr-self-aya-ache"
+      ]
     }
   ]
 }
