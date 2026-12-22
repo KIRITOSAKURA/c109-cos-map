@@ -7431,7 +7431,11 @@
       "appearanceEventIds": [
         "072-project-mochi"
       ],
-      "circleBoothIds": []
+      "circleBoothIds": [],
+      "photo": "https://pbs.twimg.com/profile_images/2073453751525105664/QqyvXIzV_200x200.jpg",
+      "photoLabel": "甘噛もち · X 头像",
+      "photoSource": "https://x.com/mcmc210107",
+      "followersX": 24147
     },
     {
       "name": "しおん共和国",
@@ -7659,7 +7663,11 @@
       ],
       "appearanceEventIds": [
         "hsr-self-miico"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/2096797733231415296/pGbaYd_o_200x200.jpg",
+      "photoLabel": "みぃこ · X 头像",
+      "photoSource": "https://x.com/mmm_mii_",
+      "followersX": 402716
     },
     {
       "name": "つくも",
