@@ -1209,7 +1209,8 @@
       "appearanceEventIds": [
         "circle-sakurai",
         "hsr-self-sakurai",
-        "gflblue-cos-sakurai"
+        "gflblue-cos-sakurai",
+        "gflblue-cos-sakurai-31"
       ],
       "photo": "https://pbs.twimg.com/profile_images/2064904310279036928/q5nu_TR0_400x400.jpg",
       "photoLabel": "尊みを感じて桜井 · X 头像",
@@ -1395,7 +1396,8 @@
         "https://x.com/yamo8cos"
       ],
       "appearanceEventIds": [
-        "circle-yamo"
+        "circle-yamo",
+        "endfield-self-yamo"
       ],
       "photo": "https://pbs.twimg.com/media/HWcWx4WaoAAXDgv.jpg?name=orig",
       "photoLabel": "やもはちこ · 本人 X C109 新刊预告 COS 照"
@@ -2254,7 +2256,8 @@
         "https://x.com/cos_peach_"
       ],
       "appearanceEventIds": [
-        "circle-d2-cos-peach"
+        "circle-d2-cos-peach",
+        "godox-cos-peach"
       ],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-c471bb707e6118bf.webp",
       "photoLabel": "X 头像",
@@ -2892,7 +2895,9 @@
       "xAccounts": [
         "https://x.com/dekanochan"
       ],
-      "appearanceEventIds": [],
+      "appearanceEventIds": [
+        "endfield-self-nochi"
+      ],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-20fff3173f25e013.webp",
       "photoLabel": "X 头像",
       "photoSource": "https://x.com/dekanochan",
@@ -2949,7 +2954,9 @@
       "xAccounts": [
         "https://x.com/maoam_cs"
       ],
-      "appearanceEventIds": [],
+      "appearanceEventIds": [
+        "endfield-self-mao"
+      ],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-d068349b54d0eb03.webp",
       "photoLabel": "X 头像",
       "photoSource": "https://x.com/maoam_cs"
@@ -3992,7 +3999,9 @@
       "xAccounts": [
         "https://x.com/haru_no_inu"
       ],
-      "appearanceEventIds": [],
+      "appearanceEventIds": [
+        "endfield-self-haruinu"
+      ],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-0315b4c0b45448e5.webp",
       "photoSource": "https://x.com/haru_no_inu",
       "photoLabel": "X 头像（协作者存档）"
@@ -6827,14 +6836,18 @@
     },
     {
       "name": "菫",
-      "xAccounts": [],
+      "xAccounts": [
+        "https://x.com/Jim_Sumire"
+      ],
       "appearanceEventIds": [
         "nte-cos-sumire"
       ]
     },
     {
       "name": "胡月かりら",
-      "xAccounts": [],
+      "xAccounts": [
+        "https://x.com/crlaaaa11"
+      ],
       "appearanceEventIds": [
         "nte-cos-karira"
       ]
@@ -6854,21 +6867,27 @@
     },
     {
       "name": "雪紙キノ",
-      "xAccounts": [],
+      "xAccounts": [
+        "https://x.com/KinoYukigami"
+      ],
       "appearanceEventIds": [
         "nte-cos-kino"
       ]
     },
     {
       "name": "さくら すず",
-      "xAccounts": [],
+      "xAccounts": [
+        "https://x.com/sakurasuzu35p"
+      ],
       "appearanceEventIds": [
         "nte-cos-sakura"
       ]
     },
     {
       "name": "水澄すう",
-      "xAccounts": [],
+      "xAccounts": [
+        "https://x.com/su_s404"
+      ],
       "appearanceEventIds": [
         "nte-cos-suu"
       ]
@@ -6882,7 +6901,9 @@
     },
     {
       "name": "びいと。",
-      "xAccounts": [],
+      "xAccounts": [
+        "https://x.com/hata_beats999"
+      ],
       "appearanceEventIds": [
         "silverpalace-cos-beat"
       ]
@@ -6901,7 +6922,9 @@
     },
     {
       "name": "タルキ",
-      "xAccounts": [],
+      "xAccounts": [
+        "https://x.com/Tkk220"
+      ],
       "appearanceEventIds": [
         "silverpalace-cos-taruki"
       ]
@@ -6990,6 +7013,52 @@
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-84f386cde5b37088.webp",
       "photoLabel": "雅 · 本人公开头像",
       "photoSource": "https://claps.pro/miyabi_solo"
+    },
+    {
+      "name": "藤咲みくら",
+      "xAccounts": [
+        "https://x.com/mikuraaaa"
+      ],
+      "appearanceEventIds": [
+        "endfield-self-mikura"
+      ]
+    },
+    {
+      "name": "雨路",
+      "xAccounts": [
+        "https://x.com/URUR__s"
+      ],
+      "appearanceEventIds": [
+        "endfield-self-uro30",
+        "endfield-self-uro31"
+      ]
+    },
+    {
+      "name": "いくら。",
+      "xAccounts": [
+        "https://x.com/ikura_v508"
+      ],
+      "appearanceEventIds": [
+        "godox-cos-ikura"
+      ]
+    },
+    {
+      "name": "二液性",
+      "xAccounts": [
+        "https://x.com/piyopi1623"
+      ],
+      "appearanceEventIds": [
+        "godox-cos-nieki"
+      ]
+    },
+    {
+      "name": "藤堂ラナ",
+      "xAccounts": [
+        "https://x.com/_lanamaru_"
+      ],
+      "appearanceEventIds": [
+        "trickcal-self-lana"
+      ]
     }
   ]
 }
