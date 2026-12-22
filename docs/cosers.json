@@ -6947,6 +6947,27 @@
       "appearanceEventIds": [
         "gflblue-cos-yuka"
       ]
+    },
+    {
+      "name": "ゆずなし",
+      "xAccounts": [
+        "https://x.com/uri_nashi"
+      ],
+      "appearanceEventIds": []
+    },
+    {
+      "name": "EXちゃん",
+      "xAccounts": [
+        "https://x.com/exchancos"
+      ],
+      "appearanceEventIds": []
+    },
+    {
+      "name": "雅",
+      "xAccounts": [
+        "https://x.com/miyabi_solo"
+      ],
+      "appearanceEventIds": []
     }
   ]
 }

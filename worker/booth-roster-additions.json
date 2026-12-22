@@ -259,6 +259,18 @@
     [
       "ゆりゆり",
       "https://x.com/01215_yuri"
+    ],
+    [
+      "ゆずなし",
+      "https://x.com/uri_nashi"
+    ],
+    [
+      "EXちゃん",
+      "https://x.com/exchancos"
+    ],
+    [
+      "雅",
+      "https://x.com/miyabi_solo"
     ]
   ],
   "maps": {
@@ -864,6 +876,30 @@
         "へ01ab",
         "西1 へ01ab",
         "YURELIC"
+      ]
+    ],
+    "uri_nashi": [
+      [
+        "30",
+        "へ12a",
+        "西1 へ12a",
+        "ゆずやさん"
+      ]
+    ],
+    "exchancos": [
+      [
+        "30",
+        "へ14b",
+        "西1 へ14b",
+        "EXchanshop"
+      ]
+    ],
+    "miyabi_solo": [
+      [
+        "30",
+        "へ24a",
+        "西1 へ24a",
+        "Lupus solus"
       ]
     ]
   },
@@ -7683,6 +7719,12 @@
       "x": "sendenegypt",
       "fromCatalog": true
     },
+    "24008905": {
+      "x": "miyabi_solo",
+      "name": "雅",
+      "coser": true,
+      "contributorChecked": true
+    },
     "24008926": {
       "x": "nozyanahara",
       "fromCatalog": true
@@ -8304,6 +8346,12 @@
     "24009600": {
       "x": "to_taka_chiffon",
       "fromCatalog": true
+    },
+    "24009608": {
+      "x": "exchancos",
+      "name": "EXちゃん",
+      "coser": true,
+      "contributorChecked": true
     },
     "24009609": {
       "x": "wakkyu",
@@ -24911,6 +24959,12 @@
       "x": "kamishiroshiori",
       "fromCatalog": true
     },
+    "24029515": {
+      "x": "uri_nashi",
+      "name": "ゆずなし",
+      "coser": true,
+      "contributorChecked": true
+    },
     "24029519": {
       "x": "azumi_kurocky",
       "fromCatalog": true
@@ -30159,6 +30213,27 @@
       "id": "circle:24015032",
       "source": "https://comicmarket-labo.com/c109/circle/24015032/",
       "identitySource": "https://yurelic.stores.jp/items/687bb105eb496f4264de8a81"
+    },
+    {
+      "name": "ゆずなし",
+      "handle": "uri_nashi",
+      "id": "circle:24029515",
+      "source": "https://comicmarket-labo.com/c109/circle/24029515/",
+      "identitySource": "https://vitup.jp/20220825_comike100_yuzunashi/"
+    },
+    {
+      "name": "EXちゃん",
+      "handle": "exchancos",
+      "id": "circle:24009608",
+      "source": "https://comicmarket-labo.com/c109/circle/24009608/",
+      "identitySource": "https://akihabara-cosplayers.jp/?p=4091"
+    },
+    {
+      "name": "雅",
+      "handle": "miyabi_solo",
+      "id": "circle:24008905",
+      "source": "https://comicmarket-labo.com/c109/circle/24008905/",
+      "identitySource": "https://teapawt.net/miyabi_solo"
     }
   ]
 }

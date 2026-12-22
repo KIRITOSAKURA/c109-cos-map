@@ -7852,6 +7852,36 @@
         "gflblue-cos-yuka"
       ],
       "circleBoothIds": []
+    },
+    {
+      "name": "ゆずなし",
+      "xAccounts": [
+        "https://x.com/uri_nashi"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24029515"
+      ]
+    },
+    {
+      "name": "EXちゃん",
+      "xAccounts": [
+        "https://x.com/exchancos"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24009608"
+      ]
+    },
+    {
+      "name": "雅",
+      "xAccounts": [
+        "https://x.com/miyabi_solo"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24008905"
+      ]
     }
   ],
   "eventsUpdated": "2026-12-22T04:35:16.856Z",
@@ -25150,8 +25180,8 @@
       "circleName": "ゆずやさん",
       "xHandle": "uri_nashi",
       "xUrl": "https://x.com/uri_nashi",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24029515/",
       "hall": "w1",
       "booth": "西1 へ12a"
@@ -25202,8 +25232,8 @@
       "circleName": "EXchanshop",
       "xHandle": "exchancos",
       "xUrl": "https://x.com/exchancos",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24009608/",
       "hall": "w1",
       "booth": "西1 へ14b"
@@ -25410,8 +25440,8 @@
       "circleName": "Lupus solus",
       "xHandle": "miyabi_solo",
       "xUrl": "https://x.com/miyabi_solo",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24008905/",
       "hall": "w1",
       "booth": "西1 へ24a"
