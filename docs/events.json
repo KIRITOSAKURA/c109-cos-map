@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T04:35:16.856Z",
+  "updated": "2026-12-22T08:44:46.011Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -5891,10 +5891,10 @@
       "coser": "岡崎",
       "character": "",
       "state": "confirmed",
-      "notes": "【个人参加】本人或所属社团公开的企业展台出演，尚非品牌正式名单。具体出场钟点未公布。",
+      "notes": "【个人参加】本人或所属社团公开的企业展台出演，尚非品牌正式名单。具体出场钟点未公布。 位置：西3馆 #1233–1234「FAVORITE × ωstar」联合展台；未细分至单一摊号。",
       "source": "https://x.com/nukobu_t/status/2134080366747193684",
       "profile": "https://x.com/okazk21",
-      "reference": "",
+      "reference": "https://www.omega-star.jp/top.html",
       "photo": "",
       "characterImage": "",
       "photoLabel": "",
@@ -5903,7 +5903,7 @@
         "29"
       ],
       "slots": [],
-      "updatedAt": "2026-12-21T23:34:41.474Z"
+      "updatedAt": "2026-12-22T08:44:46.011Z"
     },
     {
       "id": "favorite-self-yura29",
@@ -5913,10 +5913,10 @@
       "coser": "ゆら",
       "character": "篝ノ霧枝",
       "state": "confirmed",
-      "notes": "【个人参加】本人或所属社团公开的企业展台出演，尚非品牌正式名单。具体出场钟点未公布。",
+      "notes": "【个人参加】本人或所属社团公开的企业展台出演，尚非品牌正式名单。具体出场钟点未公布。 位置：西3馆 #1233–1234「FAVORITE × ωstar」联合展台；未细分至单一摊号。",
       "source": "https://x.com/e1ght_srnm/status/2133864911814136156",
       "profile": "https://x.com/e1ght_srnm",
-      "reference": "",
+      "reference": "https://www.omega-star.jp/top.html",
       "photo": "",
       "characterImage": "",
       "photoLabel": "",
@@ -5925,7 +5925,7 @@
         "29"
       ],
       "slots": [],
-      "updatedAt": "2026-12-21T23:34:41.474Z"
+      "updatedAt": "2026-12-22T08:44:46.011Z"
     },
     {
       "id": "favorite-self-yura31",
@@ -5935,10 +5935,10 @@
       "coser": "ゆら",
       "character": "",
       "state": "confirmed",
-      "notes": "【个人参加】本人或所属社团公开的企业展台出演，尚非品牌正式名单。具体出场钟点未公布。 第三天角色未公布。",
+      "notes": "【个人参加】本人或所属社团公开的企业展台出演，尚非品牌正式名单。具体出场钟点未公布。 第三天角色未公布。 位置：西3馆 #1233–1234「FAVORITE × ωstar」联合展台；未细分至单一摊号。",
       "source": "https://x.com/e1ght_srnm/status/2133864911814136156",
       "profile": "https://x.com/e1ght_srnm",
-      "reference": "",
+      "reference": "https://www.omega-star.jp/top.html",
       "photo": "",
       "characterImage": "",
       "photoLabel": "",
@@ -5947,7 +5947,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-21T23:34:41.474Z"
+      "updatedAt": "2026-12-22T08:44:46.011Z"
     },
     {
       "id": "favorite-self-yuyuka",
@@ -5957,10 +5957,10 @@
       "coser": "結々花",
       "character": "",
       "state": "confirmed",
-      "notes": "【个人参加】本人或所属社团公开的企业展台出演，尚非品牌正式名单。具体出场钟点未公布。",
+      "notes": "【个人参加】本人或所属社团公开的企业展台出演，尚非品牌正式名单。具体出场钟点未公布。 位置：西3馆 #1233–1234「FAVORITE × ωstar」联合展台；未细分至单一摊号。",
       "source": "https://x.com/nukobu_t/status/2134080366747193684",
       "profile": "https://x.com/yuyucos_",
-      "reference": "",
+      "reference": "https://www.omega-star.jp/top.html",
       "photo": "",
       "characterImage": "",
       "photoLabel": "",
@@ -5969,7 +5969,7 @@
         "29"
       ],
       "slots": [],
-      "updatedAt": "2026-12-21T23:34:41.474Z"
+      "updatedAt": "2026-12-22T08:44:46.011Z"
     },
     {
       "id": "garden-area",
@@ -9545,6 +9545,51 @@
         "30 14:30-16:00"
       ],
       "updatedAt": "2026-12-12T10:04:17.240Z"
+    },
+    {
+      "id": "perks-nekonote-guest-chamomile",
+      "hall": "west4",
+      "booth": "1943",
+      "brand": "ねこのて推し活部",
+      "coser": "展台嘉宾：カモミール",
+      "character": "活动",
+      "state": "confirmed",
+      "notes": "12/31 约 14:00–16:00 JST 到场。联名周边先行展示并开放预订；未宣布 COS、摄影会或合照。时间为展商估计。",
+      "source": "https://x.com/nekonote_md/status/2134278359349916095",
+      "profile": "",
+      "reference": "",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-22T08:44:46.011Z"
+    },
+    {
+      "id": "perks-nekonote-guest-osakana",
+      "hall": "west4",
+      "booth": "1943",
+      "brand": "ねこのて推し活部",
+      "coser": "展台嘉宾：おさかな伯爵",
+      "character": "活动",
+      "state": "confirmed",
+      "notes": "12/30 约 15:00–17:00 JST，12/31 下午（具体钟点未公开）。联名周边先行展示并开放预订；未宣布 COS、摄影会或合照。",
+      "source": "https://x.com/nekonote_md/status/2134278359349916095",
+      "profile": "",
+      "reference": "",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-22T08:44:46.011Z"
     },
     {
       "id": "perks-nikke-c109-goods",
