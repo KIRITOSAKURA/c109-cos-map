@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T04:32:28.404Z",
+  "updated": "2026-12-22T04:35:16.856Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -103,10 +103,10 @@
       "coser": "チェリ",
       "character": "",
       "state": "confirmed",
-      "notes": "本人公布 12/30、12/31 在企业展台出演；具体时段未公布。",
-      "source": "https://x.com/cheri_424/status/2131755149022662699",
+      "notes": "企业官网12/15正式公布4人之一；本人确认12/30、31参演，具体时段未公布。Basecamp 12/22 13:05复核。",
+      "source": "https://072project.com/r18/jp/news/NS26128075",
       "profile": "https://x.com/cheri_424",
-      "reference": "https://072project.com/r18/jp/news/NS26128075",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "",
       "characterImage": "",
       "photoLabel": "",
@@ -116,7 +116,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-16T12:12:49.019Z"
+      "updatedAt": "2026-12-22T04:35:16.856Z"
     },
     {
       "id": "072-project-mochi",
@@ -126,17 +126,17 @@
       "coser": "甘噛もち",
       "character": "",
       "state": "confirmed",
-      "notes": "【个人参加】秋叶原 Basecamp 引述展商 12/15 的名单；展商原页本轮未能读回，暂不计为已核实品牌官方阵容。日期、角色及钟点未公布。",
-      "source": "https://akihabara-bc.jp/c109-corporate-booth-list/",
+      "notes": "企业官网12/15正式公布4人之一；Basecamp 12/22 13:05复核。具体日期、角色和时段未公布。",
+      "source": "https://072project.com/r18/jp/news/NS26128075",
       "profile": "https://x.com/mcmc210107",
-      "reference": "https://072project.com/r18/jp/news/NS26128075",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "",
       "characterImage": "",
       "photoLabel": "",
       "characterImageLabel": "",
       "dates": [],
       "slots": [],
-      "updatedAt": "2026-12-21T23:34:41.474Z"
+      "updatedAt": "2026-12-22T04:35:16.856Z"
     },
     {
       "id": "072-project-shion",
@@ -146,17 +146,17 @@
       "coser": "しおん共和国",
       "character": "",
       "state": "confirmed",
-      "notes": "【个人参加】秋叶原 Basecamp 引述展商 12/15 的名单；展商原页本轮未能读回，暂不计为已核实品牌官方阵容。日期、角色及钟点未公布。",
-      "source": "https://akihabara-bc.jp/c109-corporate-booth-list/",
+      "notes": "企业官网12/15正式公布4人之一；Basecamp 12/22 13:05复核。具体日期、角色和时段未公布。",
+      "source": "https://072project.com/r18/jp/news/NS26128075",
       "profile": "https://x.com/mami11191",
-      "reference": "https://072project.com/r18/jp/news/NS26128075",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "",
       "characterImage": "",
       "photoLabel": "",
       "characterImageLabel": "",
       "dates": [],
       "slots": [],
-      "updatedAt": "2026-12-21T23:34:41.474Z"
+      "updatedAt": "2026-12-22T04:35:16.856Z"
     },
     {
       "id": "072-project-suzuha",
@@ -166,17 +166,17 @@
       "coser": "すずは",
       "character": "",
       "state": "confirmed",
-      "notes": "【个人参加】秋叶原 Basecamp 引述展商 12/15 的名单；展商原页本轮未能读回，暂不计为已核实品牌官方阵容。日期、角色及钟点未公布。",
-      "source": "https://akihabara-bc.jp/c109-corporate-booth-list/",
+      "notes": "企业官网12/15正式公布4人之一；Basecamp 12/22 13:05复核。具体日期、角色和时段未公布。",
+      "source": "https://072project.com/r18/jp/news/NS26128075",
       "profile": "",
-      "reference": "https://072project.com/r18/jp/news/NS26128075",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "",
       "characterImage": "",
       "photoLabel": "",
       "characterImageLabel": "",
       "dates": [],
       "slots": [],
-      "updatedAt": "2026-12-21T23:34:41.474Z"
+      "updatedAt": "2026-12-22T04:35:16.856Z"
     },
     {
       "id": "bd2-ami",
@@ -5843,7 +5843,7 @@
       "coser": "市橋🥢🤍",
       "character": "涼枝 来夏（ARIA BLUE）",
       "state": "confirmed",
-      "notes": "本人公开确认 12/29–31 在《ARIA BLUE》展台出演，并注明可拍照。具体出场钟点未公布，未确认双人合照或拍立得。",
+      "notes": "【个人参加】本人公开确认 12/29–31 在《ARIA BLUE》展台出演，并注明可拍照。具体出场钟点未公布，未确认双人合照或拍立得。 Basecamp 汇总为本人公告，非企业正式阵容。",
       "source": "https://x.com/184ram/status/2133517404370297052",
       "profile": "https://x.com/184ram",
       "reference": "https://www.entergram.co.jp/event/c109/",
@@ -5857,7 +5857,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-18T00:13:38.182Z"
+      "updatedAt": "2026-12-22T04:35:16.856Z"
     },
     {
       "id": "entergram-aria-blue-mochirisu",
@@ -5867,7 +5867,7 @@
       "coser": "もちりす",
       "character": "瑞ヶ原織音（ARIA BLUE）",
       "state": "confirmed",
-      "notes": "本人公开确认 12/29–31 在《ARIA BLUE》展台出演，并注明可拍照。具体出场钟点未公布，未确认双人合照或拍立得。",
+      "notes": "【个人参加】本人公开确认 12/29–31 在《ARIA BLUE》展台出演，并注明可拍照。具体出场钟点未公布，未确认双人合照或拍立得。 Basecamp 汇总为本人公告，非企业正式阵容。",
       "source": "https://x.com/mericos__play/status/2133513536710336535",
       "profile": "https://x.com/mericos__play",
       "reference": "https://www.entergram.co.jp/event/c109/",
@@ -5881,7 +5881,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-18T00:13:38.182Z"
+      "updatedAt": "2026-12-22T04:35:16.856Z"
     },
     {
       "id": "favorite-self-okazaki",
@@ -6993,10 +6993,10 @@
       "hall": "west4",
       "booth": "1332",
       "brand": "LAST STAGE",
-      "coser": "LAST STAGE 展台节目",
+      "coser": "官方 COS 出演（展台节目时段）",
       "character": "活动",
       "state": "confirmed",
-      "notes": "官方展台整体节目时间，不是任何一位 Coser 的个人出场时段。",
+      "notes": "官方展台整体节目时间，不是任何一位 Coser 的个人出场时段。 这是节目记录，不计入官方 Coser 人数。",
       "source": "https://x.com/TDG_LastStageJP/status/2134846318577332342",
       "profile": "",
       "reference": "",
@@ -7029,7 +7029,7 @@
         "31 14:30-15:00",
         "31 15:30-15:40"
       ],
-      "updatedAt": "2026-12-21T08:45:28.824Z"
+      "updatedAt": "2026-12-22T04:35:16.856Z"
     },
     {
       "id": "laststage-kiju",
