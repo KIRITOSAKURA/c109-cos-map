@@ -6973,14 +6973,20 @@
       "xAccounts": [
         "https://x.com/exchancos"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-1633dbd53df547ff.webp",
+      "photoLabel": "EXちゃん · 本人公开头像",
+      "photoSource": "https://cos.guide/i/EXchancos"
     },
     {
       "name": "雅",
       "xAccounts": [
         "https://x.com/miyabi_solo"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-84f386cde5b37088.webp",
+      "photoLabel": "雅 · 本人公开头像",
+      "photoSource": "https://claps.pro/miyabi_solo"
     }
   ]
 }
