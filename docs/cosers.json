@@ -4177,7 +4177,9 @@
       "xAccounts": [
         "https://x.com/kirarachandesu_"
       ],
-      "appearanceEventIds": [],
+      "appearanceEventIds": [
+        "silverpalace-cos-kisei"
+      ],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-b6cae21d0277f00b.webp",
       "photoSource": "https://x.com/kirarachandesu_",
       "photoLabel": "X 头像（协作者存档）"
@@ -4758,7 +4760,9 @@
       "xAccounts": [
         "https://x.com/r_ap8_"
       ],
-      "appearanceEventIds": [],
+      "appearanceEventIds": [
+        "pearl-in-blue-cos-marina"
+      ],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-edb9af5212778d2e.webp",
       "photoSource": "https://x.com/r_ap8_",
       "photoLabel": "X 头像（协作者存档）"
@@ -6882,7 +6886,9 @@
     },
     {
       "name": "凸守スズ",
-      "xAccounts": [],
+      "xAccounts": [
+        "https://x.com/Dekomorio0"
+      ],
       "appearanceEventIds": [
         "silverpalace-cos-suzu"
       ]
@@ -6892,13 +6898,6 @@
       "xAccounts": [],
       "appearanceEventIds": [
         "silverpalace-cos-taruki"
-      ]
-    },
-    {
-      "name": "緑川希星",
-      "xAccounts": [],
-      "appearanceEventIds": [
-        "silverpalace-cos-kisei"
       ]
     },
     {
@@ -6916,7 +6915,9 @@
     },
     {
       "name": "亀太郎",
-      "xAccounts": [],
+      "xAccounts": [
+        "https://x.com/kametarou__sann"
+      ],
       "appearanceEventIds": [
         "silverpalace-cos-kametaro"
       ]

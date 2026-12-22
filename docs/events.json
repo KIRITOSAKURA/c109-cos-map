@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T08:44:46.011Z",
+  "updated": "2026-12-22T11:06:09.185Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -6280,17 +6280,19 @@
       "coser": "たぶ子.",
       "character": "トロロ",
       "state": "confirmed",
-      "notes": "12/22 官方特邀 Coser 8 人阵容，据 Basecamp 13:05。具体日期未公布。个人出场钟点未公布。",
+      "notes": "12/22 官方特邀 Coser 8 人阵容；本人明确公布 12/30 登场，据 Basecamp 17:58。钟点未公布。",
       "source": "https://x.com/GFLLC_JP/status/2135208728324444359",
       "profile": "https://x.com/TAB_c001",
-      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "reference": "https://x.com/TAB_c001/status/2135288701777519065",
       "photo": "",
       "characterImage": "",
       "photoLabel": "",
       "characterImageLabel": "",
-      "dates": [],
+      "dates": [
+        "30"
+      ],
       "slots": [],
-      "updatedAt": "2026-12-22T04:30:53.269Z"
+      "updatedAt": "2026-12-22T11:06:09.185Z"
     },
     {
       "id": "gflblue-cos-teru",
@@ -6300,17 +6302,19 @@
       "coser": "小塩てる",
       "character": "チータ",
       "state": "confirmed",
-      "notes": "12/22 官方特邀 Coser 8 人阵容，据 Basecamp 13:05。具体日期未公布。个人出场钟点未公布。",
+      "notes": "12/22 官方特邀 Coser 8 人阵容；本人明确公布 12/29 登场，据 Basecamp 17:58。钟点未公布。",
       "source": "https://x.com/GFLLC_JP/status/2135208728324444359",
       "profile": "https://x.com/t_cos_214",
-      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "reference": "https://x.com/t_cos_214/status/2135289027544883429",
       "photo": "https://pbs.twimg.com/profile_images/1943040581162135552/5jRogctC_400x400.jpg",
       "characterImage": "",
       "photoLabel": "小塩てる · X 头像",
       "characterImageLabel": "",
-      "dates": [],
+      "dates": [
+        "29"
+      ],
       "slots": [],
-      "updatedAt": "2026-12-22T04:30:53.269Z"
+      "updatedAt": "2026-12-22T11:06:09.185Z"
     },
     {
       "id": "gflblue-cos-yuka",
@@ -7995,6 +7999,32 @@
         "30 10:30-16:00"
       ],
       "updatedAt": "2026-12-12T14:22:00.130Z"
+    },
+    {
+      "id": "pearl-in-blue-cos-marina",
+      "hall": "west4",
+      "booth": "1341",
+      "brand": "パールインブルー",
+      "coser": "あまつまりな",
+      "character": "ニカ",
+      "state": "confirmed",
+      "notes": "【个人参加】据 Basecamp 12/22 17:58 汇总，本人公告确认 12/29、31 14:00–14:30；品牌正式阵容尚未核实，不计入官方 COS。摄影许可和整理券未公布。",
+      "source": "https://x.com/R_Ap8_/status/2135267160289362287",
+      "profile": "https://x.com/r_ap8_",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "31"
+      ],
+      "slots": [
+        "29 14:00-14:30",
+        "31 14:00-14:30"
+      ],
+      "updatedAt": "2026-12-22T11:06:09.185Z"
     },
     {
       "id": "perks-072-raffle",
@@ -10620,12 +10650,12 @@
       "booth": "1361",
       "brand": "白銀の城",
       "coser": "亀太郎",
-      "character": "",
+      "character": "フウ",
       "state": "confirmed",
-      "notes": "12/22 企业公布的 8 位正式阵容之一，据 Basecamp 13:05；个人具体时段未公布。",
+      "notes": "12/22 企业公布的 8 位正式阵容之一；角色由本人公告确认，Basecamp 17:58 汇总；个人具体钟点未公布。",
       "source": "https://x.com/SilverPalace_JA/status/2135193606852165681",
-      "profile": "",
-      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "profile": "https://x.com/kametarou__sann",
+      "reference": "https://x.com/kametarou__sann/status/2135270296764690843",
       "photo": "",
       "characterImage": "",
       "photoLabel": "",
@@ -10634,7 +10664,7 @@
         "30"
       ],
       "slots": [],
-      "updatedAt": "2026-12-22T04:30:53.269Z"
+      "updatedAt": "2026-12-22T11:06:09.185Z"
     },
     {
       "id": "silverpalace-cos-kisei",
@@ -10642,12 +10672,12 @@
       "booth": "1361",
       "brand": "白銀の城",
       "coser": "緑川希星",
-      "character": "",
+      "character": "クラティ",
       "state": "confirmed",
-      "notes": "12/22 企业公布的 8 位正式阵容之一，据 Basecamp 13:05；个人具体时段未公布。",
+      "notes": "12/22 企业公布的 8 位正式阵容之一；角色由本人公告确认，Basecamp 17:58 汇总；个人具体钟点未公布。",
       "source": "https://x.com/SilverPalace_JA/status/2135193606852165681",
-      "profile": "",
-      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "profile": "https://x.com/kirarachandesu_",
+      "reference": "https://x.com/kirarachandesu_/status/2135226070177841387",
       "photo": "",
       "characterImage": "",
       "photoLabel": "",
@@ -10658,7 +10688,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-22T04:30:53.269Z"
+      "updatedAt": "2026-12-22T11:06:09.185Z"
     },
     {
       "id": "silverpalace-cos-miya",
@@ -10713,12 +10743,12 @@
       "booth": "1361",
       "brand": "白銀の城",
       "coser": "凸守スズ",
-      "character": "",
+      "character": "シンデレラ",
       "state": "confirmed",
-      "notes": "12/22 企业公布的 8 位正式阵容之一，据 Basecamp 13:05；个人具体时段未公布。",
+      "notes": "12/22 企业公布的 8 位正式阵容之一；角色由本人公告确认，Basecamp 17:58 汇总；个人具体钟点未公布。",
       "source": "https://x.com/SilverPalace_JA/status/2135193606852165681",
-      "profile": "",
-      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "profile": "https://x.com/Dekomorio0",
+      "reference": "https://x.com/Dekomorio0/status/2135254289287389513",
       "photo": "",
       "characterImage": "",
       "photoLabel": "",
@@ -10729,7 +10759,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-22T04:30:53.269Z"
+      "updatedAt": "2026-12-22T11:06:09.185Z"
     },
     {
       "id": "silverpalace-cos-taruki",
