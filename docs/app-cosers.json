@@ -7846,7 +7846,7 @@
       "circleBoothIds": []
     }
   ],
-  "eventsUpdated": "2026-12-22T04:30:53.269Z",
+  "eventsUpdated": "2026-12-22T04:32:28.404Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -7894,11 +7894,20 @@
     },
     {
       "id": "im-ayu",
-      "coser": "あゆの",
-      "character": "アイマリン",
-      "brand": "アイマリンプロジェクト++",
       "hall": "west4",
       "booth": "1422",
+      "brand": "アイマリンプロジェクト++",
+      "coser": "あゆの",
+      "character": "アイマリン",
+      "state": "confirmed",
+      "notes": "【摄影整理券：待公布】官方PDF欢迎相机或手机，禁止录像录音，但未说明整理券。\n相机或手机均可拍照；禁止录像和录音。请遵照现场工作人员指示，闪光灯规则未核实。照片为 SANYO 过去活动公开肖像；角色图为项目官网立绘。",
+      "source": "https://www.sanyobussan.co.jp/information/pdf/sanyo_press_release_20261207.pdf#page=3",
+      "profile": "https://x.com/ayunochan_",
+      "reference": "https://imarine-project.jp/",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/ayunochan_-7a9d5075455b.webp",
+      "characterImage": "https://imarine-project.jp/_astro/chara_view_01.frLwkzxQ.png",
+      "photoLabel": "あゆの · 本人 X 头像",
+      "characterImageLabel": "アイマリン · 官方角色立绘",
       "dates": [
         "29",
         "31"
@@ -7910,9 +7919,7 @@
         "31 12:00-12:30",
         "31 14:00-14:30"
       ],
-      "state": "confirmed",
-      "source": "https://www.sanyobussan.co.jp/information/pdf/sanyo_press_release_20261207.pdf#page=3",
-      "reference": "https://imarine-project.jp/"
+      "updatedAt": "2026-12-22T04:32:28.404Z"
     },
     {
       "id": "bd2-ami",
@@ -12821,7 +12828,7 @@
       "coser": "東雲うみ",
       "character": "クラティ",
       "state": "confirmed",
-      "notes": "官方特邀嘉宾，非8人常驻官方阵容；13:00–13:15 舞台、13:15–13:20 摄影会、13:20–13:35 亲签杯垫随机派发。 10:30 在舞台区前发优先观览整理券，送完即止。来源 Basecamp 13:05。",
+      "notes": "【摄影整理券：优先区】10:30发优先观览整理券；非优先区摄影权限未公布。\n官方特邀嘉宾，非8人常驻官方阵容；13:00–13:15 舞台、13:15–13:20 摄影会、13:20–13:35 亲签杯垫随机派发。 10:30 在舞台区前发优先观览整理券，送完即止。来源 Basecamp 13:05。",
       "source": "https://x.com/SilverPalace_JA/status/2135193606852165681",
       "profile": "https://x.com/sinonome_umi",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
@@ -12837,7 +12844,7 @@
         "29 13:15-13:20",
         "29 13:20-13:35"
       ],
-      "updatedAt": "2026-12-22T04:30:53.269Z"
+      "updatedAt": "2026-12-22T04:32:28.404Z"
     },
     {
       "id": "silverpalace-guest-enako",
@@ -12847,7 +12854,7 @@
       "coser": "えなこ",
       "character": "フェイス",
       "state": "confirmed",
-      "notes": "官方特邀嘉宾，非8人常驻官方阵容；13:00–13:15 舞台、13:15–13:20 摄影会、13:20–13:35 亲签杯垫随机派发。 10:30 在舞台区前发优先观览整理券，送完即止。来源 Basecamp 13:05。",
+      "notes": "【摄影整理券：优先区】10:30发优先观览整理券；非优先区摄影权限未公布。\n官方特邀嘉宾，非8人常驻官方阵容；13:00–13:15 舞台、13:15–13:20 摄影会、13:20–13:35 亲签杯垫随机派发。 10:30 在舞台区前发优先观览整理券，送完即止。来源 Basecamp 13:05。",
       "source": "https://x.com/SilverPalace_JA/status/2135193606852165681",
       "profile": "https://x.com/enako_cos",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
@@ -12863,7 +12870,7 @@
         "31 13:15-13:20",
         "31 13:20-13:35"
       ],
-      "updatedAt": "2026-12-22T04:30:53.269Z"
+      "updatedAt": "2026-12-22T04:32:28.404Z"
     },
     {
       "id": "silverpalace-guest-suzura",
@@ -12873,7 +12880,7 @@
       "coser": "すずら",
       "character": "",
       "state": "confirmed",
-      "notes": "官方特邀嘉宾，非8人常驻官方阵容；13:00–13:30 舞台交流，13:30–13:35 摄影会。角色未公布。 10:30 在舞台区前发优先观览整理券，送完即止。来源 Basecamp 13:05。",
+      "notes": "【摄影整理券：优先区】10:30发优先观览整理券；非优先区摄影权限未公布。\n官方特邀嘉宾，非8人常驻官方阵容；13:00–13:30 舞台交流，13:30–13:35 摄影会。角色未公布。 10:30 在舞台区前发优先观览整理券，送完即止。来源 Basecamp 13:05。",
       "source": "https://x.com/SilverPalace_JA/status/2135193606852165681",
       "profile": "https://x.com/suzuran_ro",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
@@ -12888,7 +12895,7 @@
         "30 13:00-13:30",
         "30 13:30-13:35"
       ],
-      "updatedAt": "2026-12-22T04:30:53.269Z"
+      "updatedAt": "2026-12-22T04:32:28.404Z"
     },
     {
       "id": "hsr-self-amane-hina",

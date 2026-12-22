@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T04:30:53.269Z",
+  "updated": "2026-12-22T04:32:28.404Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -74,7 +74,7 @@
       "coser": "あゆの",
       "character": "アイマリン",
       "state": "confirmed",
-      "notes": "相机或手机均可拍照；禁止录像和录音。请遵照现场工作人员指示，闪光灯规则未核实。照片为 SANYO 过去活动公开肖像；角色图为项目官网立绘。",
+      "notes": "【摄影整理券：待公布】官方PDF欢迎相机或手机，禁止录像录音，但未说明整理券。\n相机或手机均可拍照；禁止录像和录音。请遵照现场工作人员指示，闪光灯规则未核实。照片为 SANYO 过去活动公开肖像；角色图为项目官网立绘。",
       "source": "https://www.sanyobussan.co.jp/information/pdf/sanyo_press_release_20261207.pdf#page=3",
       "profile": "https://x.com/ayunochan_",
       "reference": "https://imarine-project.jp/",
@@ -93,7 +93,7 @@
         "31 12:00-12:30",
         "31 14:00-14:30"
       ],
-      "updatedAt": "2026-12-15T03:32:26.395Z"
+      "updatedAt": "2026-12-22T04:32:28.404Z"
     },
     {
       "id": "072-project-cheri",
@@ -8485,7 +8485,7 @@
       "coser": "与 Mumei 双人合照",
       "character": "合照",
       "state": "confirmed",
-      "notes": "¥2,000 套装送 1 张合照券，¥4,000 套装送 2 张；单买一盒不等同有券。具体时段和器材未核实，未标为拍立得。",
+      "notes": "【摄影整理券：必需】购买套装获得合照券；2000日元1张、4000日元2张。\n¥2,000 套装送 1 张合照券，¥4,000 套装送 2 张；单买一盒不等同有券。具体时段和器材未核实，未标为拍立得。",
       "source": "https://x.com/cielumei/status/2128291878298964450",
       "profile": "",
       "reference": "",
@@ -8498,7 +8498,7 @@
         "30"
       ],
       "slots": [],
-      "updatedAt": "2026-12-10T03:42:41.854Z"
+      "updatedAt": "2026-12-22T04:32:28.404Z"
     },
     {
       "id": "perks-cielumei-poster",
@@ -8602,7 +8602,7 @@
       "coser": "合照机会（不保证，现场确认）",
       "character": "合照",
       "state": "confirmed",
-      "notes": "展商明确写的是可能与部分嘉宾双人合照；视嘉宾与现场拥挤度，不保证。未公布整理券、相机或拍立得规则。 移动前可对照主办方配置图。",
+      "notes": "【摄影整理券：待公布】可能合照，取决于现场，没有明确券规则。\n展商明确写的是可能与部分嘉宾双人合照；视嘉宾与现场拥挤度，不保证。未公布整理券、相机或拍立得规则。 移动前可对照主办方配置图。",
       "source": "https://www.cottonakameguro.com/post/c109",
       "profile": "",
       "reference": "https://www2.comiket.co.jp/info-a/C109/C109kigyou/C109_Kigyou_Booth_Pamphlet.pdf#page=12",
@@ -8616,7 +8616,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-12T02:00:32.872Z"
+      "updatedAt": "2026-12-22T04:32:28.404Z"
     },
     {
       "id": "perks-dlsite-try",
@@ -9183,7 +9183,7 @@
       "coser": "与小包包一枚双人拍立得",
       "character": "拍立得",
       "state": "confirmed",
-      "notes": "12/31 西3 #1123，单笔消费满 ¥5,000，10:30–14:00 先到先得领券，限 50 人。14:00–14:30、14:30–15:00 各 25 人；集合时刻看券。展商摄影师拍双人拍立得，小包包一枚现场在照片上签名。每笔限 1 张，不拆单或合并多笔凑条件。",
+      "notes": "【摄影整理券：必需】消费满5000日元，10:30–14:00先到先得，50名。\n12/31 西3 #1123，单笔消费满 ¥5,000，10:30–14:00 先到先得领券，限 50 人。14:00–14:30、14:30–15:00 各 25 人；集合时刻看券。展商摄影师拍双人拍立得，小包包一枚现场在照片上签名。每笔限 1 张，不拆单或合并多笔凑条件。",
       "source": "https://www.keromakura.net/event/comiket/c109/img/pc/event/event_2_3.png",
       "profile": "",
       "reference": "https://www.keromakura.net/event/comiket/c109/",
@@ -9198,7 +9198,7 @@
         "31 14:00-14:30",
         "31 14:30-15:00"
       ],
-      "updatedAt": "2026-12-14T10:00:58.659Z"
+      "updatedAt": "2026-12-22T04:32:28.404Z"
     },
     {
       "id": "perks-lastorigin-maison",
@@ -9208,10 +9208,10 @@
       "coser": "Maison de Queen × 原声带特典会",
       "character": "活动",
       "state": "confirmed",
-      "notes": "购买含チェキ券的 OST 可参加，先到先得限 80 人。价格、开售与活动时段，以及是否为观众同框或现场拍摄，均待公布。",
-      "source": "https://x.com/MaisondeQueen/status/2131042441046450659",
+      "notes": "【摄影整理券：必需】12/30 含チェキ券 OST 7700日元，先到80名，14:30与15:30开始；非普通展台Coser摄影会。\n购买含チェキ券的 OST 可参加，先到先得限 80 人。价格、开售与活动时段，以及是否为观众同框或现场拍摄，均待公布。",
+      "source": "https://www.last-origin.com/news_view.html?no=722&pg=1",
       "profile": "",
-      "reference": "",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "",
       "characterImage": "",
       "photoLabel": "",
@@ -9219,8 +9219,11 @@
       "dates": [
         "30"
       ],
-      "slots": [],
-      "updatedAt": "2026-12-12T02:00:32.872Z"
+      "slots": [
+        "30 14:30",
+        "30 15:30"
+      ],
+      "updatedAt": "2026-12-22T04:32:28.404Z"
     },
     {
       "id": "perks-lastorigin-preview",
@@ -9322,7 +9325,7 @@
       "coser": "与 Coser 同框合照（试玩参与场）",
       "character": "合照",
       "state": "confirmed",
-      "notes": "官方时间表确认试玩参与者有与 Coser 合照的场次。11:00、14:00 仅实演，13:30 无 Coser。其余有 Coser 的观众参与场，先到 3 名，开始前 5 分钟发整理券。未公布器材规则，不标为拍立得。",
+      "notes": "【摄影整理券：必需】参与试玩的合照场，开始前5分钟发券，每场3名；实演不等同合照。\n官方时间表确认试玩参与者有与 Coser 合照的场次。11:00、14:00 仅实演，13:30 无 Coser。其余有 Coser 的观众参与场，先到 3 名，开始前 5 分钟发整理券。未公布器材规则，不标为拍立得。",
       "source": "https://x.com/future_ki_labs/status/2133521638289469446",
       "profile": "",
       "reference": "https://neilo.co.jp/event/comiket109",
@@ -9336,7 +9339,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-18T01:01:11.611Z"
+      "updatedAt": "2026-12-22T04:32:28.404Z"
     },
     {
       "id": "perks-locol-sticker",
@@ -9418,7 +9421,7 @@
       "coser": "光線級登场（可拍照）",
       "character": "活动",
       "state": "confirmed",
-      "notes": "展方明确允许拍摄与发社交平台。是作品中的光線級，不是具名 Coser；未确认观众进入画面一同合照；出场为预定时段。",
+      "notes": "【摄影整理券：待公布】光線級可拍摄，未公布是否需券。\n展方明确允许拍摄与发社交平台。是作品中的光線級，不是具名 Coser；未确认观众进入画面一同合照；出场为预定时段。",
       "source": "https://muvluv.com/c109/",
       "profile": "",
       "reference": "",
@@ -9441,7 +9444,7 @@
         "31 10:30-11:30",
         "31 12:30-13:30"
       ],
-      "updatedAt": "2026-12-12T10:04:17.240Z"
+      "updatedAt": "2026-12-22T04:32:28.404Z"
     },
     {
       "id": "perks-muvluv-novelty",
@@ -9691,7 +9694,7 @@
       "coser": "SEAガールズ日历即卖会／拍立得特典预告",
       "character": "购买特典",
       "state": "confirmed",
-      "notes": "2027 桌历每本 ¥2,000（含税），成员现场交付。官方预告多本购买可获拍立得等特典；媒体报道为与 SEAガールズ一起拍，但所需册数、是双人还是多人和名额未核实，不计入已确认双人合照。与あゆの摄影会无关。",
+      "notes": "【摄影整理券：购买条件】多本日历购买特典包括拍立得，具体领取条件待公布。\n2027 桌历每本 ¥2,000（含税），成员现场交付。官方预告多本购买可获拍立得等特典；媒体报道为与 SEAガールズ一起拍，但所需册数、是双人还是多人和名额未核实，不计入已确认双人合照。与あゆの摄影会无关。",
       "source": "https://www.sanyobussan.co.jp/information/pdf/sanyo_press_release_20261207.pdf#page=3",
       "profile": "",
       "reference": "https://yugi-nippon.com/pachinko-news/post-82582/",
@@ -9710,7 +9713,7 @@
         "30 15:40-16:00",
         "31 15:10-15:30"
       ],
-      "updatedAt": "2026-12-10T09:59:36.424Z"
+      "updatedAt": "2026-12-22T04:32:28.404Z"
     },
     {
       "id": "perks-sanyo-gacha",
@@ -9823,7 +9826,7 @@
       "coser": "特邀嘉宾摄影会（已公布）",
       "character": "活动",
       "state": "confirmed",
-      "notes": "每天10:30发优先观览整理券；29 東雲うみ、30 すずら、31 えなこ。29/31另有13:20–13:35签名杯垫派发，相关整理券10:30开始。未明确双人合照或拍立得。",
+      "notes": "【摄影整理券：优先区】每日10:30发优先观览券；普通区能否无需券拍摄未公布。\n每天10:30发优先观览整理券；29 東雲うみ、30 すずら、31 えなこ。29/31另有13:20–13:35签名杯垫派发，相关整理券10:30开始。未明确双人合照或拍立得。",
       "source": "https://x.com/SilverPalace_JA/status/2135193606852165681",
       "profile": "",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
@@ -9841,7 +9844,7 @@
         "30 13:30-13:35",
         "31 13:15-13:20"
       ],
-      "updatedAt": "2026-12-22T04:30:53.269Z"
+      "updatedAt": "2026-12-22T04:32:28.404Z"
     },
     {
       "id": "perks-silverpalace-display",
@@ -9995,7 +9998,7 @@
       "coser": "ゆきね本人欢迎双人合照",
       "character": "合照",
       "state": "confirmed",
-      "notes": "本人在 C109 出演帖回复观众，表示欢迎双人合照；到场先问本人和工作人员，视现场情况而定。不是展方承诺的专场、购入特典或拍立得。她的登台时间见 COS 栏；这些不是合照专场时段。请手持拍摄，不挡通道；不能用三脚架作固定拍摄或使用梯凳。",
+      "notes": "【摄影整理券：待公布】本人欢迎合照，现场工作人员确认，未公布券规则。\n本人在 C109 出演帖回复观众，表示欢迎双人合照；到场先问本人和工作人员，视现场情况而定。不是展方承诺的专场、购入特典或拍立得。她的登台时间见 COS 栏；这些不是合照专场时段。请手持拍摄，不挡通道；不能用三脚架作固定拍摄或使用梯凳。",
       "source": "https://x.com/yukinedaihuku/status/2131003421394337990",
       "profile": "",
       "reference": "https://x.com/yukinedaihuku/status/2130951232324038853",
@@ -10009,7 +10012,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-13T11:02:05.148Z"
+      "updatedAt": "2026-12-22T04:32:28.404Z"
     },
     {
       "id": "perks-terbis-c109-missions",
@@ -10211,7 +10214,7 @@
       "coser": "与ジョアン等 Coser 同框（已预告）",
       "character": "合照",
       "state": "confirmed",
-      "notes": "官方海报明确邀请想一起拍照的观众留意出场日程。没有公布具体时间、排队或收费规则，也未确认是单独双人还是多人；不是确认拍立得。Coser 拍摄请听现场工作人员指引。",
+      "notes": "【摄影整理券：待公布】合照预告，拍照券未公布；物贩电子整理券不等同摄影券。\n官方海报明确邀请想一起拍照的观众留意出场日程。没有公布具体时间、排队或收费规则，也未确认是单独双人还是多人；不是确认拍立得。Coser 拍摄请听现场工作人员指引。",
       "source": "https://x.com/trickcal_jp/status/2131599928896176190",
       "profile": "",
       "reference": "",
@@ -10221,7 +10224,7 @@
       "characterImageLabel": "",
       "dates": [],
       "slots": [],
-      "updatedAt": "2026-12-13T02:00:26.813Z"
+      "updatedAt": "2026-12-22T04:32:28.404Z"
     },
     {
       "id": "perks-trinity-winterfest-sign",
@@ -10255,7 +10258,7 @@
       "coser": "开放拍照区及摄影师拍摄",
       "character": "活动",
       "state": "confirmed",
-      "notes": "每日 10:30–13:00 开放拍照区，购买者优先。14:00–16:00 的井田達也拍摄为另一个活动，面向购买两盒以上的 Coser，限额、每人两张数码照片，不是与嘉宾合照。 移动前可对照主办方配置图。",
+      "notes": "【摄影整理券：购买条件】10:30–13:00自由拍照区购买者优先；14:00–16:00摄影师拍摄需购2盒、限额，发券规则未公布。\n每日 10:30–13:00 开放拍照区，购买者优先。14:00–16:00 的井田達也拍摄为另一个活动，面向购买两盒以上的 Coser，限额、每人两张数码照片，不是与嘉宾合照。 移动前可对照主办方配置图。",
       "source": "https://prtimes.jp/main/html/rd/p/000000012.000148331.html",
       "profile": "",
       "reference": "https://www2.comiket.co.jp/info-a/C109/C109kigyou/C109_Kigyou_Booth_Pamphlet.pdf#page=13",
@@ -10276,7 +10279,7 @@
         "31 10:30-13:00",
         "31 14:00-16:00"
       ],
-      "updatedAt": "2026-12-12T02:00:32.872Z"
+      "updatedAt": "2026-12-22T04:32:28.404Z"
     },
     {
       "id": "perks-trompe-sticker",
@@ -10310,7 +10313,7 @@
       "coser": "与当日 Coser 双人合照",
       "character": "合照",
       "state": "confirmed",
-      "notes": "买至少一盒美瞳（¥1,000 起）可与当天一位 Coser 合照，13:00–16:00 不安排合照。31 日企业展厅 16:00 结束，想合照请安排在 13:00 前；实际开始及个人时段以现场为准。29 日 さや／あしやみさき，30 日 よあけ／泡沫いろは，31 日 かえるちゃん／うちの。未确认拍立得。",
+      "notes": "【摄影整理券：购买条件】买1盒美瞳可合照；是否另外发券未公布。\n买至少一盒美瞳（¥1,000 起）可与当天一位 Coser 合照，13:00–16:00 不安排合照。31 日企业展厅 16:00 结束，想合照请安排在 13:00 前；实际开始及个人时段以现场为准。29 日 さや／あしやみさき，30 日 よあけ／泡沫いろは，31 日 かえるちゃん／うちの。未确认拍立得。",
       "source": "https://prtimes.jp/main/html/rd/p/000000012.000148331.html",
       "profile": "",
       "reference": "https://www2.comiket.co.jp/info-a/C109/C109kigyou/C109_Kigyou_Booth_Pamphlet.pdf#page=13",
@@ -10324,7 +10327,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-12T14:22:00.130Z"
+      "updatedAt": "2026-12-22T04:32:28.404Z"
     },
     {
       "id": "perks-yostar-bag",
@@ -10406,7 +10409,7 @@
       "coser": "《蓝色星原：旅谣》Coser 摄影会",
       "character": "活动",
       "state": "confirmed",
-      "notes": "官方摄影会名单为とみこ、くろは、兎団子、きっか；时间、领券及拍摄器材待公布。伊織もえ另为 31 日嘉宾，是否参加摄影会或与观众同框未确认。",
+      "notes": "【摄影整理券：待公布】已确认摄影会，但领券方式未公布。\n官方摄影会名单为とみこ、くろは、兎団子、きっか；时间、领券及拍摄器材待公布。伊織もえ另为 31 日嘉宾，是否参加摄影会或与观众同框未确认。",
       "source": "https://plus.yostar.co.jp/goods_c109/",
       "profile": "",
       "reference": "",
@@ -10416,7 +10419,7 @@
       "characterImageLabel": "",
       "dates": [],
       "slots": [],
-      "updatedAt": "2026-12-12T10:04:17.240Z"
+      "updatedAt": "2026-12-22T04:32:28.404Z"
     },
     {
       "id": "perks-zzz-bag",
@@ -10739,7 +10742,7 @@
       "coser": "えなこ",
       "character": "フェイス",
       "state": "confirmed",
-      "notes": "官方特邀嘉宾，非8人常驻官方阵容；13:00–13:15 舞台、13:15–13:20 摄影会、13:20–13:35 亲签杯垫随机派发。 10:30 在舞台区前发优先观览整理券，送完即止。来源 Basecamp 13:05。",
+      "notes": "【摄影整理券：优先区】10:30发优先观览整理券；非优先区摄影权限未公布。\n官方特邀嘉宾，非8人常驻官方阵容；13:00–13:15 舞台、13:15–13:20 摄影会、13:20–13:35 亲签杯垫随机派发。 10:30 在舞台区前发优先观览整理券，送完即止。来源 Basecamp 13:05。",
       "source": "https://x.com/SilverPalace_JA/status/2135193606852165681",
       "profile": "https://x.com/enako_cos",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
@@ -10755,7 +10758,7 @@
         "31 13:15-13:20",
         "31 13:20-13:35"
       ],
-      "updatedAt": "2026-12-22T04:30:53.269Z"
+      "updatedAt": "2026-12-22T04:32:28.404Z"
     },
     {
       "id": "silverpalace-guest-suzura",
@@ -10765,7 +10768,7 @@
       "coser": "すずら",
       "character": "",
       "state": "confirmed",
-      "notes": "官方特邀嘉宾，非8人常驻官方阵容；13:00–13:30 舞台交流，13:30–13:35 摄影会。角色未公布。 10:30 在舞台区前发优先观览整理券，送完即止。来源 Basecamp 13:05。",
+      "notes": "【摄影整理券：优先区】10:30发优先观览整理券；非优先区摄影权限未公布。\n官方特邀嘉宾，非8人常驻官方阵容；13:00–13:30 舞台交流，13:30–13:35 摄影会。角色未公布。 10:30 在舞台区前发优先观览整理券，送完即止。来源 Basecamp 13:05。",
       "source": "https://x.com/SilverPalace_JA/status/2135193606852165681",
       "profile": "https://x.com/suzuran_ro",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
@@ -10780,7 +10783,7 @@
         "30 13:00-13:30",
         "30 13:30-13:35"
       ],
-      "updatedAt": "2026-12-22T04:30:53.269Z"
+      "updatedAt": "2026-12-22T04:32:28.404Z"
     },
     {
       "id": "silverpalace-guest-umi",
@@ -10790,7 +10793,7 @@
       "coser": "東雲うみ",
       "character": "クラティ",
       "state": "confirmed",
-      "notes": "官方特邀嘉宾，非8人常驻官方阵容；13:00–13:15 舞台、13:15–13:20 摄影会、13:20–13:35 亲签杯垫随机派发。 10:30 在舞台区前发优先观览整理券，送完即止。来源 Basecamp 13:05。",
+      "notes": "【摄影整理券：优先区】10:30发优先观览整理券；非优先区摄影权限未公布。\n官方特邀嘉宾，非8人常驻官方阵容；13:00–13:15 舞台、13:15–13:20 摄影会、13:20–13:35 亲签杯垫随机派发。 10:30 在舞台区前发优先观览整理券，送完即止。来源 Basecamp 13:05。",
       "source": "https://x.com/SilverPalace_JA/status/2135193606852165681",
       "profile": "https://x.com/sinonome_umi",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
@@ -10806,7 +10809,7 @@
         "29 13:15-13:20",
         "29 13:20-13:35"
       ],
-      "updatedAt": "2026-12-22T04:30:53.269Z"
+      "updatedAt": "2026-12-22T04:32:28.404Z"
     },
     {
       "id": "star-savior-stage",
