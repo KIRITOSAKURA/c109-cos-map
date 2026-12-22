@@ -221,7 +221,8 @@
         "https://x.com/amane_hina22"
       ],
       "appearanceEventIds": [
-        "terbis-hina"
+        "terbis-hina",
+        "hsr-self-amane-hina"
       ],
       "photo": "https://pbs.twimg.com/profile_images/1808052183902179330/J35ivZC4_400x400.jpg",
       "photoLabel": "あまねひな · X 头像",
@@ -304,7 +305,8 @@
         "https://x.com/_lilyur1"
       ],
       "appearanceEventIds": [
-        "terbis-yuri"
+        "terbis-yuri",
+        "gflblue-cos-yuri"
       ],
       "photo": "https://pbs.twimg.com/profile_images/2122689744308154369/6YZ3uOxj_400x400.jpg",
       "photoLabel": "百莉ゆり · X 头像",
@@ -472,7 +474,8 @@
       ],
       "appearanceEventIds": [
         "circle-enako",
-        "miresi-enako"
+        "miresi-enako",
+        "silverpalace-guest-enako"
       ],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/enako_cos-3eb1b1c4a458.webp",
       "photoLabel": "えなこ · X 头像",
@@ -558,7 +561,8 @@
       ],
       "appearanceEventIds": [
         "circle-shinonome-umi",
-        "miresi-c109-2"
+        "miresi-c109-2",
+        "silverpalace-guest-umi"
       ],
       "photo": "https://pbs.twimg.com/profile_images/1839206342977814529/FSHLsjoI_400x400.jpg",
       "photoLabel": "東雲うみ · X 头像",
@@ -1345,7 +1349,8 @@
       ],
       "appearanceEventIds": [
         "circle-sakurai",
-        "hsr-self-sakurai"
+        "hsr-self-sakurai",
+        "gflblue-cos-sakurai"
       ],
       "photo": "https://pbs.twimg.com/profile_images/2064904310279036928/q5nu_TR0_400x400.jpg",
       "photoLabel": "尊みを感じて桜井 · X 头像",
@@ -1587,7 +1592,8 @@
         "https://x.com/hanasakimakura"
       ],
       "appearanceEventIds": [
-        "circle-makura"
+        "circle-makura",
+        "nte-cos-makura"
       ],
       "photo": "https://pbs.twimg.com/media/HPzP5Z4acAABZ4w.jpg?name=orig",
       "photoLabel": "花崎Makura · 本人 X 公开 COS 照",
@@ -1645,7 +1651,8 @@
         "https://x.com/mishirudo"
       ],
       "appearanceEventIds": [
-        "circle-laila"
+        "circle-laila",
+        "gflblue-cos-leila"
       ],
       "photo": "https://pbs.twimg.com/media/HWcAi9QboAE8k2F.jpg?name=orig",
       "photoLabel": "レイラ · 本人 C109 公告照片",
@@ -1685,7 +1692,8 @@
         "https://x.com/t_cos_214"
       ],
       "appearanceEventIds": [
-        "circle-oshio-teru"
+        "circle-oshio-teru",
+        "gflblue-cos-teru"
       ],
       "photo": "https://pbs.twimg.com/profile_images/1943040581162135552/5jRogctC_400x400.jpg",
       "photoLabel": "小塩てる · X 头像",
@@ -1731,7 +1739,8 @@
       "appearanceEventIds": [
         "circle-nekota-ashu",
         "hsr-self-ashu29",
-        "hsr-self-ashu31"
+        "hsr-self-ashu31",
+        "nte-cos-ashu"
       ],
       "photo": "https://pbs.twimg.com/media/G7UeRp7aYAA6qOB.jpg?name=orig",
       "photoLabel": "猫田あしゅ · 本人 X 公开 COS 照",
@@ -1858,7 +1867,9 @@
       "xAccounts": [
         "https://x.com/Lilium725"
       ],
-      "appearanceEventIds": [],
+      "appearanceEventIds": [
+        "silverpalace-cos-yuri"
+      ],
       "photo": "https://pbs.twimg.com/profile_images/1688812421887229952/O0BxXlR5_400x400.jpg",
       "photoLabel": "本人 X 头像",
       "photoSource": "https://x.com/Lilium725"
@@ -7538,7 +7549,8 @@
         "https://x.com/tmmt_san"
       ],
       "appearanceEventIds": [
-        "hsr-self-momoto"
+        "hsr-self-momoto",
+        "nte-cos-momoto"
       ],
       "circleBoothIds": [],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-0f9fdcb014691d72.webp",
@@ -7553,7 +7565,9 @@
       ],
       "appearanceEventIds": [
         "hsr-self-suzura",
-        "circle-suzura-d30"
+        "circle-suzura-d30",
+        "gflblue-cos-suzura",
+        "silverpalace-guest-suzura"
       ],
       "circleBoothIds": [],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-cf4543f3d349fe18.webp",
@@ -7684,15 +7698,155 @@
       "xAccounts": [
         "https://x.com/sixtutu622"
       ],
-      "appearanceEventIds": [],
+      "appearanceEventIds": [
+        "nte-cos-622"
+      ],
       "circleBoothIds": [],
       "photo": "https://pbs.twimg.com/profile_images/1910923071852085248/C2zHIZa3_400x400.jpg",
       "photoLabel": "六二二同学 · X 头像",
       "photoSource": "https://x.com/sixtutu622",
       "followersX": 337253
+    },
+    {
+      "name": "菫",
+      "xAccounts": [],
+      "appearanceEventIds": [
+        "nte-cos-sumire"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "胡月かりら",
+      "xAccounts": [],
+      "appearanceEventIds": [
+        "nte-cos-karira"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "千葉チュチュ",
+      "xAccounts": [
+        "https://x.com/ErokoChiba"
+      ],
+      "appearanceEventIds": [
+        "nte-cos-chiba"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "雪紙キノ",
+      "xAccounts": [],
+      "appearanceEventIds": [
+        "nte-cos-kino"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "さくら すず",
+      "xAccounts": [],
+      "appearanceEventIds": [
+        "nte-cos-sakura"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "水澄すう",
+      "xAccounts": [],
+      "appearanceEventIds": [
+        "nte-cos-suu"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "坂多多",
+      "xAccounts": [],
+      "appearanceEventIds": [
+        "silverpalace-cos-sakadata"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "びいと。",
+      "xAccounts": [],
+      "appearanceEventIds": [
+        "silverpalace-cos-beat"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "凸守スズ",
+      "xAccounts": [],
+      "appearanceEventIds": [
+        "silverpalace-cos-suzu"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "タルキ",
+      "xAccounts": [],
+      "appearanceEventIds": [
+        "silverpalace-cos-taruki"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "緑川希星",
+      "xAccounts": [],
+      "appearanceEventIds": [
+        "silverpalace-cos-kisei"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "あまねみや",
+      "xAccounts": [
+        "https://x.com/AMNmiya4646"
+      ],
+      "appearanceEventIds": [
+        "silverpalace-cos-miya"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "亀太郎",
+      "xAccounts": [],
+      "appearanceEventIds": [
+        "silverpalace-cos-kametaro"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "たぶ子.",
+      "xAccounts": [
+        "https://x.com/TAB_c001"
+      ],
+      "appearanceEventIds": [
+        "gflblue-cos-tabuko"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "kipi",
+      "xAccounts": [
+        "https://x.com/kipi_84"
+      ],
+      "appearanceEventIds": [
+        "gflblue-cos-kipi"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "優華",
+      "xAccounts": [
+        "https://x.com/yukaaaaa0"
+      ],
+      "appearanceEventIds": [
+        "gflblue-cos-yuka"
+      ],
+      "circleBoothIds": []
     }
   ],
-  "eventsUpdated": "2026-12-22T03:54:33.377Z",
+  "eventsUpdated": "2026-12-22T04:30:53.269Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -11808,11 +11962,21 @@
       "coser": "ひだか",
       "character": "ディアボロス",
       "state": "confirmed",
-      "notes": "品牌官网或官方账号公布。具体出场钟点未公布。",
+      "notes": "品牌官网或官方账号公布。具体出场钟点未公布。 Basecamp 12/22 13:05 汇总本人公告确认三天参加，个人时段未公布。",
       "source": "https://x.com/kamihimeproject/status/2133879960167129483",
       "profile": "https://x.com/dakapyondayo",
-      "dates": [],
-      "slots": []
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-22T04:30:53.269Z"
     },
     {
       "id": "kamihime-cos-moco",
@@ -11822,11 +11986,21 @@
       "coser": "柑橘もこ",
       "character": "アリサ",
       "state": "confirmed",
-      "notes": "品牌官网或官方账号公布。具体出场钟点未公布。",
+      "notes": "品牌官网或官方账号公布。具体出场钟点未公布。 Basecamp 12/22 13:05 汇总本人公告确认三天参加，个人时段未公布。",
       "source": "https://x.com/kamihimeproject/status/2133849754010345475",
       "profile": "https://x.com/Moco__Orange",
-      "dates": [],
-      "slots": []
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-22T04:30:53.269Z"
     },
     {
       "id": "kamihime-cos-nakoto",
@@ -11836,11 +12010,21 @@
       "coser": "奈琴",
       "character": "アモン",
       "state": "confirmed",
-      "notes": "品牌官网或官方账号公布。具体出场钟点未公布。",
+      "notes": "品牌官网或官方账号公布。具体出场钟点未公布。 Basecamp 12/22 13:05 汇总本人公告确认三天参加，个人时段未公布。",
       "source": "https://x.com/kamihimeproject/status/2133819561116082616",
       "profile": "https://x.com/nakoto24",
-      "dates": [],
-      "slots": []
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-22T04:30:53.269Z"
     },
     {
       "id": "lastorigin-fujiwara",
@@ -12043,6 +12227,690 @@
       ],
       "slots": [],
       "updatedAt": "2026-12-22T03:54:33.377Z"
+    },
+    {
+      "id": "nte-cos-sumire",
+      "hall": "south4",
+      "booth": "2531",
+      "brand": "NTE · Neverness to Everness",
+      "coser": "菫",
+      "character": "異能者・零（男性）",
+      "state": "confirmed",
+      "notes": "12/22 企业正式阵容，据 Basecamp 13:05 汇总。个人登台钟点未公布。",
+      "source": "https://x.com/NTE_JP/status/2135193616901640215",
+      "profile": "",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-22T04:30:53.269Z"
+    },
+    {
+      "id": "nte-cos-karira",
+      "hall": "south4",
+      "booth": "2531",
+      "brand": "NTE · Neverness to Everness",
+      "coser": "胡月かりら",
+      "character": "異能者・零（女性）",
+      "state": "confirmed",
+      "notes": "12/22 企业正式阵容，据 Basecamp 13:05 汇总。个人登台钟点未公布。",
+      "source": "https://x.com/NTE_JP/status/2135193616901640215",
+      "profile": "",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-22T04:30:53.269Z"
+    },
+    {
+      "id": "nte-cos-chiba",
+      "hall": "south4",
+      "booth": "2531",
+      "brand": "NTE · Neverness to Everness",
+      "coser": "千葉チュチュ",
+      "character": "ミント",
+      "state": "confirmed",
+      "notes": "12/22 企业正式阵容，据 Basecamp 13:05 汇总。个人登台钟点未公布。",
+      "source": "https://x.com/NTE_JP/status/2135193616901640215",
+      "profile": "https://x.com/ErokoChiba",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-22T04:30:53.269Z"
+    },
+    {
+      "id": "nte-cos-kino",
+      "hall": "south4",
+      "booth": "2531",
+      "brand": "NTE · Neverness to Everness",
+      "coser": "雪紙キノ",
+      "character": "ナナリ",
+      "state": "confirmed",
+      "notes": "12/22 企业正式阵容，据 Basecamp 13:05 汇总。个人登台钟点未公布。",
+      "source": "https://x.com/NTE_JP/status/2135193616901640215",
+      "profile": "",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-22T04:30:53.269Z"
+    },
+    {
+      "id": "nte-cos-622",
+      "hall": "south4",
+      "booth": "2531",
+      "brand": "NTE · Neverness to Everness",
+      "coser": "六二二同学",
+      "character": "エリ",
+      "state": "confirmed",
+      "notes": "12/22 企业正式阵容，据 Basecamp 13:05 汇总。个人登台钟点未公布。 本人公开角色为エリ。",
+      "source": "https://x.com/NTE_JP/status/2135193616901640215",
+      "profile": "https://x.com/sixtutu622",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "https://pbs.twimg.com/profile_images/1910923071852085248/C2zHIZa3_400x400.jpg",
+      "characterImage": "",
+      "photoLabel": "六二二同学 · X 头像",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-22T04:30:53.269Z"
+    },
+    {
+      "id": "nte-cos-sakura",
+      "hall": "south4",
+      "booth": "2531",
+      "brand": "NTE · Neverness to Everness",
+      "coser": "さくら すず",
+      "character": "レクイエム",
+      "state": "confirmed",
+      "notes": "12/22 企业正式阵容，据 Basecamp 13:05 汇总。个人登台钟点未公布。",
+      "source": "https://x.com/NTE_JP/status/2135193616901640215",
+      "profile": "",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-22T04:30:53.269Z"
+    },
+    {
+      "id": "nte-cos-suu",
+      "hall": "south4",
+      "booth": "2531",
+      "brand": "NTE · Neverness to Everness",
+      "coser": "水澄すう",
+      "character": "ニーシャ",
+      "state": "confirmed",
+      "notes": "12/22 企业正式阵容，据 Basecamp 13:05 汇总。个人登台钟点未公布。",
+      "source": "https://x.com/NTE_JP/status/2135193616901640215",
+      "profile": "",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-22T04:30:53.269Z"
+    },
+    {
+      "id": "nte-cos-momoto",
+      "hall": "south4",
+      "booth": "2531",
+      "brand": "NTE · Neverness to Everness",
+      "coser": "桃戸もも",
+      "character": "EXE",
+      "state": "confirmed",
+      "notes": "12/22 企业正式阵容，据 Basecamp 13:05 汇总。官方图 DAY2 12/29、DAY3 12/30 与会期日期不一致，实际日期待更正；不猜测。",
+      "source": "https://x.com/NTE_JP/status/2135193616901640215",
+      "profile": "https://x.com/tmmt_san",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-0f9fdcb014691d72.webp",
+      "characterImage": "",
+      "photoLabel": "桃戸もも · X 头像",
+      "characterImageLabel": "",
+      "dates": [],
+      "slots": [],
+      "updatedAt": "2026-12-22T04:30:53.269Z"
+    },
+    {
+      "id": "nte-cos-makura",
+      "hall": "south4",
+      "booth": "2531",
+      "brand": "NTE · Neverness to Everness",
+      "coser": "花崎Makura",
+      "character": "イェルム",
+      "state": "confirmed",
+      "notes": "12/22 企业正式阵容，据 Basecamp 13:05 汇总。个人登台钟点未公布。",
+      "source": "https://x.com/NTE_JP/status/2135193616901640215",
+      "profile": "https://x.com/hanasakimakura",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "https://pbs.twimg.com/media/HPzP5Z4acAABZ4w.jpg?name=orig",
+      "characterImage": "",
+      "photoLabel": "花崎Makura · 本人 X 公开 COS 照",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-22T04:30:53.269Z"
+    },
+    {
+      "id": "nte-cos-ashu",
+      "hall": "south4",
+      "booth": "2531",
+      "brand": "NTE · Neverness to Everness",
+      "coser": "猫田あしゅ",
+      "character": "イェルム",
+      "state": "confirmed",
+      "notes": "12/22 企业正式阵容，据 Basecamp 13:05 汇总。个人登台钟点未公布。",
+      "source": "https://x.com/NTE_JP/status/2135193616901640215",
+      "profile": "https://x.com/Nekota_Ashu",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "https://pbs.twimg.com/media/G7UeRp7aYAA6qOB.jpg?name=orig",
+      "characterImage": "",
+      "photoLabel": "猫田あしゅ · 本人 X 公开 COS 照",
+      "characterImageLabel": "",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-22T04:30:53.269Z"
+    },
+    {
+      "id": "silverpalace-cos-sakadata",
+      "hall": "west4",
+      "booth": "1361",
+      "brand": "白銀の城",
+      "coser": "坂多多",
+      "character": "",
+      "state": "confirmed",
+      "notes": "12/22 企业公布的 8 位正式阵容之一，据 Basecamp 13:05；个人具体时段未公布。",
+      "source": "https://x.com/SilverPalace_JA/status/2135193606852165681",
+      "profile": "",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-22T04:30:53.269Z"
+    },
+    {
+      "id": "silverpalace-cos-beat",
+      "hall": "west4",
+      "booth": "1361",
+      "brand": "白銀の城",
+      "coser": "びいと。",
+      "character": "",
+      "state": "confirmed",
+      "notes": "12/22 企业公布的 8 位正式阵容之一，据 Basecamp 13:05；个人具体时段未公布。",
+      "source": "https://x.com/SilverPalace_JA/status/2135193606852165681",
+      "profile": "",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-22T04:30:53.269Z"
+    },
+    {
+      "id": "silverpalace-cos-suzu",
+      "hall": "west4",
+      "booth": "1361",
+      "brand": "白銀の城",
+      "coser": "凸守スズ",
+      "character": "",
+      "state": "confirmed",
+      "notes": "12/22 企业公布的 8 位正式阵容之一，据 Basecamp 13:05；个人具体时段未公布。",
+      "source": "https://x.com/SilverPalace_JA/status/2135193606852165681",
+      "profile": "",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-22T04:30:53.269Z"
+    },
+    {
+      "id": "silverpalace-cos-yuri",
+      "hall": "west4",
+      "booth": "1361",
+      "brand": "白銀の城",
+      "coser": "百合欧皇子",
+      "character": "",
+      "state": "confirmed",
+      "notes": "12/22 企业公布的 8 位正式阵容之一，据 Basecamp 13:05；个人具体时段未公布。",
+      "source": "https://x.com/SilverPalace_JA/status/2135193606852165681",
+      "profile": "https://x.com/Lilium725",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "https://pbs.twimg.com/profile_images/1688812421887229952/O0BxXlR5_400x400.jpg",
+      "characterImage": "",
+      "photoLabel": "本人 X 头像",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-22T04:30:53.269Z"
+    },
+    {
+      "id": "silverpalace-cos-taruki",
+      "hall": "west4",
+      "booth": "1361",
+      "brand": "白銀の城",
+      "coser": "タルキ",
+      "character": "",
+      "state": "confirmed",
+      "notes": "12/22 企业公布的 8 位正式阵容之一，据 Basecamp 13:05；个人具体时段未公布。",
+      "source": "https://x.com/SilverPalace_JA/status/2135193606852165681",
+      "profile": "",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-22T04:30:53.269Z"
+    },
+    {
+      "id": "silverpalace-cos-kisei",
+      "hall": "west4",
+      "booth": "1361",
+      "brand": "白銀の城",
+      "coser": "緑川希星",
+      "character": "",
+      "state": "confirmed",
+      "notes": "12/22 企业公布的 8 位正式阵容之一，据 Basecamp 13:05；个人具体时段未公布。",
+      "source": "https://x.com/SilverPalace_JA/status/2135193606852165681",
+      "profile": "",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-22T04:30:53.269Z"
+    },
+    {
+      "id": "silverpalace-cos-miya",
+      "hall": "west4",
+      "booth": "1361",
+      "brand": "白銀の城",
+      "coser": "あまねみや",
+      "character": "フウ",
+      "state": "confirmed",
+      "notes": "12/22 企业公布的 8 位正式阵容之一，据 Basecamp 13:05；个人具体时段未公布。",
+      "source": "https://x.com/SilverPalace_JA/status/2135193606852165681",
+      "profile": "https://x.com/AMNmiya4646",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-22T04:30:53.269Z"
+    },
+    {
+      "id": "silverpalace-cos-kametaro",
+      "hall": "west4",
+      "booth": "1361",
+      "brand": "白銀の城",
+      "coser": "亀太郎",
+      "character": "",
+      "state": "confirmed",
+      "notes": "12/22 企业公布的 8 位正式阵容之一，据 Basecamp 13:05；个人具体时段未公布。",
+      "source": "https://x.com/SilverPalace_JA/status/2135193606852165681",
+      "profile": "",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-22T04:30:53.269Z"
+    },
+    {
+      "id": "gflblue-cos-tabuko",
+      "hall": "west3",
+      "booth": "1242",
+      "brand": "少女前线：蓝色契约",
+      "coser": "たぶ子.",
+      "character": "トロロ",
+      "state": "confirmed",
+      "notes": "12/22 官方特邀 Coser 8 人阵容，据 Basecamp 13:05。具体日期未公布。个人出场钟点未公布。",
+      "source": "https://x.com/GFLLC_JP/status/2135208728324444359",
+      "profile": "https://x.com/TAB_c001",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [],
+      "slots": [],
+      "updatedAt": "2026-12-22T04:30:53.269Z"
+    },
+    {
+      "id": "gflblue-cos-suzura",
+      "hall": "west3",
+      "booth": "1242",
+      "brand": "少女前线：蓝色契约",
+      "coser": "すずら",
+      "character": "トロロ",
+      "state": "confirmed",
+      "notes": "12/22 官方特邀 Coser 8 人阵容，据 Basecamp 13:05。具体日期未公布。个人出场钟点未公布。",
+      "source": "https://x.com/GFLLC_JP/status/2135208728324444359",
+      "profile": "https://x.com/suzuran_ro",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-cf4543f3d349fe18.webp",
+      "characterImage": "",
+      "photoLabel": "すずら · X 头像",
+      "characterImageLabel": "",
+      "dates": [],
+      "slots": [],
+      "updatedAt": "2026-12-22T04:30:53.269Z"
+    },
+    {
+      "id": "gflblue-cos-kipi",
+      "hall": "west3",
+      "booth": "1242",
+      "brand": "少女前线：蓝色契约",
+      "coser": "kipi",
+      "character": "ナガン",
+      "state": "confirmed",
+      "notes": "12/22 官方特邀 Coser 8 人阵容，据 Basecamp 13:05。本人确认 12/30、31。个人出场钟点未公布。",
+      "source": "https://x.com/GFLLC_JP/status/2135208728324444359",
+      "profile": "https://x.com/kipi_84",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-22T04:30:53.269Z"
+    },
+    {
+      "id": "gflblue-cos-leila",
+      "hall": "west3",
+      "booth": "1242",
+      "brand": "少女前线：蓝色契约",
+      "coser": "レイラ",
+      "character": "モシンナガン",
+      "state": "confirmed",
+      "notes": "12/22 官方特邀 Coser 8 人阵容，据 Basecamp 13:05。具体日期未公布。个人出场钟点未公布。",
+      "source": "https://x.com/GFLLC_JP/status/2135208728324444359",
+      "profile": "https://x.com/mishirudo",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "https://pbs.twimg.com/media/HWcAi9QboAE8k2F.jpg?name=orig",
+      "characterImage": "",
+      "photoLabel": "レイラ · 本人 C109 公告照片",
+      "characterImageLabel": "",
+      "dates": [],
+      "slots": [],
+      "updatedAt": "2026-12-22T04:30:53.269Z"
+    },
+    {
+      "id": "gflblue-cos-yuri",
+      "hall": "west3",
+      "booth": "1242",
+      "brand": "少女前线：蓝色契约",
+      "coser": "百莉ゆり",
+      "character": "ナガン",
+      "state": "confirmed",
+      "notes": "12/22 官方特邀 Coser 8 人阵容，据 Basecamp 13:05。具体日期未公布。个人出场钟点未公布。",
+      "source": "https://x.com/GFLLC_JP/status/2135208728324444359",
+      "profile": "https://x.com/_lilyur1",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "https://pbs.twimg.com/profile_images/2122689744308154369/6YZ3uOxj_400x400.jpg",
+      "characterImage": "",
+      "photoLabel": "百莉ゆり · X 头像",
+      "characterImageLabel": "",
+      "dates": [],
+      "slots": [],
+      "updatedAt": "2026-12-22T04:30:53.269Z"
+    },
+    {
+      "id": "gflblue-cos-sakurai",
+      "hall": "west3",
+      "booth": "1242",
+      "brand": "少女前线：蓝色契约",
+      "coser": "尊みを感じて桜井",
+      "character": "トロロ・モシンナガン",
+      "state": "confirmed",
+      "notes": "12/22 官方特邀 Coser 8 人阵容，据 Basecamp 13:05。具体日期未公布。个人出场钟点未公布。",
+      "source": "https://x.com/GFLLC_JP/status/2135208728324444359",
+      "profile": "https://x.com/angelia_lapin",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "https://pbs.twimg.com/profile_images/2064904310279036928/q5nu_TR0_400x400.jpg",
+      "characterImage": "",
+      "photoLabel": "尊みを感じて桜井 · X 头像",
+      "characterImageLabel": "",
+      "dates": [],
+      "slots": [],
+      "updatedAt": "2026-12-22T04:30:53.269Z"
+    },
+    {
+      "id": "gflblue-cos-teru",
+      "hall": "west3",
+      "booth": "1242",
+      "brand": "少女前线：蓝色契约",
+      "coser": "小塩てる",
+      "character": "チータ",
+      "state": "confirmed",
+      "notes": "12/22 官方特邀 Coser 8 人阵容，据 Basecamp 13:05。具体日期未公布。个人出场钟点未公布。",
+      "source": "https://x.com/GFLLC_JP/status/2135208728324444359",
+      "profile": "https://x.com/t_cos_214",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "https://pbs.twimg.com/profile_images/1943040581162135552/5jRogctC_400x400.jpg",
+      "characterImage": "",
+      "photoLabel": "小塩てる · X 头像",
+      "characterImageLabel": "",
+      "dates": [],
+      "slots": [],
+      "updatedAt": "2026-12-22T04:30:53.269Z"
+    },
+    {
+      "id": "gflblue-cos-yuka",
+      "hall": "west3",
+      "booth": "1242",
+      "brand": "少女前线：蓝色契约",
+      "coser": "優華",
+      "character": "チータ",
+      "state": "confirmed",
+      "notes": "12/22 官方特邀 Coser 8 人阵容，据 Basecamp 13:05。具体日期未公布。个人出场钟点未公布。",
+      "source": "https://x.com/GFLLC_JP/status/2135208728324444359",
+      "profile": "https://x.com/yukaaaaa0",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [],
+      "slots": [],
+      "updatedAt": "2026-12-22T04:30:53.269Z"
+    },
+    {
+      "id": "silverpalace-guest-umi",
+      "hall": "west4",
+      "booth": "1361",
+      "brand": "白銀の城",
+      "coser": "東雲うみ",
+      "character": "クラティ",
+      "state": "confirmed",
+      "notes": "官方特邀嘉宾，非8人常驻官方阵容；13:00–13:15 舞台、13:15–13:20 摄影会、13:20–13:35 亲签杯垫随机派发。 10:30 在舞台区前发优先观览整理券，送完即止。来源 Basecamp 13:05。",
+      "source": "https://x.com/SilverPalace_JA/status/2135193606852165681",
+      "profile": "https://x.com/sinonome_umi",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "https://pbs.twimg.com/profile_images/1839206342977814529/FSHLsjoI_400x400.jpg",
+      "characterImage": "",
+      "photoLabel": "東雲うみ · X 头像",
+      "characterImageLabel": "",
+      "dates": [
+        "29"
+      ],
+      "slots": [
+        "29 13:00-13:15",
+        "29 13:15-13:20",
+        "29 13:20-13:35"
+      ],
+      "updatedAt": "2026-12-22T04:30:53.269Z"
+    },
+    {
+      "id": "silverpalace-guest-enako",
+      "hall": "west4",
+      "booth": "1361",
+      "brand": "白銀の城",
+      "coser": "えなこ",
+      "character": "フェイス",
+      "state": "confirmed",
+      "notes": "官方特邀嘉宾，非8人常驻官方阵容；13:00–13:15 舞台、13:15–13:20 摄影会、13:20–13:35 亲签杯垫随机派发。 10:30 在舞台区前发优先观览整理券，送完即止。来源 Basecamp 13:05。",
+      "source": "https://x.com/SilverPalace_JA/status/2135193606852165681",
+      "profile": "https://x.com/enako_cos",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/enako_cos-3eb1b1c4a458.webp",
+      "characterImage": "",
+      "photoLabel": "えなこ · X 头像",
+      "characterImageLabel": "",
+      "dates": [
+        "31"
+      ],
+      "slots": [
+        "31 13:00-13:15",
+        "31 13:15-13:20",
+        "31 13:20-13:35"
+      ],
+      "updatedAt": "2026-12-22T04:30:53.269Z"
+    },
+    {
+      "id": "silverpalace-guest-suzura",
+      "hall": "west4",
+      "booth": "1361",
+      "brand": "白銀の城",
+      "coser": "すずら",
+      "character": "",
+      "state": "confirmed",
+      "notes": "官方特邀嘉宾，非8人常驻官方阵容；13:00–13:30 舞台交流，13:30–13:35 摄影会。角色未公布。 10:30 在舞台区前发优先观览整理券，送完即止。来源 Basecamp 13:05。",
+      "source": "https://x.com/SilverPalace_JA/status/2135193606852165681",
+      "profile": "https://x.com/suzuran_ro",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-cf4543f3d349fe18.webp",
+      "characterImage": "",
+      "photoLabel": "すずら · X 头像",
+      "characterImageLabel": "",
+      "dates": [
+        "30"
+      ],
+      "slots": [
+        "30 13:00-13:30",
+        "30 13:30-13:35"
+      ],
+      "updatedAt": "2026-12-22T04:30:53.269Z"
+    },
+    {
+      "id": "hsr-self-amane-hina",
+      "hall": "south4",
+      "booth": "2621",
+      "brand": "崩坏：星穹铁道",
+      "coser": "あまねひな",
+      "character": "開拓者",
+      "state": "confirmed",
+      "notes": "【个人参加】Basecamp 汇总本人公开声明，12/31 星铁开拓者，品牌正式阵容与个人时间未公布。",
+      "source": "https://x.com/amane_hina22/status/2134982381287481617",
+      "profile": "https://x.com/amane_hina22",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "https://pbs.twimg.com/profile_images/1808052183902179330/J35ivZC4_400x400.jpg",
+      "characterImage": "",
+      "photoLabel": "あまねひな · X 头像",
+      "characterImageLabel": "",
+      "dates": [
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-22T04:30:53.269Z"
     }
   ],
   "circleBooths": [
