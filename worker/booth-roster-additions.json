@@ -271,6 +271,10 @@
     [
       "雅",
       "https://x.com/miyabi_solo"
+    ],
+    [
+      "星野ハコ",
+      "https://x.com/nase915xx"
     ]
   ],
   "maps": {
@@ -900,6 +904,46 @@
         "へ24a",
         "西1 へ24a",
         "Lupus solus"
+      ]
+    ],
+    "nase915xx": [
+      [
+        "30",
+        "へ37a",
+        "西1 へ37a",
+        "siepu/*"
+      ]
+    ],
+    "2ponlove": [
+      [
+        "29",
+        "テ15b",
+        "東2 テ15b",
+        "posseViession"
+      ]
+    ],
+    "nyaro_cosplay": [
+      [
+        "29",
+        "ネ48a",
+        "東2 ネ48a",
+        "Nyaro25"
+      ]
+    ],
+    "sakurako_kokko": [
+      [
+        "29",
+        "I23b",
+        "東7 I23b",
+        "さくらとらぶ"
+      ]
+    ],
+    "gyavaaaaa": [
+      [
+        "29",
+        "テ10b",
+        "東2 テ10b",
+        "お酒ニコニコパーク"
       ]
     ]
   },
@@ -2155,6 +2199,13 @@
     "24001703": {
       "x": "39ra_______",
       "fromCatalog": true
+    },
+    "24001705": {
+      "x": "gyavaaaaa",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "Gyava",
+      "note": "公开本人资料与C109目录账号匹配；未公布在摊钟点"
     },
     "24001710": {
       "x": "kokosiguma",
@@ -16016,6 +16067,13 @@
       "x": "renais_f",
       "fromCatalog": true
     },
+    "24018300": {
+      "x": "2ponlove",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "かちゃす",
+      "note": "公开本人资料与C109目录账号匹配；未公布在摊钟点"
+    },
     "24018302": {
       "x": "abarabone94",
       "fromCatalog": true
@@ -24696,6 +24754,13 @@
       "x": "zpmd0",
       "fromCatalog": true
     },
+    "24029152": {
+      "x": "nyaro_cosplay",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "ねこまる(25.0)",
+      "note": "公开本人资料与C109目录账号匹配；未公布在摊钟点"
+    },
     "24029165": {
       "x": "ttk_aoyg_99k",
       "fromCatalog": true
@@ -27126,6 +27191,13 @@
       "x": "shirasaki_yuri",
       "fromCatalog": true
     },
+    "24032552": {
+      "x": "sakurako_kokko",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "桜虎 Sakurako",
+      "note": "公开本人资料与C109目录账号匹配；未公布在摊钟点"
+    },
     "24032553": {
       "x": "warabiyuzo",
       "fromCatalog": true
@@ -27421,6 +27493,13 @@
     "24032924": {
       "x": "sisyo_2318",
       "fromCatalog": true
+    },
+    "24032929": {
+      "x": "nase915xx",
+      "contributorChecked": true,
+      "coser": true,
+      "name": "星野ハコ",
+      "note": "公开本人资料与C109目录账号匹配；未公布在摊钟点"
     },
     "24032932": {
       "x": "_tkp",
@@ -30234,6 +30313,41 @@
       "id": "circle:24008905",
       "source": "https://comicmarket-labo.com/c109/circle/24008905/",
       "identitySource": "https://teapawt.net/miyabi_solo"
+    },
+    {
+      "name": "星野ハコ",
+      "handle": "nase915xx",
+      "id": "circle:24032929",
+      "source": "https://comicmarket-labo.com/c109/circle/24032929/",
+      "identitySource": "https://cosplaytimes.jp/howto/8898/"
+    },
+    {
+      "name": "かちゃす",
+      "handle": "2ponlove",
+      "id": "circle:24018300",
+      "source": "https://comicmarket-labo.com/c109/circle/24018300/",
+      "identitySource": "https://www.coty.tokyo/2ponlove"
+    },
+    {
+      "name": "ねこまる(25.0)",
+      "handle": "nyaro_cosplay",
+      "id": "circle:24029152",
+      "source": "https://comicmarket-labo.com/c109/circle/24029152/",
+      "identitySource": "https://x.com/Nyaro_Cosplay"
+    },
+    {
+      "name": "桜虎 Sakurako",
+      "handle": "sakurako_kokko",
+      "id": "circle:24032552",
+      "source": "https://comicmarket-labo.com/c109/circle/24032552/",
+      "identitySource": "https://cos.guide/guide/recently?p=2&shuffle_seed=20261128121314"
+    },
+    {
+      "name": "Gyava",
+      "handle": "gyavaaaaa",
+      "id": "circle:24001705",
+      "source": "https://comicmarket-labo.com/c109/circle/24001705/",
+      "identitySource": "https://x.com/gyavaaaaa"
     }
   ]
 }

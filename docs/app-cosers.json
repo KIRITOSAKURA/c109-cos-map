@@ -832,7 +832,8 @@
       "photoSource": "https://x.com/gyavaaaaa",
       "followersX": 136325,
       "circleBoothIds": [
-        "circle:24001658"
+        "circle:24001658",
+        "circle:24001705"
       ]
     },
     {
@@ -846,7 +847,10 @@
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/2ponlove-6e1463674fbe.webp",
       "photoLabel": "かちゃす · X 头像",
       "photoSource": "https://x.com/2ponlove",
-      "followersX": 88483
+      "followersX": 88483,
+      "circleBoothIds": [
+        "circle:24018300"
+      ]
     },
     {
       "name": "薺かれん",
@@ -2098,7 +2102,10 @@
       "appearanceEventIds": [],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/nyaro_cosplay-29e801f1c2c9.webp",
       "photoSource": "https://x.com/Nyaro_Cosplay",
-      "photoLabel": "本人 X 头像"
+      "photoLabel": "本人 X 头像",
+      "circleBoothIds": [
+        "circle:24029152"
+      ]
     },
     {
       "name": "らむね",
@@ -3018,7 +3025,10 @@
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-9fe3d49c220f7789.webp",
       "photoLabel": "X 头像",
       "photoSource": "https://x.com/sakurako_kokko",
-      "followersX": 18840
+      "followersX": 18840,
+      "circleBoothIds": [
+        "circle:24032552"
+      ]
     },
     {
       "name": "星乃 みくる",
@@ -8007,6 +8017,16 @@
       ],
       "appearanceEventIds": [
         "trickcal-self-shikimiyabi"
+      ]
+    },
+    {
+      "name": "星野ハコ",
+      "xAccounts": [
+        "https://x.com/nase915xx"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24032929"
       ]
     }
   ],
@@ -26218,8 +26238,8 @@
       "circleName": "siepu/*",
       "xHandle": "nase915xx",
       "xUrl": "https://x.com/nase915xx",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24032929/",
       "hall": "w1",
       "booth": "西1 へ37a"
@@ -40146,6 +40166,58 @@
       "source": "https://comicmarket-labo.com/c109/circle/24008455/",
       "hall": "e7",
       "booth": "东7 P08a"
+    },
+    {
+      "id": "circle:24018300",
+      "date": "2026-12-29",
+      "boothCode": "テ15b",
+      "circleName": "posseViession",
+      "xHandle": "2ponlove",
+      "xUrl": "https://x.com/2ponlove",
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
+      "source": "https://comicmarket-labo.com/c109/circle/24018300/",
+      "hall": "e2",
+      "booth": "東2 テ15b"
+    },
+    {
+      "id": "circle:24029152",
+      "date": "2026-12-29",
+      "boothCode": "ネ48a",
+      "circleName": "Nyaro25",
+      "xHandle": "nyaro_cosplay",
+      "xUrl": "https://x.com/nyaro_cosplay",
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
+      "source": "https://comicmarket-labo.com/c109/circle/24029152/",
+      "hall": "e2",
+      "booth": "東2 ネ48a"
+    },
+    {
+      "id": "circle:24032552",
+      "date": "2026-12-29",
+      "boothCode": "I23b",
+      "circleName": "さくらとらぶ",
+      "xHandle": "sakurako_kokko",
+      "xUrl": "https://x.com/sakurako_kokko",
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
+      "source": "https://comicmarket-labo.com/c109/circle/24032552/",
+      "hall": "e7",
+      "booth": "東7 I23b"
+    },
+    {
+      "id": "circle:24001705",
+      "date": "2026-12-29",
+      "boothCode": "テ10b",
+      "circleName": "お酒ニコニコパーク",
+      "xHandle": "gyavaaaaa",
+      "xUrl": "https://x.com/gyavaaaaa",
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
+      "source": "https://comicmarket-labo.com/c109/circle/24001705/",
+      "hall": "e2",
+      "booth": "東2 テ10b"
     }
   ],
   "enterpriseGoods": [

@@ -749,7 +749,10 @@
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/gyavaaaaa-47e60c2f61cc.webp",
       "photoLabel": "Gyava · X 头像",
       "photoSource": "https://x.com/gyavaaaaa",
-      "followersX": 136325
+      "followersX": 136325,
+      "circleBoothIds": [
+        "circle:24001705"
+      ]
     },
     {
       "name": "かちゃす",
@@ -762,7 +765,10 @@
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/2ponlove-6e1463674fbe.webp",
       "photoLabel": "かちゃす · X 头像",
       "photoSource": "https://x.com/2ponlove",
-      "followersX": 88483
+      "followersX": 88483,
+      "circleBoothIds": [
+        "circle:24018300"
+      ]
     },
     {
       "name": "薺かれん",
@@ -1855,7 +1861,10 @@
       "appearanceEventIds": [],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/nyaro_cosplay-29e801f1c2c9.webp",
       "photoSource": "https://x.com/Nyaro_Cosplay",
-      "photoLabel": "本人 X 头像"
+      "photoLabel": "本人 X 头像",
+      "circleBoothIds": [
+        "circle:24029152"
+      ]
     },
     {
       "name": "らむね",
@@ -2703,7 +2712,10 @@
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-9fe3d49c220f7789.webp",
       "photoLabel": "X 头像",
       "photoSource": "https://x.com/sakurako_kokko",
-      "followersX": 18840
+      "followersX": 18840,
+      "circleBoothIds": [
+        "circle:24032552"
+      ]
     },
     {
       "name": "星乃 みくる",
@@ -7094,6 +7106,16 @@
       ],
       "appearanceEventIds": [
         "trickcal-self-shikimiyabi"
+      ]
+    },
+    {
+      "name": "星野ハコ",
+      "xAccounts": [
+        "https://x.com/nase915xx"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24032929"
       ]
     }
   ]
