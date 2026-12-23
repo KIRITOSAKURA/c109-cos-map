@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T23:11:02.229Z",
+  "updated": "2026-12-23T00:01:04.968Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -9725,6 +9725,78 @@
       ],
       "slots": [],
       "updatedAt": "2026-12-10T03:42:41.854Z"
+    },
+    {
+      "id": "perks-miresi-character-photo",
+      "hall": "west4",
+      "booth": "1461",
+      "brand": "MIRESI",
+      "coser": "角色摄影区",
+      "character": "活动",
+      "state": "confirmed",
+      "notes": "【摄影整理券：待公布】12/22 Smilegate 新闻稿确认设置角色摄影区，可将扮演者与角色主题背景一起拍摄；具体摄影时段、排队/整理券、双人合照及器材限制尚未公布。",
+      "source": "https://www.inside-games.jp/release/prtimes/20261222/325609.html",
+      "profile": "",
+      "reference": "https://miresi.onstove.com/ja/comiket109",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-23T00:01:04.968Z"
+    },
+    {
+      "id": "perks-miresi-crane",
+      "hall": "west4",
+      "booth": "1461",
+      "brand": "MIRESI",
+      "coser": "抓娃娃主题互动区",
+      "character": "活动",
+      "state": "confirmed",
+      "notes": "12/22 Smilegate 新闻稿确认设置抓娃娃机主题空间；现场抽奖 A/B 奖得主可领取由 Coser 放至机械臂上的奖品。抽奖详细资格及互动时段待公布；不是普通观众可直接领取或确定可合照。",
+      "source": "https://www.inside-games.jp/release/prtimes/20261222/325609.html",
+      "profile": "",
+      "reference": "https://miresi.onstove.com/ja/comiket109",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-23T00:01:04.968Z"
+    },
+    {
+      "id": "perks-miresi-greeting",
+      "hall": "west4",
+      "booth": "1461",
+      "brand": "MIRESI",
+      "coser": "Coser 交流名片区",
+      "character": "活动",
+      "state": "confirmed",
+      "notes": "12/22 Smilegate 新闻稿确认，观众可以与角色扮演者交流并由 Coser 亲自递交名片；具体参与规则、时段、名单分配及拍摄许可尚未公布。",
+      "source": "https://www.inside-games.jp/release/prtimes/20261222/325609.html",
+      "profile": "",
+      "reference": "https://miresi.onstove.com/ja/comiket109",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-23T00:01:04.968Z"
     },
     {
       "id": "perks-miresi-newyear",
