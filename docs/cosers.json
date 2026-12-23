@@ -7068,6 +7068,33 @@
       "appearanceEventIds": [
         "hsr-self-aya-ache"
       ]
+    },
+    {
+      "name": "天乃 そら",
+      "xAccounts": [
+        "https://x.com/srmmm03"
+      ],
+      "appearanceEventIds": [
+        "endfield-self-amano"
+      ]
+    },
+    {
+      "name": "こがちゃんちゃん",
+      "xAccounts": [
+        "https://x.com/abab_abab_0"
+      ],
+      "appearanceEventIds": [
+        "endfield-self-koga"
+      ]
+    },
+    {
+      "name": "@Shiki_Miyabi_",
+      "xAccounts": [
+        "https://x.com/Shiki_Miyabi_"
+      ],
+      "appearanceEventIds": [
+        "trickcal-self-shikimiyabi"
+      ]
     }
   ]
 }

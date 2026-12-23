@@ -7981,9 +7981,36 @@
       "appearanceEventIds": [
         "hsr-self-aya-ache"
       ]
+    },
+    {
+      "name": "天乃 そら",
+      "xAccounts": [
+        "https://x.com/srmmm03"
+      ],
+      "appearanceEventIds": [
+        "endfield-self-amano"
+      ]
+    },
+    {
+      "name": "こがちゃんちゃん",
+      "xAccounts": [
+        "https://x.com/abab_abab_0"
+      ],
+      "appearanceEventIds": [
+        "endfield-self-koga"
+      ]
+    },
+    {
+      "name": "@Shiki_Miyabi_",
+      "xAccounts": [
+        "https://x.com/Shiki_Miyabi_"
+      ],
+      "appearanceEventIds": [
+        "trickcal-self-shikimiyabi"
+      ]
     }
   ],
-  "eventsUpdated": "2026-12-23T00:01:04.968Z",
+  "eventsUpdated": "2026-12-23T02:01:53.566Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -13316,9 +13343,9 @@
       "booth": "2331",
       "brand": "GODOX",
       "coser": "二液性",
-      "character": "",
+      "character": "火花（崩壊：スターレイル）",
       "state": "confirmed",
-      "notes": "12/22 品牌正式公布日替 Coser。个人角色、时段、摄影整理券未公布。",
+      "notes": "12/22 品牌正式公布日替 Coser；角色据 Basecamp 12/23 09:05 引用本人公告 https://x.com/piyopi1623/status/2135356649963737120 。个人时段、摄影整理券未公布.",
       "source": "https://x.com/godoxjapan/status/2135294844230930794",
       "profile": "https://x.com/piyopi1623",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
@@ -13330,7 +13357,7 @@
         "30"
       ],
       "slots": [],
-      "updatedAt": "2026-12-22T22:58:22.108Z"
+      "updatedAt": "2026-12-23T02:01:53.566Z"
     },
     {
       "id": "godox-cos-peach",
@@ -13417,6 +13444,75 @@
       ],
       "slots": [],
       "updatedAt": "2026-12-22T23:11:02.229Z"
+    },
+    {
+      "id": "endfield-self-amano",
+      "hall": "west34",
+      "booth": "1151",
+      "brand": "GRYPHLINE · 明日方舟：终末地",
+      "coser": "天乃 そら",
+      "character": "ロッシ",
+      "state": "confirmed",
+      "notes": "【个人参加】据 Basecamp 12/23 09:05 引述本人本届展台公开出演公告；尚未获品牌具名确认，具体钟点及摄影整理券未公布。",
+      "source": "https://x.com/srmmm03/status/2135344684272857365",
+      "profile": "https://x.com/srmmm03",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-23T02:01:53.566Z"
+    },
+    {
+      "id": "endfield-self-koga",
+      "hall": "west34",
+      "booth": "1151",
+      "brand": "GRYPHLINE · 明日方舟：终末地",
+      "coser": "こがちゃんちゃん",
+      "character": "ロッシ",
+      "state": "confirmed",
+      "notes": "【个人参加】据 Basecamp 12/23 09:05 引述本人本届展台公开出演公告；尚未获品牌具名确认，具体钟点及摄影整理券未公布。",
+      "source": "https://x.com/abab_abab_0/status/2135345294963585386",
+      "profile": "https://x.com/abab_abab_0",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-23T02:01:53.566Z"
+    },
+    {
+      "id": "trickcal-self-shikimiyabi",
+      "hall": "south4",
+      "booth": "2522",
+      "brand": "トリッカル・もちもちほっぺ大作戦",
+      "coser": "@Shiki_Miyabi_",
+      "character": "アリス（バニー）",
+      "state": "confirmed",
+      "notes": "【个人参加】据 Basecamp 12/23 09:05 引述本人本届展台公开出演公告；尚未获品牌具名确认，具体钟点及摄影整理券未公布。",
+      "source": "https://x.com/Shiki_Miyabi_/status/2135495950844211474",
+      "profile": "https://x.com/Shiki_Miyabi_",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-23T02:01:53.566Z"
     }
   ],
   "circleBooths": [
