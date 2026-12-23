@@ -4883,7 +4883,9 @@
       "xAccounts": [
         "https://x.com/saki_miyamoto"
       ],
-      "appearanceEventIds": [],
+      "appearanceEventIds": [
+        "endfield-self-miyamoto"
+      ],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-a1f73410b1ba1842.webp",
       "photoSource": "https://x.com/saki_miyamoto",
       "photoLabel": "X 头像（协作者存档）"
@@ -7131,6 +7133,15 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24032929"
+      ]
+    },
+    {
+      "name": "ウィル",
+      "xAccounts": [
+        "https://x.com/wiru_son"
+      ],
+      "appearanceEventIds": [
+        "hsr-self-will"
       ]
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T02:01:53.566Z",
+  "updated": "2026-12-23T06:03:34.291Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -5819,7 +5819,7 @@
       "coser": "官方 COS 出演（名单待公布）",
       "character": "",
       "state": "confirmed",
-      "notes": "企业确认展示与COS登场；Basecamp 12/23 09:05 已收录8位本人公开出演（另列个人参加），品牌正式具名阵容、摄影整理券与个人钟点仍待公布。",
+      "notes": "企业确认展示与COS登场；Basecamp 12/23 13:37 已收录9位本人公开出演（另列个人参加），品牌正式具名阵容、摄影整理券与个人钟点仍待公布。",
       "source": "https://x.com/AKEndfieldJP/status/2124118019731505306",
       "profile": "",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
@@ -5833,7 +5833,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-23T02:01:53.566Z"
+      "updatedAt": "2026-12-23T06:03:34.291Z"
     },
     {
       "id": "endfield-self-amano",
@@ -5945,6 +5945,29 @@
       ],
       "slots": [],
       "updatedAt": "2026-12-22T22:58:22.108Z"
+    },
+    {
+      "id": "endfield-self-miyamoto",
+      "hall": "west34",
+      "booth": "1151",
+      "brand": "GRYPHLINE · 明日方舟：终末地",
+      "coser": "宮本彩希",
+      "character": "ケーちゃん",
+      "state": "confirmed",
+      "notes": "【个人参加】Basecamp 12/23 13:37 引述本人当届展台出场公告，品牌正式具名确认、个人钟点和摄影整理券未公布。",
+      "source": "https://x.com/saki_miyamoto/status/2135564352417907057",
+      "profile": "https://x.com/saki_miyamoto",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-a1f73410b1ba1842.webp",
+      "characterImage": "",
+      "photoLabel": "本人 X 头像",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-23T06:03:34.291Z"
     },
     {
       "id": "endfield-self-nochi",
@@ -6991,6 +7014,28 @@
       ],
       "slots": [],
       "updatedAt": "2026-12-21T23:34:41.474Z"
+    },
+    {
+      "id": "hsr-self-will",
+      "hall": "south4",
+      "booth": "2621",
+      "brand": "崩坏：星穹铁道",
+      "coser": "ウィル",
+      "character": "ファイノン",
+      "state": "confirmed",
+      "notes": "【个人参加】Basecamp 12/23 13:37 引述本人当届展台出场公告，品牌正式具名确认、个人钟点和摄影整理券未公布。",
+      "source": "https://x.com/wiru_son/status/2135350582194118932",
+      "profile": "https://x.com/wiru_son",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-23T06:03:34.291Z"
     },
     {
       "id": "hsr-self-yami",
