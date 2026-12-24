@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T06:01:44.573Z",
+  "updated": "2026-12-24T06:03:46.403Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -9929,10 +9929,10 @@
       "coser": "角色摄影区",
       "character": "活动",
       "state": "confirmed",
-      "notes": "【摄影整理券：待公布】12/22 Smilegate 新闻稿确认设置角色摄影区，可将扮演者与角色主题背景一起拍摄；具体摄影时段、排队/整理券、双人合照及器材限制尚未公布。",
+      "notes": "【摄影整理券：待公布】Smilegate 12/24 新闻稿公布14位 Coser 三天具体角色摄影时段，已写入各人物记录；29、31日14:30–14:40 五角色集合照。具体排队/整理券、双人合照和器材限制仍未公布。",
       "source": "https://www.inside-games.jp/release/prtimes/20261222/325609.html",
       "profile": "",
-      "reference": "https://miresi.onstove.com/ja/comiket109",
+      "reference": "https://gamehack.jp/389388/",
       "photo": "",
       "characterImage": "",
       "photoLabel": "",
@@ -9943,7 +9943,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-23T00:01:04.968Z"
+      "updatedAt": "2026-12-24T06:03:46.403Z"
     },
     {
       "id": "perks-miresi-crane",
@@ -9953,10 +9953,10 @@
       "coser": "抓娃娃主题互动区",
       "character": "活动",
       "state": "confirmed",
-      "notes": "12/22 Smilegate 新闻稿确认设置抓娃娃机主题空间；现场抽奖 A/B 奖得主可领取由 Coser 放至机械臂上的奖品。抽奖详细资格及互动时段待公布；不是普通观众可直接领取或确定可合照。",
+      "notes": "12/22：设置抓娃娃机主题空间，现场抽奖 A/B 奖得主可领取由 Coser 放至机械臂上的奖品。12/24 Smilegate 公布每位 Coser 抓娃娃互动时段，见对应人物记录 notes；抽奖资格与合照规则仍待公布。",
       "source": "https://www.inside-games.jp/release/prtimes/20261222/325609.html",
       "profile": "",
-      "reference": "https://miresi.onstove.com/ja/comiket109",
+      "reference": "https://gamehack.jp/389388/",
       "photo": "",
       "characterImage": "",
       "photoLabel": "",
@@ -9967,7 +9967,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-23T00:01:04.968Z"
+      "updatedAt": "2026-12-24T06:03:46.403Z"
     },
     {
       "id": "perks-miresi-greeting",
@@ -9977,10 +9977,10 @@
       "coser": "Coser 交流名片区",
       "character": "活动",
       "state": "confirmed",
-      "notes": "12/22 Smilegate 新闻稿确认，观众可以与角色扮演者交流并由 Coser 亲自递交名片；具体参与规则、时段、名单分配及拍摄许可尚未公布。",
+      "notes": "12/22 Smilegate 确认观众可以与扮演者交流、领取名片。12/24公布各人交流时段，见对应人物记录；えなこ12/29、東雲うみ12/31均14:43起，名片发完结束。参与规则和摄影许可仍待公布。",
       "source": "https://www.inside-games.jp/release/prtimes/20261222/325609.html",
       "profile": "",
-      "reference": "https://miresi.onstove.com/ja/comiket109",
+      "reference": "https://gamehack.jp/389388/",
       "photo": "",
       "characterImage": "",
       "photoLabel": "",
@@ -9991,7 +9991,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-23T00:01:04.968Z"
+      "updatedAt": "2026-12-24T06:03:46.403Z"
     },
     {
       "id": "perks-miresi-newyear",
@@ -12688,10 +12688,10 @@
       "coser": "骑士团制服互动企划",
       "character": "展台互动",
       "state": "confirmed",
-      "notes": "官方确认6位制服接待员参与互动企划，可为来场者贴特制缎面贴纸；姓名、出场时段、摄影许可未公布，不计入具名官方 COS 阵容。另关注官方账号可获亚克力挂件或光栅卡，数量有限。",
+      "notes": "官方确认6位制服接待员参与互动企划，可为来场者贴特制缎面贴纸。12/23官方已经介绍いちいねむ、深月風香两位，均由本人公开确认三天参加；其余4位姓名待公布。全员具体出场钟点与摄影许可未公布。另关注官方账号可获亚克力挂件或光栅卡，数量有限。",
       "source": "https://prtimes.com/main/html/rd/p/000002680.000007736.html",
       "profile": "",
-      "reference": "",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "",
       "characterImage": "",
       "photoLabel": "",
@@ -12702,7 +12702,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-23T09:58:27.273Z"
+      "updatedAt": "2026-12-24T06:03:46.403Z"
     },
     {
       "id": "bd2-self-yoshi-krose",
