@@ -565,12 +565,17 @@
     },
     {
       "name": "JILL",
-      "xAccounts": [],
+      "xAccounts": [
+        "https://x.com/JILL_mw"
+      ],
       "appearanceEventIds": [
         "miresi-c109-7"
       ],
       "photo": "https://pbs.twimg.com/profile_images/1897290001181704192/HDRfKwgz_200x200.jpg",
-      "photoLabel": "JILL · 公开头像"
+      "photoLabel": "JILL · 公开头像",
+      "circleBoothIds": [
+        "circle:24013723"
+      ]
     },
     {
       "name": "高見奈央",
@@ -7468,6 +7473,9 @@
       ],
       "appearanceEventIds": [
         "vexz-c109-shachi-tsuzuru"
+      ],
+      "circleBoothIds": [
+        "circle:24009942"
       ]
     },
     {
@@ -7522,6 +7530,86 @@
       ],
       "appearanceEventIds": [
         "fanza-self-misasama"
+      ]
+    },
+    {
+      "name": "近衛りこ",
+      "xAccounts": [
+        "https://x.com/ko_no_e"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24012091"
+      ]
+    },
+    {
+      "name": "きっか",
+      "xAccounts": [
+        "https://x.com/kikka_san"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24010625"
+      ]
+    },
+    {
+      "name": "星乃うめ",
+      "xAccounts": [
+        "https://x.com/hoshino_ume_"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24003901"
+      ]
+    },
+    {
+      "name": "yuyu。",
+      "xAccounts": [
+        "https://x.com/y01_xo7"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24020942"
+      ]
+    },
+    {
+      "name": "天倉彗",
+      "xAccounts": [
+        "https://x.com/amakura_suisui"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24005250"
+      ]
+    },
+    {
+      "name": "兎咲くらる",
+      "xAccounts": [
+        "https://x.com/krar007"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24022180"
+      ]
+    },
+    {
+      "name": "ちゃんみろ",
+      "xAccounts": [
+        "https://x.com/miroooo_on"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24006556"
+      ]
+    },
+    {
+      "name": "猫乃ここ",
+      "xAccounts": [
+        "https://x.com/cococo_neko"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24028567"
       ]
     }
   ]

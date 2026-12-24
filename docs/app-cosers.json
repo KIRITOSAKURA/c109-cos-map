@@ -627,12 +627,17 @@
     },
     {
       "name": "JILL",
-      "xAccounts": [],
+      "xAccounts": [
+        "https://x.com/JILL_mw"
+      ],
       "appearanceEventIds": [
         "miresi-c109-7"
       ],
       "photo": "https://pbs.twimg.com/profile_images/1897290001181704192/HDRfKwgz_200x200.jpg",
-      "photoLabel": "JILL · 公开头像"
+      "photoLabel": "JILL · 公开头像",
+      "circleBoothIds": [
+        "circle:24013723"
+      ]
     },
     {
       "name": "高見奈央",
@@ -8377,7 +8382,9 @@
       "appearanceEventIds": [
         "vexz-c109-shachi-tsuzuru"
       ],
-      "circleBoothIds": []
+      "circleBoothIds": [
+        "circle:24009942"
+      ]
     },
     {
       "name": "伊織芽衣",
@@ -8438,9 +8445,89 @@
         "fanza-self-misasama"
       ],
       "circleBoothIds": []
+    },
+    {
+      "name": "近衛りこ",
+      "xAccounts": [
+        "https://x.com/ko_no_e"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24012091"
+      ]
+    },
+    {
+      "name": "きっか",
+      "xAccounts": [
+        "https://x.com/kikka_san"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24010625"
+      ]
+    },
+    {
+      "name": "星乃うめ",
+      "xAccounts": [
+        "https://x.com/hoshino_ume_"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24003901"
+      ]
+    },
+    {
+      "name": "yuyu。",
+      "xAccounts": [
+        "https://x.com/y01_xo7"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24020942"
+      ]
+    },
+    {
+      "name": "天倉彗",
+      "xAccounts": [
+        "https://x.com/amakura_suisui"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24005250"
+      ]
+    },
+    {
+      "name": "兎咲くらる",
+      "xAccounts": [
+        "https://x.com/krar007"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24022180"
+      ]
+    },
+    {
+      "name": "ちゃんみろ",
+      "xAccounts": [
+        "https://x.com/miroooo_on"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24006556"
+      ]
+    },
+    {
+      "name": "猫乃ここ",
+      "xAccounts": [
+        "https://x.com/cococo_neko"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24028567"
+      ]
     }
   ],
-  "eventsUpdated": "2026-12-24T10:03:57.490Z",
+  "eventsUpdated": "2026-12-24T10:20:31.169Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -28858,8 +28945,8 @@
       "circleName": "のぇのぇ",
       "xHandle": "ko_no_e",
       "xUrl": "https://x.com/ko_no_e",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24012091/",
       "hall": "w1",
       "booth": "西1 ま06a"
@@ -29105,8 +29192,8 @@
       "circleName": "かんきつるい",
       "xHandle": "kikka_san",
       "xUrl": "https://x.com/kikka_san",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24010625/",
       "hall": "w1",
       "booth": "西1 ま20a"
@@ -29456,8 +29543,8 @@
       "circleName": "ミルタンク星乃",
       "xHandle": "hoshino_ume_",
       "xUrl": "https://x.com/hoshino_ume_",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24003901/",
       "hall": "w1",
       "booth": "西1 ま37a"
@@ -29963,8 +30050,8 @@
       "circleName": "焼肉食べたい屋さん",
       "xHandle": "y01_xo7",
       "xUrl": "https://x.com/y01_xo7",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24020942/",
       "hall": "w1",
       "booth": "西1 み10a"
@@ -29989,8 +30076,8 @@
       "circleName": "彗夢想",
       "xHandle": "amakura_suisui",
       "xUrl": "https://x.com/amakura_suisui",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24005250/",
       "hall": "w1",
       "booth": "西1 み11a"
@@ -30197,8 +30284,8 @@
       "circleName": "くらるみらくる",
       "xHandle": "krar007",
       "xUrl": "https://x.com/krar007",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24022180/",
       "hall": "w1",
       "booth": "西1 み20b"
@@ -30223,8 +30310,8 @@
       "circleName": "らぶれたーふろむ、",
       "xHandle": "miroooo_on",
       "xUrl": "https://x.com/miroooo_on",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24006556/",
       "hall": "w1",
       "booth": "西1 み21b"
@@ -30444,8 +30531,8 @@
       "circleName": "鯱ノ巣",
       "xHandle": "shachidu777",
       "xUrl": "https://x.com/shachidu777",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24009942/",
       "hall": "w1",
       "booth": "西1 み30b"
@@ -30652,8 +30739,8 @@
       "circleName": "猫耳集会",
       "xHandle": "cococo_neko",
       "xUrl": "https://x.com/cococo_neko",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24028567/",
       "hall": "w1",
       "booth": "西1 み39b"
@@ -30886,8 +30973,8 @@
       "circleName": "ガールフレンドエンド",
       "xHandle": "jill_mw",
       "xUrl": "https://x.com/jill_mw",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24013723/",
       "hall": "w1",
       "booth": "西1 み51ab"
