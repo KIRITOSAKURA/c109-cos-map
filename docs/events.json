@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T05:59:05.865Z",
+  "updated": "2026-12-24T06:01:44.573Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -12844,6 +12844,76 @@
       ],
       "slots": [],
       "updatedAt": "2026-12-24T05:59:05.865Z"
+    },
+    {
+      "id": "endfield-self-eiri",
+      "hall": "west34",
+      "booth": "1151",
+      "brand": "GRYPHLINE · 明日方舟：终末地",
+      "coser": "えい梨",
+      "character": "ペリカ（ホリデーVer.）",
+      "state": "confirmed",
+      "notes": "【个人参加】Basecamp 引述12/23本人公开公告：12/29、31出展，角色ペリカ（ホリデーVer.），个人钟点未公布，非品牌官方名单。",
+      "source": "https://x.com/kaorokuri/status/2135678588812923354",
+      "profile": "https://x.com/kaorokuri",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-24T06:01:44.573Z"
+    },
+    {
+      "id": "nexus-anima-self-aya-ache",
+      "hall": "south4",
+      "booth": "2621",
+      "brand": "崩壊：ネクサスアニマ",
+      "coser": "あやあーちぇ",
+      "character": "主人公",
+      "state": "confirmed",
+      "notes": "【个人参加】Basecamp 引述12/23本人公开公告：29、31日出演主人公。30日星穹铁道爻光见原独立记录，不重复计人物。个人钟点待公布，非品牌官方名单。",
+      "source": "https://x.com/aya_cos_ache/status/2135680608764665888",
+      "profile": "https://x.com/aya_cos_ache",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-24T06:01:44.573Z"
+    },
+    {
+      "id": "nexus-anima-self-momoko",
+      "hall": "south4",
+      "booth": "2621",
+      "brand": "崩壊：ネクサスアニマ",
+      "coser": "李桃ももこ",
+      "character": "29・31日 オットー／30日 主人公",
+      "state": "confirmed",
+      "notes": "【个人参加】Basecamp 引述12/23本人公开公告：29、31日オットー，30日主人公，个人钟点未公布，非品牌官方名单。",
+      "source": "https://x.com/momococcos/status/2135679231699107998",
+      "profile": "https://x.com/momococcos",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-24T06:01:44.573Z"
     }
   ],
   "mapUrl": "https://www2.comiket.co.jp/info-a/C109/C109kigyou/C109_Kigyou_Booth_Pamphlet.pdf"

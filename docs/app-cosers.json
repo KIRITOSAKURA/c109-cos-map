@@ -8034,7 +8034,8 @@
         "https://x.com/aya_cos_ache"
       ],
       "appearanceEventIds": [
-        "hsr-self-aya-ache"
+        "hsr-self-aya-ache",
+        "nexus-anima-self-aya-ache"
       ]
     },
     {
@@ -8279,9 +8280,29 @@
         "pearl-in-blue-cos-attendant-nemu"
       ],
       "circleBoothIds": []
+    },
+    {
+      "name": "えい梨",
+      "xAccounts": [
+        "https://x.com/kaorokuri"
+      ],
+      "appearanceEventIds": [
+        "endfield-self-eiri"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "李桃ももこ",
+      "xAccounts": [
+        "https://x.com/momococcos"
+      ],
+      "appearanceEventIds": [
+        "nexus-anima-self-momoko"
+      ],
+      "circleBoothIds": []
     }
   ],
-  "eventsUpdated": "2026-12-24T05:59:05.865Z",
+  "eventsUpdated": "2026-12-24T06:01:44.573Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -14045,6 +14066,55 @@
       "slots": [],
       "state": "confirmed",
       "source": "https://x.com/Pearl_in_Blue/status/2135631501295575511",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
+    },
+    {
+      "id": "endfield-self-eiri",
+      "coser": "えい梨",
+      "character": "ペリカ（ホリデーVer.）",
+      "brand": "GRYPHLINE · 明日方舟：终末地",
+      "hall": "west34",
+      "booth": "1151",
+      "dates": [
+        "29",
+        "31"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://x.com/kaorokuri/status/2135678588812923354",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
+    },
+    {
+      "id": "nexus-anima-self-aya-ache",
+      "coser": "あやあーちぇ",
+      "character": "主人公",
+      "brand": "崩壊：ネクサスアニマ",
+      "hall": "south4",
+      "booth": "2621",
+      "dates": [
+        "29",
+        "31"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://x.com/aya_cos_ache/status/2135680608764665888",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
+    },
+    {
+      "id": "nexus-anima-self-momoko",
+      "coser": "李桃ももこ",
+      "character": "29・31日 オットー／30日 主人公",
+      "brand": "崩壊：ネクサスアニマ",
+      "hall": "south4",
+      "booth": "2621",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://x.com/momococcos/status/2135679231699107998",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
     }
   ],
