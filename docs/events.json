@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T09:58:27.273Z",
+  "updated": "2026-12-24T05:59:05.865Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -52,19 +52,24 @@
       "booth": "1461",
       "brand": "MIRESI",
       "coser": "えなこ",
-      "character": "",
+      "character": "イツカ",
       "state": "confirmed",
-      "notes": "确认出席，具体日期、时段、角色未公布。照片为经纪公司公开肖像，不是本届角色照。",
-      "source": "https://prtimes.jp/main/html/rd/p/000000248.000137745.html",
+      "notes": "【摄影整理券：待公布】Smilegate 12/24 12:00 官方新闻稿三日出演表：以下均日本时间；slots 仅角色摄影区及5角色集合照，不将交流等同摄影。 29日 イツカ｜角色摄影区 14:10-14:27；5角色集合照14:30-14:40；名片交流 14:43起，名片发完结束；抓娃娃互动 14:00-14:07。 具体摄影整理券、双人合照与器材限制尚未明确。",
+      "source": "https://gamehack.jp/389388/",
       "profile": "https://x.com/enako_cos",
-      "reference": "https://miresi.onstove.com/ja/comiket109",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/enako_cos-3eb1b1c4a458.webp",
       "characterImage": "",
       "photoLabel": "えなこ · 本人 X 头像",
       "characterImageLabel": "",
-      "dates": [],
-      "slots": [],
-      "updatedAt": "2026-12-15T03:32:26.395Z"
+      "dates": [
+        "29"
+      ],
+      "slots": [
+        "29 14:10-14:27",
+        "29 14:30-14:40"
+      ],
+      "updatedAt": "2026-12-24T05:59:05.865Z"
     },
     {
       "id": "im-ayu",
@@ -7582,17 +7587,23 @@
       "coser": "三田のえ",
       "character": "レモン",
       "state": "confirmed",
-      "notes": "Smilegate 与 PPE 官宣；个人出演日期和时段待公布。",
-      "source": "https://miresi.onstove.com/ja/comiket109",
+      "notes": "【摄影整理券：待公布】Smilegate 12/24 12:00 官方新闻稿三日出演表：以下均日本时间；slots 仅角色摄影区及5角色集合照，不将交流等同摄影。 31日 レモン｜角色摄影区 11:40-12:00 15:00-15:20；5角色集合照14:30-14:40；名片交流 12:55-13:15；抓娃娃互动 11:00-11:30。 具体摄影整理券、双人合照与器材限制尚未明确。",
+      "source": "https://gamehack.jp/389388/",
       "profile": "https://x.com/mitanoe_tan",
-      "reference": "https://prtimes.jp/main/html/rd/p/000000248.000137745.html",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "https://pbs.twimg.com/profile_images/2108146358024880128/zPAS4q00_400x400.jpg",
       "characterImage": "",
       "photoLabel": "三田のえ · X 头像",
       "characterImageLabel": "",
-      "dates": [],
-      "slots": [],
-      "updatedAt": "2026-12-18T10:59:25.412Z"
+      "dates": [
+        "31"
+      ],
+      "slots": [
+        "31 11:40-12:00",
+        "31 14:30-14:40",
+        "31 15:00-15:20"
+      ],
+      "updatedAt": "2026-12-24T05:59:05.865Z"
     },
     {
       "id": "miresi-c109-11",
@@ -7602,17 +7613,28 @@
       "coser": "南あみ",
       "character": "エンデ",
       "state": "confirmed",
-      "notes": "Smilegate 与 PPE 官宣；个人出演日期和时段待公布。",
-      "source": "https://miresi.onstove.com/ja/comiket109",
+      "notes": "【摄影整理券：待公布】Smilegate 12/24 12:00 官方新闻稿三日出演表：以下均日本时间；slots 仅角色摄影区及5角色集合照，不将交流等同摄影。 29日 エンデ｜角色摄影区 11:10-11:30 12:20-12:40 15:10-15:30；5角色集合照14:30-14:40；名片交流 12:55-13:15；抓娃娃互动 10:30-11:00 13:30-14:00。\n31日 エンデ｜角色摄影区 12:50-13:10 13:30-13:50；5角色集合照14:30-14:40；名片交流 15:40-16:00；抓娃娃互动 10:30-11:00 11:30-12:00。 具体摄影整理券、双人合照与器材限制尚未明确。",
+      "source": "https://gamehack.jp/389388/",
       "profile": "https://x.com/amichan_0907",
-      "reference": "https://prtimes.jp/main/html/rd/p/000000248.000137745.html",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "https://pbs.twimg.com/profile_images/1765790343017213952/pp_h-F_b_400x400.jpg",
       "characterImage": "",
       "photoLabel": "南あみ · X 头像",
       "characterImageLabel": "",
-      "dates": [],
-      "slots": [],
-      "updatedAt": "2026-12-18T10:59:25.412Z"
+      "dates": [
+        "29",
+        "31"
+      ],
+      "slots": [
+        "29 11:10-11:30",
+        "29 12:20-12:40",
+        "29 14:30-14:40",
+        "29 15:10-15:30",
+        "31 12:50-13:10",
+        "31 13:30-13:50",
+        "31 14:30-14:40"
+      ],
+      "updatedAt": "2026-12-24T05:59:05.865Z"
     },
     {
       "id": "miresi-c109-12",
@@ -7622,17 +7644,23 @@
       "coser": "山中おくら",
       "character": "ティエリア",
       "state": "confirmed",
-      "notes": "Smilegate 与 PPE 官宣；个人出演日期和时段待公布。",
-      "source": "https://miresi.onstove.com/ja/comiket109",
+      "notes": "【摄影整理券：待公布】Smilegate 12/24 12:00 官方新闻稿三日出演表：以下均日本时间；slots 仅角色摄影区及5角色集合照，不将交流等同摄影。 30日 ティエリア｜角色摄影区 11:00-11:20 13:40-14:00 16:00-16:20；名片交流 11:20-11:40 14:25-14:45；抓娃娃互动 12:30-13:00 15:00-15:30。 具体摄影整理券、双人合照与器材限制尚未明确。",
+      "source": "https://gamehack.jp/389388/",
       "profile": "",
-      "reference": "https://prtimes.jp/main/html/rd/p/000000248.000137745.html",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "https://pbs.twimg.com/profile_images/2130602417096208384/a50AAj2p_200x200.jpg",
       "characterImage": "",
       "photoLabel": "山中おくら · 公开头像",
       "characterImageLabel": "",
-      "dates": [],
-      "slots": [],
-      "updatedAt": "2026-12-18T10:59:25.412Z"
+      "dates": [
+        "30"
+      ],
+      "slots": [
+        "30 11:00-11:20",
+        "30 13:40-14:00",
+        "30 16:00-16:20"
+      ],
+      "updatedAt": "2026-12-24T05:59:05.865Z"
     },
     {
       "id": "miresi-c109-13",
@@ -7642,17 +7670,29 @@
       "coser": "山本栞",
       "character": "レモン",
       "state": "confirmed",
-      "notes": "Smilegate 与 PPE 官宣；个人出演日期和时段待公布。",
-      "source": "https://miresi.onstove.com/ja/comiket109",
+      "notes": "【摄影整理券：待公布】Smilegate 12/24 12:00 官方新闻稿三日出演表：以下均日本时间；slots 仅角色摄影区及5角色集合照，不将交流等同摄影。 29日 レモン｜角色摄影区 11:30-12:00 15:50-16:20 16:40-17:00；5角色集合照14:30-14:40；名片交流 15:00-15:20；抓娃娃互动 12:00-12:30 13:00-13:30。\n31日 レモン｜角色摄影区 11:20-11:40 13:50-14:00 15:20-15:40；5角色集合照14:30-14:40；名片交流 10:40-11:00；抓娃娃互动 12:00-12:30。 具体摄影整理券、双人合照与器材限制尚未明确。",
+      "source": "https://gamehack.jp/389388/",
       "profile": "https://x.com/yamamoto_shio",
-      "reference": "https://prtimes.jp/main/html/rd/p/000000248.000137745.html",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "https://pbs.twimg.com/profile_images/1871527055810314240/nlChM03l_400x400.jpg",
       "characterImage": "",
       "photoLabel": "山本栞 · X 头像",
       "characterImageLabel": "",
-      "dates": [],
-      "slots": [],
-      "updatedAt": "2026-12-18T10:59:25.412Z"
+      "dates": [
+        "29",
+        "31"
+      ],
+      "slots": [
+        "29 11:30-12:00",
+        "29 14:30-14:40",
+        "29 15:50-16:20",
+        "29 16:40-17:00",
+        "31 11:20-11:40",
+        "31 13:50-14:00",
+        "31 14:30-14:40",
+        "31 15:20-15:40"
+      ],
+      "updatedAt": "2026-12-24T05:59:05.865Z"
     },
     {
       "id": "miresi-c109-14",
@@ -7662,17 +7702,24 @@
       "coser": "吉田早希",
       "character": "エンブラ",
       "state": "confirmed",
-      "notes": "Smilegate 与 PPE 官宣；个人出演日期和时段待公布。",
-      "source": "https://miresi.onstove.com/ja/comiket109",
+      "notes": "【摄影整理券：待公布】Smilegate 12/24 12:00 官方新闻稿三日出演表：以下均日本时间；slots 仅角色摄影区及5角色集合照，不将交流等同摄影。 29日 エンブラ｜角色摄影区 无单人摄影；5角色集合照14:30-14:40；名片交流 13:15-13:35 13:50-14:00；抓娃娃互动 11:00-11:30 12:30-13:00 16:00-16:30。\n30日 エンブラ｜角色摄影区 无单人摄影；名片交流 10:30-11:00 12:40-13:00 14:00-14:20 15:30-15:50；抓娃娃互动 13:00-13:30 16:00-16:30。\n31日 エンブラ｜角色摄影区 无单人摄影；5角色集合照14:30-14:40；名片交流 11:20-11:40 12:00-12:20 15:00-15:15；抓娃娃互动 13:30-14:00 15:30-16:00。 具体摄影整理券、双人合照与器材限制尚未明确。",
+      "source": "https://gamehack.jp/389388/",
       "profile": "https://x.com/yoshida_saki",
-      "reference": "https://prtimes.jp/main/html/rd/p/000000248.000137745.html",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "https://pbs.twimg.com/profile_images/1643923436014804992/xglD6Wgl_400x400.jpg",
       "characterImage": "",
       "photoLabel": "吉田早希 · X 头像",
       "characterImageLabel": "",
-      "dates": [],
-      "slots": [],
-      "updatedAt": "2026-12-18T10:59:25.412Z"
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [
+        "29 14:30-14:40",
+        "31 14:30-14:40"
+      ],
+      "updatedAt": "2026-12-24T05:59:05.865Z"
     },
     {
       "id": "miresi-c109-2",
@@ -7680,19 +7727,24 @@
       "booth": "1461",
       "brand": "MIRESI",
       "coser": "東雲うみ",
-      "character": "",
+      "character": "ティエリア",
       "state": "confirmed",
-      "notes": "Smilegate 与 PPE 官宣；角色、日期和准确时段待公布。",
-      "source": "https://prtimes.jp/main/html/rd/p/000000248.000137745.html",
+      "notes": "【摄影整理券：待公布】Smilegate 12/24 12:00 官方新闻稿三日出演表：以下均日本时间；slots 仅角色摄影区及5角色集合照，不将交流等同摄影。 31日 ティエリア｜角色摄影区 14:10-14:27；5角色集合照14:30-14:40；名片交流 14:43起，名片发完结束；抓娃娃互动 14:00-14:07。 具体摄影整理券、双人合照与器材限制尚未明确。",
+      "source": "https://gamehack.jp/389388/",
       "profile": "https://x.com/sinonome_umi",
-      "reference": "https://miresi.onstove.com/ja/comiket109",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "https://pbs.twimg.com/profile_images/1839206342977814529/FSHLsjoI_400x400.jpg",
       "characterImage": "",
       "photoLabel": "東雲うみ · X 头像",
       "characterImageLabel": "",
-      "dates": [],
-      "slots": [],
-      "updatedAt": "2026-12-14T05:33:32.663Z"
+      "dates": [
+        "31"
+      ],
+      "slots": [
+        "31 14:10-14:27",
+        "31 14:30-14:40"
+      ],
+      "updatedAt": "2026-12-24T05:59:05.865Z"
     },
     {
       "id": "miresi-c109-3",
@@ -7702,10 +7754,10 @@
       "coser": "安藤笑",
       "character": "エンデ",
       "state": "confirmed",
-      "notes": "Smilegate 与 PPE 官方阵容确认饰演エンデ；安藤笑本人另确认 12/30 出演，个人钟点未公布。",
-      "source": "https://miresi.onstove.com/ja/comiket109",
+      "notes": "【摄影整理券：待公布】Smilegate 12/24 12:00 官方新闻稿三日出演表：以下均日本时间；slots 仅角色摄影区及5角色集合照，不将交流等同摄影。 30日 エンデ｜角色摄影区 12:10-12:20 13:20-13:40 15:40-16:00 16:20-16:40；名片交流 15:10-15:30；抓娃娃互动 10:30-11:00 14:00-14:30。 具体摄影整理券、双人合照与器材限制尚未明确。",
+      "source": "https://gamehack.jp/389388/",
       "profile": "",
-      "reference": "https://x.com/emichii087/status/2134849152500863106",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "https://abion-pro.jp/wp-content/uploads/2026/02/ando_emi.jpeg",
       "characterImage": "",
       "photoLabel": "安藤笑 · 所属机构公开肖像",
@@ -7713,8 +7765,13 @@
       "dates": [
         "30"
       ],
-      "slots": [],
-      "updatedAt": "2026-12-21T08:42:37.364Z"
+      "slots": [
+        "30 12:10-12:20",
+        "30 13:20-13:40",
+        "30 15:40-16:00",
+        "30 16:20-16:40"
+      ],
+      "updatedAt": "2026-12-24T05:59:05.865Z"
     },
     {
       "id": "miresi-c109-4",
@@ -7724,17 +7781,23 @@
       "coser": "うたたね翠",
       "character": "イツカ",
       "state": "confirmed",
-      "notes": "Smilegate 与 PPE 官宣；个人出演日期和时段待公布。",
-      "source": "https://miresi.onstove.com/ja/comiket109",
+      "notes": "【摄影整理券：待公布】Smilegate 12/24 12:00 官方新闻稿三日出演表：以下均日本时间；slots 仅角色摄影区及5角色集合照，不将交流等同摄影。 30日 イツカ｜角色摄影区 11:50-12:10 14:40-15:00 15:20-15:40；名片交流 13:05-13:25；抓娃娃互动 11:00-11:30 13:30-14:00 16:30-17:00。 具体摄影整理券、双人合照与器材限制尚未明确。",
+      "source": "https://gamehack.jp/389388/",
       "profile": "",
-      "reference": "https://prtimes.jp/main/html/rd/p/000000248.000137745.html",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "https://pbs.twimg.com/profile_images/1942791041871966208/fns-rsfC_200x200.jpg",
       "characterImage": "",
       "photoLabel": "うたたね翠 · 公开头像",
       "characterImageLabel": "",
-      "dates": [],
-      "slots": [],
-      "updatedAt": "2026-12-18T10:59:25.412Z"
+      "dates": [
+        "30"
+      ],
+      "slots": [
+        "30 11:50-12:10",
+        "30 14:40-15:00",
+        "30 15:20-15:40"
+      ],
+      "updatedAt": "2026-12-24T05:59:05.865Z"
     },
     {
       "id": "miresi-c109-5",
@@ -7742,19 +7805,32 @@
       "booth": "1461",
       "brand": "MIRESI",
       "coser": "篠崎こころ",
-      "character": "",
+      "character": "29日 レモン／31日 イツカ",
       "state": "confirmed",
-      "notes": "Smilegate 与 PPE 官宣；角色、日期和准确时段待公布。",
-      "source": "https://prtimes.jp/main/html/rd/p/000000248.000137745.html",
+      "notes": "【摄影整理券：待公布】Smilegate 12/24 12:00 官方新闻稿三日出演表：以下均日本时间；slots 仅角色摄影区及5角色集合照，不将交流等同摄影。 29日 レモン｜角色摄影区 10:30-10:50 12:00-12:20 13:20-13:50 16:20-16:40；5角色集合照14:30-14:40；名片交流 12:30-12:50；抓娃娃互动 15:30-16:00。\n31日 イツカ｜角色摄影区 10:40-11:00 13:10-13:30 15:40-16:00；5角色集合照14:30-14:40；名片交流 13:40-14:00；抓娃娃互动 12:30-13:00。 具体摄影整理券、双人合照与器材限制尚未明确。",
+      "source": "https://gamehack.jp/389388/",
       "profile": "https://x.com/kokoro777pp",
-      "reference": "https://miresi.onstove.com/ja/comiket109",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "https://pbs.twimg.com/profile_images/2088250992584462336/h5hQJRU7_400x400.jpg",
       "characterImage": "",
       "photoLabel": "篠崎こころ · X 头像",
       "characterImageLabel": "",
-      "dates": [],
-      "slots": [],
-      "updatedAt": "2026-12-14T05:33:32.663Z"
+      "dates": [
+        "29",
+        "31"
+      ],
+      "slots": [
+        "29 10:30-10:50",
+        "29 12:00-12:20",
+        "29 13:20-13:50",
+        "29 14:30-14:40",
+        "29 16:20-16:40",
+        "31 10:40-11:00",
+        "31 13:10-13:30",
+        "31 14:30-14:40",
+        "31 15:40-16:00"
+      ],
+      "updatedAt": "2026-12-24T05:59:05.865Z"
     },
     {
       "id": "miresi-c109-6",
@@ -7764,17 +7840,27 @@
       "coser": "篠原みなみ",
       "character": "ティエリア",
       "state": "confirmed",
-      "notes": "Smilegate 与 PPE 官宣；个人出演日期和时段待公布。",
-      "source": "https://miresi.onstove.com/ja/comiket109",
+      "notes": "【摄影整理券：待公布】Smilegate 12/24 12:00 官方新闻稿三日出演表：以下均日本时间；slots 仅角色摄影区及5角色集合照，不将交流等同摄影。 29日 ティエリア｜角色摄影区 13:00-13:20 15:00-15:20；5角色集合照14:30-14:40；名片交流 16:40-17:00；抓娃娃互动 11:30-12:00。\n31日 ティエリア｜角色摄影区 10:30-10:50 12:20-12:50；5角色集合照14:30-14:40；名片交流 11:00-11:20；抓娃娃互动 13:00-13:30 15:00-15:30。 具体摄影整理券、双人合照与器材限制尚未明确。",
+      "source": "https://gamehack.jp/389388/",
       "profile": "https://x.com/snhr_minami",
-      "reference": "https://prtimes.jp/main/html/rd/p/000000248.000137745.html",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "https://pbs.twimg.com/profile_images/2076640073504980992/h8ruHWDH_400x400.jpg",
       "characterImage": "",
       "photoLabel": "篠原みなみ · X 头像",
       "characterImageLabel": "",
-      "dates": [],
-      "slots": [],
-      "updatedAt": "2026-12-18T10:59:25.412Z"
+      "dates": [
+        "29",
+        "31"
+      ],
+      "slots": [
+        "29 13:00-13:20",
+        "29 14:30-14:40",
+        "29 15:00-15:20",
+        "31 10:30-10:50",
+        "31 12:20-12:50",
+        "31 14:30-14:40"
+      ],
+      "updatedAt": "2026-12-24T05:59:05.865Z"
     },
     {
       "id": "miresi-c109-7",
@@ -7784,17 +7870,23 @@
       "coser": "JILL",
       "character": "レモン",
       "state": "confirmed",
-      "notes": "Smilegate 与 PPE 官宣；个人出演日期和时段待公布。",
-      "source": "https://miresi.onstove.com/ja/comiket109",
+      "notes": "【摄影整理券：待公布】Smilegate 12/24 12:00 官方新闻稿三日出演表：以下均日本时间；slots 仅角色摄影区及5角色集合照，不将交流等同摄影。 30日 レモン｜角色摄影区 11:20-11:50 15:00-15:20 16:40-17:00；名片交流 13:40-14:00；抓娃娃互动 12:00-12:30 15:30-16:00。 具体摄影整理券、双人合照与器材限制尚未明确。",
+      "source": "https://gamehack.jp/389388/",
       "profile": "",
-      "reference": "https://prtimes.jp/main/html/rd/p/000000248.000137745.html",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "https://pbs.twimg.com/profile_images/1897290001181704192/HDRfKwgz_200x200.jpg",
       "characterImage": "",
       "photoLabel": "JILL · 公开头像",
       "characterImageLabel": "",
-      "dates": [],
-      "slots": [],
-      "updatedAt": "2026-12-18T10:59:25.412Z"
+      "dates": [
+        "30"
+      ],
+      "slots": [
+        "30 11:20-11:50",
+        "30 15:00-15:20",
+        "30 16:40-17:00"
+      ],
+      "updatedAt": "2026-12-24T05:59:05.865Z"
     },
     {
       "id": "miresi-c109-8",
@@ -7804,17 +7896,24 @@
       "coser": "高見奈央",
       "character": "ティエリア",
       "state": "confirmed",
-      "notes": "Smilegate 与 PPE 官宣；个人出演日期和时段待公布。",
-      "source": "https://miresi.onstove.com/ja/comiket109",
+      "notes": "【摄影整理券：待公布】Smilegate 12/24 12:00 官方新闻稿三日出演表：以下均日本时间；slots 仅角色摄影区及5角色集合照，不将交流等同摄影。 29日 ティエリア｜角色摄影区 10:50-11:10 12:40-13:00 15:30-15:50；5角色集合照14:30-14:40；名片交流 11:25-11:45；抓娃娃互动 15:00-15:30 16:30-17:00。 具体摄影整理券、双人合照与器材限制尚未明确。",
+      "source": "https://gamehack.jp/389388/",
       "profile": "https://x.com/nao_takami1128",
-      "reference": "https://prtimes.jp/main/html/rd/p/000000248.000137745.html",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "https://pbs.twimg.com/profile_images/2128743059835981824/TkDDqT-J_400x400.jpg",
       "characterImage": "",
       "photoLabel": "高見奈央 · X 头像",
       "characterImageLabel": "",
-      "dates": [],
-      "slots": [],
-      "updatedAt": "2026-12-18T10:59:25.412Z"
+      "dates": [
+        "29"
+      ],
+      "slots": [
+        "29 10:50-11:10",
+        "29 12:40-13:00",
+        "29 14:30-14:40",
+        "29 15:30-15:50"
+      ],
+      "updatedAt": "2026-12-24T05:59:05.865Z"
     },
     {
       "id": "miresi-c109-9",
@@ -7824,17 +7923,23 @@
       "coser": "チロルちゃん",
       "character": "ティエリア",
       "state": "confirmed",
-      "notes": "Smilegate 与 PPE 官宣；个人出演日期和时段待公布。",
-      "source": "https://miresi.onstove.com/ja/comiket109",
+      "notes": "【摄影整理券：待公布】Smilegate 12/24 12:00 官方新闻稿三日出演表：以下均日本时间；slots 仅角色摄影区及5角色集合照，不将交流等同摄影。 30日 ティエリア｜角色摄影区 10:30-11:00 13:00-13:20 14:00-14:20；名片交流 15:55-16:15；抓娃娃互动 11:30-12:00 14:30-15:00。 具体摄影整理券、双人合照与器材限制尚未明确。",
+      "source": "https://gamehack.jp/389388/",
       "profile": "",
-      "reference": "https://prtimes.jp/main/html/rd/p/000000248.000137745.html",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "https://pbs.twimg.com/profile_images/2106666201732849664/2jSFZAGp_200x200.jpg",
       "characterImage": "",
       "photoLabel": "チロルちゃん · 公开头像",
       "characterImageLabel": "",
-      "dates": [],
-      "slots": [],
-      "updatedAt": "2026-12-18T10:59:25.412Z"
+      "dates": [
+        "30"
+      ],
+      "slots": [
+        "30 10:30-11:00",
+        "30 13:00-13:20",
+        "30 14:00-14:20"
+      ],
+      "updatedAt": "2026-12-24T05:59:05.865Z"
     },
     {
       "id": "movic-booth",
@@ -11878,17 +11983,21 @@
       "coser": "リズ",
       "character": "セリーネ（バニー）",
       "state": "confirmed",
-      "notes": "【个人参加】本人或所属社团公开的企业展台出演，尚非品牌正式名单。具体出场钟点未公布。 原帖未按天确认出演，且起始日期的星期写法与官方日历不符。",
+      "notes": "【个人参加】Basecamp 12/24 引述本人12/23更新，确认三天出演セリーネ（バニー）；具体钟点未公布，非品牌官方名单。",
       "source": "https://x.com/Liju__picos/status/2134974972867362824",
       "profile": "https://x.com/Liju__picos",
-      "reference": "",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "",
       "characterImage": "",
       "photoLabel": "",
       "characterImageLabel": "",
-      "dates": [],
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
       "slots": [],
-      "updatedAt": "2026-12-21T23:34:41.474Z"
+      "updatedAt": "2026-12-24T05:59:05.865Z"
     },
     {
       "id": "trickcal-self-ramya",
@@ -12594,6 +12703,147 @@
       ],
       "slots": [],
       "updatedAt": "2026-12-23T09:58:27.273Z"
+    },
+    {
+      "id": "bd2-self-yoshi-krose",
+      "hall": "south4",
+      "booth": "2541",
+      "brand": "Brown Dust 2",
+      "coser": "DJ YOSHI_KROSE",
+      "character": "ムキまる",
+      "state": "confirmed",
+      "notes": "【个人参加】Basecamp 12/24 引述本人及筋肉紳士集団ALLOUT 公告：三天扮演ムキまる。企业12/19预告该角色每个整点左右在摄影点出现，具体个人出场钟点未确认。团体不计重复人物。",
+      "source": "https://x.com/Dj_YOSHI0928/status/2135727826758402114",
+      "profile": "https://x.com/Dj_YOSHI0928",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-24T05:59:05.865Z"
+    },
+    {
+      "id": "fanza-self-asahi",
+      "hall": "west3",
+      "booth": "1232",
+      "brand": "FANZA同人",
+      "coser": "橘あさひ",
+      "character": "ギャル",
+      "state": "confirmed",
+      "notes": "【个人参加】Basecamp 12/24 引述本人公开公告，三天参加；具体钟点和摄影规则未公布，不计官方阵容。",
+      "source": "https://x.com/tadanoasahi/status/2135936860052725956",
+      "profile": "https://x.com/tadanoasahi",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-24T05:59:05.865Z"
+    },
+    {
+      "id": "hsr-self-xianke31",
+      "hall": "south4",
+      "booth": "2621",
+      "brand": "崩坏：星穹铁道",
+      "coser": "xianke",
+      "character": "モーディス",
+      "state": "confirmed",
+      "notes": "【个人参加】Basecamp 12/24 引述本人公开公告，12/31 参加，个人钟点未公布；非品牌官方名单。",
+      "source": "https://x.com/XiankeGeGe/status/2135761995551154443",
+      "profile": "https://x.com/XiankeGeGe",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-24T05:59:05.865Z"
+    },
+    {
+      "id": "nexus-anima-self-chiroru",
+      "hall": "south4",
+      "booth": "2621",
+      "brand": "崩壊：ネクサスアニマ",
+      "coser": "甘猫ちろる",
+      "character": "ナナフィ",
+      "state": "confirmed",
+      "notes": "【个人参加】Basecamp 12/24 引述本人公开公告；《崩壊：ネクサスアニマ》角色ナナフィ，29、30日参加南4 #2621，提及舞台摄影会，具体钟点待公布，非品牌官方名录。",
+      "source": "https://x.com/lucario0517/status/2135733583667229140",
+      "profile": "https://x.com/lucario0517",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-24T05:59:05.865Z"
+    },
+    {
+      "id": "pearl-in-blue-cos-attendant-fuuka",
+      "hall": "west4",
+      "booth": "1341",
+      "brand": "パールインブルー",
+      "coser": "深月風香",
+      "character": "骑士团制服",
+      "state": "confirmed",
+      "notes": "品牌12/23正式介绍制服 Coser 接待员；Basecamp 引述本人确认三天参加。个人钟点与摄影许可未公布。",
+      "source": "https://x.com/Pearl_in_Blue/status/2135631501295575511",
+      "profile": "https://x.com/mizuki_fuuka_",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-24T05:59:05.865Z"
+    },
+    {
+      "id": "pearl-in-blue-cos-attendant-nemu",
+      "hall": "west4",
+      "booth": "1341",
+      "brand": "パールインブルー",
+      "coser": "いちいねむ",
+      "character": "骑士团制服／角色当日公布",
+      "state": "confirmed",
+      "notes": "品牌12/23正式介绍制服 Coser 接待员；Basecamp 引述本人确认三天参加，角色当日公布。个人钟点与摄影许可未公布。",
+      "source": "https://x.com/Pearl_in_Blue/status/2135631501295575511",
+      "profile": "https://x.com/nemu_ichii",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-24T05:59:05.865Z"
     }
   ],
   "mapUrl": "https://www2.comiket.co.jp/info-a/C109/C109kigyou/C109_Kigyou_Booth_Pamphlet.pdf"

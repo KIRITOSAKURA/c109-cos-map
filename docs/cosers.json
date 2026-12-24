@@ -7317,6 +7317,66 @@
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-82219976b8f59a0f.webp",
       "photoLabel": "水瀬ちか · 本人 X 头像（TwitCasting）",
       "photoSource": "https://twitcasting.tv/chika_minase"
+    },
+    {
+      "name": "DJ YOSHI_KROSE",
+      "xAccounts": [
+        "https://x.com/Dj_YOSHI0928"
+      ],
+      "appearanceEventIds": [
+        "bd2-self-yoshi-krose"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "橘あさひ",
+      "xAccounts": [
+        "https://x.com/tadanoasahi"
+      ],
+      "appearanceEventIds": [
+        "fanza-self-asahi"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "xianke",
+      "xAccounts": [
+        "https://x.com/XiankeGeGe"
+      ],
+      "appearanceEventIds": [
+        "hsr-self-xianke31"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "甘猫ちろる",
+      "xAccounts": [
+        "https://x.com/lucario0517"
+      ],
+      "appearanceEventIds": [
+        "nexus-anima-self-chiroru"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "深月風香",
+      "xAccounts": [
+        "https://x.com/mizuki_fuuka_"
+      ],
+      "appearanceEventIds": [
+        "pearl-in-blue-cos-attendant-fuuka"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "いちいねむ",
+      "xAccounts": [
+        "https://x.com/nemu_ichii"
+      ],
+      "appearanceEventIds": [
+        "pearl-in-blue-cos-attendant-nemu"
+      ],
+      "circleBoothIds": []
     }
   ]
 }
