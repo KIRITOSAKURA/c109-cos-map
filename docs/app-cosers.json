@@ -246,7 +246,8 @@
         "https://x.com/mano_n00"
       ],
       "appearanceEventIds": [
-        "terbis-mano"
+        "terbis-mano",
+        "vexz-c109-nomachi-mano"
       ],
       "photo": "https://pbs.twimg.com/profile_images/1876499761723015168/CXFUJ49u_400x400.jpg",
       "photoLabel": "乃街まの · X 头像",
@@ -2990,7 +2991,8 @@
         "https://x.com/yutyapeso_oO"
       ],
       "appearanceEventIds": [
-        "circle-d2-yutyapeso-oo"
+        "circle-d2-yutyapeso-oo",
+        "vexz-c109-yuchapeso"
       ],
       "photo": "https://pbs.twimg.com/profile_images/2131071385523163137/d_n6k-rR_400x400.jpg",
       "photoLabel": "本人 X 头像",
@@ -8306,9 +8308,139 @@
         "nexus-anima-self-momoko"
       ],
       "circleBoothIds": []
+    },
+    {
+      "name": "花村きり",
+      "xAccounts": [
+        "https://x.com/kri0063"
+      ],
+      "appearanceEventIds": [
+        "vexz-c109-hanamura-kiri"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "りさまる",
+      "xAccounts": [
+        "https://x.com/risa_smash"
+      ],
+      "appearanceEventIds": [
+        "vexz-c109-risamaru"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "ﾈｺﾉﾒ",
+      "xAccounts": [
+        "https://x.com/nek_n_me"
+      ],
+      "appearanceEventIds": [
+        "vexz-c109-nekonome"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "姫岡ゆき",
+      "xAccounts": [
+        "https://x.com/hime__yuki"
+      ],
+      "appearanceEventIds": [
+        "vexz-c109-himeoka-yuki"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "むかで",
+      "xAccounts": [
+        "https://x.com/mkdd_cos"
+      ],
+      "appearanceEventIds": [
+        "vexz-c109-mukade"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "お嬢",
+      "xAccounts": [
+        "https://x.com/orzxyou"
+      ],
+      "appearanceEventIds": [
+        "vexz-c109-ojou"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "鯱綴",
+      "xAccounts": [
+        "https://x.com/Shachidu777"
+      ],
+      "appearanceEventIds": [
+        "vexz-c109-shachi-tsuzuru"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "伊織芽衣",
+      "xAccounts": [
+        "https://x.com/azumei0330nyan"
+      ],
+      "appearanceEventIds": [
+        "vexz-c109-iori-mei"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "佐藤なつき",
+      "xAccounts": [
+        "https://x.com/satonatu_"
+      ],
+      "appearanceEventIds": [
+        "pearl-in-blue-cos-attendant-natsuki"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "篠宮なほ",
+      "xAccounts": [
+        "https://x.com/napic0shino_"
+      ],
+      "appearanceEventIds": [
+        "pearl-in-blue-cos-attendant-naho"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "ステルスにゃんこ",
+      "xAccounts": [
+        "https://x.com/stealthnyancos"
+      ],
+      "appearanceEventIds": [
+        "pearl-in-blue-cos-attendant-stealth"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "立花みりか",
+      "xAccounts": [
+        "https://x.com/mirika07"
+      ],
+      "appearanceEventIds": [
+        "pearl-in-blue-cos-attendant-mirika"
+      ],
+      "circleBoothIds": []
+    },
+    {
+      "name": "みささま",
+      "xAccounts": [
+        "https://x.com/moe6_6yuu"
+      ],
+      "appearanceEventIds": [
+        "fanza-self-misasama"
+      ],
+      "circleBoothIds": []
     }
   ],
-  "eventsUpdated": "2026-12-24T06:03:46.403Z",
+  "eventsUpdated": "2026-12-24T10:03:57.490Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -14121,6 +14253,319 @@
       "slots": [],
       "state": "confirmed",
       "source": "https://x.com/momococcos/status/2135679231699107998",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
+    },
+    {
+      "id": "vexz-c109-hanamura-kiri",
+      "coser": "花村きり",
+      "character": "燈舞りん",
+      "brand": "VEXZ／AceeeZ",
+      "hall": "south34",
+      "booth": "2432",
+      "dates": [
+        "29",
+        "31"
+      ],
+      "slots": [
+        "29 11:00-11:30",
+        "29 12:00-12:30",
+        "29 13:00-13:30",
+        "29 15:00-15:30",
+        "29 16:00-16:30",
+        "31 11:00-11:30",
+        "31 12:30-13:00",
+        "31 13:30-14:00",
+        "31 15:30-16:00"
+      ],
+      "state": "confirmed",
+      "source": "https://prtimes.jp/main/html/rd/p/000000047.000098528.html",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
+    },
+    {
+      "id": "vexz-c109-yuchapeso",
+      "coser": "ゆちゃぺそ",
+      "character": "燈舞りん",
+      "brand": "VEXZ／AceeeZ",
+      "hall": "south34",
+      "booth": "2432",
+      "dates": [
+        "30"
+      ],
+      "slots": [
+        "30 11:30-12:00",
+        "30 13:00-13:30",
+        "30 14:00-14:30",
+        "30 16:30-17:00"
+      ],
+      "state": "confirmed",
+      "source": "https://prtimes.jp/main/html/rd/p/000000047.000098528.html",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
+    },
+    {
+      "id": "vexz-c109-risamaru",
+      "coser": "りさまる",
+      "character": "鈴鳴すばる",
+      "brand": "VEXZ／AceeeZ",
+      "hall": "south34",
+      "booth": "2432",
+      "dates": [
+        "29"
+      ],
+      "slots": [
+        "29 11:00-11:30",
+        "29 12:00-12:30",
+        "29 13:00-13:30",
+        "29 15:00-15:30",
+        "29 16:00-16:30"
+      ],
+      "state": "confirmed",
+      "source": "https://prtimes.jp/main/html/rd/p/000000047.000098528.html",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
+    },
+    {
+      "id": "vexz-c109-nekonome",
+      "coser": "ﾈｺﾉﾒ",
+      "character": "鈴鳴すばる",
+      "brand": "VEXZ／AceeeZ",
+      "hall": "south34",
+      "booth": "2432",
+      "dates": [
+        "30",
+        "31"
+      ],
+      "slots": [
+        "30 11:30-12:00",
+        "30 13:00-13:30",
+        "30 14:00-14:30",
+        "30 16:30-17:00",
+        "31 11:00-11:30",
+        "31 12:30-13:00",
+        "31 13:30-14:00",
+        "31 15:30-16:00"
+      ],
+      "state": "confirmed",
+      "source": "https://prtimes.jp/main/html/rd/p/000000047.000098528.html",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
+    },
+    {
+      "id": "vexz-c109-himeoka-yuki",
+      "coser": "姫岡ゆき",
+      "character": "アイデス",
+      "brand": "VEXZ／AceeeZ",
+      "hall": "south34",
+      "booth": "2432",
+      "dates": [
+        "29",
+        "30"
+      ],
+      "slots": [
+        "29 10:30-11:00",
+        "29 11:30-12:00",
+        "29 12:30-13:00",
+        "29 15:30-16:00",
+        "30 11:00-11:30",
+        "30 13:00-13:30",
+        "30 15:00-15:30",
+        "30 16:30-17:00"
+      ],
+      "state": "confirmed",
+      "source": "https://prtimes.jp/main/html/rd/p/000000047.000098528.html",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
+    },
+    {
+      "id": "vexz-c109-mukade",
+      "coser": "むかで",
+      "character": "暁みかど",
+      "brand": "VEXZ／AceeeZ",
+      "hall": "south34",
+      "booth": "2432",
+      "dates": [
+        "30"
+      ],
+      "slots": [
+        "30 10:30-10:45",
+        "30 10:45-11:00",
+        "30 12:15-12:30",
+        "30 13:00-13:30",
+        "30 15:00-15:30",
+        "30 16:30-17:00"
+      ],
+      "state": "confirmed",
+      "source": "https://prtimes.jp/main/html/rd/p/000000047.000098528.html",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
+    },
+    {
+      "id": "vexz-c109-ojou",
+      "coser": "お嬢",
+      "character": "暁みかど",
+      "brand": "VEXZ／AceeeZ",
+      "hall": "south34",
+      "booth": "2432",
+      "dates": [
+        "31"
+      ],
+      "slots": [
+        "31 10:30-11:00",
+        "31 12:00-12:30",
+        "31 14:00-14:30",
+        "31 15:00-15:30"
+      ],
+      "state": "confirmed",
+      "source": "https://prtimes.jp/main/html/rd/p/000000047.000098528.html",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
+    },
+    {
+      "id": "vexz-c109-shachi-tsuzuru",
+      "coser": "鯱綴",
+      "character": "暁おぼろ",
+      "brand": "VEXZ／AceeeZ",
+      "hall": "south34",
+      "booth": "2432",
+      "dates": [
+        "30",
+        "31"
+      ],
+      "slots": [
+        "30 10:30-10:45",
+        "30 10:45-11:00",
+        "30 12:15-12:30",
+        "30 13:00-13:30",
+        "30 15:00-15:30",
+        "30 16:30-17:00",
+        "31 10:30-11:00",
+        "31 12:00-12:30",
+        "31 14:00-14:30",
+        "31 15:00-15:30"
+      ],
+      "state": "confirmed",
+      "source": "https://prtimes.jp/main/html/rd/p/000000047.000098528.html",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
+    },
+    {
+      "id": "vexz-c109-iori-mei",
+      "coser": "伊織芽衣",
+      "character": "スーパー・アブソリュート・デス子",
+      "brand": "VEXZ／AceeeZ",
+      "hall": "south34",
+      "booth": "2432",
+      "dates": [
+        "29"
+      ],
+      "slots": [
+        "29 10:30-11:00",
+        "29 12:30-13:00",
+        "29 14:30-15:00",
+        "29 15:30-16:00",
+        "29 16:30-17:00"
+      ],
+      "state": "confirmed",
+      "source": "https://prtimes.jp/main/html/rd/p/000000047.000098528.html",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
+    },
+    {
+      "id": "vexz-c109-nomachi-mano",
+      "coser": "乃街まの",
+      "character": "スーパー・アブソリュート・デス子",
+      "brand": "VEXZ／AceeeZ",
+      "hall": "south34",
+      "booth": "2432",
+      "dates": [
+        "30"
+      ],
+      "slots": [
+        "30 11:00-11:30",
+        "30 12:00-12:15",
+        "30 13:00-13:30",
+        "30 15:30-16:00",
+        "30 16:30-17:00"
+      ],
+      "state": "confirmed",
+      "source": "https://prtimes.jp/main/html/rd/p/000000047.000098528.html",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
+    },
+    {
+      "id": "pearl-in-blue-cos-attendant-natsuki",
+      "coser": "佐藤なつき",
+      "character": "骑士团制服",
+      "brand": "パールインブルー",
+      "hall": "west4",
+      "booth": "1341",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://x.com/Pearl_in_Blue/status/2135571113312661940",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
+    },
+    {
+      "id": "pearl-in-blue-cos-attendant-naho",
+      "coser": "篠宮なほ",
+      "character": "骑士团制服",
+      "brand": "パールインブルー",
+      "hall": "west4",
+      "booth": "1341",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://x.com/Pearl_in_Blue/status/2135571113312661940",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
+    },
+    {
+      "id": "pearl-in-blue-cos-attendant-stealth",
+      "coser": "ステルスにゃんこ",
+      "character": "骑士团制服",
+      "brand": "パールインブルー",
+      "hall": "west4",
+      "booth": "1341",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://x.com/Pearl_in_Blue/status/2135601302897824239",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
+    },
+    {
+      "id": "pearl-in-blue-cos-attendant-mirika",
+      "coser": "立花みりか",
+      "character": "骑士团制服",
+      "brand": "パールインブルー",
+      "hall": "west4",
+      "booth": "1341",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://x.com/Pearl_in_Blue/status/2135601302897824239",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
+    },
+    {
+      "id": "fanza-self-misasama",
+      "coser": "みささま",
+      "character": "ギャル",
+      "brand": "FANZA同人",
+      "hall": "west3",
+      "booth": "1232",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://x.com/moe6_6yuu/status/2136007146810826918",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
     }
   ],

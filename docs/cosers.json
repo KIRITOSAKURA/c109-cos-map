@@ -230,7 +230,8 @@
         "https://x.com/mano_n00"
       ],
       "appearanceEventIds": [
-        "terbis-mano"
+        "terbis-mano",
+        "vexz-c109-nomachi-mano"
       ],
       "photo": "https://pbs.twimg.com/profile_images/1876499761723015168/CXFUJ49u_400x400.jpg",
       "photoLabel": "乃街まの · X 头像",
@@ -2684,7 +2685,8 @@
         "https://x.com/yutyapeso_oO"
       ],
       "appearanceEventIds": [
-        "circle-d2-yutyapeso-oo"
+        "circle-d2-yutyapeso-oo",
+        "vexz-c109-yuchapeso"
       ],
       "photo": "https://pbs.twimg.com/profile_images/2131071385523163137/d_n6k-rR_400x400.jpg",
       "photoLabel": "本人 X 头像",
@@ -7404,6 +7406,123 @@
         "nexus-anima-self-momoko"
       ],
       "circleBoothIds": []
+    },
+    {
+      "name": "花村きり",
+      "xAccounts": [
+        "https://x.com/kri0063"
+      ],
+      "appearanceEventIds": [
+        "vexz-c109-hanamura-kiri"
+      ]
+    },
+    {
+      "name": "りさまる",
+      "xAccounts": [
+        "https://x.com/risa_smash"
+      ],
+      "appearanceEventIds": [
+        "vexz-c109-risamaru"
+      ]
+    },
+    {
+      "name": "ﾈｺﾉﾒ",
+      "xAccounts": [
+        "https://x.com/nek_n_me"
+      ],
+      "appearanceEventIds": [
+        "vexz-c109-nekonome"
+      ]
+    },
+    {
+      "name": "姫岡ゆき",
+      "xAccounts": [
+        "https://x.com/hime__yuki"
+      ],
+      "appearanceEventIds": [
+        "vexz-c109-himeoka-yuki"
+      ]
+    },
+    {
+      "name": "むかで",
+      "xAccounts": [
+        "https://x.com/mkdd_cos"
+      ],
+      "appearanceEventIds": [
+        "vexz-c109-mukade"
+      ]
+    },
+    {
+      "name": "お嬢",
+      "xAccounts": [
+        "https://x.com/orzxyou"
+      ],
+      "appearanceEventIds": [
+        "vexz-c109-ojou"
+      ]
+    },
+    {
+      "name": "鯱綴",
+      "xAccounts": [
+        "https://x.com/Shachidu777"
+      ],
+      "appearanceEventIds": [
+        "vexz-c109-shachi-tsuzuru"
+      ]
+    },
+    {
+      "name": "伊織芽衣",
+      "xAccounts": [
+        "https://x.com/azumei0330nyan"
+      ],
+      "appearanceEventIds": [
+        "vexz-c109-iori-mei"
+      ]
+    },
+    {
+      "name": "佐藤なつき",
+      "xAccounts": [
+        "https://x.com/satonatu_"
+      ],
+      "appearanceEventIds": [
+        "pearl-in-blue-cos-attendant-natsuki"
+      ]
+    },
+    {
+      "name": "篠宮なほ",
+      "xAccounts": [
+        "https://x.com/napic0shino_"
+      ],
+      "appearanceEventIds": [
+        "pearl-in-blue-cos-attendant-naho"
+      ]
+    },
+    {
+      "name": "ステルスにゃんこ",
+      "xAccounts": [
+        "https://x.com/stealthnyancos"
+      ],
+      "appearanceEventIds": [
+        "pearl-in-blue-cos-attendant-stealth"
+      ]
+    },
+    {
+      "name": "立花みりか",
+      "xAccounts": [
+        "https://x.com/mirika07"
+      ],
+      "appearanceEventIds": [
+        "pearl-in-blue-cos-attendant-mirika"
+      ]
+    },
+    {
+      "name": "みささま",
+      "xAccounts": [
+        "https://x.com/moe6_6yuu"
+      ],
+      "appearanceEventIds": [
+        "fanza-self-misasama"
+      ]
     }
   ]
 }
