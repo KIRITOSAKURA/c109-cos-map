@@ -5038,7 +5038,9 @@
       ],
       "appearanceEventIds": [],
       "circleBoothIds": [
-        "circle:24003156"
+        "circle:24003156",
+        "circle:24003166",
+        "circle:24003150"
       ],
       "followersX": 2013
     },
@@ -7223,7 +7225,8 @@
       ],
       "appearanceEventIds": [],
       "circleBoothIds": [
-        "circle:24022093"
+        "circle:24022093",
+        "circle:24015910"
       ],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-d0845923700ce57f.webp",
       "photoSource": "https://x.com/yomicos0909",
@@ -7867,7 +7870,10 @@
       "appearanceEventIds": [
         "silverpalace-cos-taruki"
       ],
-      "circleBoothIds": []
+      "circleBoothIds": [
+        "circle:24014340",
+        "circle:24016811"
+      ]
     },
     {
       "name": "あまねみや",
@@ -7891,7 +7897,9 @@
       "appearanceEventIds": [
         "silverpalace-cos-kametaro"
       ],
-      "circleBoothIds": [],
+      "circleBoothIds": [
+        "circle:24033387"
+      ],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-b9bffc2c4913b7cc.webp",
       "photoSource": "https://twitcasting.tv/kametarou__sann",
       "photoLabel": "亀太郎 · 本人公开头像（TwitCasting）"
@@ -8138,6 +8146,66 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24018774"
+      ]
+    },
+    {
+      "name": "あくる",
+      "xAccounts": [
+        "https://x.com/6tkcos"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24023377"
+      ]
+    },
+    {
+      "name": "ゆずき",
+      "xAccounts": [
+        "https://x.com/_yuzuking_919"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24002683"
+      ]
+    },
+    {
+      "name": "猫宮ハルナ",
+      "xAccounts": [
+        "https://x.com/hapinachan_cos"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24033576"
+      ]
+    },
+    {
+      "name": "ありまるか",
+      "xAccounts": [
+        "https://x.com/rukateya_cos"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24011270"
+      ]
+    },
+    {
+      "name": "なまはむこ",
+      "xAccounts": [
+        "https://x.com/_hamutar_"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24030445"
+      ]
+    },
+    {
+      "name": "水瀬ちか",
+      "xAccounts": [
+        "https://x.com/chika_minase"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24022202"
       ]
     }
   ],
@@ -29082,8 +29150,8 @@
       "circleName": "あくるーむ",
       "xHandle": "6tkcos",
       "xUrl": "https://x.com/6tkcos",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24023377/",
       "hall": "w1",
       "booth": "西1 み09b"
@@ -29316,8 +29384,8 @@
       "circleName": "ゆずきんぐだむ",
       "xHandle": "_yuzuking_919",
       "xUrl": "https://x.com/_yuzuking_919",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24002683/",
       "hall": "w1",
       "booth": "西1 み20a"
@@ -29446,8 +29514,8 @@
       "circleName": "猫宮酒店",
       "xHandle": "hapinachan_cos",
       "xUrl": "https://x.com/hapinachan_cos",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24033576/",
       "hall": "w1",
       "booth": "西1 み25a"
@@ -29485,8 +29553,8 @@
       "circleName": "かめちゃ屋さん",
       "xHandle": "kametarou__sann",
       "xUrl": "https://x.com/kametarou__sann",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24033387/",
       "hall": "w1",
       "booth": "西1 み27a"
@@ -29563,8 +29631,8 @@
       "circleName": "るかてやと君と。",
       "xHandle": "rukateya_cos",
       "xUrl": "https://x.com/rukateya_cos",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24011270/",
       "hall": "w1",
       "booth": "西1 み30a"
@@ -29706,8 +29774,8 @@
       "circleName": "はむこーぽれーしょん",
       "xHandle": "_hamutar_",
       "xUrl": "https://x.com/_hamutar_",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24030445/",
       "hall": "w1",
       "booth": "西1 み36b"
@@ -29966,8 +30034,8 @@
       "circleName": "Le soleil",
       "xHandle": "chika_minase",
       "xUrl": "https://x.com/chika_minase",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24022202/",
       "hall": "w1",
       "booth": "西1 み48ab"
@@ -31188,8 +31256,8 @@
       "circleName": "Relight",
       "xHandle": "tkk220",
       "xUrl": "https://x.com/tkk220",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24014340/",
       "hall": "w1",
       "booth": "西1 む52ab"
@@ -40408,6 +40476,58 @@
       "source": "https://comicmarket-labo.com/c109/circle/24028147/",
       "hall": "e7",
       "booth": "東7 P09a",
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true
+    },
+    {
+      "id": "circle:24016811",
+      "date": "2026-12-31",
+      "boothCode": "ま02a",
+      "circleName": "Silver Secret",
+      "xHandle": "tkk220",
+      "xUrl": "https://x.com/tkk220",
+      "source": "https://comicmarket-labo.com/c109/circle/24016811/",
+      "hall": "w1",
+      "booth": "西1 ま02a",
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true
+    },
+    {
+      "id": "circle:24003166",
+      "date": "2026-12-29",
+      "boothCode": "T18a",
+      "circleName": "You Look So Good",
+      "xHandle": "meli65536",
+      "xUrl": "https://x.com/meli65536",
+      "source": "https://comicmarket-labo.com/c109/circle/24003166/",
+      "hall": "e7",
+      "booth": "東7 T18a",
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true
+    },
+    {
+      "id": "circle:24003150",
+      "date": "2026-12-31",
+      "boothCode": "ユ52b",
+      "circleName": "You Look So Good",
+      "xHandle": "meli65536",
+      "xUrl": "https://x.com/meli65536",
+      "source": "https://comicmarket-labo.com/c109/circle/24003150/",
+      "hall": "e3",
+      "booth": "東3 ユ52b",
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true
+    },
+    {
+      "id": "circle:24015910",
+      "date": "2026-12-29",
+      "boothCode": "テ01b",
+      "circleName": "夜魅工房",
+      "xHandle": "yomicos0909",
+      "xUrl": "https://x.com/yomicos0909",
+      "source": "https://comicmarket-labo.com/c109/circle/24015910/",
+      "hall": "e2",
+      "booth": "東2 テ01b",
       "accountStatus": "contributor_reviewed",
       "coserCandidate": true
     }

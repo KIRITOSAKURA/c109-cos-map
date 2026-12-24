@@ -4409,7 +4409,11 @@
         "https://x.com/meli65536"
       ],
       "appearanceEventIds": [],
-      "followersX": 2013
+      "followersX": 2013,
+      "circleBoothIds": [
+        "circle:24003166",
+        "circle:24003150"
+      ]
     },
     {
       "name": "めろ໒꒱2日目西1む51a",
@@ -6340,7 +6344,8 @@
       ],
       "appearanceEventIds": [],
       "circleBoothIds": [
-        "circle:24022093"
+        "circle:24022093",
+        "circle:24015910"
       ],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-d0845923700ce57f.webp",
       "photoSource": "https://x.com/yomicos0909",
@@ -6975,6 +6980,10 @@
       ],
       "appearanceEventIds": [
         "silverpalace-cos-taruki"
+      ],
+      "circleBoothIds": [
+        "circle:24014340",
+        "circle:24016811"
       ]
     },
     {
@@ -7000,7 +7009,10 @@
       ],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-b9bffc2c4913b7cc.webp",
       "photoSource": "https://twitcasting.tv/kametarou__sann",
-      "photoLabel": "亀太郎 · 本人公开头像（TwitCasting）"
+      "photoLabel": "亀太郎 · 本人公开头像（TwitCasting）",
+      "circleBoothIds": [
+        "circle:24033387"
+      ]
     },
     {
       "name": "たぶ子.",
@@ -7232,6 +7244,66 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24018774"
+      ]
+    },
+    {
+      "name": "あくる",
+      "xAccounts": [
+        "https://x.com/6tkcos"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24023377"
+      ]
+    },
+    {
+      "name": "ゆずき",
+      "xAccounts": [
+        "https://x.com/_yuzuking_919"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24002683"
+      ]
+    },
+    {
+      "name": "猫宮ハルナ",
+      "xAccounts": [
+        "https://x.com/hapinachan_cos"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24033576"
+      ]
+    },
+    {
+      "name": "ありまるか",
+      "xAccounts": [
+        "https://x.com/rukateya_cos"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24011270"
+      ]
+    },
+    {
+      "name": "なまはむこ",
+      "xAccounts": [
+        "https://x.com/_hamutar_"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24030445"
+      ]
+    },
+    {
+      "name": "水瀬ちか",
+      "xAccounts": [
+        "https://x.com/chika_minase"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24022202"
       ]
     }
   ]
