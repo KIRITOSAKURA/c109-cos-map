@@ -8794,7 +8794,7 @@
       "photoLabel": "いなりちゃん · lit.link 头像"
     }
   ],
-  "eventsUpdated": "2026-12-25T11:02:09.427Z",
+  "eventsUpdated": "2026-12-25T22:02:07.706Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -12680,30 +12680,64 @@
     {
       "id": "trickcal-rintan",
       "coser": "りんたん",
-      "character": "",
+      "character": "ジョアン",
       "brand": "トリッカル・もちもちほっぺ大作戦",
       "hall": "south4",
       "booth": "2522",
-      "dates": [],
-      "slots": [],
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [
+        "29 12:00-12:30",
+        "29 13:15-13:25",
+        "29 16:15-16:25",
+        "30 11:00-11:30",
+        "30 12:00-12:30",
+        "30 13:15-13:25",
+        "30 15:15-15:25",
+        "31 11:00-11:30",
+        "31 12:15-12:25",
+        "31 13:15-13:25",
+        "31 15:40-15:55"
+      ],
       "state": "confirmed",
-      "source": "https://x.com/trickcal_jp/status/2134574543272636875",
-      "notes": "品牌官方公布的 C109 展台 Coser。展台活动为 12/29–31；两位的个人出演日期和具体钟点不同，均待官方另行公布。角色、合照及拍摄规则尚未确认。",
-      "profile": "https://x.com/ly______cos"
+      "source": "https://x.com/trickcal_jp/status/2136356276770623999",
+      "notes": "【摄影整理券：待公布】官方12/26 06:40节目表经Basecamp核实：三天本人出演，slots为公布的嘉宾出演时段（含DJ舞台），不是每场均可摄影。29日10:30–11:00官方拍摄，观众可否拍摄未说明。合照、拍摄券及器材规则待公布。",
+      "profile": "https://x.com/ly______cos",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
     },
     {
       "id": "trickcal-toromi",
       "coser": "とろみ",
-      "character": "",
+      "character": "ラン",
       "brand": "トリッカル・もちもちほっぺ大作戦",
       "hall": "south4",
       "booth": "2522",
-      "dates": [],
-      "slots": [],
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [
+        "29 12:30-13:00",
+        "29 14:15-14:25",
+        "29 15:15-15:25",
+        "30 11:30-12:00",
+        "30 12:30-12:50",
+        "30 14:15-14:25",
+        "30 16:15-16:25",
+        "31 11:30-12:00",
+        "31 12:30-13:00",
+        "31 14:15-14:25",
+        "31 15:15-15:25"
+      ],
       "state": "confirmed",
-      "source": "https://x.com/trickcal_jp/status/2134574543272636875",
-      "notes": "品牌官方公布的 C109 展台 Coser。展台活动为 12/29–31；两位的个人出演日期和具体钟点不同，均待官方另行公布。角色、合照及拍摄规则尚未确认。",
-      "profile": "https://x.com/Toromi_cos"
+      "source": "https://x.com/trickcal_jp/status/2136356276770623999",
+      "notes": "【摄影整理券：待公布】官方12/26 06:40节目表经Basecamp核实：三天本人出演，slots为公布的嘉宾出演时段（含DJ舞台），不是每场均可摄影。29日10:30–11:00官方拍摄，观众可否拍摄未说明。合照、拍摄券及器材规则待公布。",
+      "profile": "https://x.com/Toromi_cos",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
     },
     {
       "id": "muvluv-rukia",

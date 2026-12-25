@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T11:02:09.427Z",
+  "updated": "2026-12-25T22:02:07.706Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -11333,10 +11333,10 @@
       "coser": "DJ 舞台（部分时段有 Coser）",
       "character": "活动",
       "state": "confirmed",
-      "notes": "播放ジョアン混音与游戏新曲，部分时段有 Coser 登台。具体时间和舞台拍摄细则未公布。",
-      "source": "https://x.com/trickcal_jp/status/2131599928896176190",
+      "notes": "官方12/26 06:40完整节目表：DJ By OHASHI DISCO 特别舞台（10分钟）：29、30日13:15、14:15、15:15、16:15；31日12:15、13:15、14:15、15:15。举办期间展台其他活动暂停，观众拍摄规则未公布。声优小坂井祐莉絵、兼田めぐみ是嘉宾而非Coser。",
+      "source": "https://x.com/trickcal_jp/status/2136356276770623999",
       "profile": "",
-      "reference": "",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "",
       "characterImage": "",
       "photoLabel": "",
@@ -11346,8 +11346,21 @@
         "30",
         "31"
       ],
-      "slots": [],
-      "updatedAt": "2026-12-13T02:00:26.813Z"
+      "slots": [
+        "29 13:15-13:25",
+        "29 14:15-14:25",
+        "29 15:15-15:25",
+        "29 16:15-16:25",
+        "30 13:15-13:25",
+        "30 14:15-14:25",
+        "30 15:15-15:25",
+        "30 16:15-16:25",
+        "31 12:15-12:25",
+        "31 13:15-13:25",
+        "31 14:15-14:25",
+        "31 15:15-15:25"
+      ],
+      "updatedAt": "2026-12-25T22:02:07.706Z"
     },
     {
       "id": "perks-trickcal-game-warmer",
@@ -11405,17 +11418,17 @@
       "coser": "与ジョアン等 Coser 同框（已预告）",
       "character": "合照",
       "state": "confirmed",
-      "notes": "【摄影整理券：待公布】合照预告，拍照券未公布；物贩电子整理券不等同摄影券。\n官方海报明确邀请想一起拍照的观众留意出场日程。没有公布具体时间、排队或收费规则，也未确认是单独双人还是多人；不是确认拍立得。Coser 拍摄请听现场工作人员指引。",
+      "notes": "【摄影整理券：待公布】合照预告仍未公布摄影券；物贩电子券不等同摄影券。官方12/26 06:40公布「バニーバニー、カフェ大作戦！」节目：29日11:30–12:00、13:40–14:00、14:40–15:00、15:40–16:00；30日11:30–12:00、12:30–12:50、13:40–14:00、14:40–15:00、15:40–16:00；31日13:40–14:00、14:40–15:00、15:40–15:55。节目表没有各时段具体Coser姓名；不等同合照时段。单独双人还是多人、排队、收费及拍摄规则未公开。",
       "source": "https://x.com/trickcal_jp/status/2131599928896176190",
       "profile": "",
-      "reference": "",
+      "reference": "https://x.com/trickcal_jp/status/2136356276770623999",
       "photo": "https://pbs.twimg.com/media/HZP_DSGbwAAMga4.jpg?name=orig",
       "characterImage": "",
       "photoLabel": "官方 C109 活动海报（第 5 项为合照预告）",
       "characterImageLabel": "",
       "dates": [],
       "slots": [],
-      "updatedAt": "2026-12-22T04:32:28.404Z"
+      "updatedAt": "2026-12-25T22:02:07.706Z"
     },
     {
       "id": "perks-trinity-winterfest-sign",
@@ -12587,17 +12600,17 @@
       "coser": "官方 Coser（姓名待公布）",
       "character": "ジョアン",
       "state": "confirmed",
-      "notes": "官方确认ジョアン及「バニーバニー、カフェ大作戦！」等主题服装的惊喜 Coser 登场；本人姓名、分日和时段待公布。官方图为活动公告，没有本届 Coser 个人照。",
+      "notes": "此历史条目为官方角色预告；ジョアン本人已确认りんたん，个人出演见该人物独立记录，不重复计人数。其他バニーバニー主题角色各时段演员未公布。",
       "source": "https://x.com/trickcal_jp/status/2131599928896176190",
       "profile": "",
-      "reference": "",
+      "reference": "https://x.com/trickcal_jp/status/2136356276770623999",
       "photo": "https://pbs.twimg.com/media/HZP_DSGbwAAMga4.jpg?name=orig",
       "characterImage": "",
       "photoLabel": "官方 C109 展台活动海报，不是 Coser 照片",
       "characterImageLabel": "",
       "dates": [],
       "slots": [],
-      "updatedAt": "2026-12-13T02:00:26.813Z"
+      "updatedAt": "2026-12-25T22:02:07.706Z"
     },
     {
       "id": "trickcal-rintan",
@@ -12605,19 +12618,35 @@
       "booth": "2522",
       "brand": "トリッカル・もちもちほっぺ大作戦",
       "coser": "りんたん",
-      "character": "",
+      "character": "ジョアン",
       "state": "confirmed",
-      "notes": "品牌官方公布的 C109 展台 Coser。展台活动为 12/29–31；两位的个人出演日期和具体钟点不同，均待官方另行公布。角色、合照及拍摄规则尚未确认。",
-      "source": "https://x.com/trickcal_jp/status/2134574543272636875",
+      "notes": "【摄影整理券：待公布】官方12/26 06:40节目表经Basecamp核实：三天本人出演，slots为公布的嘉宾出演时段（含DJ舞台），不是每场均可摄影。29日10:30–11:00官方拍摄，观众可否拍摄未说明。合照、拍摄券及器材规则待公布。",
+      "source": "https://x.com/trickcal_jp/status/2136356276770623999",
       "profile": "https://x.com/ly______cos",
-      "reference": "",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "",
       "characterImage": "",
       "photoLabel": "",
       "characterImageLabel": "",
-      "dates": [],
-      "slots": [],
-      "updatedAt": "2026-12-21T10:59:42.734Z"
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [
+        "29 12:00-12:30",
+        "29 13:15-13:25",
+        "29 16:15-16:25",
+        "30 11:00-11:30",
+        "30 12:00-12:30",
+        "30 13:15-13:25",
+        "30 15:15-15:25",
+        "31 11:00-11:30",
+        "31 12:15-12:25",
+        "31 13:15-13:25",
+        "31 15:40-15:55"
+      ],
+      "updatedAt": "2026-12-25T22:02:07.706Z"
     },
     {
       "id": "trickcal-self-lana",
@@ -12741,19 +12770,35 @@
       "booth": "2522",
       "brand": "トリッカル・もちもちほっぺ大作戦",
       "coser": "とろみ",
-      "character": "",
+      "character": "ラン",
       "state": "confirmed",
-      "notes": "品牌官方公布的 C109 展台 Coser。展台活动为 12/29–31；两位的个人出演日期和具体钟点不同，均待官方另行公布。角色、合照及拍摄规则尚未确认。",
-      "source": "https://x.com/trickcal_jp/status/2134574543272636875",
+      "notes": "【摄影整理券：待公布】官方12/26 06:40节目表经Basecamp核实：三天本人出演，slots为公布的嘉宾出演时段（含DJ舞台），不是每场均可摄影。29日10:30–11:00官方拍摄，观众可否拍摄未说明。合照、拍摄券及器材规则待公布。",
+      "source": "https://x.com/trickcal_jp/status/2136356276770623999",
       "profile": "https://x.com/Toromi_cos",
-      "reference": "",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "",
       "characterImage": "",
       "photoLabel": "",
       "characterImageLabel": "",
-      "dates": [],
-      "slots": [],
-      "updatedAt": "2026-12-21T10:59:42.734Z"
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [
+        "29 12:30-13:00",
+        "29 14:15-14:25",
+        "29 15:15-15:25",
+        "30 11:30-12:00",
+        "30 12:30-12:50",
+        "30 14:15-14:25",
+        "30 16:15-16:25",
+        "31 11:30-12:00",
+        "31 12:30-13:00",
+        "31 14:15-14:25",
+        "31 15:15-15:25"
+      ],
+      "updatedAt": "2026-12-25T22:02:07.706Z"
     },
     {
       "id": "trompe-ashiya",
