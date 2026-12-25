@@ -1540,7 +1540,8 @@
       "photoLabel": "本人 X 头像",
       "photoSource": "https://x.com/shizuku_chun",
       "circleBoothIds": [
-        "circle:24034805"
+        "circle:24034805",
+        "circle:24034832"
       ]
     },
     {
@@ -2546,7 +2547,8 @@
       "photoLabel": "X 头像",
       "photoSource": "https://x.com/cos_peach_",
       "circleBoothIds": [
-        "circle:24004304"
+        "circle:24004304",
+        "circle:24010092"
       ]
     },
     {
@@ -2748,7 +2750,10 @@
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-e72352216a0dcc66.webp",
       "photoLabel": "X 头像",
       "photoSource": "https://x.com/koko_ncos",
-      "followersX": 28808
+      "followersX": 28808,
+      "circleBoothIds": [
+        "circle:24004146"
+      ]
     },
     {
       "name": "いいひと",
@@ -5379,7 +5384,8 @@
       ],
       "appearanceEventIds": [],
       "circleBoothIds": [
-        "circle:24035830"
+        "circle:24035830",
+        "circle:24030411"
       ],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-8ad9853a1bab3e4c.webp",
       "photoSource": "https://x.com/nanoann_",
@@ -7157,7 +7163,10 @@
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-3b113d0e6792f4c5.webp",
       "photoSource": "https://x.com/Nanamochichi",
       "photoLabel": "X 头像",
-      "followersX": 19839
+      "followersX": 19839,
+      "circleBoothIds": [
+        "circle:24009108"
+      ]
     },
     {
       "name": "白雪 桜",
@@ -8249,7 +8258,10 @@
       "appearanceEventIds": [
         "fanza-self-asahi"
       ],
-      "circleBoothIds": [],
+      "circleBoothIds": [
+        "circle:24006243",
+        "circle:24002759"
+      ],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-7ee34480e300856d.webp",
       "photoSource": "https://www.youtube.com/channel/UC5DmXv34gFWK9XhtPtXyZMw",
       "photoLabel": "橘あさひ · 本人YouTube公开头像"
@@ -8726,6 +8738,46 @@
       ],
       "appearanceEventIds": [
         "nexus-anima-self-amane"
+      ]
+    },
+    {
+      "name": "由希",
+      "xAccounts": [
+        "https://x.com/chiruchiruyuki2"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24034616"
+      ]
+    },
+    {
+      "name": "Lemi",
+      "xAccounts": [
+        "https://x.com/lemi_lil"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24030499"
+      ]
+    },
+    {
+      "name": "桜井あまね",
+      "xAccounts": [
+        "https://x.com/amanesakurai11"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24031686"
+      ]
+    },
+    {
+      "name": "いなりちゃん",
+      "xAccounts": [
+        "https://x.com/inarichaan_"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24030221"
       ]
     }
   ],
@@ -17077,8 +17129,8 @@
       "circleName": "餅月寮",
       "xHandle": "nanamochichi",
       "xUrl": "https://x.com/nanamochichi",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24009108/",
       "hall": "s1",
       "booth": "南1 m08b"
@@ -25369,8 +25421,8 @@
       "circleName": "むちむち猫",
       "xHandle": "tadanoasahi",
       "xUrl": "https://x.com/tadanoasahi",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24002759/",
       "hall": "w1",
       "booth": "西1 ひ27ab"
@@ -30162,8 +30214,8 @@
       "circleName": "ちるちるゆき",
       "xHandle": "chiruchiruyuki2",
       "xUrl": "https://x.com/chiruchiruyuki2",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24034616/",
       "hall": "w1",
       "booth": "西1 ま49a"
@@ -30201,8 +30253,8 @@
       "circleName": "Lmll",
       "xHandle": "lemi_lil",
       "xUrl": "https://x.com/lemi_lil",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24030499/",
       "hall": "w1",
       "booth": "西1 ま50b"
@@ -30214,8 +30266,8 @@
       "circleName": "あまねこや",
       "xHandle": "amanesakurai11",
       "xUrl": "https://x.com/amanesakurai11",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24031686/",
       "hall": "w1",
       "booth": "西1 ま51a"
@@ -30981,8 +31033,8 @@
       "circleName": "いなり酒店",
       "xHandle": "inarichaan_",
       "xUrl": "https://x.com/inarichaan_",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24030221/",
       "hall": "w1",
       "booth": "西1 み32a"
@@ -41828,6 +41880,71 @@
       "booth": "東2 テ01b",
       "accountStatus": "contributor_reviewed",
       "coserCandidate": true
+    },
+    {
+      "id": "circle:24004146",
+      "date": "2026-12-29",
+      "boothCode": "D20b",
+      "circleName": "こんいろここん",
+      "xHandle": "koko_ncos",
+      "xUrl": "https://x.com/koko_ncos",
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
+      "source": "https://comicmarket-labo.com/c109/circle/24004146/",
+      "hall": "e7",
+      "booth": "東7 D20b"
+    },
+    {
+      "id": "circle:24034832",
+      "date": "2026-12-29",
+      "boothCode": "D24ab",
+      "circleName": "しずくま",
+      "xHandle": "shizuku_chun",
+      "xUrl": "https://x.com/shizuku_chun",
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
+      "source": "https://comicmarket-labo.com/c109/circle/24034832/",
+      "hall": "e7",
+      "booth": "東7 D24ab"
+    },
+    {
+      "id": "circle:24010092",
+      "date": "2026-12-29",
+      "boothCode": "I24b",
+      "circleName": "ぴーちらむ",
+      "xHandle": "cos_peach_",
+      "xUrl": "https://x.com/cos_peach_",
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
+      "source": "https://comicmarket-labo.com/c109/circle/24010092/",
+      "hall": "e7",
+      "booth": "東7 I24b"
+    },
+    {
+      "id": "circle:24030411",
+      "date": "2026-12-29",
+      "boothCode": "は01a",
+      "circleName": "nanoa",
+      "xHandle": "nanoann_",
+      "xUrl": "https://x.com/nanoann_",
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
+      "source": "https://comicmarket-labo.com/c109/circle/24030411/",
+      "hall": "w1",
+      "booth": "西1 は01a"
+    },
+    {
+      "id": "circle:24006243",
+      "date": "2026-12-29",
+      "boothCode": "ぬ26ab",
+      "circleName": "むちむち猫",
+      "xHandle": "tadanoasahi",
+      "xUrl": "https://x.com/tadanoasahi",
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
+      "source": "https://comicmarket-labo.com/c109/circle/24006243/",
+      "hall": "w1",
+      "booth": "西1 ぬ26ab"
     }
   ],
   "enterpriseGoods": [

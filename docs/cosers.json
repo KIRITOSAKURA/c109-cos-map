@@ -1371,7 +1371,10 @@
       ],
       "photo": "https://pbs.twimg.com/profile_images/1799125585870069762/2MDnPTSV_400x400.jpg",
       "photoLabel": "本人 X 头像",
-      "photoSource": "https://x.com/shizuku_chun"
+      "photoSource": "https://x.com/shizuku_chun",
+      "circleBoothIds": [
+        "circle:24034832"
+      ]
     },
     {
       "name": "修修猫ww",
@@ -2283,7 +2286,10 @@
       ],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-c471bb707e6118bf.webp",
       "photoLabel": "X 头像",
-      "photoSource": "https://x.com/cos_peach_"
+      "photoSource": "https://x.com/cos_peach_",
+      "circleBoothIds": [
+        "circle:24010092"
+      ]
     },
     {
       "name": "はての",
@@ -2469,7 +2475,10 @@
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-e72352216a0dcc66.webp",
       "photoLabel": "X 头像",
       "photoSource": "https://x.com/koko_ncos",
-      "followersX": 28808
+      "followersX": 28808,
+      "circleBoothIds": [
+        "circle:24004146"
+      ]
     },
     {
       "name": "いいひと",
@@ -4676,7 +4685,10 @@
       "appearanceEventIds": [],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-8ad9853a1bab3e4c.webp",
       "photoSource": "https://x.com/nanoann_",
-      "photoLabel": "X 头像（协作者存档）"
+      "photoLabel": "X 头像（协作者存档）",
+      "circleBoothIds": [
+        "circle:24030411"
+      ]
     },
     {
       "name": "鳴上なごね💚冬コミ2日目西1\"め10b\"",
@@ -6276,7 +6288,10 @@
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-3b113d0e6792f4c5.webp",
       "photoSource": "https://x.com/Nanamochichi",
       "photoLabel": "X 头像",
-      "followersX": 19839
+      "followersX": 19839,
+      "circleBoothIds": [
+        "circle:24009108"
+      ]
     },
     {
       "name": "白雪 桜",
@@ -7347,7 +7362,10 @@
       "appearanceEventIds": [
         "fanza-self-asahi"
       ],
-      "circleBoothIds": [],
+      "circleBoothIds": [
+        "circle:24006243",
+        "circle:24002759"
+      ],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-7ee34480e300856d.webp",
       "photoSource": "https://www.youtube.com/channel/UC5DmXv34gFWK9XhtPtXyZMw",
       "photoLabel": "橘あさひ · 本人YouTube公开头像"
@@ -7812,6 +7830,46 @@
       ],
       "appearanceEventIds": [
         "nexus-anima-self-amane"
+      ]
+    },
+    {
+      "name": "由希",
+      "xAccounts": [
+        "https://x.com/chiruchiruyuki2"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24034616"
+      ]
+    },
+    {
+      "name": "Lemi",
+      "xAccounts": [
+        "https://x.com/lemi_lil"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24030499"
+      ]
+    },
+    {
+      "name": "桜井あまね",
+      "xAccounts": [
+        "https://x.com/amanesakurai11"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24031686"
+      ]
+    },
+    {
+      "name": "いなりちゃん",
+      "xAccounts": [
+        "https://x.com/inarichaan_"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24030221"
       ]
     }
   ]
