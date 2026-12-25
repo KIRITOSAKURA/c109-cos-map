@@ -8573,6 +8573,76 @@
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-e98188e55fdb4851.webp",
       "photoSource": "https://goldcirclev.com/talent/nekono_coco",
       "photoLabel": "猫乃ここ · 所属机构公开单人肖像"
+    },
+    {
+      "name": "ぽちょ",
+      "xAccounts": [
+        "https://x.com/_ppp_rm_"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24023743"
+      ]
+    },
+    {
+      "name": "円谷みう",
+      "xAccounts": [
+        "https://x.com/miu_hatsuyu"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24035977"
+      ]
+    },
+    {
+      "name": "さとはる",
+      "xAccounts": [
+        "https://x.com/ruka_h"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24028038"
+      ]
+    },
+    {
+      "name": "東堂とも",
+      "xAccounts": [
+        "https://x.com/tomooaty"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24024041"
+      ]
+    },
+    {
+      "name": "えくぼ",
+      "xAccounts": [
+        "https://x.com/peko_ekubo"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24007493"
+      ]
+    },
+    {
+      "name": "Mila",
+      "xAccounts": [
+        "https://x.com/jelly_game00"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24010594"
+      ]
+    },
+    {
+      "name": "いのり",
+      "xAccounts": [
+        "https://x.com/ia_inori"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24008448"
+      ]
     }
   ],
   "eventsUpdated": "2026-12-24T16:03:40.451Z",
@@ -29266,8 +29336,8 @@
       "circleName": "ぽちょっこ",
       "xHandle": "_ppp_rm_",
       "xUrl": "https://x.com/_ppp_rm_",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24023743/",
       "hall": "w1",
       "booth": "西1 ま21a"
@@ -29292,8 +29362,8 @@
       "circleName": "みうどんつゆだくで！",
       "xHandle": "miu_hatsuyu",
       "xUrl": "https://x.com/miu_hatsuyu",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24035977/",
       "hall": "w1",
       "booth": "西1 ま22a"
@@ -29734,8 +29804,8 @@
       "circleName": "しゅがーぼっくす。",
       "xHandle": "ruka_h",
       "xUrl": "https://x.com/ruka_h",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24028038/",
       "hall": "w1",
       "booth": "西1 ま44b"
@@ -29903,8 +29973,8 @@
       "circleName": "東堂神社",
       "xHandle": "tomooaty",
       "xUrl": "https://x.com/tomooaty",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24024041/",
       "hall": "w1",
       "booth": "西1 み01a"
@@ -30527,8 +30597,8 @@
       "circleName": "Cygnus",
       "xHandle": "peko_ekubo",
       "xUrl": "https://x.com/peko_ekubo",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24007493/",
       "hall": "w1",
       "booth": "西1 み28b"
@@ -30605,8 +30675,8 @@
       "circleName": "みらさんのところ",
       "xHandle": "jelly_game00",
       "xUrl": "https://x.com/jelly_game00",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24010594/",
       "hall": "w1",
       "booth": "西1 み31b"
@@ -30982,8 +31052,8 @@
       "circleName": "いのりん",
       "xHandle": "ia_inori",
       "xUrl": "https://x.com/ia_inori",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24008448/",
       "hall": "w1",
       "booth": "西1 み49a"
