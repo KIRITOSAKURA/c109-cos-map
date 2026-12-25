@@ -8655,9 +8655,72 @@
       "circleBoothIds": [
         "circle:24008448"
       ]
+    },
+    {
+      "name": "김연지 / Yeonji（キム・ヨンジ）",
+      "xAccounts": [
+        "https://x.com/carmineee__"
+      ],
+      "appearanceEventIds": [
+        "star-savior-yeonji"
+      ]
+    },
+    {
+      "name": "온양갱 / Onyanggaeng（オニャンゲン）",
+      "xAccounts": [
+        "https://x.com/onyang_030"
+      ],
+      "appearanceEventIds": [
+        "star-savior-onyang"
+      ]
+    },
+    {
+      "name": "심유이 / Yui（シム・ユイ）",
+      "xAccounts": [
+        "https://x.com/super_yuisan"
+      ],
+      "appearanceEventIds": [
+        "star-savior-yui"
+      ]
+    },
+    {
+      "name": "정다별이 / Dabyeol（ダビョル）",
+      "xAccounts": [
+        "https://x.com/jdabyeol"
+      ],
+      "appearanceEventIds": [
+        "star-savior-dabyeol"
+      ]
+    },
+    {
+      "name": "정제니 / Jenny（ジェニー）",
+      "xAccounts": [
+        "https://x.com/jen2jen2_"
+      ],
+      "appearanceEventIds": [
+        "star-savior-jenny"
+      ]
+    },
+    {
+      "name": "미오 / Mio（ミオ）",
+      "xAccounts": [
+        "https://x.com/mio_love_cos"
+      ],
+      "appearanceEventIds": [
+        "star-savior-mio"
+      ]
+    },
+    {
+      "name": "久堂あまね",
+      "xAccounts": [
+        "https://x.com/amanechan08"
+      ],
+      "appearanceEventIds": [
+        "nexus-anima-self-amane"
+      ]
     }
   ],
-  "eventsUpdated": "2026-12-24T16:03:40.451Z",
+  "eventsUpdated": "2026-12-25T04:07:07.722Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -8668,7 +8731,7 @@
       "booth": "2621",
       "dates": [
         "29",
-        "30"
+        "31"
       ],
       "slots": [],
       "state": "confirmed",
@@ -14783,6 +14846,124 @@
       "slots": [],
       "state": "confirmed",
       "source": "https://x.com/moe6_6yuu/status/2136007146810826918",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
+    },
+    {
+      "id": "star-savior-yeonji",
+      "coser": "김연지 / Yeonji（キム・ヨンジ）",
+      "character": "レイシー",
+      "brand": "Star Savior",
+      "hall": "west4",
+      "booth": "1441",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://x.com/StarSavior_JP/status/2135306854884605992",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
+    },
+    {
+      "id": "star-savior-onyang",
+      "coser": "온양갱 / Onyanggaeng（オニャンゲン）",
+      "character": "ヘーゼル",
+      "brand": "Star Savior",
+      "hall": "west4",
+      "booth": "1441",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://x.com/StarSavior_JP/status/2135306854884605992",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
+    },
+    {
+      "id": "star-savior-yui",
+      "coser": "심유이 / Yui（シム・ユイ）",
+      "character": "セラ",
+      "brand": "Star Savior",
+      "hall": "west4",
+      "booth": "1441",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://x.com/StarSavior_JP/status/2135306854884605992",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
+    },
+    {
+      "id": "star-savior-dabyeol",
+      "coser": "정다별이 / Dabyeol（ダビョル）",
+      "character": "アモラ",
+      "brand": "Star Savior",
+      "hall": "west4",
+      "booth": "1441",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://x.com/StarSavior_JP/status/2135306854884605992",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
+    },
+    {
+      "id": "star-savior-jenny",
+      "coser": "정제니 / Jenny（ジェニー）",
+      "character": "リディア",
+      "brand": "Star Savior",
+      "hall": "west4",
+      "booth": "1441",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://x.com/StarSavior_JP/status/2135306854884605992",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
+    },
+    {
+      "id": "star-savior-mio",
+      "coser": "미오 / Mio（ミオ）",
+      "character": "カネリア",
+      "brand": "Star Savior",
+      "hall": "west4",
+      "booth": "1441",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://x.com/StarSavior_JP/status/2135306854884605992",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
+    },
+    {
+      "id": "nexus-anima-self-amane",
+      "coser": "久堂あまね",
+      "character": "白梅",
+      "brand": "崩壊：ネクサスアニマ",
+      "hall": "south4",
+      "booth": "2621",
+      "dates": [
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://x.com/amanechan08/status/2135680195160150329",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
     }
   ],

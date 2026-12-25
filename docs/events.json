@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T16:03:40.451Z",
+  "updated": "2026-12-25T04:07:07.722Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -9,7 +9,7 @@
       "coser": "月海つくね",
       "character": "艾莲·乔 / エレン・ジョー",
       "state": "confirmed",
-      "notes": "按 12/21 官方更新，月海つくね仅 12/29、12/30 在南4 #2621 展示展台饰演エレン・ジョー；12/31 不在此展台阵容。官方表列的是展台环节，未公布个人登场钟点。物贩为 #2511。照片为本人 C109 公开照。",
+      "notes": "按 Basecamp 最新日文企业/出演指南对12/21官方名单的更正及本人公开告知，12/29、12/31 在南4 #2621 展示展台饰演エレン・ジョー；30日由宮本桜饰演该角色。原29、30日记录已更正。具体个人钟点待公布；物贩 #2511。照片为本人C109公开照。",
       "source": "https://x.com/ZZZ_JP/status/2134846318329597973",
       "profile": "https://x.com/XaiabP",
       "reference": "https://zenless.hoyoverse.com/m/ja-jp/character/detail?id=113671",
@@ -19,10 +19,10 @@
       "characterImageLabel": "官方艾莲角色 PV 缩略图",
       "dates": [
         "29",
-        "30"
+        "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-21T08:42:37.364Z"
+      "updatedAt": "2026-12-25T04:07:07.722Z"
     },
     {
       "id": "yostar-iori",
@@ -8155,6 +8155,29 @@
       "updatedAt": "2026-12-21T23:06:05.633Z"
     },
     {
+      "id": "nexus-anima-self-amane",
+      "hall": "south4",
+      "booth": "2621",
+      "brand": "崩壊：ネクサスアニマ",
+      "coser": "久堂あまね",
+      "character": "白梅",
+      "state": "confirmed",
+      "notes": "【个人参加】Basecamp 12/24引述本人公开公告：30、31日出演白梅，有舞台摄影会，具体钟点及整理券待公布；非品牌官方具名阵容。",
+      "source": "https://x.com/amanechan08/status/2135680195160150329",
+      "profile": "https://x.com/amanechan08",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-25T04:07:07.722Z"
+    },
+    {
       "id": "nexus-anima-self-aya-ache",
       "hall": "south4",
       "booth": "2621",
@@ -11929,26 +11952,172 @@
       "updatedAt": "2026-12-22T04:32:28.404Z"
     },
     {
-      "id": "star-savior-stage",
+      "id": "star-savior-dabyeol",
       "hall": "west4",
       "booth": "1441",
       "brand": "Star Savior",
-      "coser": "官方 COS 出演（名单待公布）",
-      "character": "",
+      "coser": "정다별이 / Dabyeol（ダビョル）",
+      "character": "アモラ",
       "state": "confirmed",
-      "notes": "确认会有 Coser；名单、分日及拍摄规则待公布。",
-      "source": "https://x.com/StarSavior_JP/status/2129863486532395110",
-      "profile": "",
-      "reference": "",
+      "notes": "【摄影整理券：待公布】Basecamp 引述12/22品牌官方出演公告：MYSTIC MUSE 6位全员三日出演，个人出场时间各异，尚未公布具体钟点或拍摄规则。身份核对：MYSTIC MUSE 官方成员页 https://mymu.to/ko/members 。",
+      "source": "https://x.com/StarSavior_JP/status/2135306854884605992",
+      "profile": "https://x.com/jdabyeol",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "",
       "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
       "dates": [
         "29",
         "30",
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-10T02:28:57.226Z"
+      "updatedAt": "2026-12-25T04:07:07.722Z"
+    },
+    {
+      "id": "star-savior-jenny",
+      "hall": "west4",
+      "booth": "1441",
+      "brand": "Star Savior",
+      "coser": "정제니 / Jenny（ジェニー）",
+      "character": "リディア",
+      "state": "confirmed",
+      "notes": "【摄影整理券：待公布】Basecamp 引述12/22品牌官方出演公告：MYSTIC MUSE 6位全员三日出演，个人出场时间各异，尚未公布具体钟点或拍摄规则。身份核对：MYSTIC MUSE 官方成员页 https://mymu.to/ko/members 。",
+      "source": "https://x.com/StarSavior_JP/status/2135306854884605992",
+      "profile": "https://x.com/jen2jen2_",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-25T04:07:07.722Z"
+    },
+    {
+      "id": "star-savior-mio",
+      "hall": "west4",
+      "booth": "1441",
+      "brand": "Star Savior",
+      "coser": "미오 / Mio（ミオ）",
+      "character": "カネリア",
+      "state": "confirmed",
+      "notes": "【摄影整理券：待公布】Basecamp 引述12/22品牌官方出演公告：MYSTIC MUSE 6位全员三日出演，个人出场时间各异，尚未公布具体钟点或拍摄规则。身份核对：MYSTIC MUSE 官方成员页 https://mymu.to/ko/members 。",
+      "source": "https://x.com/StarSavior_JP/status/2135306854884605992",
+      "profile": "https://x.com/mio_love_cos",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-25T04:07:07.722Z"
+    },
+    {
+      "id": "star-savior-onyang",
+      "hall": "west4",
+      "booth": "1441",
+      "brand": "Star Savior",
+      "coser": "온양갱 / Onyanggaeng（オニャンゲン）",
+      "character": "ヘーゼル",
+      "state": "confirmed",
+      "notes": "【摄影整理券：待公布】Basecamp 引述12/22品牌官方出演公告：MYSTIC MUSE 6位全员三日出演，个人出场时间各异，尚未公布具体钟点或拍摄规则。身份核对：MYSTIC MUSE 官方成员页 https://mymu.to/ko/members 。",
+      "source": "https://x.com/StarSavior_JP/status/2135306854884605992",
+      "profile": "https://x.com/onyang_030",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-25T04:07:07.722Z"
+    },
+    {
+      "id": "star-savior-stage",
+      "hall": "west4",
+      "booth": "1441",
+      "brand": "Star Savior",
+      "coser": "官方 COS 出演（6 人已公布）",
+      "character": "",
+      "state": "confirmed",
+      "notes": "【摄影整理券：待公布】12/22品牌官方公布 MYSTIC MUSE 6位均29–31日出演。各人时段不同，具体钟点、拍摄规则待公布。展台概览，不算人物。",
+      "source": "https://x.com/StarSavior_JP/status/2135306854884605992",
+      "profile": "",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-25T04:07:07.722Z"
+    },
+    {
+      "id": "star-savior-yeonji",
+      "hall": "west4",
+      "booth": "1441",
+      "brand": "Star Savior",
+      "coser": "김연지 / Yeonji（キム・ヨンジ）",
+      "character": "レイシー",
+      "state": "confirmed",
+      "notes": "【摄影整理券：待公布】Basecamp 引述12/22品牌官方出演公告：MYSTIC MUSE 6位全员三日出演，个人出场时间各异，尚未公布具体钟点或拍摄规则。身份核对：MYSTIC MUSE 官方成员页 https://mymu.to/ko/members 。",
+      "source": "https://x.com/StarSavior_JP/status/2135306854884605992",
+      "profile": "https://x.com/carmineee__",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-25T04:07:07.722Z"
+    },
+    {
+      "id": "star-savior-yui",
+      "hall": "west4",
+      "booth": "1441",
+      "brand": "Star Savior",
+      "coser": "심유이 / Yui（シム・ユイ）",
+      "character": "セラ",
+      "state": "confirmed",
+      "notes": "【摄影整理券：待公布】Basecamp 引述12/22品牌官方出演公告：MYSTIC MUSE 6位全员三日出演，个人出场时间各异，尚未公布具体钟点或拍摄规则。身份核对：MYSTIC MUSE 官方成员页 https://mymu.to/ko/members 。",
+      "source": "https://x.com/StarSavior_JP/status/2135306854884605992",
+      "profile": "https://x.com/super_yuisan",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-25T04:07:07.722Z"
     },
     {
       "id": "symphogear-yukine",

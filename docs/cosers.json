@@ -7741,6 +7741,69 @@
       "circleBoothIds": [
         "circle:24008448"
       ]
+    },
+    {
+      "name": "김연지 / Yeonji（キム・ヨンジ）",
+      "xAccounts": [
+        "https://x.com/carmineee__"
+      ],
+      "appearanceEventIds": [
+        "star-savior-yeonji"
+      ]
+    },
+    {
+      "name": "온양갱 / Onyanggaeng（オニャンゲン）",
+      "xAccounts": [
+        "https://x.com/onyang_030"
+      ],
+      "appearanceEventIds": [
+        "star-savior-onyang"
+      ]
+    },
+    {
+      "name": "심유이 / Yui（シム・ユイ）",
+      "xAccounts": [
+        "https://x.com/super_yuisan"
+      ],
+      "appearanceEventIds": [
+        "star-savior-yui"
+      ]
+    },
+    {
+      "name": "정다별이 / Dabyeol（ダビョル）",
+      "xAccounts": [
+        "https://x.com/jdabyeol"
+      ],
+      "appearanceEventIds": [
+        "star-savior-dabyeol"
+      ]
+    },
+    {
+      "name": "정제니 / Jenny（ジェニー）",
+      "xAccounts": [
+        "https://x.com/jen2jen2_"
+      ],
+      "appearanceEventIds": [
+        "star-savior-jenny"
+      ]
+    },
+    {
+      "name": "미오 / Mio（ミオ）",
+      "xAccounts": [
+        "https://x.com/mio_love_cos"
+      ],
+      "appearanceEventIds": [
+        "star-savior-mio"
+      ]
+    },
+    {
+      "name": "久堂あまね",
+      "xAccounts": [
+        "https://x.com/amanechan08"
+      ],
+      "appearanceEventIds": [
+        "nexus-anima-self-amane"
+      ]
     }
   ]
 }
