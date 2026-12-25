@@ -7887,6 +7887,33 @@
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-4d1f7f38b2a7539e.webp",
       "photoSource": "https://lit.link/inarichaan",
       "photoLabel": "いなりちゃん · lit.link 头像"
+    },
+    {
+      "name": "茉夏",
+      "xAccounts": [
+        "https://x.com/manatsukin"
+      ],
+      "appearanceEventIds": [
+        "endfield-self-manatsu"
+      ]
+    },
+    {
+      "name": "小倉あずさ",
+      "xAccounts": [
+        "https://x.com/oguazu_"
+      ],
+      "appearanceEventIds": [
+        "honey-parade-ogura-azusa"
+      ]
+    },
+    {
+      "name": "なつか",
+      "xAccounts": [
+        "https://x.com/CAOSnaSIO"
+      ],
+      "appearanceEventIds": [
+        "honey-parade-natsuka"
+      ]
     }
   ]
 }

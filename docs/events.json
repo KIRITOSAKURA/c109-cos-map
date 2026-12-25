@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T22:02:07.706Z",
+  "updated": "2026-12-25T23:08:46.902Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -5953,6 +5953,29 @@
       "updatedAt": "2026-12-23T02:01:53.566Z"
     },
     {
+      "id": "endfield-self-manatsu",
+      "hall": "west34",
+      "booth": "1151",
+      "brand": "GRYPHLINE · 明日方舟：终末地",
+      "coser": "茉夏",
+      "character": "ロッシ",
+      "state": "confirmed",
+      "notes": "【个人参加】Basecamp 12/26 06:55 引述本人公开公告确认角色和日期，未获企业具名确认；个人钟点、摄影整理券未公布。",
+      "source": "https://x.com/manatsukin/status/2135329539643539894",
+      "profile": "https://x.com/manatsukin",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-25T23:08:46.902Z"
+    },
+    {
       "id": "endfield-self-mao",
       "hall": "west34",
       "booth": "1151",
@@ -6827,6 +6850,68 @@
       "updatedAt": "2026-12-15T01:27:41.358Z"
     },
     {
+      "id": "honey-parade-natsuka",
+      "hall": "west4",
+      "booth": "1451",
+      "brand": "HONEY∞PARADE GAMES",
+      "coser": "なつか",
+      "character": "響（水着）",
+      "state": "confirmed",
+      "notes": "【摄影整理券：待公布】品牌官方出演时间表（Basecamp 12/26 07:50转述），《シノビNEXUS -閃乱カグラ-》角色演出；摄影许可及整理券未公布。",
+      "source": "https://x.com/hpgames81/status/2136386469002359191",
+      "profile": "https://x.com/CAOSnaSIO",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "30"
+      ],
+      "slots": [
+        "30 10:30-11:00",
+        "30 12:00-13:00",
+        "30 13:30-14:30",
+        "30 15:00-15:45",
+        "30 16:15-17:00"
+      ],
+      "updatedAt": "2026-12-25T23:08:46.902Z"
+    },
+    {
+      "id": "honey-parade-ogura-azusa",
+      "hall": "west4",
+      "booth": "1451",
+      "brand": "HONEY∞PARADE GAMES",
+      "coser": "小倉あずさ",
+      "character": "紅姫（水着）",
+      "state": "confirmed",
+      "notes": "【摄影整理券：待公布】品牌官方出演时间表（Basecamp 12/26 07:50转述），《シノビNEXUS -閃乱カグラ-》角色演出；摄影许可及整理券未公布。",
+      "source": "https://x.com/hpgames81/status/2136386469002359191",
+      "profile": "https://x.com/oguazu_",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "31"
+      ],
+      "slots": [
+        "29 10:30-11:00",
+        "29 12:00-13:00",
+        "29 13:30-14:30",
+        "29 15:00-15:45",
+        "29 16:15-17:00",
+        "31 10:30-11:00",
+        "31 12:00-13:00",
+        "31 13:30-14:15",
+        "31 14:45-15:15",
+        "31 15:45-16:00"
+      ],
+      "updatedAt": "2026-12-25T23:08:46.902Z"
+    },
+    {
       "id": "hsr-iori-29",
       "hall": "south4",
       "booth": "2621",
@@ -7379,10 +7464,10 @@
       "coser": "藤原澪",
       "character": "コンスタンツァ",
       "state": "confirmed",
-      "notes": "品牌官网或官方账号公布。具体出场钟点未公布。 12/31 14:30 的会场直播助理主持不等于个人 COS 时段。",
-      "source": "https://www.last-origin.com/news_view.html?no=722&pg=1",
+      "notes": "【摄影整理券：待公布】展商公开时间表（Basecamp 12/26 07:05转述）所列 COS 出场时间为目安，可能调整；12/31 14:30–15:30年末直播为独立活动，不计个人 COS 时段。 藤原澪担任直播助理主持。",
+      "source": "https://x.com/lastorigin_info/status/2134937254074458230",
       "profile": "https://x.com/himewak0",
-      "reference": "",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "",
       "characterImage": "",
       "photoLabel": "",
@@ -7392,8 +7477,19 @@
         "30",
         "31"
       ],
-      "slots": [],
-      "updatedAt": "2026-12-21T23:34:41.474Z"
+      "slots": [
+        "29 11:00-12:15",
+        "29 12:45-13:45",
+        "29 15:00-15:45",
+        "30 10:30-11:45",
+        "30 12:00-12:45",
+        "30 13:45-14:15",
+        "30 16:30-17:00",
+        "31 10:45-11:45",
+        "31 12:00-12:45",
+        "31 13:45-14:15"
+      ],
+      "updatedAt": "2026-12-25T23:08:46.902Z"
     },
     {
       "id": "lastorigin-myo",
@@ -7403,10 +7499,10 @@
       "coser": "Myo ゆき",
       "character": "CSペロ／鉄血のレオナ",
       "state": "confirmed",
-      "notes": "展商官网确认所列日期和角色，具体 COS 钟点未公布。12/31 14:30 直播为独立活动。",
-      "source": "https://www.last-origin.com/news_view.html?no=722&pg=1",
+      "notes": "【摄影整理券：待公布】展商公开时间表（Basecamp 12/26 07:05转述）所列 COS 出场时间为目安，可能调整；12/31 14:30–15:30年末直播为独立活动，不计个人 COS 时段。",
+      "source": "https://x.com/lastorigin_info/status/2134937254074458230",
       "profile": "https://x.com/SquirrelBe1021",
-      "reference": "https://x.com/SquirrelBe1021/status/2130310327292293191",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "https://pbs.twimg.com/profile_images/2130310556880195585/iRKLKgLu_400x400.jpg",
       "characterImage": "",
       "photoLabel": "Myo ゆき · X 头像",
@@ -7415,8 +7511,16 @@
         "30",
         "31"
       ],
-      "slots": [],
-      "updatedAt": "2026-12-21T23:34:41.474Z"
+      "slots": [
+        "30 10:30-11:30",
+        "30 11:45-12:45",
+        "30 13:45-14:15",
+        "30 16:30-17:00",
+        "31 10:30-11:15",
+        "31 11:30-12:30",
+        "31 13:45-14:15"
+      ],
+      "updatedAt": "2026-12-25T23:08:46.902Z"
     },
     {
       "id": "lastorigin-warg",
@@ -7426,10 +7530,10 @@
       "coser": "千凛さくら",
       "character": "ワーグ",
       "state": "confirmed",
-      "notes": "展商官网确认所列日期和角色，具体 COS 钟点未公布。12/31 14:30 直播为独立活动。",
-      "source": "https://www.last-origin.com/news_view.html?no=722&pg=1",
+      "notes": "【摄影整理券：待公布】展商公开时间表（Basecamp 12/26 07:05转述）所列 COS 出场时间为目安，可能调整；12/31 14:30–15:30年末直播为独立活动，不计个人 COS 时段。",
+      "source": "https://x.com/lastorigin_info/status/2134937254074458230",
       "profile": "https://x.com/chirin_sakura",
-      "reference": "https://x.com/chirin_sakura/status/2130293743358238829",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "https://pbs.twimg.com/profile_images/1548914873785954304/ZIoKA4jK_400x400.jpg",
       "characterImage": "",
       "photoLabel": "千凛さくら · X 头像",
@@ -7438,8 +7542,15 @@
         "29",
         "31"
       ],
-      "slots": [],
-      "updatedAt": "2026-12-21T23:34:41.474Z"
+      "slots": [
+        "29 10:45-11:45",
+        "29 12:15-13:30",
+        "29 14:45-15:30",
+        "31 10:30-11:15",
+        "31 11:45-12:45",
+        "31 13:45-14:15"
+      ],
+      "updatedAt": "2026-12-25T23:08:46.902Z"
     },
     {
       "id": "laststage-acho",
