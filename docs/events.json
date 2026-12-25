@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T04:07:07.722Z",
+  "updated": "2026-12-25T10:05:44.231Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -54,7 +54,7 @@
       "coser": "えなこ",
       "character": "イツカ",
       "state": "confirmed",
-      "notes": "【摄影整理券：待公布】Smilegate 12/24 12:00 官方新闻稿三日出演表：以下均日本时间；slots 仅角色摄影区及5角色集合照，不将交流等同摄影。 29日 イツカ｜角色摄影区 14:10-14:27；5角色集合照14:30-14:40；名片交流 14:43起，名片发完结束；抓娃娃互动 14:00-14:07。 具体摄影整理券、双人合照与器材限制尚未明确。",
+      "notes": "【摄影整理券：待公布】Smilegate 12/24 12:00 官方新闻稿三日出演表：以下均日本时间；slots 仅角色摄影区及5角色集合照，不将交流等同摄影。 29日 イツカ｜角色摄影区 14:10-14:27；5角色集合照14:30-14:40；名片交流 14:43起，名片发完结束；抓娃娃互动 14:00-14:07。 具体摄影整理券、双人合照与器材限制尚未明确。 12/24 12:03品牌拍摄禁止事项（Basecamp 12/25核对）：えなこ、東雲うみ在角色摄影区和交流区禁止拍摄视频及直播；不影响已公布的静态摄影时段。官方公告：https://x.com/Miresi_jp/status/2135934325137027445",
       "source": "https://gamehack.jp/389388/",
       "profile": "https://x.com/enako_cos",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
@@ -69,7 +69,7 @@
         "29 14:10-14:27",
         "29 14:30-14:40"
       ],
-      "updatedAt": "2026-12-24T05:59:05.865Z"
+      "updatedAt": "2026-12-25T10:05:44.231Z"
     },
     {
       "id": "im-ayu",
@@ -7424,10 +7424,10 @@
       "coser": "あーちょ",
       "character": "アッシュ",
       "state": "confirmed",
-      "notes": "按官方分日阵容；海报所列为展台整体活动时段，不等于个人登场钟点。",
+      "notes": "【摄影整理券：待公布】Basecamp 12/25更新的出演指南明确逐日官方阵容及对应公开出演时段，源自12/21 12:00官方时间表；各场为当日官方COS阵容共同出场，非单人专场，单独合照和摄影券未公布。",
       "source": "https://x.com/TDG_LastStageJP/status/2134846318577332342",
       "profile": "https://x.com/A_d185a",
-      "reference": "",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "https://pbs.twimg.com/profile_images/1942086151046828032/bBlL2Grq_400x400.jpg",
       "characterImage": "",
       "photoLabel": "あーちょ · X 头像",
@@ -7435,8 +7435,15 @@
       "dates": [
         "31"
       ],
-      "slots": [],
-      "updatedAt": "2026-12-21T08:42:37.364Z"
+      "slots": [
+        "31 10:30-11:00",
+        "31 11:30-12:00",
+        "31 12:30-13:00",
+        "31 13:30-14:00",
+        "31 14:30-15:00",
+        "31 15:30-15:40"
+      ],
+      "updatedAt": "2026-12-25T10:05:44.231Z"
     },
     {
       "id": "laststage-aisu",
@@ -7446,10 +7453,10 @@
       "coser": "海ノ塩あいす",
       "character": "アッシュ",
       "state": "confirmed",
-      "notes": "按官方分日阵容；海报所列为展台整体活动时段，不等于个人登场钟点。",
+      "notes": "【摄影整理券：待公布】Basecamp 12/25更新的出演指南明确逐日官方阵容及对应公开出演时段，源自12/21 12:00官方时间表；各场为当日官方COS阵容共同出场，非单人专场，单独合照和摄影券未公布。",
       "source": "https://x.com/TDG_LastStageJP/status/2134846318577332342",
       "profile": "https://x.com/c_saltiiice",
-      "reference": "",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "https://pbs.twimg.com/profile_images/2107210530641620992/izi5qjtm_400x400.jpg",
       "characterImage": "",
       "photoLabel": "海ノ塩あいす · X 头像",
@@ -7458,8 +7465,21 @@
         "29",
         "30"
       ],
-      "slots": [],
-      "updatedAt": "2026-12-21T08:42:37.364Z"
+      "slots": [
+        "29 11:00-11:30",
+        "29 12:00-12:30",
+        "29 13:00-13:30",
+        "29 14:00-14:30",
+        "29 15:00-15:30",
+        "29 16:00-16:40",
+        "30 11:00-11:30",
+        "30 12:00-12:30",
+        "30 13:00-13:30",
+        "30 14:00-14:30",
+        "30 15:00-15:30",
+        "30 16:00-16:40"
+      ],
+      "updatedAt": "2026-12-25T10:05:44.231Z"
     },
     {
       "id": "laststage-azami",
@@ -7469,10 +7489,10 @@
       "coser": "あざみゆこ",
       "character": "リリー",
       "state": "confirmed",
-      "notes": "按官方分日阵容；海报所列为展台整体活动时段，不等于个人登场钟点。",
+      "notes": "【摄影整理券：待公布】Basecamp 12/25更新的出演指南明确逐日官方阵容及对应公开出演时段，源自12/21 12:00官方时间表；各场为当日官方COS阵容共同出场，非单人专场，单独合照和摄影券未公布。",
       "source": "https://x.com/TDG_LastStageJP/status/2134846318577332342",
       "profile": "https://x.com/azamiyuko_cos",
-      "reference": "",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "https://pbs.twimg.com/profile_images/1594682512856387584/0RZ0ls6W_400x400.jpg",
       "characterImage": "",
       "photoLabel": "あざみゆこ · X 头像",
@@ -7480,8 +7500,15 @@
       "dates": [
         "29"
       ],
-      "slots": [],
-      "updatedAt": "2026-12-21T08:42:37.364Z"
+      "slots": [
+        "29 11:00-11:30",
+        "29 12:00-12:30",
+        "29 13:00-13:30",
+        "29 14:00-14:30",
+        "29 15:00-15:30",
+        "29 16:00-16:40"
+      ],
+      "updatedAt": "2026-12-25T10:05:44.231Z"
     },
     {
       "id": "laststage-c109-booth-sessions",
@@ -7491,10 +7518,10 @@
       "coser": "官方 COS 出演（展台节目时段）",
       "character": "活动",
       "state": "confirmed",
-      "notes": "官方展台整体节目时间，不是任何一位 Coser 的个人出场时段。 这是节目记录，不计入官方 Coser 人数。",
+      "notes": "官方展台整体节目时间；Basecamp 12/25逐人分日时间表已明确对应当日官方COS阵容共同出场，现已写入个人记录。节目记录不计入官方Coser人数。",
       "source": "https://x.com/TDG_LastStageJP/status/2134846318577332342",
       "profile": "",
-      "reference": "",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "",
       "characterImage": "",
       "photoLabel": "",
@@ -7524,7 +7551,7 @@
         "31 14:30-15:00",
         "31 15:30-15:40"
       ],
-      "updatedAt": "2026-12-22T04:35:16.856Z"
+      "updatedAt": "2026-12-25T10:05:44.231Z"
     },
     {
       "id": "laststage-kiju",
@@ -7534,10 +7561,10 @@
       "coser": "キジュ",
       "character": "ルーカス",
       "state": "confirmed",
-      "notes": "按官方分日阵容；海报所列为展台整体活动时段，不等于个人登场钟点。",
+      "notes": "【摄影整理券：待公布】Basecamp 12/25更新的出演指南明确逐日官方阵容及对应公开出演时段，源自12/21 12:00官方时间表；各场为当日官方COS阵容共同出场，非单人专场，单独合照和摄影券未公布。",
       "source": "https://x.com/TDG_LastStageJP/status/2134846318577332342",
       "profile": "https://x.com/Giju__v",
-      "reference": "",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "https://pbs.twimg.com/profile_images/1914342851993038848/1sbeNCLz_400x400.jpg",
       "characterImage": "",
       "photoLabel": "キジュ · X 头像",
@@ -7547,8 +7574,27 @@
         "30",
         "31"
       ],
-      "slots": [],
-      "updatedAt": "2026-12-21T08:42:37.364Z"
+      "slots": [
+        "29 11:00-11:30",
+        "29 12:00-12:30",
+        "29 13:00-13:30",
+        "29 14:00-14:30",
+        "29 15:00-15:30",
+        "29 16:00-16:40",
+        "30 11:00-11:30",
+        "30 12:00-12:30",
+        "30 13:00-13:30",
+        "30 14:00-14:30",
+        "30 15:00-15:30",
+        "30 16:00-16:40",
+        "31 10:30-11:00",
+        "31 11:30-12:00",
+        "31 12:30-13:00",
+        "31 13:30-14:00",
+        "31 14:30-15:00",
+        "31 15:30-15:40"
+      ],
+      "updatedAt": "2026-12-25T10:05:44.231Z"
     },
     {
       "id": "laststage-seika",
@@ -7558,10 +7604,10 @@
       "coser": "天川星夏",
       "character": "マルゲリータ",
       "state": "confirmed",
-      "notes": "官方分日表确认 12/29、12/31 饰演マルゲリータ。12/30 独立同人出展不计入此展台；个人登场钟点未公布。",
+      "notes": "【摄影整理券：待公布】Basecamp 12/25更新的出演指南明确逐日官方阵容及对应公开出演时段，源自12/21 12:00官方时间表；各场为当日官方COS阵容共同出场，非单人专场，单独合照和摄影券未公布。 12/30独立同人出展不计入该展台。",
       "source": "https://x.com/TDG_LastStageJP/status/2134846318577332342",
       "profile": "https://x.com/seika_ruru",
-      "reference": "https://x.com/seika_ruru/status/2132075060806684769",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "https://pbs.twimg.com/profile_images/1922145083383808000/7lA8wT7H_400x400.jpg",
       "characterImage": "",
       "photoLabel": "天川星夏 · X 头像",
@@ -7570,8 +7616,21 @@
         "29",
         "31"
       ],
-      "slots": [],
-      "updatedAt": "2026-12-21T08:42:37.364Z"
+      "slots": [
+        "29 11:00-11:30",
+        "29 12:00-12:30",
+        "29 13:00-13:30",
+        "29 14:00-14:30",
+        "29 15:00-15:30",
+        "29 16:00-16:40",
+        "31 10:30-11:00",
+        "31 11:30-12:00",
+        "31 12:30-13:00",
+        "31 13:30-14:00",
+        "31 14:30-15:00",
+        "31 15:30-15:40"
+      ],
+      "updatedAt": "2026-12-25T10:05:44.231Z"
     },
     {
       "id": "laststage-wel",
@@ -7581,10 +7640,10 @@
       "coser": "ウェル",
       "character": "ジュピター",
       "state": "confirmed",
-      "notes": "按官方分日阵容；海报所列为展台整体活动时段，不等于个人登场钟点。",
+      "notes": "【摄影整理券：待公布】Basecamp 12/25更新的出演指南明确逐日官方阵容及对应公开出演时段，源自12/21 12:00官方时间表；各场为当日官方COS阵容共同出场，非单人专场，单独合照和摄影券未公布。",
       "source": "https://x.com/TDG_LastStageJP/status/2134846318577332342",
       "profile": "https://x.com/well__31",
-      "reference": "",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "https://pbs.twimg.com/profile_images/2095343405341794304/Jq2-suMs_400x400.jpg",
       "characterImage": "",
       "photoLabel": "ウェル · X 头像",
@@ -7594,8 +7653,27 @@
         "30",
         "31"
       ],
-      "slots": [],
-      "updatedAt": "2026-12-21T08:42:37.364Z"
+      "slots": [
+        "29 11:00-11:30",
+        "29 12:00-12:30",
+        "29 13:00-13:30",
+        "29 14:00-14:30",
+        "29 15:00-15:30",
+        "29 16:00-16:40",
+        "30 11:00-11:30",
+        "30 12:00-12:30",
+        "30 13:00-13:30",
+        "30 14:00-14:30",
+        "30 15:00-15:30",
+        "30 16:00-16:40",
+        "31 10:30-11:00",
+        "31 11:30-12:00",
+        "31 12:30-13:00",
+        "31 13:30-14:00",
+        "31 14:30-15:00",
+        "31 15:30-15:40"
+      ],
+      "updatedAt": "2026-12-25T10:05:44.231Z"
     },
     {
       "id": "laststage-yangi",
@@ -7605,10 +7683,10 @@
       "coser": "ヤンイ",
       "character": "エヴァンジェリーン",
       "state": "confirmed",
-      "notes": "按官方分日阵容；海报所列为展台整体活动时段，不等于个人登场钟点。",
+      "notes": "【摄影整理券：待公布】Basecamp 12/25更新的出演指南明确逐日官方阵容及对应公开出演时段，源自12/21 12:00官方时间表；各场为当日官方COS阵容共同出场，非单人专场，单独合照和摄影券未公布。",
       "source": "https://x.com/TDG_LastStageJP/status/2134846318577332342",
       "profile": "https://x.com/DyangYi",
-      "reference": "",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "https://pbs.twimg.com/profile_images/1637124657848684546/i7ubGJ2Q_400x400.jpg",
       "characterImage": "",
       "photoLabel": "ヤンイ · X 头像",
@@ -7617,8 +7695,21 @@
         "29",
         "30"
       ],
-      "slots": [],
-      "updatedAt": "2026-12-21T08:42:37.364Z"
+      "slots": [
+        "29 11:00-11:30",
+        "29 12:00-12:30",
+        "29 13:00-13:30",
+        "29 14:00-14:30",
+        "29 15:00-15:30",
+        "29 16:00-16:40",
+        "30 11:00-11:30",
+        "30 12:00-12:30",
+        "30 13:00-13:30",
+        "30 14:00-14:30",
+        "30 15:00-15:30",
+        "30 16:00-16:40"
+      ],
+      "updatedAt": "2026-12-25T10:05:44.231Z"
     },
     {
       "id": "locol-alice",
@@ -7846,7 +7937,7 @@
       "coser": "東雲うみ",
       "character": "ティエリア",
       "state": "confirmed",
-      "notes": "【摄影整理券：待公布】Smilegate 12/24 12:00 官方新闻稿三日出演表：以下均日本时间；slots 仅角色摄影区及5角色集合照，不将交流等同摄影。 31日 ティエリア｜角色摄影区 14:10-14:27；5角色集合照14:30-14:40；名片交流 14:43起，名片发完结束；抓娃娃互动 14:00-14:07。 具体摄影整理券、双人合照与器材限制尚未明确。",
+      "notes": "【摄影整理券：待公布】Smilegate 12/24 12:00 官方新闻稿三日出演表：以下均日本时间；slots 仅角色摄影区及5角色集合照，不将交流等同摄影。 31日 ティエリア｜角色摄影区 14:10-14:27；5角色集合照14:30-14:40；名片交流 14:43起，名片发完结束；抓娃娃互动 14:00-14:07。 具体摄影整理券、双人合照与器材限制尚未明确。 12/24 12:03品牌拍摄禁止事项（Basecamp 12/25核对）：えなこ、東雲うみ在角色摄影区和交流区禁止拍摄视频及直播；不影响已公布的静态摄影时段。官方公告：https://x.com/Miresi_jp/status/2135934325137027445",
       "source": "https://gamehack.jp/389388/",
       "profile": "https://x.com/sinonome_umi",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
@@ -7861,7 +7952,7 @@
         "31 14:10-14:27",
         "31 14:30-14:40"
       ],
-      "updatedAt": "2026-12-24T05:59:05.865Z"
+      "updatedAt": "2026-12-25T10:05:44.231Z"
     },
     {
       "id": "miresi-c109-3",
@@ -10307,7 +10398,7 @@
       "coser": "角色摄影区",
       "character": "活动",
       "state": "confirmed",
-      "notes": "【摄影整理券：待公布】Smilegate 12/24 新闻稿公布14位 Coser 三天具体角色摄影时段，已写入各人物记录；29、31日14:30–14:40 五角色集合照。具体排队/整理券、双人合照和器材限制仍未公布。",
+      "notes": "【摄影整理券：待公布】Smilegate 12/24 新闻稿公布14位 Coser 三天具体角色摄影时段，已写入各人物记录；29、31日14:30–14:40 五角色集合照。具体排队/整理券、双人合照和器材限制仍未公布。 12/24 12:03品牌拍摄禁止事项（Basecamp 12/25核对）：えなこ、東雲うみ在角色摄影区和交流区禁止拍摄视频及直播；不影响已公布的静态摄影时段。官方公告：https://x.com/Miresi_jp/status/2135934325137027445",
       "source": "https://www.inside-games.jp/release/prtimes/20261222/325609.html",
       "profile": "",
       "reference": "https://gamehack.jp/389388/",
@@ -10321,7 +10412,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-24T06:03:46.403Z"
+      "updatedAt": "2026-12-25T10:05:44.231Z"
     },
     {
       "id": "perks-miresi-crane",
