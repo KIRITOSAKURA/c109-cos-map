@@ -9,7 +9,8 @@
       ],
       "appearanceEventIds": [
         "circle-iori",
-        "yostar-iori"
+        "yostar-iori",
+        "hsr-iori-29"
       ],
       "photo": "https://static.wixstatic.com/media/756f69_951d78044fb14903aafd668ee815cc84~mv2.png",
       "photoLabel": "伊織もえ · 所属公司公开肖像",
@@ -7840,7 +7841,10 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24034616"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-e1e9c3efa2ae9d5e.webp",
+      "photoSource": "https://linktr.ee/chiruchiruyuki2",
+      "photoLabel": "由希 · Linktree 头像"
     },
     {
       "name": "Lemi",
@@ -7870,7 +7874,10 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24030221"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-4d1f7f38b2a7539e.webp",
+      "photoSource": "https://lit.link/inarichaan",
+      "photoLabel": "いなりちゃん · lit.link 头像"
     }
   ]
 }

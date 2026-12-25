@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T10:05:44.231Z",
+  "updated": "2026-12-25T11:02:09.427Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -6825,6 +6825,31 @@
       ],
       "slots": [],
       "updatedAt": "2026-12-15T01:27:41.358Z"
+    },
+    {
+      "id": "hsr-iori-29",
+      "hall": "south4",
+      "booth": "2621",
+      "brand": "崩坏：星穹铁道",
+      "coser": "伊織もえ",
+      "character": "ホタル・燐光",
+      "state": "confirmed",
+      "notes": "【个人参加】【摄影整理券：必需】仅 12/29 14:10–14:50 摄影＆特典券手渡会需整理券；领取时间、地点、数量尚未公布。14:50–15:00 为公开自由摄影会（フリー撮影会），额外入场/拍摄细则未公布。日本时间。本人19:29公开公告由秋叶原 Basecamp 12/25 最新出演指南明确引用，企业官方阵容尚未确认。南4 #2621 展示展台（非物贩 #2511）。",
+      "source": "https://x.com/iorimoe_five/status/2136063544969810411",
+      "profile": "https://x.com/iorimoe_five",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29"
+      ],
+      "slots": [
+        "29 14:10-14:50",
+        "29 14:50-15:00"
+      ],
+      "updatedAt": "2026-12-25T11:02:09.427Z"
     },
     {
       "id": "hsr-self-acho29",

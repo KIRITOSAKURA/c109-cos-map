@@ -9,7 +9,8 @@
       ],
       "appearanceEventIds": [
         "circle-iori",
-        "yostar-iori"
+        "yostar-iori",
+        "hsr-iori-29"
       ],
       "photo": "https://static.wixstatic.com/media/756f69_951d78044fb14903aafd668ee815cc84~mv2.png",
       "photoLabel": "伊織もえ · 所属公司公开肖像",
@@ -8748,7 +8749,10 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24034616"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-e1e9c3efa2ae9d5e.webp",
+      "photoSource": "https://linktr.ee/chiruchiruyuki2",
+      "photoLabel": "由希 · Linktree 头像"
     },
     {
       "name": "Lemi",
@@ -8778,10 +8782,13 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24030221"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-4d1f7f38b2a7539e.webp",
+      "photoSource": "https://lit.link/inarichaan",
+      "photoLabel": "いなりちゃん · lit.link 头像"
     }
   ],
-  "eventsUpdated": "2026-12-25T10:05:44.231Z",
+  "eventsUpdated": "2026-12-25T11:02:09.427Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -15116,6 +15123,24 @@
       "slots": [],
       "state": "confirmed",
       "source": "https://x.com/amanechan08/status/2135680195160150329",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
+    },
+    {
+      "id": "hsr-iori-29",
+      "coser": "伊織もえ",
+      "character": "ホタル・燐光",
+      "brand": "崩坏：星穹铁道",
+      "hall": "south4",
+      "booth": "2621",
+      "dates": [
+        "29"
+      ],
+      "slots": [
+        "29 14:10-14:50",
+        "29 14:50-15:00"
+      ],
+      "state": "confirmed",
+      "source": "https://x.com/iorimoe_five/status/2136063544969810411",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
     }
   ],
