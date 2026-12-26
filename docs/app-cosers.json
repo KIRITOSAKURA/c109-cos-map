@@ -8906,7 +8906,7 @@
       ]
     }
   ],
-  "eventsUpdated": "2026-12-26T05:00:10.199Z",
+  "eventsUpdated": "2026-12-26T06:59:32.681Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -9351,11 +9351,16 @@
       "brand": "着彩の庭",
       "hall": "west4",
       "booth": "1423",
-      "dates": [],
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
       "slots": [],
       "state": "confirmed",
       "source": "https://x.com/chakuniwa/status/2131285537894093010",
-      "reference": ""
+      "reference": "",
+      "notes": "企业已点名出演；本人公开确认12/29–31参加（Basecamp 12/26 15:10核对），具体钟点、角色、开放摄影或合照未公布。本人：https://x.com/Noatan_cos/status/2132477616288677984 。"
     },
     {
       "id": "chakuniwa-yua",
@@ -9388,7 +9393,8 @@
       "slots": [],
       "state": "confirmed",
       "source": "https://x.com/cielumei/status/2128291878298964450",
-      "reference": "https://mumeixxx.margaux-works.com/"
+      "reference": "https://mumeixxx.margaux-works.com/",
+      "notes": "【摄影整理券：购买条件】2000日元套装附1张合照券，4000日元套装附2张；非普通围拍。\n符合消费条件可获双人合影券，不是自由围拍。"
     },
     {
       "id": "circle-akana-d1",
@@ -11451,7 +11457,7 @@
       "state": "confirmed",
       "source": "https://x.com/future_ki_labs/status/2133521638289469446",
       "reference": "https://neilo.co.jp/event/comiket109",
-      "notes": "官方实演开始时间（日本时间，结束未公布）\n12/29：11:30、12:30、14:00、15:00\n12/30：11:30、14:00、14:30、15:00\n12/31：11:00、12:00、13:00、14:30\n每天 11:00、14:00 仅实演；其他出演场有观众试玩和与 Coser 合照机会。每场先到 3 名，开始前 5 分钟发整理券。不是拍立得；器材规则未公布。",
+      "notes": "【摄影整理券：必需】可参加试玩合影的场次，开始前5分钟先到先得领券，每场3名，每人限试玩1次。\n官方实演开始时间（日本时间，结束未公布）\n12/29：11:30、12:30、14:00、15:00\n12/30：11:30、14:00、14:30、15:00\n12/31：11:00、12:00、13:00、14:30\n每天 11:00、14:00 仅实演；13:30 仅观众试玩，其他出演场有观众试玩和与 Coser 合照机会。每场先到 3 名，开始前 5 分钟发整理券。不是拍立得；器材规则未公布。",
       "startTimes": [
         "29 11:30",
         "29 12:30",
@@ -11498,7 +11504,7 @@
       "state": "confirmed",
       "source": "https://x.com/future_ki_labs/status/2133521638289469446",
       "reference": "https://neilo.co.jp/event/comiket109",
-      "notes": "官方实演开始时间（日本时间，结束未公布）\n12/29：11:00、12:00、13:00、14:30、15:30\n12/30：11:00、12:00、12:30、13:00、15:30\n12/31：11:30、12:30、14:00、15:00\n每天 11:00、14:00 仅实演；其他出演场有观众试玩和与 Coser 合照机会。每场先到 3 名，开始前 5 分钟发整理券。不是拍立得；器材规则未公布。",
+      "notes": "【摄影整理券：必需】可参加试玩合影的场次，开始前5分钟先到先得领券，每场3名，每人限试玩1次。\n官方实演开始时间（日本时间，结束未公布）\n12/29：11:00、12:00、13:00、14:30、15:30\n12/30：11:00、12:00、12:30、13:00、15:30\n12/31：11:30、12:30、14:00、15:00\n每天 11:00、14:00 仅实演；13:30 仅观众试玩，其他出演场有观众试玩和与 Coser 合照机会。每场先到 3 名，开始前 5 分钟发整理券。不是拍立得；器材规则未公布。",
       "startTimes": [
         "29 11:00",
         "29 12:00",
@@ -11641,7 +11647,7 @@
       "state": "confirmed",
       "source": "https://gamehack.jp/389388/",
       "reference": "https://akihabara-bc.jp/c109-corporate-booth-list/",
-      "notes": "【摄影整理券：必需】12/31出演回官方免费事前券：https://tckt.jp/form/12tieria31c109-mienai-mirai 。12/26 14:00 JST核对：A抓娃娃摄影已满，B/C/D仍显示可选（实际以官方表单为准）。每日每人限一枠，须官方X关注与CBT报名完成截图、姓名、邮箱、本人X账号。须携本人身份证明，迟到不得参与。\nA抓娃娃摄影14:00–14:07（照片/视频，13:50集合；表单正文另一处13:55，以13:50为安全准则）；B角色摄影14:10–14:27（静态，14:05/14:10/14:15集合）；C全员集合照14:30–14:40（静态，14:25/14:30集合）；D名片交流14:43–14:55（不可摄影，14:35/14:40集合，名片发完提前结束）。禁止直播、违规闪光/补光干扰、代理报名、自动抢券；仅A明确允许视频。本人实际集合时间以确认通知为准。\nSmilegate 12/24 12:00 官方新闻稿三日出演表：以下均日本时间；slots 包含官方表单确认的A抓娃娃摄影、角色摄影区及5角色集合照，不将交流等同摄影。 31日 ティエリア｜角色摄影区 14:10-14:27；5角色集合照14:30-14:40；名片交流 14:43–14:55，名片发完提前结束；抓娃娃互动 14:00-14:07。 双人合照未公布。 12/24 12:03品牌拍摄禁止事项（Basecamp 12/25核对）：えなこ、東雲うみ在角色摄影区和交流区禁止拍摄视频及直播；不影响已公布的静态摄影时段。官方公告：https://x.com/Miresi_jp/status/2135934325137027445"
+      "notes": "【摄影整理券：必需】12/31出演回官方免费事前券：https://tckt.jp/form/12tieria31c109-mienai-mirai 。12/26 16:00 JST核对：A及B 14:05、14:15集合已满；B 14:10、C两场及D两场仍显示可选（实际以官方表单为准）。每日每人限一枠，须官方X关注与CBT报名完成截图、姓名、邮箱、本人X账号。须携本人身份证明，迟到不得参与。\nA抓娃娃摄影14:00–14:07（照片/视频，13:50集合；表单正文另一处13:55，以13:50为安全准则）；B角色摄影14:10–14:27（静态，14:05/14:10/14:15集合）；C全员集合照14:30–14:40（静态，14:25/14:30集合）；D名片交流14:43–14:55（不可摄影，14:35/14:40集合，名片发完提前结束）。禁止直播、违规闪光/补光干扰、代理报名、自动抢券；仅A明确允许视频。本人实际集合时间以确认通知为准。\nSmilegate 12/24 12:00 官方新闻稿三日出演表：以下均日本时间；slots 包含官方表单确认的A抓娃娃摄影、角色摄影区及5角色集合照，不将交流等同摄影。 31日 ティエリア｜角色摄影区 14:10-14:27；5角色集合照14:30-14:40；名片交流 14:43–14:55，名片发完提前结束；抓娃娃互动 14:00-14:07。 双人合照未公布。 12/24 12:03品牌拍摄禁止事项（Basecamp 12/25核对）：えなこ、東雲うみ在角色摄影区和交流区禁止拍摄视频及直播；不影响已公布的静态摄影时段。官方公告：https://x.com/Miresi_jp/status/2135934325137027445"
     },
     {
       "id": "miresi-c109-3",
@@ -12083,7 +12089,8 @@
       "slots": [],
       "state": "confirmed",
       "source": "https://prtimes.jp/main/html/rd/p/000000012.000148331.html",
-      "reference": "https://www2.comiket.co.jp/info-a/C109/C109kigyou/C109_Kigyou_Booth_Pamphlet.pdf#page=13"
+      "reference": "https://www2.comiket.co.jp/info-a/C109/C109kigyou/C109_Kigyou_Booth_Pamphlet.pdf#page=13",
+      "notes": "【摄影整理券：购买条件】购买至少一盒指定美瞳可合照；13:00–16:00不安排合照，是否另发券未公布。\n购买指定隐形眼镜可参加双人合影，13:00–16:00 不属于该合影时段；另有摄影师拍摄服务，不要混同。 移动前可对照主办方配置图。"
     },
     {
       "id": "trompe-iroha",
@@ -12098,7 +12105,8 @@
       "slots": [],
       "state": "confirmed",
       "source": "https://prtimes.jp/main/html/rd/p/000000012.000148331.html",
-      "reference": "https://www2.comiket.co.jp/info-a/C109/C109kigyou/C109_Kigyou_Booth_Pamphlet.pdf#page=13"
+      "reference": "https://www2.comiket.co.jp/info-a/C109/C109kigyou/C109_Kigyou_Booth_Pamphlet.pdf#page=13",
+      "notes": "【摄影整理券：购买条件】购买至少一盒指定美瞳可合照；13:00–16:00不安排合照，是否另发券未公布。\n购买指定隐形眼镜可参加双人合影，13:00–16:00 不属于该合影时段；另有摄影师拍摄服务，不要混同。 移动前可对照主办方配置图。"
     },
     {
       "id": "trompe-kaeru",
@@ -12113,7 +12121,8 @@
       "slots": [],
       "state": "confirmed",
       "source": "https://prtimes.jp/main/html/rd/p/000000012.000148331.html",
-      "reference": "https://www2.comiket.co.jp/info-a/C109/C109kigyou/C109_Kigyou_Booth_Pamphlet.pdf#page=13"
+      "reference": "https://www2.comiket.co.jp/info-a/C109/C109kigyou/C109_Kigyou_Booth_Pamphlet.pdf#page=13",
+      "notes": "【摄影整理券：购买条件】购买至少一盒指定美瞳可合照；13:00–16:00不安排合照，是否另发券未公布。\n购买指定隐形眼镜可参加双人合影，13:00–16:00 不属于该合影时段；另有摄影师拍摄服务，不要混同。 移动前可对照主办方配置图。"
     },
     {
       "id": "trompe-saya",
@@ -12128,7 +12137,8 @@
       "slots": [],
       "state": "confirmed",
       "source": "https://prtimes.jp/main/html/rd/p/000000012.000148331.html",
-      "reference": "https://www2.comiket.co.jp/info-a/C109/C109kigyou/C109_Kigyou_Booth_Pamphlet.pdf#page=13"
+      "reference": "https://www2.comiket.co.jp/info-a/C109/C109kigyou/C109_Kigyou_Booth_Pamphlet.pdf#page=13",
+      "notes": "【摄影整理券：购买条件】购买至少一盒指定美瞳可合照；13:00–16:00不安排合照，是否另发券未公布。\n购买指定隐形眼镜可参加双人合影，13:00–16:00 不属于该合影时段；另有摄影师拍摄服务，不要混同。 移动前可对照主办方配置图。"
     },
     {
       "id": "trompe-uchino",
@@ -12143,7 +12153,8 @@
       "slots": [],
       "state": "confirmed",
       "source": "https://prtimes.jp/main/html/rd/p/000000012.000148331.html",
-      "reference": "https://www2.comiket.co.jp/info-a/C109/C109kigyou/C109_Kigyou_Booth_Pamphlet.pdf#page=13"
+      "reference": "https://www2.comiket.co.jp/info-a/C109/C109kigyou/C109_Kigyou_Booth_Pamphlet.pdf#page=13",
+      "notes": "【摄影整理券：购买条件】购买至少一盒指定美瞳可合照；13:00–16:00不安排合照，是否另发券未公布。\n购买指定隐形眼镜可参加双人合影，13:00–16:00 不属于该合影时段；另有摄影师拍摄服务，不要混同。 移动前可对照主办方配置图。"
     },
     {
       "id": "trompe-yoake",
@@ -12158,7 +12169,8 @@
       "slots": [],
       "state": "confirmed",
       "source": "https://prtimes.jp/main/html/rd/p/000000012.000148331.html",
-      "reference": "https://www2.comiket.co.jp/info-a/C109/C109kigyou/C109_Kigyou_Booth_Pamphlet.pdf#page=13"
+      "reference": "https://www2.comiket.co.jp/info-a/C109/C109kigyou/C109_Kigyou_Booth_Pamphlet.pdf#page=13",
+      "notes": "【摄影整理券：购买条件】购买至少一盒指定美瞳可合照；13:00–16:00不安排合照，是否另发券未公布。\n购买指定隐形眼镜可参加双人合影，13:00–16:00 不属于该合影时段；另有摄影师拍摄服务，不要混同。 移动前可对照主办方配置图。"
     },
     {
       "id": "yostar-kikka",
@@ -15324,7 +15336,8 @@
       ],
       "state": "confirmed",
       "source": "https://x.com/iorimoe_five/status/2136063544969810411",
-      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "notes": "【个人参加】【摄影整理券：必需】仅 12/29 14:10–14:50 摄影＆特典券手渡会需整理券；12/26 16:00 JST Basecamp 引本人公告确认：12/29 当天早上南4 #2621 展台附近先到先得发放，发完即止；具体开始时刻及张数未公布。14:50–15:00 为公开自由摄影会（フリー撮影会），额外入场/拍摄细则未公布。日本时间。本人19:29公开公告由秋叶原 Basecamp 12/25 最新出演指南明确引用，企业官方阵容尚未确认。南4 #2621 展示展台（非物贩 #2511）。"
     },
     {
       "id": "endfield-self-manatsu",
