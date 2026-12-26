@@ -7914,6 +7914,76 @@
       "appearanceEventIds": [
         "honey-parade-natsuka"
       ]
+    },
+    {
+      "name": "なを。",
+      "xAccounts": [
+        "https://x.com/nawo019"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24018084"
+      ]
+    },
+    {
+      "name": "伊関あみ",
+      "xAccounts": [
+        "https://x.com/iseki_ami"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24004611"
+      ]
+    },
+    {
+      "name": "小鳥みやび",
+      "xAccounts": [
+        "https://x.com/toritori_miyabi"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24015979"
+      ]
+    },
+    {
+      "name": "クオン",
+      "xAccounts": [
+        "https://x.com/ku0n_pu"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24030996"
+      ]
+    },
+    {
+      "name": "火狐礼斗",
+      "xAccounts": [
+        "https://x.com/foxkirakira23"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24034860"
+      ]
+    },
+    {
+      "name": "こまめ",
+      "xAccounts": [
+        "https://x.com/komame_lol"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24001144"
+      ]
+    },
+    {
+      "name": "おぷぷらら",
+      "xAccounts": [
+        "https://x.com/raraaaaa_pm"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24007318"
+      ]
     }
   ]
 }

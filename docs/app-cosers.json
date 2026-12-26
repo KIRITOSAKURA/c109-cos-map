@@ -8822,6 +8822,76 @@
       "appearanceEventIds": [
         "honey-parade-natsuka"
       ]
+    },
+    {
+      "name": "なを。",
+      "xAccounts": [
+        "https://x.com/nawo019"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24018084"
+      ]
+    },
+    {
+      "name": "伊関あみ",
+      "xAccounts": [
+        "https://x.com/iseki_ami"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24004611"
+      ]
+    },
+    {
+      "name": "小鳥みやび",
+      "xAccounts": [
+        "https://x.com/toritori_miyabi"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24015979"
+      ]
+    },
+    {
+      "name": "クオン",
+      "xAccounts": [
+        "https://x.com/ku0n_pu"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24030996"
+      ]
+    },
+    {
+      "name": "火狐礼斗",
+      "xAccounts": [
+        "https://x.com/foxkirakira23"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24034860"
+      ]
+    },
+    {
+      "name": "こまめ",
+      "xAccounts": [
+        "https://x.com/komame_lol"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24001144"
+      ]
+    },
+    {
+      "name": "おぷぷらら",
+      "xAccounts": [
+        "https://x.com/raraaaaa_pm"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24007318"
+      ]
     }
   ],
   "eventsUpdated": "2026-12-25T23:59:36.837Z",
@@ -29745,8 +29815,8 @@
       "circleName": "Harmony＊tzsche",
       "xHandle": "nawo019",
       "xUrl": "https://x.com/nawo019",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24018084/",
       "hall": "w1",
       "booth": "西1 ま13ab"
@@ -30486,8 +30556,8 @@
       "circleName": "あみらくらー",
       "xHandle": "iseki_ami",
       "xUrl": "https://x.com/iseki_ami",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24004611/",
       "hall": "w1",
       "booth": "西1 ま52a"
@@ -30629,8 +30699,8 @@
       "circleName": "co",
       "xHandle": "toritori_miyabi",
       "xUrl": "https://x.com/toritori_miyabi",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24015979/",
       "hall": "w1",
       "booth": "西1 み07a"
@@ -30772,8 +30842,8 @@
       "circleName": "くおんぷ部",
       "xHandle": "ku0n_pu",
       "xUrl": "https://x.com/ku0n_pu",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24030996/",
       "hall": "w1",
       "booth": "西1 み12b"
@@ -31032,8 +31102,8 @@
       "circleName": "きつねびより",
       "xHandle": "foxkirakira23",
       "xUrl": "https://x.com/foxkirakira23",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24034860/",
       "hall": "w1",
       "booth": "西1 み24a"
@@ -31201,8 +31271,8 @@
       "circleName": "コマフク",
       "xHandle": "komame_lol",
       "xUrl": "https://x.com/komame_lol",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24001144/",
       "hall": "w1",
       "booth": "西1 み31a"
@@ -31448,8 +31518,8 @@
       "circleName": "おっぷっぷ～",
       "xHandle": "raraaaaa_pm",
       "xUrl": "https://x.com/raraaaaa_pm",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24007318/",
       "hall": "w1",
       "booth": "西1 み42a"
