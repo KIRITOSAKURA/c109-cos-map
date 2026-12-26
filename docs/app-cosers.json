@@ -2392,7 +2392,10 @@
       "appearanceEventIds": [],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/chida_419-9cc23d2e949a.webp",
       "photoSource": "https://x.com/chida_419",
-      "photoLabel": "本人 X 头像"
+      "photoLabel": "本人 X 头像",
+      "circleBoothIds": [
+        "circle:24008812"
+      ]
     },
     {
       "name": "nem.",
@@ -3112,7 +3115,10 @@
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-825bf2fb34fdd039.webp",
       "photoLabel": "X 头像",
       "photoSource": "https://x.com/cs_naomochi",
-      "followersX": 14962
+      "followersX": 14962,
+      "circleBoothIds": [
+        "circle:24008421"
+      ]
     },
     {
       "name": "🍑...",
@@ -3178,7 +3184,10 @@
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-ced1ff79eaf592c4.webp",
       "photoLabel": "X 头像",
       "photoSource": "https://x.com/aurora_lily1112",
-      "followersX": 1199
+      "followersX": 1199,
+      "circleBoothIds": [
+        "circle:24011777"
+      ]
     },
     {
       "name": "く れ ▶︎",
@@ -3204,7 +3213,10 @@
       "appearanceEventIds": [],
       "photo": "https://pbs.twimg.com/profile_images/2039765007534305280/-xCKQyBk_400x400.jpg",
       "photoLabel": "本人 X 头像",
-      "photoSource": "https://x.com/yuzu42213"
+      "photoSource": "https://x.com/yuzu42213",
+      "circleBoothIds": [
+        "circle:24004369"
+      ]
     },
     {
       "name": "月野のあ",
@@ -3250,7 +3262,10 @@
         "https://x.com/airakasiba"
       ],
       "appearanceEventIds": [],
-      "followersX": 77848
+      "followersX": 77848,
+      "circleBoothIds": [
+        "circle:24014100"
+      ]
     },
     {
       "name": "甘音のち︎",
@@ -3362,7 +3377,8 @@
       "photoSource": "https://x.com/ayl_n92",
       "followersX": 20745,
       "circleBoothIds": [
-        "circle:24019347"
+        "circle:24019347",
+        "circle:24018995"
       ]
     },
     {
@@ -8827,6 +8843,9 @@
       ],
       "appearanceEventIds": [
         "honey-parade-natsuka"
+      ],
+      "circleBoothIds": [
+        "circle:24002017"
       ]
     },
     {
@@ -8836,7 +8855,8 @@
       ],
       "appearanceEventIds": [],
       "circleBoothIds": [
-        "circle:24018084"
+        "circle:24018084",
+        "circle:24017800"
       ]
     },
     {
@@ -42263,6 +42283,110 @@
       "source": "https://comicmarket-labo.com/c109/circle/24006243/",
       "hall": "w1",
       "booth": "西1 ぬ26ab"
+    },
+    {
+      "id": "circle:24014100",
+      "date": "2026-12-29",
+      "boothCode": "A27ab",
+      "circleName": "あいらわーくす-AirA Works-",
+      "xHandle": "airakasiba",
+      "xUrl": "https://x.com/airakasiba",
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
+      "source": "https://comicmarket-labo.com/c109/circle/24014100/",
+      "hall": "e7",
+      "booth": "東7 A27ab"
+    },
+    {
+      "id": "circle:24011777",
+      "date": "2026-12-29",
+      "boothCode": "D22a",
+      "circleName": "Yuri Parlor",
+      "xHandle": "aurora_lily1112",
+      "xUrl": "https://x.com/aurora_lily1112",
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
+      "source": "https://comicmarket-labo.com/c109/circle/24011777/",
+      "hall": "e7",
+      "booth": "東7 D22a"
+    },
+    {
+      "id": "circle:24008812",
+      "date": "2026-12-29",
+      "boothCode": "D22b",
+      "circleName": "ちだ食堂",
+      "xHandle": "chida_419",
+      "xUrl": "https://x.com/chida_419",
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
+      "source": "https://comicmarket-labo.com/c109/circle/24008812/",
+      "hall": "e7",
+      "booth": "東7 D22b"
+    },
+    {
+      "id": "circle:24004369",
+      "date": "2026-12-29",
+      "boothCode": "D25ab",
+      "circleName": "みかんの蔵",
+      "xHandle": "yuzu42213",
+      "xUrl": "https://x.com/yuzu42213",
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
+      "source": "https://comicmarket-labo.com/c109/circle/24004369/",
+      "hall": "e7",
+      "booth": "東7 D25ab"
+    },
+    {
+      "id": "circle:24018995",
+      "date": "2026-12-29",
+      "boothCode": "I16b",
+      "circleName": "Ayl be back !!",
+      "xHandle": "ayl_n92",
+      "xUrl": "https://x.com/ayl_n92",
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
+      "source": "https://comicmarket-labo.com/c109/circle/24018995/",
+      "hall": "e7",
+      "booth": "東7 I16b"
+    },
+    {
+      "id": "circle:24008421",
+      "date": "2026-12-29",
+      "boothCode": "I21a",
+      "circleName": "もちのせかい",
+      "xHandle": "cs_naomochi",
+      "xUrl": "https://x.com/cs_naomochi",
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
+      "source": "https://comicmarket-labo.com/c109/circle/24008421/",
+      "hall": "e7",
+      "booth": "東7 I21a"
+    },
+    {
+      "id": "circle:24017800",
+      "date": "2026-12-29",
+      "boothCode": "T46a",
+      "circleName": "Harmony＊tzsche",
+      "xHandle": "nawo019",
+      "xUrl": "https://x.com/nawo019",
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
+      "source": "https://comicmarket-labo.com/c109/circle/24017800/",
+      "hall": "e7",
+      "booth": "東7 T46a"
+    },
+    {
+      "id": "circle:24002017",
+      "date": "2026-12-29",
+      "boothCode": "V41a",
+      "circleName": "ナツカオス",
+      "xHandle": "caosnasio",
+      "xUrl": "https://x.com/caosnasio",
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
+      "source": "https://comicmarket-labo.com/c109/circle/24002017/",
+      "hall": "e7",
+      "booth": "東7 V41a"
     }
   ],
   "enterpriseGoods": [
