@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T09:00:43.231Z",
+  "updated": "2026-12-26T10:58:17.394Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -743,6 +743,30 @@
       ],
       "slots": [],
       "updatedAt": "2026-12-15T03:32:26.395Z"
+    },
+    {
+      "id": "boatrace-tamagawa-yunocy",
+      "hall": "south3",
+      "booth": "2321",
+      "brand": "ボートレース多摩川",
+      "coser": "yunocy",
+      "character": "静波まつり",
+      "state": "confirmed",
+      "notes": "【摄影整理券：购买条件】12/30 14:30 JST 摄影会，购买当天展台静波まつり周边者可先到先得领取参加整理券；发券开始时间、数量、最低消费金额、器材及摄影会结束时间均未公布。另需C109入场凭证。官方12/19发布；本人官网核对X账号：https://yunocy.com/ 。",
+      "source": "https://www.boatrace-tamagawa.com/modules/news/?page=index_event&news_id=008261",
+      "profile": "https://x.com/mizuyuno_",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "30"
+      ],
+      "slots": [
+        "30 14:30"
+      ],
+      "updatedAt": "2026-12-26T07:57:55.012Z"
     },
     {
       "id": "catalog-111",
@@ -8078,7 +8102,7 @@
       "coser": "東雲うみ",
       "character": "ティエリア",
       "state": "confirmed",
-      "notes": "【摄影整理券：必需】12/31出演回官方免费事前券：https://tckt.jp/form/12tieria31c109-mienai-mirai 。12/26 18:00 JST核对：A抓娃娃及B角色摄影三场均已满；C两场集合照、D两场名片交流仍显示可选（实际以官方表单为准）。每日每人限一枠，须官方X关注与CBT报名完成截图、姓名、邮箱、本人X账号。须携本人身份证明，迟到不得参与。\nA抓娃娃摄影14:00–14:07（照片/视频，13:50集合；表单正文另一处13:55，以13:50为安全准则）；B角色摄影14:10–14:27（静态，14:05/14:10/14:15集合）；C全员集合照14:30–14:40（静态，14:25/14:30集合）；D名片交流14:43–14:55（不可摄影，14:35/14:40集合，名片发完提前结束）。禁止直播、违规闪光/补光干扰、代理报名、自动抢券；仅A明确允许视频。本人实际集合时间以确认通知为准。\nSmilegate 12/24 12:00 官方新闻稿三日出演表：以下均日本时间；slots 包含官方表单确认的A抓娃娃摄影、角色摄影区及5角色集合照，不将交流等同摄影。 31日 ティエリア｜角色摄影区 14:10-14:27；5角色集合照14:30-14:40；名片交流 14:43–14:55，名片发完提前结束；抓娃娃互动 14:00-14:07。 双人合照未公布。 12/24 12:03品牌拍摄禁止事项（Basecamp 12/25核对）：えなこ、東雲うみ在角色摄影区和交流区禁止拍摄视频及直播；不影响已公布的静态摄影时段。官方公告：https://x.com/Miresi_jp/status/2135934325137027445",
+      "notes": "【摄影整理券：必需】12/31出演回官方免费事前券：https://tckt.jp/form/12tieria31c109-mienai-mirai 。12/26 20:00 JST核对：A抓娃娃、B角色摄影三场、C集合照两场均已满；仅D两场名片交流仍显示可选（不可摄影）（实际以官方表单为准）。每日每人限一枠，须官方X关注与CBT报名完成截图、姓名、邮箱、本人X账号。须携本人身份证明，迟到不得参与。\nA抓娃娃摄影14:00–14:07（照片/视频，13:50集合；表单正文另一处13:55，以13:50为安全准则）；B角色摄影14:10–14:27（静态，14:05/14:10/14:15集合）；C全员集合照14:30–14:40（静态，14:25/14:30集合）；D名片交流14:43–14:55（不可摄影，14:35/14:40集合，名片发完提前结束）。禁止直播、违规闪光/补光干扰、代理报名、自动抢券；仅A明确允许视频。本人实际集合时间以确认通知为准。\nSmilegate 12/24 12:00 官方新闻稿三日出演表：以下均日本时间；slots 包含官方表单确认的A抓娃娃摄影、角色摄影区及5角色集合照，不将交流等同摄影。 31日 ティエリア｜角色摄影区 14:10-14:27；5角色集合照14:30-14:40；名片交流 14:43–14:55，名片发完提前结束；抓娃娃互动 14:00-14:07。 双人合照未公布。 12/24 12:03品牌拍摄禁止事项（Basecamp 12/25核对）：えなこ、東雲うみ在角色摄影区和交流区禁止拍摄视频及直播；不影响已公布的静态摄影时段。官方公告：https://x.com/Miresi_jp/status/2135934325137027445",
       "source": "https://gamehack.jp/389388/",
       "profile": "https://x.com/sinonome_umi",
       "reference": "https://akihabara-bc.jp/c109-corporate-booth-list/",
@@ -8094,7 +8118,7 @@
         "31 14:10-14:27",
         "31 14:30-14:40"
       ],
-      "updatedAt": "2026-12-26T09:00:43.231Z"
+      "updatedAt": "2026-12-26T10:58:17.394Z"
     },
     {
       "id": "miresi-c109-3",
@@ -13779,30 +13803,6 @@
       ],
       "slots": [],
       "updatedAt": "2026-12-14T09:43:52.912Z"
-    },
-    {
-      "id": "boatrace-tamagawa-yunocy",
-      "hall": "south3",
-      "booth": "2321",
-      "brand": "ボートレース多摩川",
-      "coser": "yunocy",
-      "character": "静波まつり",
-      "state": "confirmed",
-      "notes": "【摄影整理券：购买条件】12/30 14:30 JST 摄影会，购买当天展台静波まつり周边者可先到先得领取参加整理券；发券开始时间、数量、最低消费金额、器材及摄影会结束时间均未公布。另需C109入场凭证。官方12/19发布；本人官网核对X账号：https://yunocy.com/ 。",
-      "source": "https://www.boatrace-tamagawa.com/modules/news/?page=index_event&news_id=008261",
-      "profile": "https://x.com/mizuyuno_",
-      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
-      "photo": "",
-      "characterImage": "",
-      "photoLabel": "",
-      "characterImageLabel": "",
-      "dates": [
-        "30"
-      ],
-      "slots": [
-        "30 14:30"
-      ],
-      "updatedAt": "2026-12-26T07:57:55.012Z"
     }
   ],
   "mapUrl": "https://www2.comiket.co.jp/info-a/C109/C109kigyou/C109_Kigyou_Booth_Pamphlet.pdf"
