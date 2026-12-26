@@ -7996,6 +7996,15 @@
       "circleBoothIds": [
         "circle:24007318"
       ]
+    },
+    {
+      "name": "yunocy",
+      "xAccounts": [
+        "https://x.com/mizuyuno_"
+      ],
+      "appearanceEventIds": [
+        "boatrace-tamagawa-yunocy"
+      ]
     }
   ]
 }

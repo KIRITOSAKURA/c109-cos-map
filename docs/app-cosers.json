@@ -8904,9 +8904,18 @@
       "circleBoothIds": [
         "circle:24007318"
       ]
+    },
+    {
+      "name": "yunocy",
+      "xAccounts": [
+        "https://x.com/mizuyuno_"
+      ],
+      "appearanceEventIds": [
+        "boatrace-tamagawa-yunocy"
+      ]
     }
   ],
-  "eventsUpdated": "2026-12-26T06:59:32.681Z",
+  "eventsUpdated": "2026-12-26T07:57:55.012Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -15408,6 +15417,24 @@
         "30 15:00-15:45",
         "30 16:15-17:00"
       ]
+    },
+    {
+      "id": "boatrace-tamagawa-yunocy",
+      "coser": "yunocy",
+      "character": "静波まつり",
+      "brand": "ボートレース多摩川",
+      "hall": "south3",
+      "booth": "2321",
+      "dates": [
+        "30"
+      ],
+      "slots": [
+        "30 14:30"
+      ],
+      "state": "confirmed",
+      "source": "https://www.boatrace-tamagawa.com/modules/news/?page=index_event&news_id=008261",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "notes": "【摄影整理券：购买条件】12/30 14:30 JST 摄影会，购买当天展台静波まつり周边者可先到先得领取参加整理券；发券开始时间、数量、最低消费金额、器材及摄影会结束时间均未公布。另需C109入场凭证。官方12/19发布；本人官网核对X账号：https://yunocy.com/ 。"
     }
   ],
   "circleBooths": [

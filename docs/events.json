@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T06:59:32.681Z",
+  "updated": "2026-12-26T07:57:55.012Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -13779,6 +13779,30 @@
       ],
       "slots": [],
       "updatedAt": "2026-12-14T09:43:52.912Z"
+    },
+    {
+      "id": "boatrace-tamagawa-yunocy",
+      "hall": "south3",
+      "booth": "2321",
+      "brand": "ボートレース多摩川",
+      "coser": "yunocy",
+      "character": "静波まつり",
+      "state": "confirmed",
+      "notes": "【摄影整理券：购买条件】12/30 14:30 JST 摄影会，购买当天展台静波まつり周边者可先到先得领取参加整理券；发券开始时间、数量、最低消费金额、器材及摄影会结束时间均未公布。另需C109入场凭证。官方12/19发布；本人官网核对X账号：https://yunocy.com/ 。",
+      "source": "https://www.boatrace-tamagawa.com/modules/news/?page=index_event&news_id=008261",
+      "profile": "https://x.com/mizuyuno_",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "30"
+      ],
+      "slots": [
+        "30 14:30"
+      ],
+      "updatedAt": "2026-12-26T07:57:55.012Z"
     }
   ],
   "mapUrl": "https://www2.comiket.co.jp/info-a/C109/C109kigyou/C109_Kigyou_Booth_Pamphlet.pdf"
