@@ -8091,6 +8091,15 @@
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-7766e28851bbfcf3.webp",
       "photoSource": "https://yunocy.com/",
       "photoLabel": "本人官网肖像"
+    },
+    {
+      "name": "代羽つかさ",
+      "xAccounts": [
+        "https://x.com/48ta_"
+      ],
+      "appearanceEventIds": [
+        "endfield-self-shirohane-tsukasa"
+      ]
     }
   ]
 }
