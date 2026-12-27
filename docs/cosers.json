@@ -879,7 +879,10 @@
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/_echo_11-51677be03151.webp",
       "photoLabel": "えこぴ · X 头像",
       "photoSource": "https://x.com/_echo_11",
-      "followersX": 29184
+      "followersX": 29184,
+      "circleBoothIds": [
+        "circle:24021996"
+      ]
     },
     {
       "name": "青山ひかる",
@@ -1142,7 +1145,10 @@
       ],
       "photo": "https://pbs.twimg.com/profile_images/2083862752653918208/DaBoFxFM_400x400.jpg",
       "photoLabel": "あかな · X 头像",
-      "photoSource": "https://x.com/akanacos710"
+      "photoSource": "https://x.com/akanacos710",
+      "circleBoothIds": [
+        "circle:24008320"
+      ]
     },
     {
       "name": "이수（Leesu）",
@@ -2515,7 +2521,10 @@
       "followersX": 3974,
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-5ae00fbeef355940.webp",
       "photoSource": "https://x.com/pme103/status/2093268185458020766",
-      "photoLabel": "本人公开 COS 照"
+      "photoLabel": "本人公开 COS 照",
+      "circleBoothIds": [
+        "circle:24026813"
+      ]
     },
     {
       "name": "兔兔バニー",
@@ -2569,7 +2578,10 @@
       ],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-4661490dd9db1266.webp",
       "photoSource": "https://x.com/nakukotogadekin/status/2132872285329711248",
-      "photoLabel": "本人公开 COS 照"
+      "photoLabel": "本人公开 COS 照",
+      "circleBoothIds": [
+        "circle:24032194"
+      ]
     },
     {
       "name": "m",
@@ -3088,7 +3100,10 @@
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-aa3d2e1a30ab19c7.webp",
       "photoLabel": "X 头像",
       "photoSource": "https://x.com/miyamoto_fox",
-      "followersX": 27650
+      "followersX": 27650,
+      "circleBoothIds": [
+        "circle:24020273"
+      ]
     },
     {
       "name": "あぷ",
@@ -3121,7 +3136,10 @@
       ],
       "photo": "https://pbs.twimg.com/profile_images/1915793408742002688/grkxPlDV_400x400.jpg",
       "photoLabel": "本人 X 头像",
-      "photoSource": "https://x.com/tsubaki_112"
+      "photoSource": "https://x.com/tsubaki_112",
+      "circleBoothIds": [
+        "circle:24013774"
+      ]
     },
     {
       "name": "すず",
@@ -3459,7 +3477,10 @@
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-dac2c00e0d800c6a.webp",
       "photoLabel": "X 头像",
       "photoSource": "https://x.com/rikakochama",
-      "followersX": 3139
+      "followersX": 3139,
+      "circleBoothIds": [
+        "circle:24021026"
+      ]
     },
     {
       "name": "レモンちゃん",
@@ -5080,7 +5101,10 @@
       "xAccounts": [
         "https://x.com/tikaya1909"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24023339"
+      ]
     },
     {
       "name": "まる@12月6日脚フェチEXPO→D14",

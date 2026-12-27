@@ -973,7 +973,10 @@
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/_echo_11-51677be03151.webp",
       "photoLabel": "えこぴ · X 头像",
       "photoSource": "https://x.com/_echo_11",
-      "followersX": 29184
+      "followersX": 29184,
+      "circleBoothIds": [
+        "circle:24021996"
+      ]
     },
     {
       "name": "青山ひかる",
@@ -1265,7 +1268,8 @@
       "photoLabel": "あかな · X 头像",
       "photoSource": "https://x.com/akanacos710",
       "circleBoothIds": [
-        "circle:24008910"
+        "circle:24008910",
+        "circle:24008320"
       ]
     },
     {
@@ -2793,7 +2797,10 @@
       "followersX": 3974,
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-5ae00fbeef355940.webp",
       "photoSource": "https://x.com/pme103/status/2093268185458020766",
-      "photoLabel": "本人公开 COS 照"
+      "photoLabel": "本人公开 COS 照",
+      "circleBoothIds": [
+        "circle:24026813"
+      ]
     },
     {
       "name": "兔兔バニー",
@@ -2853,7 +2860,10 @@
       ],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-4661490dd9db1266.webp",
       "photoSource": "https://x.com/nakukotogadekin/status/2132872285329711248",
-      "photoLabel": "本人公开 COS 照"
+      "photoLabel": "本人公开 COS 照",
+      "circleBoothIds": [
+        "circle:24032194"
+      ]
     },
     {
       "name": "m",
@@ -3427,7 +3437,10 @@
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-aa3d2e1a30ab19c7.webp",
       "photoLabel": "X 头像",
       "photoSource": "https://x.com/miyamoto_fox",
-      "followersX": 27650
+      "followersX": 27650,
+      "circleBoothIds": [
+        "circle:24020273"
+      ]
     },
     {
       "name": "あぷ",
@@ -3465,7 +3478,8 @@
       "photoLabel": "本人 X 头像",
       "photoSource": "https://x.com/tsubaki_112",
       "circleBoothIds": [
-        "circle:24010558"
+        "circle:24010558",
+        "circle:24013774"
       ]
     },
     {
@@ -3831,7 +3845,10 @@
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-dac2c00e0d800c6a.webp",
       "photoLabel": "X 头像",
       "photoSource": "https://x.com/rikakochama",
-      "followersX": 3139
+      "followersX": 3139,
+      "circleBoothIds": [
+        "circle:24021026"
+      ]
     },
     {
       "name": "レモンちゃん",
@@ -5889,7 +5906,8 @@
       ],
       "appearanceEventIds": [],
       "circleBoothIds": [
-        "circle:24021387"
+        "circle:24021387",
+        "circle:24023339"
       ]
     },
     {
@@ -42396,6 +42414,110 @@
       "source": "https://comicmarket-labo.com/c109/circle/24002017/",
       "hall": "e7",
       "booth": "東7 V41a"
+    },
+    {
+      "id": "circle:24021026",
+      "date": "2026-12-29",
+      "boothCode": "H47ab",
+      "circleName": "カムパネルラ",
+      "xHandle": "rikakochama",
+      "xUrl": "https://x.com/rikakochama",
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
+      "source": "https://comicmarket-labo.com/c109/circle/24021026/",
+      "hall": "e7",
+      "booth": "東7 H47ab"
+    },
+    {
+      "id": "circle:24020273",
+      "date": "2026-12-29",
+      "boothCode": "I15a",
+      "circleName": "天狐書房",
+      "xHandle": "miyamoto_fox",
+      "xUrl": "https://x.com/miyamoto_fox",
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
+      "source": "https://comicmarket-labo.com/c109/circle/24020273/",
+      "hall": "e7",
+      "booth": "東7 I15a"
+    },
+    {
+      "id": "circle:24026813",
+      "date": "2026-12-29",
+      "boothCode": "N06a",
+      "circleName": "ちびころスタジオ",
+      "xHandle": "pme103",
+      "xUrl": "https://x.com/pme103",
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
+      "source": "https://comicmarket-labo.com/c109/circle/24026813/",
+      "hall": "e7",
+      "booth": "東7 N06a"
+    },
+    {
+      "id": "circle:24013774",
+      "date": "2026-12-29",
+      "boothCode": "R24a",
+      "circleName": "cosmic ailes",
+      "xHandle": "tsubaki_112",
+      "xUrl": "https://x.com/tsubaki_112",
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
+      "source": "https://comicmarket-labo.com/c109/circle/24013774/",
+      "hall": "e7",
+      "booth": "東7 R24a"
+    },
+    {
+      "id": "circle:24008320",
+      "date": "2026-12-29",
+      "boothCode": "V04a",
+      "circleName": "赤身工房",
+      "xHandle": "akanacos710",
+      "xUrl": "https://x.com/akanacos710",
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
+      "source": "https://comicmarket-labo.com/c109/circle/24008320/",
+      "hall": "e7",
+      "booth": "東7 V04a"
+    },
+    {
+      "id": "circle:24021996",
+      "date": "2026-12-29",
+      "boothCode": "V08a",
+      "circleName": "えこぴいき",
+      "xHandle": "_echo_11",
+      "xUrl": "https://x.com/_echo_11",
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
+      "source": "https://comicmarket-labo.com/c109/circle/24021996/",
+      "hall": "e7",
+      "booth": "東7 V08a"
+    },
+    {
+      "id": "circle:24032194",
+      "date": "2026-12-29",
+      "boothCode": "V15b",
+      "circleName": "K/s(カス）",
+      "xHandle": "nakukotogadekin",
+      "xUrl": "https://x.com/nakukotogadekin",
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
+      "source": "https://comicmarket-labo.com/c109/circle/24032194/",
+      "hall": "e7",
+      "booth": "東7 V15b"
+    },
+    {
+      "id": "circle:24023339",
+      "date": "2026-12-29",
+      "boothCode": "V17a",
+      "circleName": "ちか屋",
+      "xHandle": "tikaya1909",
+      "xUrl": "https://x.com/tikaya1909",
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
+      "source": "https://comicmarket-labo.com/c109/circle/24023339/",
+      "hall": "e7",
+      "booth": "東7 V17a"
     }
   ],
   "enterpriseGoods": [
