@@ -1861,7 +1861,10 @@
       "appearanceEventIds": [],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/396saan_okawa-d80c9e2ed289.webp",
       "photoSource": "https://x.com/396saan_okawa",
-      "photoLabel": "本人 X 头像"
+      "photoLabel": "本人 X 头像",
+      "circleBoothIds": [
+        "circle:24034195"
+      ]
     },
     {
       "name": "ヨア",
@@ -2188,7 +2191,10 @@
       "appearanceEventIds": [],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/kisukacos-989b534a2ea4.webp",
       "photoSource": "https://x.com/kisukacos",
-      "photoLabel": "本人 X 头像"
+      "photoLabel": "本人 X 头像",
+      "circleBoothIds": [
+        "circle:24015490"
+      ]
     },
     {
       "name": "白雪ぽめ",
@@ -2215,7 +2221,10 @@
       ],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-990674416dc9e7f2.webp",
       "photoLabel": "X 头像",
-      "photoSource": "https://x.com/sakanasan_5"
+      "photoSource": "https://x.com/sakanasan_5",
+      "circleBoothIds": [
+        "circle:24011561"
+      ]
     },
     {
       "name": "海豹",
@@ -2247,7 +2256,10 @@
       ],
       "photo": "https://pbs.twimg.com/profile_images/2090743723483357184/j1hU_Y8n_400x400.jpg",
       "photoLabel": "本人 X 头像",
-      "photoSource": "https://x.com/the_ku_jw24"
+      "photoSource": "https://x.com/the_ku_jw24",
+      "circleBoothIds": [
+        "circle:24010538"
+      ]
     },
     {
       "name": "りりか",
@@ -2344,7 +2356,10 @@
       "appearanceEventIds": [],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-47cd3077c1caeaa2.webp",
       "photoLabel": "X 头像",
-      "photoSource": "https://x.com/cosplay_neu"
+      "photoSource": "https://x.com/cosplay_neu",
+      "circleBoothIds": [
+        "circle:24025250"
+      ]
     },
     {
       "name": "なぎしゃ",
@@ -2498,7 +2513,10 @@
       "appearanceEventIds": [],
       "photo": "https://pbs.twimg.com/profile_images/2112128776176119808/QYWVjRkA_400x400.jpg",
       "photoLabel": "本人 X 头像",
-      "photoSource": "https://x.com/iihitocos"
+      "photoSource": "https://x.com/iihitocos",
+      "circleBoothIds": [
+        "circle:24006533"
+      ]
     },
     {
       "name": "あやせあこ",
@@ -2555,7 +2573,10 @@
       "xAccounts": [
         "https://x.com/cosplay_110"
       ],
-      "appearanceEventIds": []
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24007781"
+      ]
     },
     {
       "name": "ぷらむ",
@@ -3213,7 +3234,10 @@
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-75c52ec7927ef926.webp",
       "photoLabel": "X 头像",
       "photoSource": "https://x.com/cho_go_kin_ayu",
-      "followersX": 1793
+      "followersX": 1793,
+      "circleBoothIds": [
+        "circle:24010483"
+      ]
     },
     {
       "name": "天羽ひまり",
@@ -6138,7 +6162,8 @@
       ],
       "appearanceEventIds": [],
       "circleBoothIds": [
-        "circle:24025050"
+        "circle:24025050",
+        "circle:24023521"
       ],
       "followersX": 8702,
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-5be1bc9bb7596633.webp",
@@ -7140,7 +7165,10 @@
       "appearanceEventIds": [],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-84f386cde5b37088.webp",
       "photoLabel": "雅 · 本人公开头像",
-      "photoSource": "https://claps.pro/miyabi_solo"
+      "photoSource": "https://claps.pro/miyabi_solo",
+      "circleBoothIds": [
+        "circle:24031514"
+      ]
     },
     {
       "name": "藤咲みくら",
