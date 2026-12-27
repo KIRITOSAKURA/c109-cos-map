@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T12:05:01.442Z",
+  "updated": "2026-12-27T14:02:58.490Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -192,10 +192,10 @@
       "coser": "穂波あみ",
       "character": "ピュア・サンタ 神聖ユースティア",
       "state": "confirmed",
-      "notes": "官方登台日期已公布，个人具体时刻及能否与观众合照未确认。照片为官方阵容合图，非个人单照。",
-      "source": "https://prtimes.jp/main/html/rd/p/000001896.000010988.html",
+      "notes": "Basecamp 12/27 转录企业官方摄影时刻表；已确认具体摄影时段。观众合照与摄影整理券条件尚未确认，舞台观览券另计。配图为官方阵容合图，非个人单照。旧公告：https://prtimes.jp/main/html/rd/p/000001896.000010988.html；https://x.com/BROWNDUST2_JP/status/2123400305509605565",
+      "source": "https://x.com/BROWNDUST2_JP/status/2137156031700689228",
       "profile": "https://x.com/nam_man3",
-      "reference": "https://x.com/BROWNDUST2_JP/status/2123400305509605565",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/nam_man3-11811eafb8d2.webp",
       "characterImage": "",
       "photoLabel": "穂波あみ · 本人 X 头像",
@@ -203,8 +203,15 @@
       "dates": [
         "30"
       ],
-      "slots": [],
-      "updatedAt": "2026-12-15T03:32:26.395Z"
+      "slots": [
+        "30 10:40-11:00",
+        "30 11:20-11:40",
+        "30 12:00-12:20",
+        "30 14:20-14:40",
+        "30 15:00-15:20",
+        "30 16:20-16:40"
+      ],
+      "updatedAt": "2026-12-27T14:02:58.490Z"
     },
     {
       "id": "bd2-bunny-ayano",
@@ -445,10 +452,10 @@
       "coser": "えこぴ",
       "character": "ミラクル・ローズ リベルタ",
       "state": "confirmed",
-      "notes": "官方登台日期已公布，个人具体时刻及能否与观众合照未确认。照片为官方阵容合图，非个人单照。",
-      "source": "https://prtimes.jp/main/html/rd/p/000001896.000010988.html",
+      "notes": "Basecamp 12/27 转录企业官方摄影时刻表；已确认具体摄影时段。观众合照与摄影整理券条件尚未确认，舞台观览券另计。配图为官方阵容合图，非个人单照。旧公告：https://prtimes.jp/main/html/rd/p/000001896.000010988.html；https://x.com/BROWNDUST2_JP/status/2123400305509605565",
+      "source": "https://x.com/BROWNDUST2_JP/status/2137156031700689228",
       "profile": "https://x.com/_echo_11",
-      "reference": "https://x.com/BROWNDUST2_JP/status/2123400305509605565",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/_echo_11-51677be03151.webp",
       "characterImage": "",
       "photoLabel": "えこぴ · 本人 X 头像",
@@ -458,8 +465,25 @@
         "30",
         "31"
       ],
-      "slots": [],
-      "updatedAt": "2026-12-15T03:32:26.395Z"
+      "slots": [
+        "29 14:00-14:20",
+        "29 14:40-15:00",
+        "29 16:00-16:20",
+        "29 16:40-17:00",
+        "30 11:00-11:20",
+        "30 11:40-12:00",
+        "30 12:40-13:00",
+        "30 14:00-14:20",
+        "30 14:40-15:00",
+        "30 16:00-16:20",
+        "30 16:40-17:00",
+        "31 11:00-11:20",
+        "31 11:40-12:00",
+        "31 13:00-13:20",
+        "31 13:40-14:00",
+        "31 15:20-15:40"
+      ],
+      "updatedAt": "2026-12-27T14:02:58.490Z"
     },
     {
       "id": "bd2-hikaru",
@@ -469,10 +493,10 @@
       "coser": "青山ひかる",
       "character": "ミラクル・サンタ マモニル",
       "state": "confirmed",
-      "notes": "官方登台日期已公布，个人具体时刻及能否与观众合照未确认。照片为官方阵容合图，非个人单照。",
-      "source": "https://prtimes.jp/main/html/rd/p/000001896.000010988.html",
+      "notes": "Basecamp 12/27 转录企业官方摄影时刻表；已确认具体摄影时段。观众合照与摄影整理券条件尚未确认，舞台观览券另计。配图为官方阵容合图，非个人单照。旧公告：https://prtimes.jp/main/html/rd/p/000001896.000010988.html；https://x.com/BROWNDUST2_JP/status/2123400305509605565",
+      "source": "https://x.com/BROWNDUST2_JP/status/2137156031700689228",
       "profile": "https://x.com/hikaru06kon",
-      "reference": "https://x.com/BROWNDUST2_JP/status/2123400305509605565",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/hikaru06kon-fe117c079c14.webp",
       "characterImage": "",
       "photoLabel": "青山ひかる · 本人 X 头像",
@@ -482,8 +506,29 @@
         "30",
         "31"
       ],
-      "slots": [],
-      "updatedAt": "2026-12-15T03:32:26.395Z"
+      "slots": [
+        "29 10:40-11:00",
+        "29 11:20-11:40",
+        "29 12:00-12:20",
+        "29 12:40-13:00",
+        "29 14:20-14:40",
+        "29 15:00-15:20",
+        "29 16:20-16:40",
+        "30 10:40-11:00",
+        "30 11:20-11:40",
+        "30 12:00-12:20",
+        "30 14:20-14:40",
+        "30 15:00-15:20",
+        "30 15:40-16:00",
+        "30 16:20-16:40",
+        "31 10:40-11:00",
+        "31 11:20-11:40",
+        "31 12:40-13:00",
+        "31 13:20-13:40",
+        "31 15:00-15:20",
+        "31 15:40-16:00"
+      ],
+      "updatedAt": "2026-12-27T14:02:58.490Z"
     },
     {
       "id": "bd2-karin",
@@ -493,10 +538,10 @@
       "coser": "かりんちゃま",
       "character": "甘い誘惑 リアトリス",
       "state": "confirmed",
-      "notes": "本人公布当天角色；具体时刻及合照未确认。配图为官方阵容合图。",
-      "source": "https://x.com/senzu0/status/2123410197708472488",
+      "notes": "Basecamp 12/27 转录企业官方摄影时刻表；已确认具体摄影时段。观众合照与摄影整理券条件尚未确认，舞台观览券另计。配图为官方阵容合图，非个人单照。旧公告：https://x.com/senzu0/status/2123410197708472488；https://prtimes.jp/main/html/rd/p/000001896.000010988.html",
+      "source": "https://x.com/BROWNDUST2_JP/status/2137156031700689228",
       "profile": "https://x.com/senzu0",
-      "reference": "https://prtimes.jp/main/html/rd/p/000001896.000010988.html",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/senzu0-e1b1f9b6afa0.webp",
       "characterImage": "",
       "photoLabel": "かりんちゃま · 本人 X 头像",
@@ -504,8 +549,15 @@
       "dates": [
         "29"
       ],
-      "slots": [],
-      "updatedAt": "2026-12-15T03:32:26.395Z"
+      "slots": [
+        "29 11:00-11:20",
+        "29 11:40-12:00",
+        "29 12:20-12:40",
+        "29 14:20-14:40",
+        "29 15:00-15:20",
+        "29 16:20-16:40"
+      ],
+      "updatedAt": "2026-12-27T14:02:58.490Z"
     },
     {
       "id": "bd2-karin-30",
@@ -515,10 +567,10 @@
       "coser": "かりんちゃま",
       "character": "伝説のOG オリビエ",
       "state": "confirmed",
-      "notes": "本人公布当天角色；具体时刻及合照未确认。配图为官方阵容合图。",
-      "source": "https://x.com/senzu0/status/2123410197708472488",
+      "notes": "Basecamp 12/27 转录企业官方摄影时刻表；已确认具体摄影时段。观众合照与摄影整理券条件尚未确认，舞台观览券另计。配图为官方阵容合图，非个人单照。旧公告：https://x.com/senzu0/status/2123410197708472488；https://prtimes.jp/main/html/rd/p/000001896.000010988.html",
+      "source": "https://x.com/BROWNDUST2_JP/status/2137156031700689228",
       "profile": "https://x.com/senzu0",
-      "reference": "https://prtimes.jp/main/html/rd/p/000001896.000010988.html",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/senzu0-e1b1f9b6afa0.webp",
       "characterImage": "",
       "photoLabel": "かりんちゃま · 本人 X 头像",
@@ -526,8 +578,16 @@
       "dates": [
         "30"
       ],
-      "slots": [],
-      "updatedAt": "2026-12-15T03:32:26.395Z"
+      "slots": [
+        "30 11:00-11:20",
+        "30 11:40-12:00",
+        "30 12:40-13:00",
+        "30 14:00-14:20",
+        "30 14:40-15:00",
+        "30 16:00-16:20",
+        "30 16:40-17:00"
+      ],
+      "updatedAt": "2026-12-27T14:02:58.490Z"
     },
     {
       "id": "bd2-karin-31",
@@ -535,12 +595,12 @@
       "booth": "2541",
       "brand": "Brown Dust 2",
       "coser": "かりんちゃま",
-      "character": "",
+      "character": "大切な記憶 ネブリス",
       "state": "confirmed",
-      "notes": "本人确认当天出演，角色暂未公布；具体时刻及合照未确认。",
-      "source": "https://x.com/senzu0/status/2123410197708472488",
+      "notes": "Basecamp 12/27 转录企业官方摄影时刻表；已确认具体摄影时段。观众合照与摄影整理券条件尚未确认，舞台观览券另计。旧公告：https://x.com/senzu0/status/2123410197708472488；https://prtimes.jp/main/html/rd/p/000001896.000010988.html",
+      "source": "https://x.com/BROWNDUST2_JP/status/2137156031700689228",
       "profile": "https://x.com/senzu0",
-      "reference": "https://prtimes.jp/main/html/rd/p/000001896.000010988.html",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/senzu0-e1b1f9b6afa0.webp",
       "characterImage": "",
       "photoLabel": "かりんちゃま · 本人 X 头像",
@@ -548,8 +608,14 @@
       "dates": [
         "31"
       ],
-      "slots": [],
-      "updatedAt": "2026-12-15T03:32:26.395Z"
+      "slots": [
+        "31 11:00-11:20",
+        "31 12:40-13:00",
+        "31 13:20-13:40",
+        "31 15:00-15:20",
+        "31 15:40-16:00"
+      ],
+      "updatedAt": "2026-12-27T14:02:58.490Z"
     },
     {
       "id": "bd2-kinako",
@@ -559,10 +625,10 @@
       "coser": "きなこもち",
       "character": "ミラクル・マリン マモニル",
       "state": "confirmed",
-      "notes": "官方登台日期已公布，个人具体时刻及能否与观众合照未确认。照片为官方阵容合图，非个人单照。",
-      "source": "https://prtimes.jp/main/html/rd/p/000001896.000010988.html",
+      "notes": "Basecamp 12/27 转录企业官方摄影时刻表；已确认具体摄影时段。观众合照与摄影整理券条件尚未确认，舞台观览券另计。配图为官方阵容合图，非个人单照。旧公告：https://prtimes.jp/main/html/rd/p/000001896.000010988.html；https://x.com/BROWNDUST2_JP/status/2123400305509605565",
+      "source": "https://x.com/BROWNDUST2_JP/status/2137156031700689228",
       "profile": "https://x.com/k1nakoM",
-      "reference": "https://x.com/BROWNDUST2_JP/status/2123400305509605565",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/k1nakom-c705328ec372.webp",
       "characterImage": "",
       "photoLabel": "きなこもち · 本人 X 头像",
@@ -572,8 +638,28 @@
         "30",
         "31"
       ],
-      "slots": [],
-      "updatedAt": "2026-12-15T03:32:26.395Z"
+      "slots": [
+        "29 11:00-11:20",
+        "29 11:40-12:00",
+        "29 12:20-12:40",
+        "29 14:00-14:20",
+        "29 14:40-15:00",
+        "29 16:00-16:20",
+        "29 16:40-17:00",
+        "30 11:00-11:20",
+        "30 11:40-12:00",
+        "30 12:40-13:00",
+        "30 14:00-14:20",
+        "30 14:40-15:00",
+        "30 16:00-16:20",
+        "30 16:40-17:00",
+        "31 11:00-11:20",
+        "31 11:40-12:00",
+        "31 13:00-13:20",
+        "31 13:40-14:00",
+        "31 15:20-15:40"
+      ],
+      "updatedAt": "2026-12-27T14:02:58.490Z"
     },
     {
       "id": "bd2-mashiro",
@@ -583,10 +669,10 @@
       "coser": "相良ましろ",
       "character": "オーバーライド・サンタ ルベンシア",
       "state": "confirmed",
-      "notes": "官方登台日期已公布，个人具体时刻及能否与观众合照未确认。照片为官方阵容合图，非个人单照。",
-      "source": "https://prtimes.jp/main/html/rd/p/000001896.000010988.html",
+      "notes": "Basecamp 12/27 转录企业官方摄影时刻表；已确认具体摄影时段。观众合照与摄影整理券条件尚未确认，舞台观览券另计。配图为官方阵容合图，非个人单照。旧公告：https://prtimes.jp/main/html/rd/p/000001896.000010988.html；https://x.com/BROWNDUST2_JP/status/2123400305509605565",
+      "source": "https://x.com/BROWNDUST2_JP/status/2137156031700689228",
       "profile": "https://x.com/mashironano_",
-      "reference": "https://x.com/BROWNDUST2_JP/status/2123400305509605565",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/mashironano_-02305269c07a.webp",
       "characterImage": "",
       "photoLabel": "相良ましろ · 本人 X 头像",
@@ -596,8 +682,28 @@
         "30",
         "31"
       ],
-      "slots": [],
-      "updatedAt": "2026-12-15T03:32:26.395Z"
+      "slots": [
+        "29 10:40-11:00",
+        "29 11:20-11:40",
+        "29 12:00-12:20",
+        "29 12:40-13:00",
+        "29 14:20-14:40",
+        "29 15:00-15:20",
+        "29 16:20-16:40",
+        "30 10:40-11:00",
+        "30 11:20-11:40",
+        "30 12:00-12:20",
+        "30 14:20-14:40",
+        "30 15:00-15:20",
+        "30 16:20-16:40",
+        "31 10:40-11:00",
+        "31 11:20-11:40",
+        "31 12:40-13:00",
+        "31 13:20-13:40",
+        "31 15:00-15:20",
+        "31 15:40-16:00"
+      ],
+      "updatedAt": "2026-12-27T14:02:58.490Z"
     },
     {
       "id": "bd2-omochi",
@@ -607,10 +713,10 @@
       "coser": "おもちちゃん",
       "character": "ミラクル・プレゼント パレット",
       "state": "confirmed",
-      "notes": "官方登台日期已公布，个人具体时刻及能否与观众合照未确认。照片为官方阵容合图，非个人单照。",
-      "source": "https://prtimes.jp/main/html/rd/p/000001896.000010988.html",
+      "notes": "Basecamp 12/27 转录企业官方摄影时刻表；已确认具体摄影时段。观众合照与摄影整理券条件尚未确认，舞台观览券另计。配图为官方阵容合图，非个人单照。旧公告：https://prtimes.jp/main/html/rd/p/000001896.000010988.html；https://x.com/BROWNDUST2_JP/status/2123400305509605565",
+      "source": "https://x.com/BROWNDUST2_JP/status/2137156031700689228",
       "profile": "https://x.com/3rd_kafkaf",
-      "reference": "https://x.com/BROWNDUST2_JP/status/2123400305509605565",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/3rd_kafkaf-b629c5c93713.webp",
       "characterImage": "",
       "photoLabel": "おもちちゃん · 本人 X 头像",
@@ -620,8 +726,27 @@
         "30",
         "31"
       ],
-      "slots": [],
-      "updatedAt": "2026-12-15T03:32:26.395Z"
+      "slots": [
+        "29 11:00-11:20",
+        "29 11:40-12:00",
+        "29 12:20-12:40",
+        "29 14:00-14:20",
+        "29 14:40-15:00",
+        "29 16:00-16:20",
+        "29 16:40-17:00",
+        "30 11:00-11:20",
+        "30 11:40-12:00",
+        "30 14:00-14:20",
+        "30 14:40-15:00",
+        "30 16:00-16:20",
+        "30 16:40-17:00",
+        "31 10:40-11:00",
+        "31 11:20-11:40",
+        "31 13:00-13:20",
+        "31 13:40-14:00",
+        "31 15:20-15:40"
+      ],
+      "updatedAt": "2026-12-27T14:02:58.490Z"
     },
     {
       "id": "bd2-park-stamps",
@@ -657,10 +782,10 @@
       "coser": "火将ロシエル",
       "character": "ピュア・サンタ 神聖ユースティア",
       "state": "confirmed",
-      "notes": "官方登台日期已公布，个人具体时刻及能否与观众合照未确认。照片为官方阵容合图，非个人单照。",
-      "source": "https://prtimes.jp/main/html/rd/p/000001896.000010988.html",
+      "notes": "Basecamp 12/27 转录企业官方摄影时刻表；已确认具体摄影时段。观众合照与摄影整理券条件尚未确认，舞台观览券另计。配图为官方阵容合图，非个人单照。旧公告：https://prtimes.jp/main/html/rd/p/000001896.000010988.html；https://x.com/BROWNDUST2_JP/status/2123400305509605565",
+      "source": "https://x.com/BROWNDUST2_JP/status/2137156031700689228",
       "profile": "https://x.com/Kasyou3roshieru",
-      "reference": "https://x.com/BROWNDUST2_JP/status/2123400305509605565",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/kasyou3roshieru-589631134d02.webp",
       "characterImage": "",
       "photoLabel": "火将ロシエル · 本人 X 头像",
@@ -669,8 +794,22 @@
         "29",
         "31"
       ],
-      "slots": [],
-      "updatedAt": "2026-12-15T03:32:26.395Z"
+      "slots": [
+        "29 10:40-11:00",
+        "29 11:20-11:40",
+        "29 12:00-12:20",
+        "29 12:40-13:00",
+        "29 14:20-14:40",
+        "29 15:00-15:20",
+        "29 16:20-16:40",
+        "31 10:40-11:00",
+        "31 11:20-11:40",
+        "31 12:40-13:00",
+        "31 13:20-13:40",
+        "31 15:00-15:20",
+        "31 15:40-16:00"
+      ],
+      "updatedAt": "2026-12-27T14:02:58.490Z"
     },
     {
       "id": "bd2-sayapi",
@@ -680,10 +819,10 @@
       "coser": "さやぴ",
       "character": "マジカル・ウィンター オリビエ",
       "state": "confirmed",
-      "notes": "官方登台日期已公布，个人具体时刻及能否与观众合照未确认。照片为官方阵容合图，非个人单照。",
-      "source": "https://prtimes.jp/main/html/rd/p/000001896.000010988.html",
+      "notes": "Basecamp 12/27 转录企业官方摄影时刻表；已确认具体摄影时段。观众合照与摄影整理券条件尚未确认，舞台观览券另计。配图为官方阵容合图，非个人单照。旧公告：https://prtimes.jp/main/html/rd/p/000001896.000010988.html；https://x.com/BROWNDUST2_JP/status/2123400305509605565",
+      "source": "https://x.com/BROWNDUST2_JP/status/2137156031700689228",
       "profile": "https://x.com/saaya_cosplay",
-      "reference": "https://x.com/BROWNDUST2_JP/status/2123400305509605565",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/saaya_cosplay-cabb481963ac.webp",
       "characterImage": "",
       "photoLabel": "さやぴ · 本人 X 头像",
@@ -693,8 +832,25 @@
         "30",
         "31"
       ],
-      "slots": [],
-      "updatedAt": "2026-12-15T03:32:26.395Z"
+      "slots": [
+        "29 11:00-11:20",
+        "29 11:40-12:00",
+        "29 12:20-12:40",
+        "29 14:00-14:20",
+        "29 14:40-15:00",
+        "29 16:00-16:20",
+        "29 16:40-17:00",
+        "30 14:20-14:40",
+        "30 15:00-15:20",
+        "30 15:40-16:00",
+        "30 16:20-16:40",
+        "31 11:00-11:20",
+        "31 11:40-12:00",
+        "31 13:00-13:20",
+        "31 13:40-14:00",
+        "31 15:20-15:40"
+      ],
+      "updatedAt": "2026-12-27T14:02:58.490Z"
     },
     {
       "id": "bd2-self-yoshi-krose",
@@ -704,7 +860,7 @@
       "coser": "DJ YOSHI_KROSE",
       "character": "ムキまる",
       "state": "confirmed",
-      "notes": "【个人参加】Basecamp 12/24 引述本人及筋肉紳士集団ALLOUT 公告：三天扮演ムキまる。企业12/19预告该角色每个整点左右在摄影点出现，具体个人出场钟点未确认。团体不计重复人物。",
+      "notes": "【个人参加】Basecamp 引述本人及筋肉紳士集団ALLOUT 公告：三天扮演ムキまる。最新汇总注明ムキまる在11:00和13–16时各整点出现；具体个人场次未确认，故不将角色节目时间当个人时段。团体不计重复人物。",
       "source": "https://x.com/Dj_YOSHI0928/status/2135727826758402114",
       "profile": "https://x.com/Dj_YOSHI0928",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
@@ -718,7 +874,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-24T05:59:05.865Z"
+      "updatedAt": "2026-12-27T14:02:58.490Z"
     },
     {
       "id": "bd2-yuyu",
@@ -728,10 +884,10 @@
       "coser": "ゆゆ",
       "character": "ドミナント・サンタ バルゼ",
       "state": "confirmed",
-      "notes": "官方登台日期已公布，个人具体时刻及能否与观众合照未确认。照片为官方阵容合图，非个人单照。",
-      "source": "https://prtimes.jp/main/html/rd/p/000001896.000010988.html",
+      "notes": "Basecamp 12/27 转录企业官方摄影时刻表；已确认具体摄影时段。观众合照与摄影整理券条件尚未确认，舞台观览券另计。配图为官方阵容合图，非个人单照。旧公告：https://prtimes.jp/main/html/rd/p/000001896.000010988.html；https://x.com/BROWNDUST2_JP/status/2123400305509605565",
+      "source": "https://x.com/BROWNDUST2_JP/status/2137156031700689228",
       "profile": "https://x.com/Yuyuxcos",
-      "reference": "https://x.com/BROWNDUST2_JP/status/2123400305509605565",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/yuyuxcos-3bd5d6123b8d.webp",
       "characterImage": "",
       "photoLabel": "ゆゆ · 本人 X 头像",
@@ -741,8 +897,29 @@
         "30",
         "31"
       ],
-      "slots": [],
-      "updatedAt": "2026-12-15T03:32:26.395Z"
+      "slots": [
+        "29 10:40-11:00",
+        "29 11:20-11:40",
+        "29 12:00-12:20",
+        "29 12:40-13:00",
+        "29 14:20-14:40",
+        "29 15:00-15:20",
+        "29 16:20-16:40",
+        "30 10:40-11:00",
+        "30 11:20-11:40",
+        "30 12:00-12:20",
+        "30 14:20-14:40",
+        "30 15:00-15:20",
+        "30 15:40-16:00",
+        "30 16:20-16:40",
+        "31 10:40-11:00",
+        "31 11:20-11:40",
+        "31 12:40-13:00",
+        "31 13:20-13:40",
+        "31 15:00-15:20",
+        "31 15:40-16:00"
+      ],
+      "updatedAt": "2026-12-27T14:02:58.490Z"
     },
     {
       "id": "boatrace-tamagawa-yunocy",
@@ -9441,6 +9618,35 @@
       "updatedAt": "2026-12-10T14:05:20.642Z"
     },
     {
+      "id": "perks-bd2-bunny-time",
+      "hall": "south4",
+      "booth": "2541",
+      "brand": "Brown Dust 2",
+      "coser": "バニータイム（出演者未记名）",
+      "character": "摄影时段",
+      "state": "confirmed",
+      "notes": "官方12/27摄影时刻表单独列出的バニータイム；未标明每段具体出演者，不作为新增Coser或个人场次。整理券及观众合照条件未确认。",
+      "source": "https://x.com/BROWNDUST2_JP/status/2137156031700689228",
+      "profile": "",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [
+        "29 15:20-16:00",
+        "30 12:20-12:40",
+        "30 15:20-15:40",
+        "31 12:00-12:40"
+      ],
+      "updatedAt": "2026-12-27T14:02:58.490Z"
+    },
+    {
       "id": "perks-bd2-purchase",
       "hall": "south4",
       "booth": "2541",
@@ -12819,17 +13025,34 @@
       "coser": "藤堂ラナ",
       "character": "ブランセ（バニー）",
       "state": "confirmed",
-      "notes": "【个人参加】据 Basecamp 21:23 引述本人本届展台公告；本人写12/29至31但起始日星期与会期不符，具体日期、钟点待核实。不计品牌正式阵容。",
-      "source": "https://x.com/_lanamaru_/status/2135329926282940706",
+      "notes": "【个人参加】Basecamp 引述本人12/27新时刻表，12/29–31出演；具体摄影条件、整理券及观众合照未公布。不计品牌正式阵容。原本人公告：https://x.com/_lanamaru_/status/2135329926282940706",
+      "source": "https://x.com/_lanamaru_/status/2137159741940158835",
       "profile": "https://x.com/_lanamaru_",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "",
       "characterImage": "",
       "photoLabel": "",
       "characterImageLabel": "",
-      "dates": [],
-      "slots": [],
-      "updatedAt": "2026-12-22T22:58:22.108Z"
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [
+        "29 11:30-12:00",
+        "29 13:40-14:00",
+        "29 14:40-15:00",
+        "29 15:40-16:00",
+        "30 11:30-12:00",
+        "30 12:30-12:50",
+        "30 13:40-14:00",
+        "30 14:40-15:00",
+        "30 15:40-16:00",
+        "31 13:40-14:00",
+        "31 14:40-15:00",
+        "31 15:40-15:55"
+      ],
+      "updatedAt": "2026-12-27T14:02:58.490Z"
     },
     {
       "id": "trickcal-self-liju",

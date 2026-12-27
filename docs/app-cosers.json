@@ -8996,7 +8996,7 @@
       ]
     }
   ],
-  "eventsUpdated": "2026-12-27T12:05:01.442Z",
+  "eventsUpdated": "2026-12-27T14:02:58.490Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -9088,10 +9088,17 @@
       "dates": [
         "30"
       ],
-      "slots": [],
+      "slots": [
+        "30 10:40-11:00",
+        "30 11:20-11:40",
+        "30 12:00-12:20",
+        "30 14:20-14:40",
+        "30 15:00-15:20",
+        "30 16:20-16:40"
+      ],
       "state": "confirmed",
-      "source": "https://prtimes.jp/main/html/rd/p/000001896.000010988.html",
-      "reference": "https://x.com/BROWNDUST2_JP/status/2123400305509605565"
+      "source": "https://x.com/BROWNDUST2_JP/status/2137156031700689228",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
     },
     {
       "id": "bd2-bunny-ayano",
@@ -9266,10 +9273,27 @@
         "30",
         "31"
       ],
-      "slots": [],
+      "slots": [
+        "29 14:00-14:20",
+        "29 14:40-15:00",
+        "29 16:00-16:20",
+        "29 16:40-17:00",
+        "30 11:00-11:20",
+        "30 11:40-12:00",
+        "30 12:40-13:00",
+        "30 14:00-14:20",
+        "30 14:40-15:00",
+        "30 16:00-16:20",
+        "30 16:40-17:00",
+        "31 11:00-11:20",
+        "31 11:40-12:00",
+        "31 13:00-13:20",
+        "31 13:40-14:00",
+        "31 15:20-15:40"
+      ],
       "state": "confirmed",
-      "source": "https://prtimes.jp/main/html/rd/p/000001896.000010988.html",
-      "reference": "https://x.com/BROWNDUST2_JP/status/2123400305509605565"
+      "source": "https://x.com/BROWNDUST2_JP/status/2137156031700689228",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
     },
     {
       "id": "bd2-hikaru",
@@ -9283,10 +9307,31 @@
         "30",
         "31"
       ],
-      "slots": [],
+      "slots": [
+        "29 10:40-11:00",
+        "29 11:20-11:40",
+        "29 12:00-12:20",
+        "29 12:40-13:00",
+        "29 14:20-14:40",
+        "29 15:00-15:20",
+        "29 16:20-16:40",
+        "30 10:40-11:00",
+        "30 11:20-11:40",
+        "30 12:00-12:20",
+        "30 14:20-14:40",
+        "30 15:00-15:20",
+        "30 15:40-16:00",
+        "30 16:20-16:40",
+        "31 10:40-11:00",
+        "31 11:20-11:40",
+        "31 12:40-13:00",
+        "31 13:20-13:40",
+        "31 15:00-15:20",
+        "31 15:40-16:00"
+      ],
       "state": "confirmed",
-      "source": "https://prtimes.jp/main/html/rd/p/000001896.000010988.html",
-      "reference": "https://x.com/BROWNDUST2_JP/status/2123400305509605565"
+      "source": "https://x.com/BROWNDUST2_JP/status/2137156031700689228",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
     },
     {
       "id": "bd2-karin",
@@ -9298,10 +9343,17 @@
       "dates": [
         "29"
       ],
-      "slots": [],
+      "slots": [
+        "29 11:00-11:20",
+        "29 11:40-12:00",
+        "29 12:20-12:40",
+        "29 14:20-14:40",
+        "29 15:00-15:20",
+        "29 16:20-16:40"
+      ],
       "state": "confirmed",
-      "source": "https://x.com/senzu0/status/2123410197708472488",
-      "reference": "https://prtimes.jp/main/html/rd/p/000001896.000010988.html"
+      "source": "https://x.com/BROWNDUST2_JP/status/2137156031700689228",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
     },
     {
       "id": "bd2-karin-30",
@@ -9313,25 +9365,39 @@
       "dates": [
         "30"
       ],
-      "slots": [],
+      "slots": [
+        "30 11:00-11:20",
+        "30 11:40-12:00",
+        "30 12:40-13:00",
+        "30 14:00-14:20",
+        "30 14:40-15:00",
+        "30 16:00-16:20",
+        "30 16:40-17:00"
+      ],
       "state": "confirmed",
-      "source": "https://x.com/senzu0/status/2123410197708472488",
-      "reference": "https://prtimes.jp/main/html/rd/p/000001896.000010988.html"
+      "source": "https://x.com/BROWNDUST2_JP/status/2137156031700689228",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
     },
     {
       "id": "bd2-karin-31",
       "coser": "かりんちゃま",
-      "character": "",
+      "character": "大切な記憶 ネブリス",
       "brand": "Brown Dust 2",
       "hall": "south4",
       "booth": "2541",
       "dates": [
         "31"
       ],
-      "slots": [],
+      "slots": [
+        "31 11:00-11:20",
+        "31 12:40-13:00",
+        "31 13:20-13:40",
+        "31 15:00-15:20",
+        "31 15:40-16:00"
+      ],
       "state": "confirmed",
-      "source": "https://x.com/senzu0/status/2123410197708472488",
-      "reference": "https://prtimes.jp/main/html/rd/p/000001896.000010988.html"
+      "source": "https://x.com/BROWNDUST2_JP/status/2137156031700689228",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
     },
     {
       "id": "bd2-kinako",
@@ -9345,10 +9411,30 @@
         "30",
         "31"
       ],
-      "slots": [],
+      "slots": [
+        "29 11:00-11:20",
+        "29 11:40-12:00",
+        "29 12:20-12:40",
+        "29 14:00-14:20",
+        "29 14:40-15:00",
+        "29 16:00-16:20",
+        "29 16:40-17:00",
+        "30 11:00-11:20",
+        "30 11:40-12:00",
+        "30 12:40-13:00",
+        "30 14:00-14:20",
+        "30 14:40-15:00",
+        "30 16:00-16:20",
+        "30 16:40-17:00",
+        "31 11:00-11:20",
+        "31 11:40-12:00",
+        "31 13:00-13:20",
+        "31 13:40-14:00",
+        "31 15:20-15:40"
+      ],
       "state": "confirmed",
-      "source": "https://prtimes.jp/main/html/rd/p/000001896.000010988.html",
-      "reference": "https://x.com/BROWNDUST2_JP/status/2123400305509605565"
+      "source": "https://x.com/BROWNDUST2_JP/status/2137156031700689228",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
     },
     {
       "id": "bd2-mashiro",
@@ -9362,10 +9448,30 @@
         "30",
         "31"
       ],
-      "slots": [],
+      "slots": [
+        "29 10:40-11:00",
+        "29 11:20-11:40",
+        "29 12:00-12:20",
+        "29 12:40-13:00",
+        "29 14:20-14:40",
+        "29 15:00-15:20",
+        "29 16:20-16:40",
+        "30 10:40-11:00",
+        "30 11:20-11:40",
+        "30 12:00-12:20",
+        "30 14:20-14:40",
+        "30 15:00-15:20",
+        "30 16:20-16:40",
+        "31 10:40-11:00",
+        "31 11:20-11:40",
+        "31 12:40-13:00",
+        "31 13:20-13:40",
+        "31 15:00-15:20",
+        "31 15:40-16:00"
+      ],
       "state": "confirmed",
-      "source": "https://prtimes.jp/main/html/rd/p/000001896.000010988.html",
-      "reference": "https://x.com/BROWNDUST2_JP/status/2123400305509605565"
+      "source": "https://x.com/BROWNDUST2_JP/status/2137156031700689228",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
     },
     {
       "id": "bd2-omochi",
@@ -9379,10 +9485,29 @@
         "30",
         "31"
       ],
-      "slots": [],
+      "slots": [
+        "29 11:00-11:20",
+        "29 11:40-12:00",
+        "29 12:20-12:40",
+        "29 14:00-14:20",
+        "29 14:40-15:00",
+        "29 16:00-16:20",
+        "29 16:40-17:00",
+        "30 11:00-11:20",
+        "30 11:40-12:00",
+        "30 14:00-14:20",
+        "30 14:40-15:00",
+        "30 16:00-16:20",
+        "30 16:40-17:00",
+        "31 10:40-11:00",
+        "31 11:20-11:40",
+        "31 13:00-13:20",
+        "31 13:40-14:00",
+        "31 15:20-15:40"
+      ],
       "state": "confirmed",
-      "source": "https://prtimes.jp/main/html/rd/p/000001896.000010988.html",
-      "reference": "https://x.com/BROWNDUST2_JP/status/2123400305509605565"
+      "source": "https://x.com/BROWNDUST2_JP/status/2137156031700689228",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
     },
     {
       "id": "bd2-rosiel",
@@ -9395,10 +9520,24 @@
         "29",
         "31"
       ],
-      "slots": [],
+      "slots": [
+        "29 10:40-11:00",
+        "29 11:20-11:40",
+        "29 12:00-12:20",
+        "29 12:40-13:00",
+        "29 14:20-14:40",
+        "29 15:00-15:20",
+        "29 16:20-16:40",
+        "31 10:40-11:00",
+        "31 11:20-11:40",
+        "31 12:40-13:00",
+        "31 13:20-13:40",
+        "31 15:00-15:20",
+        "31 15:40-16:00"
+      ],
       "state": "confirmed",
-      "source": "https://prtimes.jp/main/html/rd/p/000001896.000010988.html",
-      "reference": "https://x.com/BROWNDUST2_JP/status/2123400305509605565"
+      "source": "https://x.com/BROWNDUST2_JP/status/2137156031700689228",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
     },
     {
       "id": "bd2-sayapi",
@@ -9412,10 +9551,27 @@
         "30",
         "31"
       ],
-      "slots": [],
+      "slots": [
+        "29 11:00-11:20",
+        "29 11:40-12:00",
+        "29 12:20-12:40",
+        "29 14:00-14:20",
+        "29 14:40-15:00",
+        "29 16:00-16:20",
+        "29 16:40-17:00",
+        "30 14:20-14:40",
+        "30 15:00-15:20",
+        "30 15:40-16:00",
+        "30 16:20-16:40",
+        "31 11:00-11:20",
+        "31 11:40-12:00",
+        "31 13:00-13:20",
+        "31 13:40-14:00",
+        "31 15:20-15:40"
+      ],
       "state": "confirmed",
-      "source": "https://prtimes.jp/main/html/rd/p/000001896.000010988.html",
-      "reference": "https://x.com/BROWNDUST2_JP/status/2123400305509605565"
+      "source": "https://x.com/BROWNDUST2_JP/status/2137156031700689228",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
     },
     {
       "id": "bd2-yuyu",
@@ -9429,10 +9585,31 @@
         "30",
         "31"
       ],
-      "slots": [],
+      "slots": [
+        "29 10:40-11:00",
+        "29 11:20-11:40",
+        "29 12:00-12:20",
+        "29 12:40-13:00",
+        "29 14:20-14:40",
+        "29 15:00-15:20",
+        "29 16:20-16:40",
+        "30 10:40-11:00",
+        "30 11:20-11:40",
+        "30 12:00-12:20",
+        "30 14:20-14:40",
+        "30 15:00-15:20",
+        "30 15:40-16:00",
+        "30 16:20-16:40",
+        "31 10:40-11:00",
+        "31 11:20-11:40",
+        "31 12:40-13:00",
+        "31 13:20-13:40",
+        "31 15:00-15:20",
+        "31 15:40-16:00"
+      ],
       "state": "confirmed",
-      "source": "https://prtimes.jp/main/html/rd/p/000001896.000010988.html",
-      "reference": "https://x.com/BROWNDUST2_JP/status/2123400305509605565"
+      "source": "https://x.com/BROWNDUST2_JP/status/2137156031700689228",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
     },
     {
       "id": "chakuniwa-noa",
@@ -14666,16 +14843,33 @@
       "coser": "藤堂ラナ",
       "character": "ブランセ（バニー）",
       "state": "confirmed",
-      "notes": "【个人参加】据 Basecamp 21:23 引述本人本届展台公告；本人写12/29至31但起始日星期与会期不符，具体日期、钟点待核实。不计品牌正式阵容。",
-      "source": "https://x.com/_lanamaru_/status/2135329926282940706",
+      "notes": "【个人参加】Basecamp 引述本人12/27新时刻表，12/29–31出演；具体摄影条件、整理券及观众合照未公布。不计品牌正式阵容。原本人公告：https://x.com/_lanamaru_/status/2135329926282940706",
+      "source": "https://x.com/_lanamaru_/status/2137159741940158835",
       "profile": "https://x.com/_lanamaru_",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "",
       "characterImage": "",
       "photoLabel": "",
       "characterImageLabel": "",
-      "dates": [],
-      "slots": [],
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [
+        "29 11:30-12:00",
+        "29 13:40-14:00",
+        "29 14:40-15:00",
+        "29 15:40-16:00",
+        "30 11:30-12:00",
+        "30 12:30-12:50",
+        "30 13:40-14:00",
+        "30 14:40-15:00",
+        "30 15:40-16:00",
+        "31 13:40-14:00",
+        "31 14:40-15:00",
+        "31 15:40-15:55"
+      ],
       "updatedAt": "2026-12-22T22:58:22.108Z"
     },
     {
