@@ -9035,6 +9035,66 @@
         "august-self-shiina-29",
         "august-self-shiina-30"
       ]
+    },
+    {
+      "name": "ぬこ",
+      "xAccounts": [
+        "https://x.com/nuko_mopu"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24030712"
+      ]
+    },
+    {
+      "name": "鹿",
+      "xAccounts": [
+        "https://x.com/zerogra6"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24036092"
+      ]
+    },
+    {
+      "name": "あぐり",
+      "xAccounts": [
+        "https://x.com/aguri_nashi"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24015182"
+      ]
+    },
+    {
+      "name": "ひづき",
+      "xAccounts": [
+        "https://x.com/hdk124"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24014211"
+      ]
+    },
+    {
+      "name": "のぞみ",
+      "xAccounts": [
+        "https://x.com/yukinozomi3"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24028138"
+      ]
+    },
+    {
+      "name": "ちちゃん",
+      "xAccounts": [
+        "https://x.com/toitooi_12"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24015748"
+      ]
     }
   ],
   "eventsUpdated": "2026-12-28T02:06:03.507Z",
@@ -30530,8 +30590,8 @@
       "circleName": "ぬこ",
       "xHandle": "nuko_mopu",
       "xUrl": "https://x.com/nuko_mopu",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24030712/",
       "hall": "w1",
       "booth": "西1 ま24a"
@@ -30608,8 +30668,8 @@
       "circleName": "鹿せんべい",
       "xHandle": "zerogra6",
       "xUrl": "https://x.com/zerogra6",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24036092/",
       "hall": "w1",
       "booth": "西1 ま27b"
@@ -30673,8 +30733,8 @@
       "circleName": "あぐりーむ",
       "xHandle": "aguri_nashi",
       "xUrl": "https://x.com/aguri_nashi",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24015182/",
       "hall": "w1",
       "booth": "西1 ま30b"
@@ -30959,8 +31019,8 @@
       "circleName": "ひづきゃっとカフェ",
       "xHandle": "hdk124",
       "xUrl": "https://x.com/hdk124",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24014211/",
       "hall": "w1",
       "booth": "西1 ま45b"
@@ -31271,8 +31331,8 @@
       "circleName": "望海アクアリウム",
       "xHandle": "yukinozomi3",
       "xUrl": "https://x.com/yukinozomi3",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24028138/",
       "hall": "w1",
       "booth": "西1 み09a"
@@ -31544,8 +31604,8 @@
       "circleName": "幼馴染のちちゃん",
       "xHandle": "toitooi_12",
       "xUrl": "https://x.com/toitooi_12",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24015748/",
       "hall": "w1",
       "booth": "西1 み21a"

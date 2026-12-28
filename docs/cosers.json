@@ -8141,6 +8141,66 @@
         "august-self-shiina-29",
         "august-self-shiina-30"
       ]
+    },
+    {
+      "name": "ぬこ",
+      "xAccounts": [
+        "https://x.com/nuko_mopu"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24030712"
+      ]
+    },
+    {
+      "name": "鹿",
+      "xAccounts": [
+        "https://x.com/zerogra6"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24036092"
+      ]
+    },
+    {
+      "name": "あぐり",
+      "xAccounts": [
+        "https://x.com/aguri_nashi"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24015182"
+      ]
+    },
+    {
+      "name": "ひづき",
+      "xAccounts": [
+        "https://x.com/hdk124"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24014211"
+      ]
+    },
+    {
+      "name": "のぞみ",
+      "xAccounts": [
+        "https://x.com/yukinozomi3"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24028138"
+      ]
+    },
+    {
+      "name": "ちちゃん",
+      "xAccounts": [
+        "https://x.com/toitooi_12"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24015748"
+      ]
     }
   ]
 }
