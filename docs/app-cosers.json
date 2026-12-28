@@ -9011,10 +9011,16 @@
     {
       "name": "ねね",
       "xAccounts": [
-        "https://x.com/zzz_oo0"
+        "https://x.com/__zzz___oo0"
       ],
       "appearanceEventIds": [
         "nikke-official-nene"
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-e70950ba15871ad5.webp",
+      "photoLabel": "本人公开主页头像",
+      "photoSource": "https://lit.link/nene927",
+      "circleBoothIds": [
+        "circle:24018131"
       ]
     },
     {
@@ -9024,7 +9030,10 @@
       ],
       "appearanceEventIds": [
         "nikke-official-yasal"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-a3440c96432a6dc0.webp",
+      "photoLabel": "本人公开主页头像",
+      "photoSource": "https://linktr.ee/yasal_170"
     },
     {
       "name": "椎名ゆかり",
@@ -9084,7 +9093,10 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24028138"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-5e05e69bf2ec0641.webp",
+      "photoLabel": "本人公开主页头像",
+      "photoSource": "https://linktr.ee/nozomi0303"
     },
     {
       "name": "ちちゃん",
@@ -9097,7 +9109,7 @@
       ]
     }
   ],
-  "eventsUpdated": "2026-12-28T02:06:03.507Z",
+  "eventsUpdated": "2026-12-28T02:59:46.135Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -15875,7 +15887,7 @@
       "slots": [],
       "state": "confirmed",
       "source": "https://x.com/nikkedailynews/status/2137352833632735533",
-      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
+      "reference": "https://lit.link/nene927"
     },
     {
       "id": "nikke-official-hakoneko",
@@ -34425,8 +34437,8 @@
       "circleName": "ねねちーむ",
       "xHandle": "__zzz___oo0",
       "xUrl": "https://x.com/__zzz___oo0",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24018131/",
       "hall": "w1",
       "booth": "西1 め71ab"
