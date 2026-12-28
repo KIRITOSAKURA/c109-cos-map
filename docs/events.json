@@ -1,106 +1,6 @@
 {
-  "updated": "2026-12-28T13:05:41.243Z",
+  "updated": "2026-12-28T13:28:16.016Z",
   "events": [
-    {
-      "id": "zzz-tsukune",
-      "hall": "south4",
-      "booth": "2621",
-      "brand": "绝区零",
-      "coser": "月海つくね",
-      "character": "艾莲·乔 / エレン・ジョー",
-      "state": "confirmed",
-      "notes": "按 Basecamp 最新日文企业/出演指南对12/21官方名单的更正及本人公开告知，12/29、12/31 在南4 #2621 展示展台饰演エレン・ジョー；30日由宮本桜饰演该角色。原29、30日记录已更正。具体个人钟点待公布；物贩 #2511。照片为本人C109公开照。",
-      "source": "https://x.com/ZZZ_JP/status/2134846318329597973",
-      "profile": "https://x.com/XaiabP",
-      "reference": "https://zenless.hoyoverse.com/m/ja-jp/character/detail?id=113671",
-      "photo": "https://pbs.twimg.com/media/HY7eyqpbAAAbPGO.jpg",
-      "characterImage": "https://i.ytimg.com/vi/aDjLXFAgsmA/hqdefault.jpg",
-      "photoLabel": "月海つくね本人 C109 艾莲公开照",
-      "characterImageLabel": "官方艾莲角色 PV 缩略图",
-      "dates": [
-        "29",
-        "31"
-      ],
-      "slots": [],
-      "updatedAt": "2026-12-25T04:07:07.722Z"
-    },
-    {
-      "id": "yostar-iori",
-      "hall": "west3",
-      "booth": "1111",
-      "brand": "Yostar",
-      "coser": "伊織もえ",
-      "character": "丁香",
-      "state": "confirmed",
-      "notes": "官方角色公告已于12/28确认：12/31在Yostar 西3 #1111 展台饰演丁香，作为特别嘉宾仅部分时段出演。个人准确钟点、是否参加摄影会或需整理券均未公布；其他4位官方Coser摄影会与伊織もえ个人场次分开。",
-      "source": "https://x.com/AzurPromilia_JP/status/2137383057468379370",
-      "profile": "https://x.com/iorimoe_five",
-      "reference": "https://plus.yostar.co.jp/goods_c109/",
-      "photo": "https://static.wixstatic.com/media/756f69_951d78044fb14903aafd668ee815cc84~mv2.png",
-      "characterImage": "",
-      "photoLabel": "伊織もえ · 所属公司公开肖像",
-      "characterImageLabel": "",
-      "dates": [
-        "31"
-      ],
-      "slots": [],
-      "updatedAt": "2026-12-28T06:05:00.696Z"
-    },
-    {
-      "id": "miresi-enako",
-      "hall": "west4",
-      "booth": "1461",
-      "brand": "MIRESI",
-      "coser": "えなこ",
-      "character": "イツカ",
-      "state": "confirmed",
-      "notes": "【摄影整理券：必需】12/29出演回官方免费事前券：https://tckt.jp/form/miresi-c109-1229 。12/26 14:00 JST核对：所有预约均已达上限、官方表单已关闭。每日每人限一枠，须官方X关注与CBT报名完成截图、姓名、邮箱、本人X账号。须携本人身份证明，迟到不得参与。\nA抓娃娃摄影14:00–14:07（照片/视频，13:50集合；表单正文另一处13:55，以13:50为安全准则）；B角色摄影14:10–14:27（静态，14:05/14:10/14:15集合）；C全员集合照14:30–14:40（静态，14:25/14:30集合）；D名片交流14:43–14:55（不可摄影，14:35/14:40集合，名片发完提前结束）。禁止直播、违规闪光/补光干扰、代理报名、自动抢券；仅A明确允许视频。本人实际集合时间以确认通知为准。\nSmilegate 12/24 12:00 官方新闻稿三日出演表：以下均日本时间；slots 包含官方表单确认的A抓娃娃摄影、角色摄影区及5角色集合照，不将交流等同摄影。 29日 イツカ｜角色摄影区 14:10-14:27；5角色集合照14:30-14:40；名片交流 14:43–14:55，名片发完提前结束；抓娃娃互动 14:00-14:07。 双人合照未公布。 12/24 12:03品牌拍摄禁止事项（Basecamp 12/25核对）：えなこ、東雲うみ在角色摄影区和交流区禁止拍摄视频及直播；不影响已公布的静态摄影时段。官方公告：https://x.com/Miresi_jp/status/2135934325137027445",
-      "source": "https://gamehack.jp/389388/",
-      "profile": "https://x.com/enako_cos",
-      "reference": "https://akihabara-bc.jp/c109-corporate-booth-list/",
-      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/enako_cos-3eb1b1c4a458.webp",
-      "characterImage": "",
-      "photoLabel": "えなこ · 本人 X 头像",
-      "characterImageLabel": "",
-      "dates": [
-        "29"
-      ],
-      "slots": [
-        "29 14:00-14:07",
-        "29 14:10-14:27",
-        "29 14:30-14:40"
-      ],
-      "updatedAt": "2026-12-26T05:00:10.199Z"
-    },
-    {
-      "id": "im-ayu",
-      "hall": "west4",
-      "booth": "1422",
-      "brand": "アイマリンプロジェクト++",
-      "coser": "あゆの",
-      "character": "アイマリン",
-      "state": "confirmed",
-      "notes": "【摄影整理券：待公布】官方PDF欢迎相机或手机，禁止录像录音，但未说明整理券。\n相机或手机均可拍照；禁止录像和录音。请遵照现场工作人员指示，闪光灯规则未核实。照片为 SANYO 过去活动公开肖像；角色图为项目官网立绘。",
-      "source": "https://www.sanyobussan.co.jp/information/pdf/sanyo_press_release_20261207.pdf#page=3",
-      "profile": "https://x.com/ayunochan_",
-      "reference": "https://imarine-project.jp/",
-      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/ayunochan_-7a9d5075455b.webp",
-      "characterImage": "https://imarine-project.jp/_astro/chara_view_01.frLwkzxQ.png",
-      "photoLabel": "あゆの · 本人 X 头像",
-      "characterImageLabel": "アイマリン · 官方角色立绘",
-      "dates": [
-        "29",
-        "31"
-      ],
-      "slots": [
-        "29 12:00-12:30",
-        "29 14:30-15:00",
-        "29 16:00-16:30",
-        "31 12:00-12:30",
-        "31 14:00-14:30"
-      ],
-      "updatedAt": "2026-12-22T04:32:28.404Z"
-    },
     {
       "id": "072-project-cheri",
       "hall": "west3",
@@ -6627,8 +6527,8 @@
       "coser": "官方 COS 出演（8 位已公布）",
       "character": "",
       "state": "confirmed",
-      "notes": "12/22 官方公布8位特邀 Coser，人物名单参见本展台独立记录。",
-      "source": "https://x.com/GFLLC_JP/status/2135208728324444359",
+      "notes": "12/28 22:30 Basecamp转录官方三日时间表；8位官方Coser共74个出演时段（不同角色/日期分开记录），具体时间见人物卡。摄影整理券尚未公布。",
+      "source": "https://x.com/GFLLC_JP/status/2137526480288592216",
       "profile": "",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "",
@@ -6641,7 +6541,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-22T04:30:53.269Z"
+      "updatedAt": "2026-12-28T13:28:16.016Z"
     },
     {
       "id": "gfl2-amani",
@@ -6817,8 +6717,8 @@
       "coser": "kipi",
       "character": "ナガン",
       "state": "confirmed",
-      "notes": "12/22 官方特邀 Coser 8 人阵容，据 Basecamp 13:05。本人确认 12/30、31。个人出场钟点未公布。",
-      "source": "https://x.com/GFLLC_JP/status/2135208728324444359",
+      "notes": "12/28 22:30 Basecamp转录官方三日时间表；联合出演：30 12:30-13:00、30 16:30-17:00、31 11:00-11:30、31 15:30-16:00。其他时段为展台轮换出演，不保证单人摄影；摄影整理券及观众合照规则尚未公布。",
+      "source": "https://x.com/GFLLC_JP/status/2137526480288592216",
       "profile": "https://x.com/kipi_84",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "",
@@ -6829,8 +6729,22 @@
         "30",
         "31"
       ],
-      "slots": [],
-      "updatedAt": "2026-12-22T04:30:53.269Z"
+      "slots": [
+        "30 10:30-11:00",
+        "30 11:30-12:00",
+        "30 12:30-13:00",
+        "30 13:00-13:30",
+        "30 14:30-15:30",
+        "30 16:15-16:30",
+        "30 16:30-17:00",
+        "31 10:30-11:00",
+        "31 11:00-11:30",
+        "31 12:00-12:30",
+        "31 13:30-14:30",
+        "31 15:15-15:30",
+        "31 15:30-16:00"
+      ],
+      "updatedAt": "2026-12-28T13:28:16.016Z"
     },
     {
       "id": "gflblue-cos-leila",
@@ -6840,8 +6754,8 @@
       "coser": "レイラ",
       "character": "モシンナガン",
       "state": "confirmed",
-      "notes": "12/22 官方8位特邀 Coser之一；本人公开确认上述日期，Basecamp 21:23 复核。具体钟点及摄影整理券未公布。",
-      "source": "https://x.com/mishirudo/status/2135308649346326584",
+      "notes": "12/28 22:30 Basecamp转录官方三日时间表；联合出演：30 12:30-13:00、30 16:30-17:00、31 11:00-11:30、31 15:30-16:00。其他时段为展台轮换出演，不保证单人摄影；摄影整理券及观众合照规则尚未公布。",
+      "source": "https://x.com/GFLLC_JP/status/2137526480288592216",
       "profile": "https://x.com/mishirudo",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "https://pbs.twimg.com/media/HWcAi9QboAE8k2F.jpg?name=orig",
@@ -6852,8 +6766,22 @@
         "30",
         "31"
       ],
-      "slots": [],
-      "updatedAt": "2026-12-22T22:58:22.108Z"
+      "slots": [
+        "30 10:30-11:00",
+        "30 11:30-12:00",
+        "30 12:30-13:00",
+        "30 13:00-13:30",
+        "30 14:30-15:30",
+        "30 16:15-16:30",
+        "30 16:30-17:00",
+        "31 10:30-11:00",
+        "31 11:00-11:30",
+        "31 12:00-13:00",
+        "31 14:00-14:30",
+        "31 15:15-15:30",
+        "31 15:30-16:00"
+      ],
+      "updatedAt": "2026-12-28T13:28:16.016Z"
     },
     {
       "id": "gflblue-cos-sakurai",
@@ -6863,8 +6791,8 @@
       "coser": "尊みを感じて桜井",
       "character": "モシンナガン",
       "state": "confirmed",
-      "notes": "12/22 官方8位特邀 Coser之一；本人公开确认分日角色，Basecamp 21:23 复核。个人钟点及摄影整理券未公布。",
-      "source": "https://x.com/angelia_lapin/status/2135314416425988148",
+      "notes": "12/28 22:30 Basecamp转录官方三日时间表；联合出演：29 11:00-11:30、29 16:30-17:00。其他时段为展台轮换出演，不保证单人摄影；摄影整理券及观众合照规则尚未公布。",
+      "source": "https://x.com/GFLLC_JP/status/2137526480288592216",
       "profile": "https://x.com/angelia_lapin",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "https://pbs.twimg.com/profile_images/2064904310279036928/q5nu_TR0_400x400.jpg",
@@ -6874,8 +6802,16 @@
       "dates": [
         "29"
       ],
-      "slots": [],
-      "updatedAt": "2026-12-22T22:58:22.108Z"
+      "slots": [
+        "29 10:30-11:00",
+        "29 11:00-11:30",
+        "29 12:00-12:30",
+        "29 13:30-14:30",
+        "29 15:00-15:30",
+        "29 16:15-16:30",
+        "29 16:30-17:00"
+      ],
+      "updatedAt": "2026-12-28T13:28:16.016Z"
     },
     {
       "id": "gflblue-cos-sakurai-31",
@@ -6885,8 +6821,8 @@
       "coser": "尊みを感じて桜井",
       "character": "トロロ",
       "state": "confirmed",
-      "notes": "12/22 官方8位特邀 Coser之一；本人公开确认分日角色，Basecamp 21:23 复核。个人钟点及摄影整理券未公布。",
-      "source": "https://x.com/angelia_lapin/status/2135314416425988148",
+      "notes": "12/28 22:30 Basecamp转录官方三日时间表；联合出演：31 11:00-11:30、31 15:30-16:00。其他时段为展台轮换出演，不保证单人摄影；摄影整理券及观众合照规则尚未公布。",
+      "source": "https://x.com/GFLLC_JP/status/2137526480288592216",
       "profile": "https://x.com/angelia_lapin",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "https://pbs.twimg.com/profile_images/2064904310279036928/q5nu_TR0_400x400.jpg",
@@ -6896,8 +6832,14 @@
       "dates": [
         "31"
       ],
-      "slots": [],
-      "updatedAt": "2026-12-22T22:58:22.108Z"
+      "slots": [
+        "31 11:00-11:30",
+        "31 11:30-12:00",
+        "31 12:30-13:30",
+        "31 14:30-15:15",
+        "31 15:30-16:00"
+      ],
+      "updatedAt": "2026-12-28T13:28:16.016Z"
     },
     {
       "id": "gflblue-cos-suzura",
@@ -6907,8 +6849,8 @@
       "coser": "すずら",
       "character": "トロロ",
       "state": "confirmed",
-      "notes": "12/22 官方8位特邀 Coser之一；本人公开确认上述日期，Basecamp 21:23 复核。具体钟点及摄影整理券未公布。",
-      "source": "https://x.com/suzuran_ro/status/2135325947578741136",
+      "notes": "12/28 22:30 Basecamp转录官方三日时间表；联合出演：29 11:00-11:30、29 16:30-17:00。其他时段为展台轮换出演，不保证单人摄影；摄影整理券及观众合照规则尚未公布。",
+      "source": "https://x.com/GFLLC_JP/status/2137526480288592216",
       "profile": "https://x.com/suzuran_ro",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-cf4543f3d349fe18.webp",
@@ -6918,8 +6860,15 @@
       "dates": [
         "29"
       ],
-      "slots": [],
-      "updatedAt": "2026-12-22T22:58:22.108Z"
+      "slots": [
+        "29 11:00-11:30",
+        "29 11:30-12:00",
+        "29 12:30-13:30",
+        "29 14:30-15:00",
+        "29 15:30-16:15",
+        "29 16:30-17:00"
+      ],
+      "updatedAt": "2026-12-28T13:28:16.016Z"
     },
     {
       "id": "gflblue-cos-tabuko",
@@ -6929,10 +6878,10 @@
       "coser": "たぶ子.",
       "character": "トロロ",
       "state": "confirmed",
-      "notes": "12/22 官方特邀 Coser 8 人阵容；本人明确公布 12/30 登场，据 Basecamp 17:58。钟点未公布。",
-      "source": "https://x.com/GFLLC_JP/status/2135208728324444359",
+      "notes": "12/28 22:30 Basecamp转录官方三日时间表；联合出演：30 12:30-13:00、30 16:30-17:00。其他时段为展台轮换出演，不保证单人摄影；摄影整理券及观众合照规则尚未公布。",
+      "source": "https://x.com/GFLLC_JP/status/2137526480288592216",
       "profile": "https://x.com/TAB_c001",
-      "reference": "https://x.com/TAB_c001/status/2135288701777519065",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "",
       "characterImage": "",
       "photoLabel": "",
@@ -6940,8 +6889,15 @@
       "dates": [
         "30"
       ],
-      "slots": [],
-      "updatedAt": "2026-12-22T11:06:09.185Z"
+      "slots": [
+        "30 11:00-11:30",
+        "30 12:00-12:30",
+        "30 12:30-13:00",
+        "30 13:30-14:30",
+        "30 15:30-16:15",
+        "30 16:30-17:00"
+      ],
+      "updatedAt": "2026-12-28T13:28:16.016Z"
     },
     {
       "id": "gflblue-cos-teru",
@@ -6951,10 +6907,10 @@
       "coser": "小塩てる",
       "character": "チータ",
       "state": "confirmed",
-      "notes": "12/22 官方特邀 Coser 8 人阵容；本人明确公布 12/29 登场，据 Basecamp 17:58。钟点未公布。",
-      "source": "https://x.com/GFLLC_JP/status/2135208728324444359",
+      "notes": "12/28 22:30 Basecamp转录官方三日时间表；联合出演：29 11:00-11:30、29 16:30-17:00。其他时段为展台轮换出演，不保证单人摄影；摄影整理券及观众合照规则尚未公布。",
+      "source": "https://x.com/GFLLC_JP/status/2137526480288592216",
       "profile": "https://x.com/t_cos_214",
-      "reference": "https://x.com/t_cos_214/status/2135289027544883429",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "https://pbs.twimg.com/profile_images/1943040581162135552/5jRogctC_400x400.jpg",
       "characterImage": "",
       "photoLabel": "小塩てる · X 头像",
@@ -6962,8 +6918,15 @@
       "dates": [
         "29"
       ],
-      "slots": [],
-      "updatedAt": "2026-12-22T11:06:09.185Z"
+      "slots": [
+        "29 11:00-11:30",
+        "29 11:30-12:00",
+        "29 12:30-13:30",
+        "29 14:30-15:00",
+        "29 15:30-16:15",
+        "29 16:30-17:00"
+      ],
+      "updatedAt": "2026-12-28T13:28:16.016Z"
     },
     {
       "id": "gflblue-cos-yuka",
@@ -6973,8 +6936,8 @@
       "coser": "優華",
       "character": "チータ",
       "state": "confirmed",
-      "notes": "12/22 官方8位特邀 Coser之一；本人公开确认上述日期，Basecamp 21:23 复核。具体钟点及摄影整理券未公布。",
-      "source": "https://x.com/yukaaaaa0/status/2135314417151865156",
+      "notes": "12/28 22:30 Basecamp转录官方三日时间表；联合出演：30 12:30-13:00、30 16:30-17:00、31 11:00-11:30、31 15:30-16:00。其他时段为展台轮换出演，不保证单人摄影；摄影整理券及观众合照规则尚未公布。",
+      "source": "https://x.com/GFLLC_JP/status/2137526480288592216",
       "profile": "https://x.com/yukaaaaa0",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "",
@@ -6985,8 +6948,20 @@
         "30",
         "31"
       ],
-      "slots": [],
-      "updatedAt": "2026-12-22T22:58:22.108Z"
+      "slots": [
+        "30 11:00-11:30",
+        "30 12:00-12:30",
+        "30 12:30-13:00",
+        "30 13:30-14:30",
+        "30 15:30-16:15",
+        "30 16:30-17:00",
+        "31 11:00-11:30",
+        "31 11:30-12:00",
+        "31 13:00-14:00",
+        "31 14:30-15:15",
+        "31 15:30-16:00"
+      ],
+      "updatedAt": "2026-12-28T13:28:16.016Z"
     },
     {
       "id": "gflblue-cos-yuri",
@@ -6996,8 +6971,8 @@
       "coser": "百莉ゆり",
       "character": "ナガン",
       "state": "confirmed",
-      "notes": "12/22 官方8位特邀 Coser之一；本人公开确认上述日期，Basecamp 21:23 复核。具体钟点及摄影整理券未公布。",
-      "source": "https://x.com/_lilyur1/status/2135322143584121184",
+      "notes": "12/28 22:30 Basecamp转录官方三日时间表；联合出演：29 11:00-11:30、29 16:30-17:00。其他时段为展台轮换出演，不保证单人摄影；摄影整理券及观众合照规则尚未公布。",
+      "source": "https://x.com/GFLLC_JP/status/2137526480288592216",
       "profile": "https://x.com/_lilyur1",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "https://pbs.twimg.com/profile_images/2122689744308154369/6YZ3uOxj_400x400.jpg",
@@ -7007,8 +6982,16 @@
       "dates": [
         "29"
       ],
-      "slots": [],
-      "updatedAt": "2026-12-22T22:58:22.108Z"
+      "slots": [
+        "29 10:30-11:00",
+        "29 11:00-11:30",
+        "29 12:00-12:30",
+        "29 13:30-14:30",
+        "29 15:00-15:30",
+        "29 16:15-16:30",
+        "29 16:30-17:00"
+      ],
+      "updatedAt": "2026-12-28T13:28:16.016Z"
     },
     {
       "id": "godox-cos-ikura",
@@ -7632,6 +7615,35 @@
       "updatedAt": "2026-12-21T23:34:41.474Z"
     },
     {
+      "id": "im-ayu",
+      "hall": "west4",
+      "booth": "1422",
+      "brand": "アイマリンプロジェクト++",
+      "coser": "あゆの",
+      "character": "アイマリン",
+      "state": "confirmed",
+      "notes": "【摄影整理券：待公布】官方PDF欢迎相机或手机，禁止录像录音，但未说明整理券。\n相机或手机均可拍照；禁止录像和录音。请遵照现场工作人员指示，闪光灯规则未核实。照片为 SANYO 过去活动公开肖像；角色图为项目官网立绘。",
+      "source": "https://www.sanyobussan.co.jp/information/pdf/sanyo_press_release_20261207.pdf#page=3",
+      "profile": "https://x.com/ayunochan_",
+      "reference": "https://imarine-project.jp/",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/ayunochan_-7a9d5075455b.webp",
+      "characterImage": "https://imarine-project.jp/_astro/chara_view_01.frLwkzxQ.png",
+      "photoLabel": "あゆの · 本人 X 头像",
+      "characterImageLabel": "アイマリン · 官方角色立绘",
+      "dates": [
+        "29",
+        "31"
+      ],
+      "slots": [
+        "29 12:00-12:30",
+        "29 14:30-15:00",
+        "29 16:00-16:30",
+        "31 12:00-12:30",
+        "31 14:00-14:30"
+      ],
+      "updatedAt": "2026-12-22T04:32:28.404Z"
+    },
+    {
       "id": "kamihime-cos-hidaka",
       "hall": "west3",
       "booth": "1221",
@@ -8196,6 +8208,29 @@
       "updatedAt": "2026-12-26T06:59:32.681Z"
     },
     {
+      "id": "mfg-self-akagi-kuro",
+      "hall": "south3",
+      "booth": "2141",
+      "brand": "麻雀ファイトガール",
+      "coser": "赤木クロ",
+      "character": "アンコク・ミツバ",
+      "state": "confirmed",
+      "notes": "12/28 Basecamp转录本人公开公告（企业官方阵容未确认）；本人公布12/29、31出席，具体钟点、摄影及整理券规则未公布。",
+      "source": "https://x.com/akagikuro/status/2137459081975828788",
+      "profile": "https://x.com/akagikuro",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-28T13:28:16.016Z"
+    },
+    {
       "id": "miresi-c109-10",
       "hall": "west4",
       "booth": "1461",
@@ -8557,6 +8592,32 @@
         "30 14:00-14:20"
       ],
       "updatedAt": "2026-12-24T05:59:05.865Z"
+    },
+    {
+      "id": "miresi-enako",
+      "hall": "west4",
+      "booth": "1461",
+      "brand": "MIRESI",
+      "coser": "えなこ",
+      "character": "イツカ",
+      "state": "confirmed",
+      "notes": "【摄影整理券：必需】12/29出演回官方免费事前券：https://tckt.jp/form/miresi-c109-1229 。12/26 14:00 JST核对：所有预约均已达上限、官方表单已关闭。每日每人限一枠，须官方X关注与CBT报名完成截图、姓名、邮箱、本人X账号。须携本人身份证明，迟到不得参与。\nA抓娃娃摄影14:00–14:07（照片/视频，13:50集合；表单正文另一处13:55，以13:50为安全准则）；B角色摄影14:10–14:27（静态，14:05/14:10/14:15集合）；C全员集合照14:30–14:40（静态，14:25/14:30集合）；D名片交流14:43–14:55（不可摄影，14:35/14:40集合，名片发完提前结束）。禁止直播、违规闪光/补光干扰、代理报名、自动抢券；仅A明确允许视频。本人实际集合时间以确认通知为准。\nSmilegate 12/24 12:00 官方新闻稿三日出演表：以下均日本时间；slots 包含官方表单确认的A抓娃娃摄影、角色摄影区及5角色集合照，不将交流等同摄影。 29日 イツカ｜角色摄影区 14:10-14:27；5角色集合照14:30-14:40；名片交流 14:43–14:55，名片发完提前结束；抓娃娃互动 14:00-14:07。 双人合照未公布。 12/24 12:03品牌拍摄禁止事项（Basecamp 12/25核对）：えなこ、東雲うみ在角色摄影区和交流区禁止拍摄视频及直播；不影响已公布的静态摄影时段。官方公告：https://x.com/Miresi_jp/status/2135934325137027445",
+      "source": "https://gamehack.jp/389388/",
+      "profile": "https://x.com/enako_cos",
+      "reference": "https://akihabara-bc.jp/c109-corporate-booth-list/",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/enako_cos-3eb1b1c4a458.webp",
+      "characterImage": "",
+      "photoLabel": "えなこ · 本人 X 头像",
+      "characterImageLabel": "",
+      "dates": [
+        "29"
+      ],
+      "slots": [
+        "29 14:00-14:07",
+        "29 14:10-14:27",
+        "29 14:30-14:40"
+      ],
+      "updatedAt": "2026-12-26T05:00:10.199Z"
     },
     {
       "id": "movic-booth",
@@ -13999,6 +14060,28 @@
       "updatedAt": "2026-12-24T10:03:57.490Z"
     },
     {
+      "id": "yostar-iori",
+      "hall": "west3",
+      "booth": "1111",
+      "brand": "Yostar",
+      "coser": "伊織もえ",
+      "character": "丁香",
+      "state": "confirmed",
+      "notes": "官方角色公告已于12/28确认：12/31在Yostar 西3 #1111 展台饰演丁香，作为特别嘉宾仅部分时段出演。个人准确钟点、是否参加摄影会或需整理券均未公布；其他4位官方Coser摄影会与伊織もえ个人场次分开。",
+      "source": "https://x.com/AzurPromilia_JP/status/2137383057468379370",
+      "profile": "https://x.com/iorimoe_five",
+      "reference": "https://plus.yostar.co.jp/goods_c109/",
+      "photo": "https://static.wixstatic.com/media/756f69_951d78044fb14903aafd668ee815cc84~mv2.png",
+      "characterImage": "",
+      "photoLabel": "伊織もえ · 所属公司公开肖像",
+      "characterImageLabel": "",
+      "dates": [
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-28T06:05:00.696Z"
+    },
+    {
       "id": "yostar-kikka",
       "hall": "west3",
       "booth": "1111",
@@ -14406,6 +14489,29 @@
       ],
       "slots": [],
       "updatedAt": "2026-12-15T03:32:26.395Z"
+    },
+    {
+      "id": "zzz-tsukune",
+      "hall": "south4",
+      "booth": "2621",
+      "brand": "绝区零",
+      "coser": "月海つくね",
+      "character": "艾莲·乔 / エレン・ジョー",
+      "state": "confirmed",
+      "notes": "按 Basecamp 最新日文企业/出演指南对12/21官方名单的更正及本人公开告知，12/29、12/31 在南4 #2621 展示展台饰演エレン・ジョー；30日由宮本桜饰演该角色。原29、30日记录已更正。具体个人钟点待公布；物贩 #2511。照片为本人C109公开照。",
+      "source": "https://x.com/ZZZ_JP/status/2134846318329597973",
+      "profile": "https://x.com/XaiabP",
+      "reference": "https://zenless.hoyoverse.com/m/ja-jp/character/detail?id=113671",
+      "photo": "https://pbs.twimg.com/media/HY7eyqpbAAAbPGO.jpg",
+      "characterImage": "https://i.ytimg.com/vi/aDjLXFAgsmA/hqdefault.jpg",
+      "photoLabel": "月海つくね本人 C109 艾莲公开照",
+      "characterImageLabel": "官方艾莲角色 PV 缩略图",
+      "dates": [
+        "29",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-25T04:07:07.722Z"
     },
     {
       "id": "zzz-zaogao",

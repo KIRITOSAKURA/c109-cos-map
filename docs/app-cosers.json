@@ -9193,9 +9193,19 @@
       "circleBoothIds": [
         "circle:24006328"
       ]
+    },
+    {
+      "name": "赤木クロ",
+      "xAccounts": [
+        "https://x.com/akagikuro"
+      ],
+      "appearanceEventIds": [
+        "mfg-self-akagi-kuro"
+      ],
+      "circleBoothIds": []
     }
   ],
-  "eventsUpdated": "2026-12-28T13:05:41.243Z",
+  "eventsUpdated": "2026-12-28T13:28:16.016Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -12300,9 +12310,23 @@
         "30",
         "31"
       ],
-      "slots": [],
+      "slots": [
+        "30 10:30-11:00",
+        "30 11:30-12:00",
+        "30 12:30-13:00",
+        "30 13:00-13:30",
+        "30 14:30-15:30",
+        "30 16:15-16:30",
+        "30 16:30-17:00",
+        "31 10:30-11:00",
+        "31 11:00-11:30",
+        "31 12:00-12:30",
+        "31 13:30-14:30",
+        "31 15:15-15:30",
+        "31 15:30-16:00"
+      ],
       "state": "confirmed",
-      "source": "https://x.com/GFLLC_JP/status/2135208728324444359",
+      "source": "https://x.com/GFLLC_JP/status/2137526480288592216",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
     },
     {
@@ -12316,9 +12340,23 @@
         "30",
         "31"
       ],
-      "slots": [],
+      "slots": [
+        "30 10:30-11:00",
+        "30 11:30-12:00",
+        "30 12:30-13:00",
+        "30 13:00-13:30",
+        "30 14:30-15:30",
+        "30 16:15-16:30",
+        "30 16:30-17:00",
+        "31 10:30-11:00",
+        "31 11:00-11:30",
+        "31 12:00-13:00",
+        "31 14:00-14:30",
+        "31 15:15-15:30",
+        "31 15:30-16:00"
+      ],
       "state": "confirmed",
-      "source": "https://x.com/mishirudo/status/2135308649346326584",
+      "source": "https://x.com/GFLLC_JP/status/2137526480288592216",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
     },
     {
@@ -12331,9 +12369,17 @@
       "dates": [
         "29"
       ],
-      "slots": [],
+      "slots": [
+        "29 10:30-11:00",
+        "29 11:00-11:30",
+        "29 12:00-12:30",
+        "29 13:30-14:30",
+        "29 15:00-15:30",
+        "29 16:15-16:30",
+        "29 16:30-17:00"
+      ],
       "state": "confirmed",
-      "source": "https://x.com/angelia_lapin/status/2135314416425988148",
+      "source": "https://x.com/GFLLC_JP/status/2137526480288592216",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
     },
     {
@@ -12346,9 +12392,15 @@
       "dates": [
         "31"
       ],
-      "slots": [],
+      "slots": [
+        "31 11:00-11:30",
+        "31 11:30-12:00",
+        "31 12:30-13:30",
+        "31 14:30-15:15",
+        "31 15:30-16:00"
+      ],
       "state": "confirmed",
-      "source": "https://x.com/angelia_lapin/status/2135314416425988148",
+      "source": "https://x.com/GFLLC_JP/status/2137526480288592216",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
     },
     {
@@ -12361,9 +12413,16 @@
       "dates": [
         "29"
       ],
-      "slots": [],
+      "slots": [
+        "29 11:00-11:30",
+        "29 11:30-12:00",
+        "29 12:30-13:30",
+        "29 14:30-15:00",
+        "29 15:30-16:15",
+        "29 16:30-17:00"
+      ],
       "state": "confirmed",
-      "source": "https://x.com/suzuran_ro/status/2135325947578741136",
+      "source": "https://x.com/GFLLC_JP/status/2137526480288592216",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
     },
     {
@@ -12376,10 +12435,17 @@
       "dates": [
         "30"
       ],
-      "slots": [],
+      "slots": [
+        "30 11:00-11:30",
+        "30 12:00-12:30",
+        "30 12:30-13:00",
+        "30 13:30-14:30",
+        "30 15:30-16:15",
+        "30 16:30-17:00"
+      ],
       "state": "confirmed",
-      "source": "https://x.com/GFLLC_JP/status/2135208728324444359",
-      "reference": "https://x.com/TAB_c001/status/2135288701777519065"
+      "source": "https://x.com/GFLLC_JP/status/2137526480288592216",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
     },
     {
       "id": "gflblue-cos-teru",
@@ -12391,10 +12457,17 @@
       "dates": [
         "29"
       ],
-      "slots": [],
+      "slots": [
+        "29 11:00-11:30",
+        "29 11:30-12:00",
+        "29 12:30-13:30",
+        "29 14:30-15:00",
+        "29 15:30-16:15",
+        "29 16:30-17:00"
+      ],
       "state": "confirmed",
-      "source": "https://x.com/GFLLC_JP/status/2135208728324444359",
-      "reference": "https://x.com/t_cos_214/status/2135289027544883429"
+      "source": "https://x.com/GFLLC_JP/status/2137526480288592216",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
     },
     {
       "id": "gflblue-cos-yuka",
@@ -12407,9 +12480,21 @@
         "30",
         "31"
       ],
-      "slots": [],
+      "slots": [
+        "30 11:00-11:30",
+        "30 12:00-12:30",
+        "30 12:30-13:00",
+        "30 13:30-14:30",
+        "30 15:30-16:15",
+        "30 16:30-17:00",
+        "31 11:00-11:30",
+        "31 11:30-12:00",
+        "31 13:00-14:00",
+        "31 14:30-15:15",
+        "31 15:30-16:00"
+      ],
       "state": "confirmed",
-      "source": "https://x.com/yukaaaaa0/status/2135314417151865156",
+      "source": "https://x.com/GFLLC_JP/status/2137526480288592216",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
     },
     {
@@ -12422,9 +12507,17 @@
       "dates": [
         "29"
       ],
-      "slots": [],
+      "slots": [
+        "29 10:30-11:00",
+        "29 11:00-11:30",
+        "29 12:00-12:30",
+        "29 13:30-14:30",
+        "29 15:00-15:30",
+        "29 16:15-16:30",
+        "29 16:30-17:00"
+      ],
       "state": "confirmed",
-      "source": "https://x.com/_lilyur1/status/2135322143584121184",
+      "source": "https://x.com/GFLLC_JP/status/2137526480288592216",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
     },
     {
@@ -15651,6 +15744,22 @@
       "state": "confirmed",
       "source": "https://x.com/ZZZ_JP/status/2127745893222981853",
       "reference": "https://x.com/natsume0v0/status/2130612909709676844"
+    },
+    {
+      "id": "mfg-self-akagi-kuro",
+      "coser": "赤木クロ",
+      "character": "アンコク・ミツバ",
+      "brand": "麻雀ファイトガール",
+      "hall": "south3",
+      "booth": "2141",
+      "dates": [
+        "29",
+        "31"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://x.com/akagikuro/status/2137459081975828788",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
     }
   ],
   "circleBooths": [

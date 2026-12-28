@@ -8297,6 +8297,16 @@
       "circleBoothIds": [
         "circle:24006328"
       ]
+    },
+    {
+      "name": "赤木クロ",
+      "xAccounts": [
+        "https://x.com/akagikuro"
+      ],
+      "appearanceEventIds": [
+        "mfg-self-akagi-kuro"
+      ],
+      "circleBoothIds": []
     }
   ]
 }
