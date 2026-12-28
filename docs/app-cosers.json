@@ -9205,7 +9205,7 @@
       "circleBoothIds": []
     }
   ],
-  "eventsUpdated": "2026-12-28T13:28:16.016Z",
+  "eventsUpdated": "2026-12-28T14:47:30.203Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -13903,14 +13903,18 @@
     {
       "id": "nikke-official-nene",
       "coser": "ねね",
-      "character": "",
+      "character": "D:キラーワイフ",
       "brand": "胜利女神：NIKKE",
       "hall": "south4",
       "booth": "2641",
-      "dates": [],
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
       "slots": [],
       "state": "confirmed",
-      "source": "https://x.com/nikkedailynews/status/2137352833632735533",
+      "source": "https://x.com/__zzz___oo0/status/2137495724195795357",
       "reference": "https://lit.link/nene927"
     },
     {
@@ -14318,9 +14322,13 @@
         "30",
         "31"
       ],
-      "slots": [],
+      "slots": [
+        "29 10:50-11:30",
+        "29 15:10-15:50",
+        "29 16:55"
+      ],
       "state": "confirmed",
-      "source": "https://x.com/Pearl_in_Blue/status/2135631501295575511",
+      "source": "https://x.com/nemu_ichii/status/2137460352556433670",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
     },
     {
@@ -14335,9 +14343,13 @@
         "30",
         "31"
       ],
-      "slots": [],
+      "slots": [
+        "29 12:10-12:50",
+        "29 15:50-16:30",
+        "29 16:55"
+      ],
       "state": "confirmed",
-      "source": "https://x.com/Pearl_in_Blue/status/2135601302897824239",
+      "source": "https://x.com/stealthnyancos/status/2137491661223784526",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/"
     },
     {
@@ -15500,9 +15512,15 @@
         "30",
         "31"
       ],
-      "slots": [],
+      "slots": [
+        "29 11:15-11:45",
+        "29 12:00-12:30",
+        "29 13:00-13:30",
+        "29 15:30-16:00",
+        "29 16:30-17:00"
+      ],
       "state": "confirmed",
-      "source": "https://plus.yostar.co.jp/goods_c109/",
+      "source": "https://x.com/inudaifuku27/status/2137520614151987482",
       "reference": "https://x.com/usadango27/status/2130868031840784826"
     },
     {

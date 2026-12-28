@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T13:28:16.016Z",
+  "updated": "2026-12-28T14:47:30.203Z",
   "events": [
     {
       "id": "072-project-cheri",
@@ -8215,7 +8215,7 @@
       "coser": "赤木クロ",
       "character": "アンコク・ミツバ",
       "state": "confirmed",
-      "notes": "12/28 Basecamp转录本人公开公告（企业官方阵容未确认）；本人公布12/29、31出席，具体钟点、摄影及整理券规则未公布。",
+      "notes": "【个人参加】12/28 Basecamp转录本人公开公告（企业官方阵容未确认）；本人公布12/29、31出席，具体钟点、摄影及整理券规则未公布。",
       "source": "https://x.com/akagikuro/status/2137459081975828788",
       "profile": "https://x.com/akagikuro",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
@@ -8228,7 +8228,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-28T13:28:16.016Z"
+      "updatedAt": "2026-12-28T14:47:30.203Z"
     },
     {
       "id": "miresi-c109-10",
@@ -9035,19 +9035,23 @@
       "booth": "2641",
       "brand": "胜利女神：NIKKE",
       "coser": "ねね",
-      "character": "",
+      "character": "D:キラーワイフ",
       "state": "confirmed",
-      "notes": "Basecamp 12/28 10:55 引述官方阵容公告确认出演。具体日期、角色与钟点未公布。 本人主页现绑定 @__zzz___oo0；旧账号不再作当前链接。",
-      "source": "https://x.com/nikkedailynews/status/2137352833632735533",
+      "notes": "Basecamp 12/28 10:55 引述官方阵容公告确认出演；12/28 23:15 转录本人公告确认12/29、30、31饰演 D:キラーワイフ，具体钟点未公布。本人主页现绑定 @__zzz___oo0；旧账号不再作当前链接。官方阵容公告：https://x.com/nikkedailynews/status/2137352833632735533 。",
+      "source": "https://x.com/__zzz___oo0/status/2137495724195795357",
       "profile": "https://x.com/__zzz___oo0",
       "reference": "https://lit.link/nene927",
       "photo": "",
       "characterImage": "",
       "photoLabel": "",
       "characterImageLabel": "",
-      "dates": [],
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
       "slots": [],
-      "updatedAt": "2026-12-28T02:59:46.135Z"
+      "updatedAt": "2026-12-28T14:47:30.203Z"
     },
     {
       "id": "nikke-official-yasal",
@@ -9634,8 +9638,8 @@
       "coser": "いちいねむ",
       "character": "骑士团制服／角色当日公布",
       "state": "confirmed",
-      "notes": "品牌12/23正式介绍制服 Coser 接待员；Basecamp 引述本人确认三天参加，角色当日公布。个人钟点与摄影许可未公布。",
-      "source": "https://x.com/Pearl_in_Blue/status/2135631501295575511",
+      "notes": "品牌12/23正式介绍骑士团制服 Coser 接待员；Basecamp 引述本人确认三天参加，角色当日公布。12/28 23:15 Basecamp 转录本人公告：12/29 摄影对应 10:50–11:30、15:10–15:50，16:55 集合摄影（结束未公布）。贴纸派发为独立活动，11:50–12:30、13:00–13:40、14:30–14:50、16:10–16:50，不当作摄影时段。12/30、31 具体个人钟点及摄影整理券、观众合照细则未公布。品牌阵容公告：https://x.com/Pearl_in_Blue/status/2135631501295575511 。",
+      "source": "https://x.com/nemu_ichii/status/2137460352556433670",
       "profile": "https://x.com/nemu_ichii",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "",
@@ -9647,8 +9651,12 @@
         "30",
         "31"
       ],
-      "slots": [],
-      "updatedAt": "2026-12-24T05:59:05.865Z"
+      "slots": [
+        "29 10:50-11:30",
+        "29 15:10-15:50",
+        "29 16:55"
+      ],
+      "updatedAt": "2026-12-28T14:47:30.203Z"
     },
     {
       "id": "pearl-in-blue-cos-attendant-stealth",
@@ -9658,8 +9666,8 @@
       "coser": "ステルスにゃんこ",
       "character": "骑士团制服",
       "state": "confirmed",
-      "notes": "Basecamp 12/24 18:16 引述品牌官方12/23介绍骑士团制服 Coser 接待员及三天日期；个人钟点、摄影许可未公布。",
-      "source": "https://x.com/Pearl_in_Blue/status/2135601302897824239",
+      "notes": "品牌12/23介绍骑士团制服 Coser 接待员及三天日期。12/28 23:15 Basecamp 转录本人公告：12/29 摄影对应 12:10–12:50、15:50–16:30，16:55 集合摄影（结束未公布）。贴纸派发为独立活动，10:30–11:10、11:30–11:50、13:40–14:20、14:50–15:30、16:50–16:55，不当作摄影时段。12/30、31 具体个人钟点及摄影整理券、观众合照细则未公布。品牌阵容公告：https://x.com/Pearl_in_Blue/status/2135601302897824239 。",
+      "source": "https://x.com/stealthnyancos/status/2137491661223784526",
       "profile": "https://x.com/stealthnyancos",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "",
@@ -9671,8 +9679,12 @@
         "30",
         "31"
       ],
-      "slots": [],
-      "updatedAt": "2026-12-24T10:03:57.490Z"
+      "slots": [
+        "29 12:10-12:50",
+        "29 15:50-16:30",
+        "29 16:55"
+      ],
+      "updatedAt": "2026-12-28T14:47:30.203Z"
     },
     {
       "id": "pearl-in-blue-cos-marina",
@@ -14153,8 +14165,8 @@
       "coser": "兎団子",
       "character": "源千代",
       "state": "confirmed",
-      "notes": "本人确认三天出席并饰演源千代。具体每天摄影会时段、可以使用的器材、能否与观众同框仍待公布。",
-      "source": "https://plus.yostar.co.jp/goods_c109/",
+      "notes": "本人确认三天出席并饰演源千代。Basecamp 12/28 23:15 转录本人新公告，12/29 出场时段 11:15–11:45、12:00–12:30、13:00–13:30、15:30–16:00、16:30–17:00；这是本人公布的出场安排，摄影许可、摄影会、整理券、器材与观众同框规则待确认。12/30、31 个人具体时段未公布。展商官网：https://plus.yostar.co.jp/goods_c109/ 。",
+      "source": "https://x.com/inudaifuku27/status/2137520614151987482",
       "profile": "https://x.com/usadango27",
       "reference": "https://x.com/usadango27/status/2130868031840784826",
       "photo": "https://pbs.twimg.com/profile_images/1827605941082038273/_B32ZnxA_400x400.jpg",
@@ -14166,8 +14178,14 @@
         "30",
         "31"
       ],
-      "slots": [],
-      "updatedAt": "2026-12-14T05:33:45.061Z"
+      "slots": [
+        "29 11:15-11:45",
+        "29 12:00-12:30",
+        "29 13:00-13:30",
+        "29 15:30-16:00",
+        "29 16:30-17:00"
+      ],
+      "updatedAt": "2026-12-28T14:47:30.203Z"
     },
     {
       "id": "zzz-aguni",
