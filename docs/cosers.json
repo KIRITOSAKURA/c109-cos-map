@@ -1168,7 +1168,8 @@
         "https://x.com/aqua28551264"
       ],
       "appearanceEventIds": [
-        "circle-aquaarea"
+        "circle-aquaarea",
+        "nikke-official-aqua"
       ],
       "photo": "https://pbs.twimg.com/profile_images/2014219279919714304/sZ0DXN6F_200x200.jpg",
       "photoLabel": "水淼Aqua · 公开头像",
@@ -1540,7 +1541,8 @@
         "https://x.com/hakonyanya"
       ],
       "appearanceEventIds": [
-        "circle-hakonyanya"
+        "circle-hakonyanya",
+        "nikke-official-hakoneko"
       ],
       "photo": "https://pbs.twimg.com/profile_images/1784413498178699264/KotUflU__400x400.jpg",
       "photoLabel": "箱猫 · X 头像",
@@ -1692,7 +1694,9 @@
       "xAccounts": [
         "https://x.com/kiriko_celia"
       ],
-      "appearanceEventIds": [],
+      "appearanceEventIds": [
+        "nikke-official-kiriko"
+      ],
       "photo": "https://ugc.production.linktr.ee/7e95d303-3c5b-4a08-89cf-4436604572a3_DLZ06047------3.jpeg",
       "photoLabel": "切切キリコ · 本人公开主页头像",
       "photoSource": "https://linktr.ee/kiriko_celia"
@@ -2573,7 +2577,9 @@
       "xAccounts": [
         "https://x.com/cosplay_110"
       ],
-      "appearanceEventIds": [],
+      "appearanceEventIds": [
+        "nikke-official-ito"
+      ],
       "circleBoothIds": [
         "circle:24007781"
       ]
@@ -3384,7 +3390,8 @@
         "https://x.com/riha_amase"
       ],
       "appearanceEventIds": [
-        "circle-d2-riha-amase"
+        "circle-d2-riha-amase",
+        "nexus-anima-self-riha"
       ],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-1bb9574c20749f8c.webp",
       "photoLabel": "X 头像",
@@ -8106,6 +8113,34 @@
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-b24201d0685d8277.webp",
       "photoLabel": "代羽つかさ · X 头像",
       "photoSource": "https://twitcasting.tv/48ta_"
+    },
+    {
+      "name": "ねね",
+      "xAccounts": [
+        "https://x.com/zzz_oo0"
+      ],
+      "appearanceEventIds": [
+        "nikke-official-nene"
+      ]
+    },
+    {
+      "name": "Yasal",
+      "xAccounts": [
+        "https://x.com/Yasal_170"
+      ],
+      "appearanceEventIds": [
+        "nikke-official-yasal"
+      ]
+    },
+    {
+      "name": "椎名ゆかり",
+      "xAccounts": [
+        "https://x.com/shiinayukaricos"
+      ],
+      "appearanceEventIds": [
+        "august-self-shiina-29",
+        "august-self-shiina-30"
+      ]
     }
   ]
 }
