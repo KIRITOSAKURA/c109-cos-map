@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T02:59:46.135Z",
+  "updated": "2026-12-28T06:05:00.696Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -30,12 +30,12 @@
       "booth": "1111",
       "brand": "Yostar",
       "coser": "伊織もえ",
-      "character": "",
+      "character": "丁香",
       "state": "confirmed",
-      "notes": "本人也确认 12/31 在 Yostar 展台出演。仅部分时段，准确时间、角色及参与摄影会或合照均待公布。",
-      "source": "https://plus.yostar.co.jp/goods_c109/",
+      "notes": "官方角色公告已于12/28确认：12/31在Yostar 西3 #1111 展台饰演丁香，作为特别嘉宾仅部分时段出演。个人准确钟点、是否参加摄影会或需整理券均未公布；其他4位官方Coser摄影会与伊織もえ个人场次分开。",
+      "source": "https://x.com/AzurPromilia_JP/status/2137383057468379370",
       "profile": "https://x.com/iorimoe_five",
-      "reference": "https://x.com/iorimoe_five/status/2130975243179274315",
+      "reference": "https://plus.yostar.co.jp/goods_c109/",
       "photo": "https://static.wixstatic.com/media/756f69_951d78044fb14903aafd668ee815cc84~mv2.png",
       "characterImage": "",
       "photoLabel": "伊織もえ · 所属公司公开肖像",
@@ -44,7 +44,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-14T05:52:25.234Z"
+      "updatedAt": "2026-12-28T06:05:00.696Z"
     },
     {
       "id": "miresi-enako",
@@ -8708,8 +8708,8 @@
       "coser": "甘猫ちろる",
       "character": "ナナフィ",
       "state": "confirmed",
-      "notes": "【个人参加】Basecamp 12/24 引述本人公开公告；《崩壊：ネクサスアニマ》角色ナナフィ，29、30日参加南4 #2621，提及舞台摄影会，具体钟点待公布，非品牌官方名录。",
-      "source": "https://x.com/lucario0517/status/2135733583667229140",
+      "notes": "【个人参加】Basecamp 12/28 引述本人公开最新公告，《崩壊：ネクサスアニマ》ナナフィ，南4 #2621：29日10:45–11:00、15:15–15:30；30日10:45–11:00、15:30–15:45，均本人明确舞台摄影会；摄影整理券未公布，非品牌官方名录。",
+      "source": "https://x.com/lucario0517/status/2137398753141403819",
       "profile": "https://x.com/lucario0517",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "photo": "",
@@ -8720,8 +8720,13 @@
         "29",
         "30"
       ],
-      "slots": [],
-      "updatedAt": "2026-12-24T05:59:05.865Z"
+      "slots": [
+        "29 10:45-11:00",
+        "29 15:15-15:30",
+        "30 10:45-11:00",
+        "30 15:30-15:45"
+      ],
+      "updatedAt": "2026-12-28T06:05:00.696Z"
     },
     {
       "id": "nexus-anima-self-momoko",
@@ -9868,10 +9873,10 @@
       "coser": "《ブラジョー！》SP 展台广播",
       "character": "活动",
       "state": "confirmed",
-      "notes": "这里是展台广播时段，不是另一条记录的舞台整理券活动。",
+      "notes": "这里是展台广播时段，不是另一条记录的舞台整理券活动。节目MC公告及本人公告：12/31 12:00 嘉宾えこぴ、きなこもち，12:15 かりんちゃま；不是额外确认的角色摄影会，是否允许拍摄未公布。12/30 其他嘉宾含游戏业界与创作者，不列为官方COS出演。",
       "source": "https://prtimes.jp/main/html/rd/p/000001896.000010988.html",
       "profile": "",
-      "reference": "",
+      "reference": "https://x.com/gamebokusan/status/2137183863239856371",
       "photo": "",
       "characterImage": "",
       "photoLabel": "",
@@ -9884,7 +9889,7 @@
         "30 14:30-16:30",
         "31 11:00-13:00"
       ],
-      "updatedAt": "2026-12-10T14:05:20.642Z"
+      "updatedAt": "2026-12-28T06:05:00.696Z"
     },
     {
       "id": "perks-bd2-shopper",
@@ -12640,6 +12645,30 @@
       "updatedAt": "2026-12-22T04:32:28.404Z"
     },
     {
+      "id": "srm-shirakawa-alice",
+      "hall": "west3",
+      "booth": "1131",
+      "brand": "スーパーリアル麻雀 Venus Returns",
+      "coser": "白川ありす",
+      "character": "",
+      "state": "confirmed",
+      "notes": "品牌官方特设页确认3天均到展台接待，服装当天公布；个人准确钟点、许可与整理券规则未公布。",
+      "source": "https://illumination.co.jp/srm-c109/",
+      "profile": "https://x.com/alice_srkw",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "29",
+        "30",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-28T06:05:00.696Z"
+    },
+    {
       "id": "star-savior-dabyeol",
       "hall": "west4",
       "booth": "1441",
@@ -13291,6 +13320,26 @@
       ],
       "slots": [],
       "updatedAt": "2026-12-21T23:34:41.474Z"
+    },
+    {
+      "id": "trickcal-self-saemsol",
+      "hall": "south4",
+      "booth": "2522",
+      "brand": "トリッカル・もちもちほっぺ大作戦",
+      "coser": "Saemsol / 샘솔",
+      "character": "ラン",
+      "state": "confirmed",
+      "notes": "【个人参加】Basecamp 12/28 引述本人公开受邀公告，参加南4 #2522 并饰演ラン；日期与具体时段、摄影许可和整理券未公布。企业官方阵容未确认。",
+      "source": "https://x.com/xaemxol/status/2136771334491517188",
+      "profile": "https://x.com/xaemxol",
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [],
+      "slots": [],
+      "updatedAt": "2026-12-28T06:05:00.696Z"
     },
     {
       "id": "trickcal-self-shikimiyabi",

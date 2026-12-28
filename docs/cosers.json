@@ -8213,6 +8213,24 @@
       "circleBoothIds": [
         "circle:24015748"
       ]
+    },
+    {
+      "name": "白川ありす",
+      "xAccounts": [
+        "https://x.com/alice_srkw"
+      ],
+      "appearanceEventIds": [
+        "srm-shirakawa-alice"
+      ]
+    },
+    {
+      "name": "Saemsol / 샘솔",
+      "xAccounts": [
+        "https://x.com/xaemxol"
+      ],
+      "appearanceEventIds": [
+        "trickcal-self-saemsol"
+      ]
     }
   ]
 }
