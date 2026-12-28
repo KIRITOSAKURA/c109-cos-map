@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T02:03:55.268Z",
+  "updated": "2026-12-28T02:06:03.507Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -9030,7 +9030,7 @@
       "hall": "south4",
       "booth": "2641",
       "brand": "胜利女神：NIKKE",
-      "coser": "普通 Coser 登台（非官方阵容）",
+      "coser": "官方招募普通 Coser 舞台（非官方阵容）",
       "character": "",
       "state": "confirmed",
       "notes": "【个人参加】12/29–31 普通 Coser 招募舞台及 Goddess 部队自由参加。与12/28已公布的6位品牌官方阵容区分，不计入官方阵容。",
@@ -9047,7 +9047,7 @@
         "31"
       ],
       "slots": [],
-      "updatedAt": "2026-12-28T02:03:55.268Z"
+      "updatedAt": "2026-12-28T02:06:03.507Z"
     },
     {
       "id": "nte-cos-622",
