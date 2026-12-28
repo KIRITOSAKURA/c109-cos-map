@@ -9130,6 +9130,66 @@
         "trickcal-self-saemsol"
       ],
       "circleBoothIds": []
+    },
+    {
+      "name": "凛々奏",
+      "xAccounts": [
+        "https://x.com/ohshiri2ki"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24025933"
+      ]
+    },
+    {
+      "name": "泉夢花",
+      "xAccounts": [
+        "https://x.com/yumeka_izumi"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24025503"
+      ]
+    },
+    {
+      "name": "れお / プラ男",
+      "xAccounts": [
+        "https://x.com/leoagogo"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24008541"
+      ]
+    },
+    {
+      "name": "あきとん",
+      "xAccounts": [
+        "https://x.com/haikarabitch"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24019195"
+      ]
+    },
+    {
+      "name": "音羽美奈（みなぽち）",
+      "xAccounts": [
+        "https://x.com/mina_pochico"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24006128"
+      ]
+    },
+    {
+      "name": "はのんまゆ",
+      "xAccounts": [
+        "https://x.com/hanon_inws"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24006328"
+      ]
     }
   ],
   "eventsUpdated": "2026-12-28T06:05:00.696Z",
@@ -30460,8 +30520,8 @@
       "circleName": "大尻力",
       "xHandle": "ohshiri2ki",
       "xUrl": "https://x.com/ohshiri2ki",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24025933/",
       "hall": "w1",
       "booth": "西1 ま43ab"
@@ -30616,8 +30676,8 @@
       "circleName": "ゆめみるく。",
       "xHandle": "yumeka_izumi",
       "xUrl": "https://x.com/yumeka_izumi",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24025503/",
       "hall": "w1",
       "booth": "西1 ま51b"
@@ -30694,8 +30754,8 @@
       "circleName": "さすれお",
       "xHandle": "leoagogo",
       "xUrl": "https://x.com/leoagogo",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24008541/",
       "hall": "w1",
       "booth": "西1 み02b"
@@ -31526,8 +31586,8 @@
       "circleName": "はいか×らびっち",
       "xHandle": "haikarabitch",
       "xUrl": "https://x.com/haikarabitch",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24019195/",
       "hall": "w1",
       "booth": "西1 み39a"
@@ -31695,8 +31755,8 @@
       "circleName": "みなぽちのアトリエ",
       "xHandle": "mina_pochico",
       "xUrl": "https://x.com/mina_pochico",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24006128/",
       "hall": "w1",
       "booth": "西1 み46b"
@@ -31708,8 +31768,8 @@
       "circleName": "おはのんちゃんして",
       "xHandle": "hanon_inws",
       "xUrl": "https://x.com/hanon_inws",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24006328/",
       "hall": "w1",
       "booth": "西1 み47ab"

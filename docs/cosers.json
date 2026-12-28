@@ -8234,6 +8234,66 @@
       "appearanceEventIds": [
         "trickcal-self-saemsol"
       ]
+    },
+    {
+      "name": "凛々奏",
+      "xAccounts": [
+        "https://x.com/ohshiri2ki"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24025933"
+      ]
+    },
+    {
+      "name": "泉夢花",
+      "xAccounts": [
+        "https://x.com/yumeka_izumi"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24025503"
+      ]
+    },
+    {
+      "name": "れお / プラ男",
+      "xAccounts": [
+        "https://x.com/leoagogo"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24008541"
+      ]
+    },
+    {
+      "name": "あきとん",
+      "xAccounts": [
+        "https://x.com/haikarabitch"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24019195"
+      ]
+    },
+    {
+      "name": "音羽美奈（みなぽち）",
+      "xAccounts": [
+        "https://x.com/mina_pochico"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24006128"
+      ]
+    },
+    {
+      "name": "はのんまゆ",
+      "xAccounts": [
+        "https://x.com/hanon_inws"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24006328"
+      ]
     }
   ]
 }
