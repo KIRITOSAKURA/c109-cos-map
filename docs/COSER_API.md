@@ -62,3 +62,7 @@ const people = data.people.map(person => ({
 `enterpriseGoods` 是可选数组，与同人摊位和 Coser 出场独立；旧版客户端可以忽略。字段包括 `id`、`title`、`type`（`merchandise`）、`brand`、`hall`、`booth`、`dates`、`state`、`notes`、`source`（官方商品页或品书）。按馆别＋摊号显示，不加入人物出场记录。
 
 只有开始时间、没有结束时间的场次可通过可选的 `events[].startTimes` 读取，如 `29 11:30`（日本时间）；对应 `slots` 不填猜测的结束时间，详情也见 `notes`。
+
+## 摄影要求与整理券（兼容新增）
+
+`events[].notes?` 保留公开 Web 的最新出演说明、领取方式及拍摄约束（包括是否禁止视频、直播、合照或闪光灯等，若来源未公布则保持未知）。`events[].photoTicket?` 仅当原说明含明确的摄影整理券分类时出现，结构为 `{status, requirement}`；`status` 可取 `必需`、`优先区`、`购买条件`、`无需`、`待公布`。`requirement` 为原已核实说明，不把物贩整理券等同摄影券；缺字段表示未知。旧版客户端可忽略可选字段。刷新同一 `eventsUpdated` 也须比较新增说明内容，避免只在出场时刻变化时刷新。
