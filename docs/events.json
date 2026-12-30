@@ -1,6 +1,106 @@
 {
-  "updated": "2026-12-30T00:03:12.784Z",
+  "updated": "2026-12-30T11:11:00.339Z",
   "events": [
+    {
+      "id": "zzz-tsukune",
+      "hall": "south4",
+      "booth": "2621",
+      "brand": "绝区零",
+      "coser": "月海つくね",
+      "character": "艾莲·乔 / エレン・ジョー",
+      "state": "confirmed",
+      "notes": "按 Basecamp 最新日文企业/出演指南对12/21官方名单的更正及本人公开告知，12/29、12/31 在南4 #2621 展示展台饰演エレン・ジョー；30日由宮本桜饰演该角色。原29、30日记录已更正。具体个人钟点待公布；物贩 #2511。照片为本人C109公开照。",
+      "source": "https://x.com/ZZZ_JP/status/2134846318329597973",
+      "profile": "https://x.com/XaiabP",
+      "reference": "https://zenless.hoyoverse.com/m/ja-jp/character/detail?id=113671",
+      "photo": "https://pbs.twimg.com/media/HY7eyqpbAAAbPGO.jpg",
+      "characterImage": "https://i.ytimg.com/vi/aDjLXFAgsmA/hqdefault.jpg",
+      "photoLabel": "月海つくね本人 C109 艾莲公开照",
+      "characterImageLabel": "官方艾莲角色 PV 缩略图",
+      "dates": [
+        "29",
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-25T04:07:07.722Z"
+    },
+    {
+      "id": "yostar-iori",
+      "hall": "west3",
+      "booth": "1111",
+      "brand": "Yostar",
+      "coser": "伊織もえ",
+      "character": "丁香",
+      "state": "confirmed",
+      "notes": "官方角色公告已于12/28确认：12/31在Yostar 西3 #1111 展台饰演丁香，作为特别嘉宾仅部分时段出演。个人准确钟点、是否参加摄影会或需整理券均未公布；其他4位官方Coser摄影会与伊織もえ个人场次分开。",
+      "source": "https://x.com/AzurPromilia_JP/status/2137383057468379370",
+      "profile": "https://x.com/iorimoe_five",
+      "reference": "https://plus.yostar.co.jp/goods_c109/",
+      "photo": "https://static.wixstatic.com/media/756f69_951d78044fb14903aafd668ee815cc84~mv2.png",
+      "characterImage": "",
+      "photoLabel": "伊織もえ · 所属公司公开肖像",
+      "characterImageLabel": "",
+      "dates": [
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-28T06:05:00.696Z"
+    },
+    {
+      "id": "miresi-enako",
+      "hall": "west4",
+      "booth": "1461",
+      "brand": "MIRESI",
+      "coser": "えなこ",
+      "character": "イツカ",
+      "state": "confirmed",
+      "notes": "【摄影整理券：必需】12/29出演回官方免费事前券：https://tckt.jp/form/miresi-c109-1229 。12/26 14:00 JST核对：所有预约均已达上限、官方表单已关闭。每日每人限一枠，须官方X关注与CBT报名完成截图、姓名、邮箱、本人X账号。须携本人身份证明，迟到不得参与。\nA抓娃娃摄影14:00–14:07（照片/视频，13:50集合；表单正文另一处13:55，以13:50为安全准则）；B角色摄影14:10–14:27（静态，14:05/14:10/14:15集合）；C全员集合照14:30–14:40（静态，14:25/14:30集合）；D名片交流14:43–14:55（不可摄影，14:35/14:40集合，名片发完提前结束）。禁止直播、违规闪光/补光干扰、代理报名、自动抢券；仅A明确允许视频。本人实际集合时间以确认通知为准。\nSmilegate 12/24 12:00 官方新闻稿三日出演表：以下均日本时间；slots 包含官方表单确认的A抓娃娃摄影、角色摄影区及5角色集合照，不将交流等同摄影。 29日 イツカ｜角色摄影区 14:10-14:27；5角色集合照14:30-14:40；名片交流 14:43–14:55，名片发完提前结束；抓娃娃互动 14:00-14:07。 双人合照未公布。 12/24 12:03品牌拍摄禁止事项（Basecamp 12/25核对）：えなこ、東雲うみ在角色摄影区和交流区禁止拍摄视频及直播；不影响已公布的静态摄影时段。官方公告：https://x.com/Miresi_jp/status/2135934325137027445",
+      "source": "https://gamehack.jp/389388/",
+      "profile": "https://x.com/enako_cos",
+      "reference": "https://akihabara-bc.jp/c109-corporate-booth-list/",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/enako_cos-3eb1b1c4a458.webp",
+      "characterImage": "",
+      "photoLabel": "えなこ · 本人 X 头像",
+      "characterImageLabel": "",
+      "dates": [
+        "29"
+      ],
+      "slots": [
+        "29 14:00-14:07",
+        "29 14:10-14:27",
+        "29 14:30-14:40"
+      ],
+      "updatedAt": "2026-12-26T05:00:10.199Z"
+    },
+    {
+      "id": "im-ayu",
+      "hall": "west4",
+      "booth": "1422",
+      "brand": "アイマリンプロジェクト++",
+      "coser": "あゆの",
+      "character": "アイマリン",
+      "state": "confirmed",
+      "notes": "【摄影整理券：待公布】官方PDF欢迎相机或手机，禁止录像录音，但未说明整理券。\n相机或手机均可拍照；禁止录像和录音。请遵照现场工作人员指示，闪光灯规则未核实。照片为 SANYO 过去活动公开肖像；角色图为项目官网立绘。",
+      "source": "https://www.sanyobussan.co.jp/information/pdf/sanyo_press_release_20261207.pdf#page=3",
+      "profile": "https://x.com/ayunochan_",
+      "reference": "https://imarine-project.jp/",
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/ayunochan_-7a9d5075455b.webp",
+      "characterImage": "https://imarine-project.jp/_astro/chara_view_01.frLwkzxQ.png",
+      "photoLabel": "あゆの · 本人 X 头像",
+      "characterImageLabel": "アイマリン · 官方角色立绘",
+      "dates": [
+        "29",
+        "31"
+      ],
+      "slots": [
+        "29 12:00-12:30",
+        "29 14:30-15:00",
+        "29 16:00-16:30",
+        "31 12:00-12:30",
+        "31 14:00-14:30"
+      ],
+      "updatedAt": "2026-12-22T04:32:28.404Z"
+    },
     {
       "id": "072-project-cheri",
       "hall": "west3",
@@ -5288,6 +5388,28 @@
       "updatedAt": "2026-12-14T15:34:27.172Z"
     },
     {
+      "id": "circle-mihieinori-d31",
+      "hall": "circle",
+      "booth": "西1 め19a",
+      "brand": "Passing Rim（卖手）",
+      "coser": "美冷祈",
+      "character": "ラウマ",
+      "state": "confirmed",
+      "notes": "本人12/27公开告知31日作为Passing Rim卖手扮演原神ラウマ；具体在摊钟点及摄影许可未公布。目录登记摊主为こつえー，不视为美冷祈本人主摊。",
+      "source": "https://x.com/Mihieinori/status/2137155215887310986",
+      "profile": "https://x.com/Mihieinori",
+      "reference": "https://comicmarket-labo.com/c109/circle/24024206/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-30T11:11:00.339Z"
+    },
+    {
       "id": "circle-mime",
       "hall": "circle",
       "booth": "西1 の17a",
@@ -5374,6 +5496,28 @@
       ],
       "slots": [],
       "updatedAt": "2026-12-15T03:16:49.141Z"
+    },
+    {
+      "id": "circle-nanakoqaq-d31",
+      "hall": "circle",
+      "booth": "东1 ウ04ab",
+      "brand": "Candy Club（卖手）",
+      "coser": "奈々子",
+      "character": "澪",
+      "state": "confirmed",
+      "notes": "本人12/26公开告知，在Candy Club作为卖手扮演澪，31日留在摊位至13:30；开始钟点及摄影许可未公布。目录摊主为スカイ，不视为奈々子本人的主摊。",
+      "source": "https://x.com/NanakoQAQ/status/2136789867850039512",
+      "profile": "https://x.com/NanakoQAQ",
+      "reference": "https://comicmarket-labo.com/c109/circle/24006458/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-30T11:11:00.339Z"
     },
     {
       "id": "circle-natsuko-consignment",
@@ -5728,6 +5872,30 @@
       "updatedAt": "2026-12-29T23:00:16.719Z"
     },
     {
+      "id": "circle-takomayuyi-d30",
+      "hall": "circle",
+      "booth": "西1 め45a",
+      "brand": "TAKOMAYUYI",
+      "coser": "菌烨tako",
+      "character": "",
+      "state": "confirmed",
+      "notes": "本人12/25公开品书确认12/30 13:10–14:50在同人摊本人接待；其余时段工作人员负责贩售。本人写め45a，目录登记め45ab。此为同人活动，非绝区零企业摄影时段；拍摄/合照许可未公布。",
+      "source": "https://x.com/Takomayuyi/status/2136328036748603585",
+      "profile": "https://x.com/Takomayuyi",
+      "reference": "https://comicmarket-labo.com/c109/circle/24015744/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "30"
+      ],
+      "slots": [
+        "30 13:10-14:50"
+      ],
+      "updatedAt": "2026-12-30T00:03:12.784Z"
+    },
+    {
       "id": "circle-tennensui",
       "hall": "circle",
       "booth": "西1 め41ab",
@@ -5968,6 +6136,50 @@
       ],
       "slots": [],
       "updatedAt": "2026-12-14T15:38:08.937Z"
+    },
+    {
+      "id": "circle-zaogao-d30",
+      "hall": "circle",
+      "booth": "西1 ね29ab",
+      "brand": "睡眠研究所（合作摊）",
+      "coser": "枣糕",
+      "character": "",
+      "state": "confirmed",
+      "notes": "本人12/28公开品书确认在此摊位发行本届新刊与周边，预计也会本人到场约1–2小时；具体钟点及摄影要求未公布。目录登记为睡眠研究所/@YUKO_qwq_，不视作枣糕本人主摊。与绝区零企业出场独立。",
+      "source": "https://x.com/natsume0v0/status/2137481364022956474",
+      "profile": "https://x.com/natsume0v0",
+      "reference": "https://comicmarket-labo.com/c109/circle/24011369/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-30T00:03:12.784Z"
+    },
+    {
+      "id": "circle-zaogao-d31",
+      "hall": "circle",
+      "booth": "西1 ま02a",
+      "brand": "Silver Secret（合作摊）",
+      "coser": "枣糕",
+      "character": "",
+      "state": "confirmed",
+      "notes": "本人12/28公开品书确认本日摊位及新刊周边，预计也会本人到场约1–2小时；具体钟点及摄影要求未公布。目录登记Silver Secret/@Tkk220，不视作枣糕本人主摊。与绝区零企业出场独立。",
+      "source": "https://x.com/natsume0v0/status/2137481364022956474",
+      "profile": "https://x.com/natsume0v0",
+      "reference": "https://comicmarket-labo.com/c109/circle/24016811/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-30T00:03:12.784Z"
     },
     {
       "id": "east-area",
@@ -7622,35 +7834,6 @@
       "updatedAt": "2026-12-21T23:34:41.474Z"
     },
     {
-      "id": "im-ayu",
-      "hall": "west4",
-      "booth": "1422",
-      "brand": "アイマリンプロジェクト++",
-      "coser": "あゆの",
-      "character": "アイマリン",
-      "state": "confirmed",
-      "notes": "【摄影整理券：待公布】官方PDF欢迎相机或手机，禁止录像录音，但未说明整理券。\n相机或手机均可拍照；禁止录像和录音。请遵照现场工作人员指示，闪光灯规则未核实。照片为 SANYO 过去活动公开肖像；角色图为项目官网立绘。",
-      "source": "https://www.sanyobussan.co.jp/information/pdf/sanyo_press_release_20261207.pdf#page=3",
-      "profile": "https://x.com/ayunochan_",
-      "reference": "https://imarine-project.jp/",
-      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/ayunochan_-7a9d5075455b.webp",
-      "characterImage": "https://imarine-project.jp/_astro/chara_view_01.frLwkzxQ.png",
-      "photoLabel": "あゆの · 本人 X 头像",
-      "characterImageLabel": "アイマリン · 官方角色立绘",
-      "dates": [
-        "29",
-        "31"
-      ],
-      "slots": [
-        "29 12:00-12:30",
-        "29 14:30-15:00",
-        "29 16:00-16:30",
-        "31 12:00-12:30",
-        "31 14:00-14:30"
-      ],
-      "updatedAt": "2026-12-22T04:32:28.404Z"
-    },
-    {
       "id": "kamihime-cos-hidaka",
       "hall": "west3",
       "booth": "1221",
@@ -8599,32 +8782,6 @@
         "30 14:00-14:20"
       ],
       "updatedAt": "2026-12-24T05:59:05.865Z"
-    },
-    {
-      "id": "miresi-enako",
-      "hall": "west4",
-      "booth": "1461",
-      "brand": "MIRESI",
-      "coser": "えなこ",
-      "character": "イツカ",
-      "state": "confirmed",
-      "notes": "【摄影整理券：必需】12/29出演回官方免费事前券：https://tckt.jp/form/miresi-c109-1229 。12/26 14:00 JST核对：所有预约均已达上限、官方表单已关闭。每日每人限一枠，须官方X关注与CBT报名完成截图、姓名、邮箱、本人X账号。须携本人身份证明，迟到不得参与。\nA抓娃娃摄影14:00–14:07（照片/视频，13:50集合；表单正文另一处13:55，以13:50为安全准则）；B角色摄影14:10–14:27（静态，14:05/14:10/14:15集合）；C全员集合照14:30–14:40（静态，14:25/14:30集合）；D名片交流14:43–14:55（不可摄影，14:35/14:40集合，名片发完提前结束）。禁止直播、违规闪光/补光干扰、代理报名、自动抢券；仅A明确允许视频。本人实际集合时间以确认通知为准。\nSmilegate 12/24 12:00 官方新闻稿三日出演表：以下均日本时间；slots 包含官方表单确认的A抓娃娃摄影、角色摄影区及5角色集合照，不将交流等同摄影。 29日 イツカ｜角色摄影区 14:10-14:27；5角色集合照14:30-14:40；名片交流 14:43–14:55，名片发完提前结束；抓娃娃互动 14:00-14:07。 双人合照未公布。 12/24 12:03品牌拍摄禁止事项（Basecamp 12/25核对）：えなこ、東雲うみ在角色摄影区和交流区禁止拍摄视频及直播；不影响已公布的静态摄影时段。官方公告：https://x.com/Miresi_jp/status/2135934325137027445",
-      "source": "https://gamehack.jp/389388/",
-      "profile": "https://x.com/enako_cos",
-      "reference": "https://akihabara-bc.jp/c109-corporate-booth-list/",
-      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/enako_cos-3eb1b1c4a458.webp",
-      "characterImage": "",
-      "photoLabel": "えなこ · 本人 X 头像",
-      "characterImageLabel": "",
-      "dates": [
-        "29"
-      ],
-      "slots": [
-        "29 14:00-14:07",
-        "29 14:10-14:27",
-        "29 14:30-14:40"
-      ],
-      "updatedAt": "2026-12-26T05:00:10.199Z"
     },
     {
       "id": "movic-booth",
@@ -14097,28 +14254,6 @@
       "updatedAt": "2026-12-24T10:03:57.490Z"
     },
     {
-      "id": "yostar-iori",
-      "hall": "west3",
-      "booth": "1111",
-      "brand": "Yostar",
-      "coser": "伊織もえ",
-      "character": "丁香",
-      "state": "confirmed",
-      "notes": "官方角色公告已于12/28确认：12/31在Yostar 西3 #1111 展台饰演丁香，作为特别嘉宾仅部分时段出演。个人准确钟点、是否参加摄影会或需整理券均未公布；其他4位官方Coser摄影会与伊織もえ个人场次分开。",
-      "source": "https://x.com/AzurPromilia_JP/status/2137383057468379370",
-      "profile": "https://x.com/iorimoe_five",
-      "reference": "https://plus.yostar.co.jp/goods_c109/",
-      "photo": "https://static.wixstatic.com/media/756f69_951d78044fb14903aafd668ee815cc84~mv2.png",
-      "characterImage": "",
-      "photoLabel": "伊織もえ · 所属公司公开肖像",
-      "characterImageLabel": "",
-      "dates": [
-        "31"
-      ],
-      "slots": [],
-      "updatedAt": "2026-12-28T06:05:00.696Z"
-    },
-    {
       "id": "yostar-kikka",
       "hall": "west3",
       "booth": "1111",
@@ -14534,29 +14669,6 @@
       "updatedAt": "2026-12-15T03:32:26.395Z"
     },
     {
-      "id": "zzz-tsukune",
-      "hall": "south4",
-      "booth": "2621",
-      "brand": "绝区零",
-      "coser": "月海つくね",
-      "character": "艾莲·乔 / エレン・ジョー",
-      "state": "confirmed",
-      "notes": "按 Basecamp 最新日文企业/出演指南对12/21官方名单的更正及本人公开告知，12/29、12/31 在南4 #2621 展示展台饰演エレン・ジョー；30日由宮本桜饰演该角色。原29、30日记录已更正。具体个人钟点待公布；物贩 #2511。照片为本人C109公开照。",
-      "source": "https://x.com/ZZZ_JP/status/2134846318329597973",
-      "profile": "https://x.com/XaiabP",
-      "reference": "https://zenless.hoyoverse.com/m/ja-jp/character/detail?id=113671",
-      "photo": "https://pbs.twimg.com/media/HY7eyqpbAAAbPGO.jpg",
-      "characterImage": "https://i.ytimg.com/vi/aDjLXFAgsmA/hqdefault.jpg",
-      "photoLabel": "月海つくね本人 C109 艾莲公开照",
-      "characterImageLabel": "官方艾莲角色 PV 缩略图",
-      "dates": [
-        "29",
-        "31"
-      ],
-      "slots": [],
-      "updatedAt": "2026-12-25T04:07:07.722Z"
-    },
-    {
       "id": "zzz-zaogao",
       "hall": "south4",
       "booth": "2621",
@@ -14579,74 +14691,6 @@
       ],
       "slots": [],
       "updatedAt": "2026-12-14T09:43:52.912Z"
-    },
-    {
-      "id": "circle-takomayuyi-d30",
-      "hall": "circle",
-      "booth": "西1 め45a",
-      "brand": "TAKOMAYUYI",
-      "coser": "菌烨tako",
-      "character": "",
-      "state": "confirmed",
-      "notes": "本人12/25公开品书确认12/30 13:10–14:50在同人摊本人接待；其余时段工作人员负责贩售。本人写め45a，目录登记め45ab。此为同人活动，非绝区零企业摄影时段；拍摄/合照许可未公布。",
-      "source": "https://x.com/Takomayuyi/status/2136328036748603585",
-      "profile": "https://x.com/Takomayuyi",
-      "reference": "https://comicmarket-labo.com/c109/circle/24015744/",
-      "photo": "",
-      "characterImage": "",
-      "photoLabel": "",
-      "characterImageLabel": "",
-      "dates": [
-        "30"
-      ],
-      "slots": [
-        "30 13:10-14:50"
-      ],
-      "updatedAt": "2026-12-30T00:03:12.784Z"
-    },
-    {
-      "id": "circle-zaogao-d30",
-      "hall": "circle",
-      "booth": "西1 ね29ab",
-      "brand": "睡眠研究所（合作摊）",
-      "coser": "枣糕",
-      "character": "",
-      "state": "confirmed",
-      "notes": "本人12/28公开品书确认在此摊位发行本届新刊与周边，预计也会本人到场约1–2小时；具体钟点及摄影要求未公布。目录登记为睡眠研究所/@YUKO_qwq_，不视作枣糕本人主摊。与绝区零企业出场独立。",
-      "source": "https://x.com/natsume0v0/status/2137481364022956474",
-      "profile": "https://x.com/natsume0v0",
-      "reference": "https://comicmarket-labo.com/c109/circle/24011369/",
-      "photo": "",
-      "characterImage": "",
-      "photoLabel": "",
-      "characterImageLabel": "",
-      "dates": [
-        "30"
-      ],
-      "slots": [],
-      "updatedAt": "2026-12-30T00:03:12.784Z"
-    },
-    {
-      "id": "circle-zaogao-d31",
-      "hall": "circle",
-      "booth": "西1 ま02a",
-      "brand": "Silver Secret（合作摊）",
-      "coser": "枣糕",
-      "character": "",
-      "state": "confirmed",
-      "notes": "本人12/28公开品书确认本日摊位及新刊周边，预计也会本人到场约1–2小时；具体钟点及摄影要求未公布。目录登记Silver Secret/@Tkk220，不视作枣糕本人主摊。与绝区零企业出场独立。",
-      "source": "https://x.com/natsume0v0/status/2137481364022956474",
-      "profile": "https://x.com/natsume0v0",
-      "reference": "https://comicmarket-labo.com/c109/circle/24016811/",
-      "photo": "",
-      "characterImage": "",
-      "photoLabel": "",
-      "characterImageLabel": "",
-      "dates": [
-        "31"
-      ],
-      "slots": [],
-      "updatedAt": "2026-12-30T00:03:12.784Z"
     }
   ],
   "mapUrl": "https://www2.comiket.co.jp/info-a/C109/C109kigyou/C109_Kigyou_Booth_Pamphlet.pdf"
