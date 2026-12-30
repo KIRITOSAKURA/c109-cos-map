@@ -327,6 +327,30 @@
     [
       "いぬいゆい",
       "https://x.com/inuiyuinui"
+    ],
+    [
+      "NaNa",
+      "https://x.com/nanacoslove"
+    ],
+    [
+      "りょうら",
+      "https://x.com/ryoracos"
+    ],
+    [
+      "雨乃",
+      "https://x.com/ameno_cos"
+    ],
+    [
+      "愛月あいる",
+      "https://x.com/airu__cos44"
+    ],
+    [
+      "羽澄あのん",
+      "https://x.com/anon_cos26"
+    ],
+    [
+      "まぃこ",
+      "https://x.com/maicos_1124"
     ]
   ],
   "maps": {
@@ -1119,6 +1143,54 @@
         "西1 ふ36b",
         "いぬいゆいぬい"
       ]
+    ],
+    "nanacoslove": [
+      [
+        "30",
+        "は07b",
+        "西1 は07b",
+        "_NaNaBear"
+      ]
+    ],
+    "ryoracos": [
+      [
+        "30",
+        "は15b",
+        "西1 は15b",
+        "りょうらぼ"
+      ]
+    ],
+    "ameno_cos": [
+      [
+        "30",
+        "は17a",
+        "西1 は17a",
+        "雨乃の宿"
+      ]
+    ],
+    "airu__cos44": [
+      [
+        "30",
+        "ひ02a",
+        "西1 ひ02a",
+        "あいるらんど.com"
+      ]
+    ],
+    "anon_cos26": [
+      [
+        "30",
+        "ひ14a",
+        "西1 ひ14a",
+        "ねむねむ研究所"
+      ]
+    ],
+    "maicos_1124": [
+      [
+        "30",
+        "ひ15b",
+        "西1 ひ15b",
+        "まぃコレクション"
+      ]
     ]
   },
   "accounts": {
@@ -1376,6 +1448,14 @@
       "x": "ore_halcon",
       "fromCatalog": true
     },
+    "24000352": {
+      "x": "myk_3a",
+      "contributorChecked": true,
+      "name": "猫寧まよか",
+      "coser": true,
+      "note": "公开本人资料与C109目录账号匹配；未公布在摊钟点",
+      "identitySource": "https://www.youtube.com/channel/UCV7gQwtCW9JGxN_VhohWvZQ"
+    },
     "24000356": {
       "x": "kohaku_sogo",
       "fromCatalog": true
@@ -1479,6 +1559,14 @@
     "24000468": {
       "x": "tana0111",
       "fromCatalog": true
+    },
+    "24000473": {
+      "x": "ryoracos",
+      "name": "りょうら",
+      "coser": true,
+      "contributorChecked": true,
+      "note": "公开本人资料与C109目录账号匹配；未公布在摊钟点",
+      "identitySource": "https://teapawt.net/ryoracos"
     },
     "24000479": {
       "x": "fuaox505",
@@ -7464,6 +7552,14 @@
       "x": "mu_subken",
       "fromCatalog": true
     },
+    "24008405": {
+      "x": "srkrs_",
+      "name": "AMAGI",
+      "coser": true,
+      "contributorChecked": true,
+      "note": "公开本人资料与C109目录账号匹配；未公布在摊钟点",
+      "identitySource": "https://www.teapaw.org/SRKRS_"
+    },
     "24008407": {
       "x": "benitengu_dou",
       "fromCatalog": true
@@ -9507,6 +9603,14 @@
     "24010573": {
       "x": "takahira_4",
       "fromCatalog": true
+    },
+    "24010575": {
+      "x": "ice_ice_pink",
+      "name": "MIKECHI",
+      "coser": true,
+      "contributorChecked": true,
+      "note": "公开本人资料与C109目录账号匹配；未公布在摊钟点",
+      "identitySource": "https://coscos.me/content/event01/"
     },
     "24010599": {
       "x": "satohmomo777",
@@ -12153,6 +12257,14 @@
       "x": "wanoumi_",
       "fromCatalog": true
     },
+    "24013496": {
+      "x": "maoha_0x0",
+      "name": "希林まおは",
+      "coser": true,
+      "contributorChecked": true,
+      "note": "公开本人资料与C109目录账号匹配；未公布在摊钟点",
+      "identitySource": "https://www.sotwe.com/maoha_0x0"
+    },
     "24013502": {
       "x": "manabe_orange",
       "fromCatalog": true
@@ -12856,6 +12968,14 @@
     "24014336": {
       "x": "tutinoko364",
       "fromCatalog": true
+    },
+    "24014344": {
+      "x": "ameno_cos",
+      "name": "雨乃",
+      "coser": true,
+      "contributorChecked": true,
+      "note": "公开本人资料与C109目录账号匹配；未公布在摊钟点",
+      "identitySource": "https://x.twstalker.com/ameno_cos"
     },
     "24014360": {
       "x": "thewindofscarl1",
@@ -14787,6 +14907,14 @@
     "24016513": {
       "x": "eraraema",
       "fromCatalog": true
+    },
+    "24016515": {
+      "x": "maicos_1124",
+      "name": "まぃこ",
+      "coser": true,
+      "contributorChecked": true,
+      "note": "公开本人资料与C109目录账号匹配；未公布在摊钟点",
+      "identitySource": "https://www.sotwe.com/Maicos_1124"
     },
     "24016519": {
       "x": "319saiku319",
@@ -17025,6 +17153,14 @@
       "x": "hirota_hirata",
       "fromCatalog": true
     },
+    "24019170": {
+      "x": "myk_3a",
+      "contributorChecked": true,
+      "name": "猫寧まよか",
+      "coser": true,
+      "note": "公开本人资料与C109目录账号匹配；未公布在摊钟点",
+      "identitySource": "https://www.youtube.com/channel/UCV7gQwtCW9JGxN_VhohWvZQ"
+    },
     "24019179": {
       "x": "dr_pepper_334",
       "fromCatalog": true
@@ -17771,6 +17907,14 @@
       "x": "guhanshounen",
       "fromCatalog": true
     },
+    "24020017": {
+      "x": "aimienm_",
+      "name": "えんま",
+      "coser": true,
+      "contributorChecked": true,
+      "note": "公开本人资料与C109目录账号匹配；未公布在摊钟点",
+      "identitySource": "https://www.teapawt.org/aimienm_"
+    },
     "24020020": {
       "x": "muuu0o0",
       "fromCatalog": true
@@ -18428,6 +18572,14 @@
     "24020873": {
       "x": "bydaroon5",
       "fromCatalog": true
+    },
+    "24020877": {
+      "x": "haru__2608",
+      "name": "はるめ",
+      "coser": true,
+      "contributorChecked": true,
+      "note": "公开本人资料与C109目录账号匹配；未公布在摊钟点",
+      "identitySource": "https://ameblo.jp/cocophotsession/entry-12954265134.html"
     },
     "24020884": {
       "x": "bowlnetd",
@@ -19419,6 +19571,14 @@
       "x": "hamiltan069",
       "fromCatalog": true
     },
+    "24022070": {
+      "x": "vega_mao",
+      "name": "VEGA",
+      "coser": true,
+      "contributorChecked": true,
+      "note": "公开本人资料与C109目录账号匹配；未公布在摊钟点",
+      "identitySource": "https://twitcasting.tv/vega_mao"
+    },
     "24022074": {
       "x": "ero_kingdom_ceo",
       "fromCatalog": true
@@ -20114,6 +20274,14 @@
     "24022886": {
       "x": "forget_me_not_j",
       "fromCatalog": true
+    },
+    "24022887": {
+      "x": "nanacoslove",
+      "name": "NaNa",
+      "coser": true,
+      "contributorChecked": true,
+      "note": "公开本人资料与C109目录账号匹配；未公布在摊钟点",
+      "identitySource": "https://www.sotwe.com/NaNaCOSLOVE"
     },
     "24022889": {
       "x": "aliothrir",
@@ -20925,6 +21093,14 @@
       "x": "ydayluca",
       "fromCatalog": true
     },
+    "24023885": {
+      "x": "anon_cos26",
+      "name": "羽澄あのん",
+      "coser": true,
+      "contributorChecked": true,
+      "note": "公开本人资料与C109目录账号匹配；未公布在摊钟点",
+      "identitySource": "https://s.inside-games.jp/article/2026/11/03/190318.html"
+    },
     "24023891": {
       "x": "yumesera",
       "fromCatalog": true
@@ -21206,6 +21382,14 @@
     "24024303": {
       "x": "yukie_kawaii2",
       "fromCatalog": true
+    },
+    "24024311": {
+      "x": "ss_yuetsu",
+      "name": "絲",
+      "coser": true,
+      "contributorChecked": true,
+      "note": "公开本人资料与C109目录账号匹配；未公布在摊钟点",
+      "identitySource": "https://twoucan.com/profile/ss_yuetsu"
     },
     "24024312": {
       "x": "suzuta_comiya",
@@ -22534,6 +22718,14 @@
     "24025961": {
       "x": "ura_ra1800",
       "fromCatalog": true
+    },
+    "24025963": {
+      "x": "____hitoyo____",
+      "name": "一詠",
+      "coser": true,
+      "contributorChecked": true,
+      "note": "公开本人资料与C109目录账号匹配；未公布在摊钟点",
+      "identitySource": "https://otabase.net/cosplayer/hitoyo/"
     },
     "24025965": {
       "x": "q_l_p_hatodokei",
@@ -24905,6 +25097,14 @@
       "x": "nocras666",
       "fromCatalog": true
     },
+    "24029111": {
+      "x": "miiya_factory",
+      "name": "★みーや★",
+      "coser": true,
+      "contributorChecked": true,
+      "note": "公开本人资料与C109目录账号匹配；未公布在摊钟点",
+      "identitySource": "https://www.cosp.jp/prof.aspx?id=118455"
+    },
     "24029122": {
       "x": "mayurururu00",
       "fromCatalog": true
@@ -26052,6 +26252,14 @@
       "x": "h_izuto",
       "fromCatalog": true
     },
+    "24030631": {
+      "x": "inuiyuinui",
+      "name": "いぬいゆい",
+      "coser": true,
+      "contributorChecked": true,
+      "note": "公开本人资料与C109目录账号匹配；未公布在摊钟点",
+      "identitySource": "https://www.xitter.cf/inuiyuinui"
+    },
     "24030639": {
       "x": "lumina_studio18",
       "fromCatalog": true
@@ -26512,6 +26720,14 @@
       "x": "goshichi_shoji",
       "fromCatalog": true
     },
+    "24031279": {
+      "x": "nightmea_cos",
+      "name": "あめのめあ",
+      "coser": true,
+      "contributorChecked": true,
+      "note": "公开本人资料与C109目录账号匹配；未公布在摊钟点",
+      "identitySource": "https://x.twstalker.com/nightmea_cos"
+    },
     "24031298": {
       "x": "hiro_sauria",
       "fromCatalog": true
@@ -26821,6 +27037,14 @@
     "24031820": {
       "x": "haruhara_harua",
       "fromCatalog": true
+    },
+    "24031825": {
+      "x": "tapiko3",
+      "contributorChecked": true,
+      "name": "るたぴ",
+      "coser": true,
+      "note": "公开本人资料与C109目录账号匹配；未公布在摊钟点",
+      "identitySource": "https://www.cosp.jp/prof.aspx?id=454923"
     },
     "24031833": {
       "x": "phantasmfes",
@@ -28334,6 +28558,14 @@
     "24033795": {
       "x": "oriorioiro",
       "fromCatalog": true
+    },
+    "24033801": {
+      "x": "airu__cos44",
+      "name": "愛月あいる",
+      "coser": true,
+      "contributorChecked": true,
+      "note": "公开本人资料与C109目录账号匹配；未公布在摊钟点",
+      "identitySource": "https://times.abema.tv/articles/-/10178544?page=2"
     },
     "24033816": {
       "x": "2tkinfo",
@@ -30015,118 +30247,6 @@
     "24036780": {
       "x": "ztc03404",
       "fromCatalog": true
-    },
-    "24020017": {
-      "x": "aimienm_",
-      "name": "えんま",
-      "coser": true,
-      "contributorChecked": true,
-      "note": "公开本人资料与C109目录账号匹配；未公布在摊钟点",
-      "identitySource": "https://www.teapawt.org/aimienm_"
-    },
-    "24031825": {
-      "x": "tapiko3",
-      "contributorChecked": true,
-      "name": "るたぴ",
-      "coser": true,
-      "note": "公开本人资料与C109目录账号匹配；未公布在摊钟点",
-      "identitySource": "https://www.cosp.jp/prof.aspx?id=454923"
-    },
-    "24025963": {
-      "x": "____hitoyo____",
-      "name": "一詠",
-      "coser": true,
-      "contributorChecked": true,
-      "note": "公开本人资料与C109目录账号匹配；未公布在摊钟点",
-      "identitySource": "https://otabase.net/cosplayer/hitoyo/"
-    },
-    "24013496": {
-      "x": "maoha_0x0",
-      "name": "希林まおは",
-      "coser": true,
-      "contributorChecked": true,
-      "note": "公开本人资料与C109目录账号匹配；未公布在摊钟点",
-      "identitySource": "https://www.sotwe.com/maoha_0x0"
-    },
-    "24000352": {
-      "x": "myk_3a",
-      "contributorChecked": true,
-      "name": "猫寧まよか",
-      "coser": true,
-      "note": "公开本人资料与C109目录账号匹配；未公布在摊钟点",
-      "identitySource": "https://www.youtube.com/channel/UCV7gQwtCW9JGxN_VhohWvZQ"
-    },
-    "24019170": {
-      "x": "myk_3a",
-      "contributorChecked": true,
-      "name": "猫寧まよか",
-      "coser": true,
-      "note": "公开本人资料与C109目录账号匹配；未公布在摊钟点",
-      "identitySource": "https://www.youtube.com/channel/UCV7gQwtCW9JGxN_VhohWvZQ"
-    },
-    "24020877": {
-      "x": "haru__2608",
-      "name": "はるめ",
-      "coser": true,
-      "contributorChecked": true,
-      "note": "公开本人资料与C109目录账号匹配；未公布在摊钟点",
-      "identitySource": "https://ameblo.jp/cocophotsession/entry-12954265134.html"
-    },
-    "24031279": {
-      "x": "nightmea_cos",
-      "name": "あめのめあ",
-      "coser": true,
-      "contributorChecked": true,
-      "note": "公开本人资料与C109目录账号匹配；未公布在摊钟点",
-      "identitySource": "https://x.twstalker.com/nightmea_cos"
-    },
-    "24024311": {
-      "x": "ss_yuetsu",
-      "name": "絲",
-      "coser": true,
-      "contributorChecked": true,
-      "note": "公开本人资料与C109目录账号匹配；未公布在摊钟点",
-      "identitySource": "https://twoucan.com/profile/ss_yuetsu"
-    },
-    "24029111": {
-      "x": "miiya_factory",
-      "name": "★みーや★",
-      "coser": true,
-      "contributorChecked": true,
-      "note": "公开本人资料与C109目录账号匹配；未公布在摊钟点",
-      "identitySource": "https://www.cosp.jp/prof.aspx?id=118455"
-    },
-    "24022070": {
-      "x": "vega_mao",
-      "name": "VEGA",
-      "coser": true,
-      "contributorChecked": true,
-      "note": "公开本人资料与C109目录账号匹配；未公布在摊钟点",
-      "identitySource": "https://twitcasting.tv/vega_mao"
-    },
-    "24008405": {
-      "x": "srkrs_",
-      "name": "AMAGI",
-      "coser": true,
-      "contributorChecked": true,
-      "note": "公开本人资料与C109目录账号匹配；未公布在摊钟点",
-      "identitySource": "https://www.teapaw.org/SRKRS_"
-    },
-    "24010575": {
-      "x": "ice_ice_pink",
-      "name": "MIKECHI",
-      "coser": true,
-      "contributorChecked": true,
-      "note": "公开本人资料与C109目录账号匹配；未公布在摊钟点",
-      "identitySource": "https://coscos.me/content/event01/"
-    },
-    "24030631": {
-      "x": "inuiyuinui",
-      "name": "いぬいゆい",
-      "coser": true,
-      "contributorChecked": true,
-      "note": "公开本人资料与C109目录账号匹配；未公布在摊钟点",
-      "identitySource": "https://www.xitter.cf/inuiyuinui"
     }
   },
   "sources": [
@@ -30756,6 +30876,48 @@
       "id": "circle:24030631",
       "source": "https://comicmarket-labo.com/c109/circle/24030631/",
       "identitySource": "https://www.xitter.cf/inuiyuinui"
+    },
+    {
+      "name": "NaNa",
+      "handle": "nanacoslove",
+      "id": "circle:24022887",
+      "source": "https://comicmarket-labo.com/c109/circle/24022887/",
+      "identitySource": "https://www.sotwe.com/NaNaCOSLOVE"
+    },
+    {
+      "name": "りょうら",
+      "handle": "ryoracos",
+      "id": "circle:24000473",
+      "source": "https://comicmarket-labo.com/c109/circle/24000473/",
+      "identitySource": "https://teapawt.net/ryoracos"
+    },
+    {
+      "name": "雨乃",
+      "handle": "ameno_cos",
+      "id": "circle:24014344",
+      "source": "https://comicmarket-labo.com/c109/circle/24014344/",
+      "identitySource": "https://x.twstalker.com/ameno_cos"
+    },
+    {
+      "name": "愛月あいる",
+      "handle": "airu__cos44",
+      "id": "circle:24033801",
+      "source": "https://comicmarket-labo.com/c109/circle/24033801/",
+      "identitySource": "https://times.abema.tv/articles/-/10178544?page=2"
+    },
+    {
+      "name": "羽澄あのん",
+      "handle": "anon_cos26",
+      "id": "circle:24023885",
+      "source": "https://comicmarket-labo.com/c109/circle/24023885/",
+      "identitySource": "https://s.inside-games.jp/article/2026/11/03/190318.html"
+    },
+    {
+      "name": "まぃこ",
+      "handle": "maicos_1124",
+      "id": "circle:24016515",
+      "source": "https://comicmarket-labo.com/c109/circle/24016515/",
+      "identitySource": "https://www.sotwe.com/Maicos_1124"
     }
   ]
 }
