@@ -9356,6 +9356,66 @@
       "circleBoothIds": [
         "circle:24030631"
       ]
+    },
+    {
+      "name": "NaNa",
+      "xAccounts": [
+        "https://x.com/nanacoslove"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24022887"
+      ]
+    },
+    {
+      "name": "りょうら",
+      "xAccounts": [
+        "https://x.com/ryoracos"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24000473"
+      ]
+    },
+    {
+      "name": "雨乃",
+      "xAccounts": [
+        "https://x.com/ameno_cos"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24014344"
+      ]
+    },
+    {
+      "name": "愛月あいる",
+      "xAccounts": [
+        "https://x.com/airu__cos44"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24033801"
+      ]
+    },
+    {
+      "name": "羽澄あのん",
+      "xAccounts": [
+        "https://x.com/anon_cos26"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24023885"
+      ]
+    },
+    {
+      "name": "まぃこ",
+      "xAccounts": [
+        "https://x.com/maicos_1124"
+      ],
+      "appearanceEventIds": [],
+      "circleBoothIds": [
+        "circle:24016515"
+      ]
     }
   ],
   "eventsUpdated": "2026-12-30T00:03:12.784Z",
@@ -25398,8 +25458,8 @@
       "circleName": "_NaNaBear",
       "xHandle": "nanacoslove",
       "xUrl": "https://x.com/nanacoslove",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24022887/",
       "hall": "w1",
       "booth": "西1 は07b"
@@ -25567,8 +25627,8 @@
       "circleName": "りょうらぼ",
       "xHandle": "ryoracos",
       "xUrl": "https://x.com/ryoracos",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24000473/",
       "hall": "w1",
       "booth": "西1 は15b"
@@ -25606,8 +25666,8 @@
       "circleName": "雨乃の宿",
       "xHandle": "ameno_cos",
       "xUrl": "https://x.com/ameno_cos",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24014344/",
       "hall": "w1",
       "booth": "西1 は17a"
@@ -26334,8 +26394,8 @@
       "circleName": "あいるらんど.com",
       "xHandle": "airu__cos44",
       "xUrl": "https://x.com/airu__cos44",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24033801/",
       "hall": "w1",
       "booth": "西1 ひ02a"
@@ -26633,8 +26693,8 @@
       "circleName": "ねむねむ研究所",
       "xHandle": "anon_cos26",
       "xUrl": "https://x.com/anon_cos26",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24023885/",
       "hall": "w1",
       "booth": "西1 ひ14a"
@@ -26672,8 +26732,8 @@
       "circleName": "まぃコレクション",
       "xHandle": "maicos_1124",
       "xUrl": "https://x.com/maicos_1124",
-      "accountStatus": "unverified",
-      "coserCandidate": false,
+      "accountStatus": "contributor_reviewed",
+      "coserCandidate": true,
       "source": "https://comicmarket-labo.com/c109/circle/24016515/",
       "hall": "w1",
       "booth": "西1 ひ15b"
