@@ -1214,7 +1214,8 @@
         "https://x.com/Takomayuyi"
       ],
       "appearanceEventIds": [
-        "zzz-tako"
+        "zzz-tako",
+        "circle-takomayuyi-d30"
       ],
       "photo": "https://pbs.twimg.com/profile_images/1029664262199758848/xDgEYWlr_400x400.jpg",
       "photoLabel": "本人 X 头像",
@@ -1248,12 +1249,18 @@
         "https://x.com/natsume0v0"
       ],
       "appearanceEventIds": [
-        "zzz-zaogao"
+        "zzz-zaogao",
+        "circle-zaogao-d30",
+        "circle-zaogao-d31"
       ],
       "photo": "https://pbs.twimg.com/profile_images/1447983528793100290/Eg69xr9l_400x400.jpg",
       "photoLabel": "本人 X 头像",
       "photoSource": "https://x.com/natsume0v0",
-      "followersX": 1311936
+      "followersX": 1311936,
+      "circleBoothIds": [
+        "circle:24011369",
+        "circle:24016811"
+      ]
     },
     {
       "name": "あかな",
@@ -9351,7 +9358,7 @@
       ]
     }
   ],
-  "eventsUpdated": "2026-12-29T23:00:16.719Z",
+  "eventsUpdated": "2026-12-30T00:03:12.784Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -16558,6 +16565,56 @@
       "source": "https://x.com/akagikuro/status/2137459081975828788",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
       "notes": "【个人参加】12/28 Basecamp转录本人公开公告（企业官方阵容未确认）；本人公布12/29、31出席，具体钟点、摄影及整理券规则未公布。"
+    },
+    {
+      "id": "circle-takomayuyi-d30",
+      "coser": "菌烨tako",
+      "character": "",
+      "brand": "TAKOMAYUYI",
+      "hall": "circle",
+      "booth": "西1 め45a",
+      "dates": [
+        "30"
+      ],
+      "slots": [
+        "30 13:10-14:50"
+      ],
+      "state": "confirmed",
+      "source": "https://x.com/Takomayuyi/status/2136328036748603585",
+      "reference": "https://comicmarket-labo.com/c109/circle/24015744/",
+      "notes": "本人12/25公开品书确认12/30 13:10–14:50在同人摊本人接待；其余时段工作人员负责贩售。本人写め45a，目录登记め45ab。此为同人活动，非绝区零企业摄影时段；拍摄/合照许可未公布。"
+    },
+    {
+      "id": "circle-zaogao-d30",
+      "coser": "枣糕",
+      "character": "",
+      "brand": "睡眠研究所（合作摊）",
+      "hall": "circle",
+      "booth": "西1 ね29ab",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://x.com/natsume0v0/status/2137481364022956474",
+      "reference": "https://comicmarket-labo.com/c109/circle/24011369/",
+      "notes": "本人12/28公开品书确认在此摊位发行本届新刊与周边，预计也会本人到场约1–2小时；具体钟点及摄影要求未公布。目录登记为睡眠研究所/@YUKO_qwq_，不视作枣糕本人主摊。与绝区零企业出场独立。"
+    },
+    {
+      "id": "circle-zaogao-d31",
+      "coser": "枣糕",
+      "character": "",
+      "brand": "Silver Secret（合作摊）",
+      "hall": "circle",
+      "booth": "西1 ま02a",
+      "dates": [
+        "31"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://x.com/natsume0v0/status/2137481364022956474",
+      "reference": "https://comicmarket-labo.com/c109/circle/24016811/",
+      "notes": "本人12/28公开品书确认本日摊位及新刊周边，预计也会本人到场约1–2小时；具体钟点及摄影要求未公布。目录登记Silver Secret/@Tkk220，不视作枣糕本人主摊。与绝区零企业出场独立。"
     }
   ],
   "circleBooths": [
