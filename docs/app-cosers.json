@@ -9477,7 +9477,7 @@
       ]
     }
   ],
-  "eventsUpdated": "2026-12-30T15:06:18.030Z",
+  "eventsUpdated": "2026-12-30T16:12:05.264Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -14981,7 +14981,7 @@
     {
       "id": "pearl-in-blue-cos-attendant-naho",
       "coser": "篠宮なほ",
-      "character": "骑士团制服",
+      "character": "骑士团制服／12/31 エリーちゃん",
       "brand": "パールインブルー",
       "hall": "west4",
       "booth": "1341",
@@ -14990,11 +14990,19 @@
         "30",
         "31"
       ],
-      "slots": [],
+      "slots": [
+        "31 10:30-11:10",
+        "31 11:30-11:50",
+        "31 12:40-13:20",
+        "31 13:40-14:20",
+        "31 14:50-15:30",
+        "31 15:50-15:55",
+        "31 15:55"
+      ],
       "state": "confirmed",
-      "source": "https://x.com/Pearl_in_Blue/status/2135571113312661940",
+      "source": "https://x.com/napic0shino_/status/2138259778782757209",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
-      "notes": "Basecamp 12/24 18:16 引述品牌官方12/23介绍骑士团制服 Coser 接待员及三天日期；个人钟点、摄影许可未公布。"
+      "notes": "品牌12/23正式介绍骑士团制服 Coser 接待员；12/31 本人告知（Basecamp 转录，企业官方未确认）：摄影对应 12:40–13:20、15:50–15:55，15:55 全员集合摄影（结束未公布）；欲望開花シール派发（本人告知可拍摄）10:30–11:10、11:30–11:50、13:40–14:20、14:50–15:30。贴纸时段与专门拍摄区分。摄影整理券未公布。12/29、30 个人时刻未公布。原品牌阵容：https://x.com/Pearl_in_Blue/status/2135571113312661940"
     },
     {
       "id": "pearl-in-blue-cos-attendant-natsuki",
