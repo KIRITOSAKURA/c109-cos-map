@@ -6113,7 +6113,9 @@
       "xAccounts": [
         "https://x.com/mihieinori"
       ],
-      "appearanceEventIds": [],
+      "appearanceEventIds": [
+        "circle-mihieinori-d31"
+      ],
       "circleBoothIds": [
         "circle:24007089"
       ],
@@ -8559,6 +8561,15 @@
       "appearanceEventIds": [],
       "circleBoothIds": [
         "circle:24016515"
+      ]
+    },
+    {
+      "name": "奈々子",
+      "xAccounts": [
+        "https://x.com/NanakoQAQ"
+      ],
+      "appearanceEventIds": [
+        "circle-nanakoqaq-d31"
       ]
     }
   ]
