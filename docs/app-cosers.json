@@ -9477,7 +9477,7 @@
       ]
     }
   ],
-  "eventsUpdated": "2026-12-30T16:12:05.264Z",
+  "eventsUpdated": "2026-12-30T18:06:04.593Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -9506,11 +9506,14 @@
       "dates": [
         "31"
       ],
-      "slots": [],
+      "slots": [
+        "31 14:30",
+        "31 15:30"
+      ],
       "state": "confirmed",
       "source": "https://x.com/AzurPromilia_JP/status/2137383057468379370",
-      "reference": "https://plus.yostar.co.jp/goods_c109/",
-      "notes": "官方角色公告已于12/28确认：12/31在Yostar 西3 #1111 展台饰演丁香，作为特别嘉宾仅部分时段出演。个人准确钟点、是否参加摄影会或需整理券均未公布；其他4位官方Coser摄影会与伊織もえ个人场次分开。"
+      "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
+      "notes": "官方角色公告已于12/28确认：12/31在Yostar 西3 #1111 展台饰演丁香，作为特别嘉宾部分时段出演。Basecamp 12/30 23:15 出演指南同步本人公开告知：14:30、15:30两场开始（JST），结束钟点及是否参加摄影会或需整理券均未公布。其他4位官方Coser摄影会与伊織もえ个人场次分开。"
     },
     {
       "id": "miresi-enako",
