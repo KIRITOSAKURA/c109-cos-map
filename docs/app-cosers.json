@@ -6980,9 +6980,12 @@
       "xAccounts": [
         "https://x.com/mihieinori"
       ],
-      "appearanceEventIds": [],
+      "appearanceEventIds": [
+        "circle-mihieinori-d31"
+      ],
       "circleBoothIds": [
-        "circle:24007089"
+        "circle:24007089",
+        "circle:24024206"
       ],
       "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-901160e960a3a357.webp",
       "photoSource": "https://x.com/Mihieinori",
@@ -9460,9 +9463,21 @@
       "circleBoothIds": [
         "circle:24016515"
       ]
+    },
+    {
+      "name": "奈々子",
+      "xAccounts": [
+        "https://x.com/NanakoQAQ"
+      ],
+      "appearanceEventIds": [
+        "circle-nanakoqaq-d31"
+      ],
+      "circleBoothIds": [
+        "circle:24006458"
+      ]
     }
   ],
-  "eventsUpdated": "2026-12-30T00:03:12.784Z",
+  "eventsUpdated": "2026-12-30T11:11:00.339Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -16719,6 +16734,38 @@
       "source": "https://x.com/natsume0v0/status/2137481364022956474",
       "reference": "https://comicmarket-labo.com/c109/circle/24016811/",
       "notes": "本人12/28公开品书确认本日摊位及新刊周边，预计也会本人到场约1–2小时；具体钟点及摄影要求未公布。目录登记Silver Secret/@Tkk220，不视作枣糕本人主摊。与绝区零企业出场独立。"
+    },
+    {
+      "id": "circle-mihieinori-d31",
+      "coser": "美冷祈",
+      "character": "ラウマ",
+      "brand": "Passing Rim（卖手）",
+      "hall": "circle",
+      "booth": "西1 め19a",
+      "dates": [
+        "31"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://x.com/Mihieinori/status/2137155215887310986",
+      "reference": "https://comicmarket-labo.com/c109/circle/24024206/",
+      "notes": "本人12/27公开告知31日作为Passing Rim卖手扮演原神ラウマ；具体在摊钟点及摄影许可未公布。目录登记摊主为こつえー，不视为美冷祈本人主摊。"
+    },
+    {
+      "id": "circle-nanakoqaq-d31",
+      "coser": "奈々子",
+      "character": "澪",
+      "brand": "Candy Club（卖手）",
+      "hall": "circle",
+      "booth": "东1 ウ04ab",
+      "dates": [
+        "31"
+      ],
+      "slots": [],
+      "state": "confirmed",
+      "source": "https://x.com/NanakoQAQ/status/2136789867850039512",
+      "reference": "https://comicmarket-labo.com/c109/circle/24006458/",
+      "notes": "本人12/26公开告知，在Candy Club作为卖手扮演澪，31日留在摊位至13:30；开始钟点及摄影许可未公布。目录摊主为スカイ，不视为奈々子本人的主摊。"
     }
   ],
   "circleBooths": [
@@ -43911,6 +43958,32 @@
       "source": "https://comicmarket-labo.com/c109/circle/24010849/",
       "hall": "s2",
       "booth": "南2 i38a"
+    },
+    {
+      "id": "circle:24006458",
+      "date": "2026-12-31",
+      "boothCode": "ウ04ab",
+      "circleName": "Candy Club",
+      "xHandle": "skyfreedom_212",
+      "xUrl": "https://x.com/skyfreedom_212",
+      "accountStatus": "unverified",
+      "coserCandidate": false,
+      "source": "https://comicmarket-labo.com/c109/circle/24006458/",
+      "hall": "e1",
+      "booth": "东1 ウ04ab"
+    },
+    {
+      "id": "circle:24024206",
+      "date": "2026-12-31",
+      "boothCode": "め19a",
+      "circleName": "Passing Rim",
+      "xHandle": "co2age",
+      "xUrl": "https://x.com/co2age",
+      "accountStatus": "unverified",
+      "coserCandidate": false,
+      "source": "https://comicmarket-labo.com/c109/circle/24024206/",
+      "hall": "w1",
+      "booth": "西1 め19a"
     }
   ],
   "enterpriseGoods": [
