@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T23:00:16.719Z",
+  "updated": "2026-12-30T00:03:12.784Z",
   "events": [
     {
       "id": "072-project-cheri",
@@ -14579,6 +14579,74 @@
       ],
       "slots": [],
       "updatedAt": "2026-12-14T09:43:52.912Z"
+    },
+    {
+      "id": "circle-takomayuyi-d30",
+      "hall": "circle",
+      "booth": "西1 め45a",
+      "brand": "TAKOMAYUYI",
+      "coser": "菌烨tako",
+      "character": "",
+      "state": "confirmed",
+      "notes": "本人12/25公开品书确认12/30 13:10–14:50在同人摊本人接待；其余时段工作人员负责贩售。本人写め45a，目录登记め45ab。此为同人活动，非绝区零企业摄影时段；拍摄/合照许可未公布。",
+      "source": "https://x.com/Takomayuyi/status/2136328036748603585",
+      "profile": "https://x.com/Takomayuyi",
+      "reference": "https://comicmarket-labo.com/c109/circle/24015744/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "30"
+      ],
+      "slots": [
+        "30 13:10-14:50"
+      ],
+      "updatedAt": "2026-12-30T00:03:12.784Z"
+    },
+    {
+      "id": "circle-zaogao-d30",
+      "hall": "circle",
+      "booth": "西1 ね29ab",
+      "brand": "睡眠研究所（合作摊）",
+      "coser": "枣糕",
+      "character": "",
+      "state": "confirmed",
+      "notes": "本人12/28公开品书确认在此摊位发行本届新刊与周边，预计也会本人到场约1–2小时；具体钟点及摄影要求未公布。目录登记为睡眠研究所/@YUKO_qwq_，不视作枣糕本人主摊。与绝区零企业出场独立。",
+      "source": "https://x.com/natsume0v0/status/2137481364022956474",
+      "profile": "https://x.com/natsume0v0",
+      "reference": "https://comicmarket-labo.com/c109/circle/24011369/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "30"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-30T00:03:12.784Z"
+    },
+    {
+      "id": "circle-zaogao-d31",
+      "hall": "circle",
+      "booth": "西1 ま02a",
+      "brand": "Silver Secret（合作摊）",
+      "coser": "枣糕",
+      "character": "",
+      "state": "confirmed",
+      "notes": "本人12/28公开品书确认本日摊位及新刊周边，预计也会本人到场约1–2小时；具体钟点及摄影要求未公布。目录登记Silver Secret/@Tkk220，不视作枣糕本人主摊。与绝区零企业出场独立。",
+      "source": "https://x.com/natsume0v0/status/2137481364022956474",
+      "profile": "https://x.com/natsume0v0",
+      "reference": "https://comicmarket-labo.com/c109/circle/24016811/",
+      "photo": "",
+      "characterImage": "",
+      "photoLabel": "",
+      "characterImageLabel": "",
+      "dates": [
+        "31"
+      ],
+      "slots": [],
+      "updatedAt": "2026-12-30T00:03:12.784Z"
     }
   ],
   "mapUrl": "https://www2.comiket.co.jp/info-a/C109/C109kigyou/C109_Kigyou_Booth_Pamphlet.pdf"
