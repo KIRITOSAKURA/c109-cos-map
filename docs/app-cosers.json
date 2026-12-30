@@ -7890,7 +7890,11 @@
       "appearanceEventIds": [
         "nte-cos-kino"
       ],
-      "circleBoothIds": []
+      "circleBoothIds": [],
+      "photo": "https://pbs.twimg.com/profile_images/1949093580011921408/ovESiKem_400x400.jpg",
+      "photoLabel": "X 头像",
+      "photoSource": "https://x.com/KinoYukigami",
+      "followersX": 20118
     },
     {
       "name": "さくら すず",
@@ -7962,7 +7966,11 @@
       "circleBoothIds": [
         "circle:24014340",
         "circle:24016811"
-      ]
+      ],
+      "photo": "https://pbs.twimg.com/profile_images/2090465535150702592/RwBu1Q2O_400x400.jpg",
+      "photoLabel": "X 头像",
+      "photoSource": "https://x.com/Tkk220",
+      "followersX": 259348
     },
     {
       "name": "あまねみや",
