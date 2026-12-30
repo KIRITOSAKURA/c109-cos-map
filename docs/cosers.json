@@ -1099,7 +1099,8 @@
         "https://x.com/Takomayuyi"
       ],
       "appearanceEventIds": [
-        "zzz-tako"
+        "zzz-tako",
+        "circle-takomayuyi-d30"
       ],
       "photo": "https://pbs.twimg.com/profile_images/1029664262199758848/xDgEYWlr_400x400.jpg",
       "photoLabel": "本人 X 头像",
@@ -1127,7 +1128,9 @@
         "https://x.com/natsume0v0"
       ],
       "appearanceEventIds": [
-        "zzz-zaogao"
+        "zzz-zaogao",
+        "circle-zaogao-d30",
+        "circle-zaogao-d31"
       ],
       "photo": "https://pbs.twimg.com/profile_images/1447983528793100290/Eg69xr9l_400x400.jpg",
       "photoLabel": "本人 X 头像",
