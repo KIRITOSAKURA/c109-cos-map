@@ -9477,7 +9477,7 @@
       ]
     }
   ],
-  "eventsUpdated": "2026-12-31T05:04:15.203Z",
+  "eventsUpdated": "2026-12-31T06:00:08.317Z",
   "events": [
     {
       "id": "zzz-tsukune",
@@ -9793,11 +9793,18 @@
       "dates": [
         "31"
       ],
-      "slots": [],
+      "slots": [
+        "31 10:40-11:00",
+        "31 11:20-12:00",
+        "31 12:20-12:40",
+        "31 13:40-14:20",
+        "31 15:00-15:40",
+        "31 15:40-16:00"
+      ],
       "state": "confirmed",
       "source": "https://x.com/BROWNDUST2_JP/status/2123403517008200019",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
-      "notes": "官方展台出演阵容，具体时刻及观众同框未确认。"
+      "notes": "官方展台出演阵容，具体时刻及观众同框未确认。 Basecamp 12/31 14:10 更新引述本人公告：10:40–11:00、11:20–12:00、13:40–14:20、15:00–15:40 为展台出演；12:20–12:40 舞台；15:40–16:00 摄影。普通摄影、整理券、同框及器材细则仍未公布。"
     },
     {
       "id": "bd2-bunny-petenshi",
@@ -9810,11 +9817,13 @@
         "29",
         "31"
       ],
-      "slots": [],
+      "slots": [
+        "31 12:00"
+      ],
       "state": "confirmed",
       "source": "https://x.com/BROWNDUST2_JP/status/2123403517008200019",
       "reference": "https://akihabara-bc.jp/comiket-stage-guide/",
-      "notes": "官方展台出演阵容，具体时刻及观众同框未确认。"
+      "notes": "官方展台出演阵容，具体时刻及观众同框未确认。 Basecamp 12/31 14:10 更新引述本人公告：31日12:00 舞台登场，结束时刻及摄影许可未公布；29日时刻未公布。"
     },
     {
       "id": "bd2-bunny-raimu",
