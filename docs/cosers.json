@@ -3634,7 +3634,10 @@
         "https://x.com/INOOCOS"
       ],
       "appearanceEventIds": [],
-      "followersX": 6689
+      "followersX": 6669,
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-46104b1795f3732a.webp",
+      "photoLabel": "X 头像",
+      "photoSource": "https://x.com/INOOCOS"
     },
     {
       "name": "えびびちり",
@@ -7901,7 +7904,11 @@
       ],
       "appearanceEventIds": [
         "star-savior-yeonji"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-d5d4e822ff018626.webp",
+      "photoLabel": "X 头像",
+      "photoSource": "https://x.com/Carmineee__",
+      "followersX": 46441
     },
     {
       "name": "온양갱 / Onyanggaeng（オニャンゲン）",
@@ -7970,7 +7977,11 @@
       ],
       "appearanceEventIds": [
         "nexus-anima-self-amane"
-      ]
+      ],
+      "photo": "https://c109-cos-photo-watch.mellowcastle64.chatgpt.site/portrait-x/web-cache-779fe32fdabfcb26.webp",
+      "photoLabel": "X 头像",
+      "photoSource": "https://x.com/amanechan08",
+      "followersX": 67154
     },
     {
       "name": "由希",
